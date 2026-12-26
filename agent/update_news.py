@@ -248,8 +248,8 @@ def collect(cfg, pol):
                 section = feed["section"]
                 if section == "pakistan" and foreign and not pak:
                     section = "world"      # foreign items inside a Pakistani outlet's feed
-            if section != "pakistan" or not pak:
-                topic = None
+            if not pak:
+                topic = None     # topics are for Pakistan-relevant stories, in any section
             lang = feed["lang"]
             cat = (cfg["topic_labels"].get(topic, {}) or cfg["section_labels"][section])[lang] \
                 if topic else cfg["section_labels"][section][lang]
