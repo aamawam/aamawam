@@ -37,13 +37,23 @@ DOMAINS = [
 
 
 def fetch_domain(dom):
+    """GDELT rate-limits aggressively; space requests out and retry on 429."""
+    import time
     p = {"query": f"domain:{dom} sourcelang:english", "mode": "artlist",
          "maxrecords": 250, "format": "json", "sort": "datedesc",
          "startdatetime": START,
          "enddatetime": datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")}
-    r = requests.get(GDELT, params=p, headers=U.UA, timeout=60)
-    r.raise_for_status()
-    return r.json().get("articles", [])
+    last = None
+    for attempt in range(5):
+        try:
+            r = requests.get(GDELT, params=p, headers=U.UA, timeout=60)
+            r.raise_for_status()
+            time.sleep(12)
+            return r.json().get("articles", [])
+        except Exception as exc:
+            last = exc
+            time.sleep(45)
+    raise last
 
 
 def main():
