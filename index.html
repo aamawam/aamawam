@@ -299,10 +299,11 @@ function slotActive(s){
   }
   return true;
 }
+let adSlotIdx = 0;
 function adCurrent(){
   const act = ADS.filter(slotActive);
   if(!act.length) return DEFAULT_AD;
-  return act[Math.floor(Date.now()/60000) % act.length];  /* active ads take turns, one per minute */
+  return act[adSlotIdx % act.length];  /* active ads take turns every few seconds */
 }
 const NEWS = {
  world:[
@@ -630,11 +631,24 @@ function adShow(i){
 function startAdTimer(){
   if(adTimer) clearInterval(adTimer);
   const a = adCurrent(), secs = (a && +a.seconds > 0) ? +a.seconds : 5;
-  if(adImages()) adTimer = setInterval(()=>{ if(!adPaused) adShow(adIdx+1); }, secs*1000);
+  adTimer = setInterval(()=>{
+    if(adPaused) return;
+    const imgs = adImages();
+    if(imgs && adIdx+1 < imgs.length){ adShow(adIdx+1); return; }   /* next slide of this ad */
+    const act = ADS.filter(slotActive);
+    if(act.length>1){ adSlotIdx=(adSlotIdx+1)%act.length; adIdx=0; refreshAdBox(); }  /* then the next ad */
+    else if(imgs && imgs.length>1){ adShow(0); }
+  }, secs*1000);
 }
+function refreshAdBox(){
+  const el = document.getElementById('aw-adbox');
+  if(el){ el.outerHTML = adsBox(); startAdTimer(); }
+}
+let adActKey = null;
 setInterval(()=>{  /* start/stop ads exactly on their schedule while the page is open */
-  const a = adCurrent(), key = a.slug || a.t.en;
-  if(key !== adCurKey) render();
+  const act = ADS.filter(slotActive).map(s=>s.slug||s.t.en).join('|');
+  if(adActKey===null){ adActKey = act; }
+  else if(act!==adActKey){ adActKey = act; adSlotIdx = 0; render(); }
 }, 60000);
 function adsBox(){
   const a = adCurrent();
@@ -652,7 +666,7 @@ function adsBox(){
       <button id="ad-pause" class="adpause" aria-label="${lang==='ur'?'روکیں / چلائیں':'Pause / play'}">${adPaused?'▶':'⏸'}</button>
       <div class="addots" id="ad-dots">${imgs.map((_,k)=>`<span class="${k===adIdx%imgs.length?'on':''}"></span>`).join('')}</div>
     </div>` : '';
-  return `<aside class="adbox">
+  return `<aside class="adbox" id="aw-adbox">
     <span class="adtag">${lang==='ur'?'اشتہار':'Advertisement'}</span>
     <h4>${title}</h4><p>${esc(a.s[lang])}</p>
     ${slides}
