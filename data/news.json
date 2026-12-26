@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:18:20.702029+00:00",
+ "updated": "2026-12-26T16:26:51.579804+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026",
-     "date": "2026-12-26T16:17:41.603956+00:00"
+     "date": "2026-12-26T16:26:15.550261+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T16:17:41.603919+00:00"
+     "date": "2026-12-26T16:26:15.550221+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T16:17:41.603877+00:00"
+     "date": "2026-12-26T16:26:15.550173+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,47 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T16:17:41.603825+00:00"
+     "date": "2026-12-26T16:26:15.550082+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "20 women killed in Nigeria stampede during Christmas food distribution",
+     "s": "Nineteen people died on Friday during a stampede at a Christmas charity event in the southern city of Calabar.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/women-killed-second-nigeria-stampede-christmas-food-distribution/",
+     "date": "2026-12-26T16:20:44+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "North Korean hackers use US AI tools to steal over $400M in crypto: Report",
+     "s": "Hackers used ChatGPT, Gemini, Claude and Grok at nearly every stage of operation, Wall Street Journal reports",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/asia-pacific/north-korean-hackers-use-us-ai-tools-to-steal-over-400m-in-crypto-report/4171981",
+     "date": "2026-12-26T16:17:49+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
+     "s": "The Ukrainian president said Kyiv’s intelligence was reporting on Russian preparations for a ‘massive attack’",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+     "date": "2026-12-26T16:15:18+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "How Ukrainian soldiers are using robots to help save people from villages on the front line",
+     "s": "Ukraine is using ground robots to evacuate civilians from dangerous areas",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-robots-evacuation-kalynove-b3108588.html",
+     "date": "2026-12-26T16:14:50+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "s": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T16:14:23+00:00"
     },
     {
      "cat": "World",
@@ -58,46 +98,6 @@
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696616-king-charles-clear-message-to-harry-meghan-no-free-pass",
      "date": "2026-12-26T16:11:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Houthis claim attacks on 2 power stations, radar system in Saudi Arabia",
-     "s": "Yemeni group says it targeted power stations in Riyadh, radar system in southwestern city of Khamis Mushait",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-2-power-stations-radar-system-in-saudi-arabia/4171973",
-     "date": "2026-12-26T16:10:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Lizzo shares rare insights into celebrating Christmas 'alone'",
-     "s": "Lizzo shares rare insights into celebrating Christmas 'alone' Lizzo spent her Christmas by herself and shared her experience online, sparking a series of heartwarming comments and wishes from fans. The 38-year-old musician took to social…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696615-lizzo",
-     "date": "2026-12-26T16:10:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "The biggest headlines from 2026",
-     "s": "Bradley Blackburn reflects on the biggest news stories that defined 2026.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/video/the-biggest-headlines-from-2026/",
-     "date": "2026-12-26T16:07:13+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump administration accused of ‘cover-up’ over remaining Epstein files as legal experts warn of ‘doomsday scenario’",
-     "s": "Trump attempted to veto the Epstein Files Transparency Act II - but was overridden by Republicans and Democrats",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-cover-up-b3108619.html",
-     "date": "2026-12-26T16:04:19+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Russians snap up new homes built on Ukraine 'graveyard'",
-     "s": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
-     "src": "DW",
-     "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
-     "date": "2026-12-26T16:03:00+00:00"
     }
    ],
    "ur": [
@@ -298,7 +298,7 @@
      "s": "بنگلہ دیش کی سابق وزیرِ اعظم شیخ حسینہ کی انڈیا سے ممکنہ واپسی کے اعلان کے بعد سرحدی علاقے بیناپول میں کشیدگی پائی جاتی ہے، جبکہ دارالحکومت ڈھاکہ میں پولیس نے گزشتہ 24 گھنٹوں کے دوران 406 افراد کو گرفتار کرنے کی اطلاع دی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T16:18:19.215399+00:00",
+     "date": "2026-12-26T16:26:51.127975+00:00",
      "top": "politics"
     },
     {
@@ -402,7 +402,7 @@
      "s": "There is something profoundly evocative about standing along the banks of the Mississippi River and allowing your thoughts to travel to the Indus. The landscape changes, the languages change, the political boundaries shift, and yet the…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2053936/the-mississippi-and-the-indus-what-two-rivers-can-teach-us-about-cooperation",
-     "date": "2026-12-26T16:06:13+00:00"
+     "date": "2026-12-26T16:20:09+00:00"
     },
     {
      "cat": "Business",
@@ -488,19 +488,19 @@
     },
     {
      "cat": "کاروبار",
+     "t": "لاہور؛ 88 لاکھ روپے مالیت کا سونا چوری، نامزد خاتون گرفتار",
+     "s": "شہریوں سے مال و جان کو نقصان پہنچانے والے کسی رعایت کے مستحق نہیں ہیں، ڈی آئی جی فیصل کامران",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851301/lahore-gold-worth-rs-88-million-stolen-named-woman-arrested-2851301",
+     "date": "2026-12-26T11:20:46+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "ویرات کوہلی اور انوشکا شرما کے 32 کروڑ روپے کے لگژری گھر کی منفرد خصوصیت سامنے آگئی",
      "s": "گھر کی ایک منفرد بات یہ ہے کہ اس کے مرکزی لاؤنج میں ٹی وی یا کوئی تفریحی اسکرین موجود نہیں ہے",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851283/a-unique-feature-of-virat-kohli-and-anushka-sharmas-luxury-home-worth-32-crore-rupees-has-been-revealed-2851283",
      "date": "2026-12-26T08:36:37+00:00"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "شاہ رخ خان کی فلم ’کنگ‘ دو روز میں 92 کروڑ روپے کے قریب پہنچ گئی",
-     "s": "بھارتی میڈیا نے پیش گوئی کی ہے کہ ’’کنگ‘‘ جلد ہی 200 کروڑ روپے کے کلب میں شامل ہوسکتی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851282/shah-rukh-khan-film-king-has-reached-nearly-92-crore-rupees-in-two-days-2851282",
-     "date": "2026-12-26T08:14:43+00:00"
     },
     {
      "cat": "کاروبار",
@@ -572,14 +572,6 @@
     },
     {
      "cat": "Science",
-     "t": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’",
-     "s": "The US Federal Aviation Administration (FAA) on Saturday rerouted certain flights bound for South Florida, citing “special operations”, while the US Navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-flights-to-nearby-south-florida-rerouted-citing-special-operations",
-     "date": "2026-12-26T14:42:33+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Thousands protest in Bangladesh as ousted ex-PM Hasina plans return from exile",
      "s": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death…",
      "src": "Dawn",
@@ -609,6 +601,14 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455396/commemorative-stamps-issued-to-mark-quaid-e-azams-birth-anniversary",
      "date": "2026-12-26T12:46:28+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+     "s": "Former Israeli prime minister Benjamin Netanyahu called for a new protest against his successor Gadi Eisenkot in Tel Aviv on Saturday evening, raising fears of fresh unrest a week after demonstrations that descended into violence.…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes",
+     "date": "2026-12-26T11:37:14+00:00"
     }
    ],
    "ur": [
