@@ -1,4 +1,47 @@
 {
  "_note": "OWNER-ONLY FILE, also managed from Telegram by the owner (/ad commands from the owner chat id only). Each slot: slug, bilingual t/s, images (data/manual/ads/..., .jpg or .mp4, standard 900x500 banner), seconds per slide, schedule {from,to,hours} in Pakistan time. The site displays a slot only inside its schedule and falls back to the 'space to let' placeholder outside it. The agent writes here only on the owner's /ad commands.",
- "slots": []
+ "slots": [
+  {
+   "slug": "01",
+   "url": "#",
+   "t": {
+    "en": "01",
+    "ur": "01"
+   },
+   "s": {
+    "en": "",
+    "ur": ""
+   },
+   "images": [
+    "data/manual/ads/01-1.jpg"
+   ],
+   "seconds": 5,
+   "schedule": {
+    "from": "2026-12-27",
+    "to": "2027-12-10",
+    "hours": "06:00-18:00"
+   }
+  },
+  {
+   "slug": "02",
+   "url": "#",
+   "t": {
+    "en": "02",
+    "ur": "02"
+   },
+   "s": {
+    "en": "",
+    "ur": ""
+   },
+   "seconds": 5,
+   "schedule": {
+    "from": "2026-12-27",
+    "to": "2027-12-10",
+    "hours": "06:00-18:00"
+   },
+   "images": [
+    "data/manual/ads/02-1.jpg"
+   ]
+  }
+ ]
 }

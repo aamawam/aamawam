@@ -1,8 +1,48 @@
 {
- "updated": "2026-12-26T16:39:39.330838+00:00",
+ "updated": "2026-12-26T16:47:54.793514+00:00",
  "sections": {
   "world": {
    "en": [
+    {
+     "cat": "World",
+     "t": "10 ways Asia could come unstuck in 2027",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
+     "date": "2026-12-26T16:47:20.017737+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
+     "date": "2026-12-26T16:47:20.017705+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Thai Airways appoints company veteran as first female CEO",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
+     "date": "2026-12-26T16:47:20.017673+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Japan automakers log record China investment deficit as sales drop",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+     "date": "2026-12-26T16:47:20.017637+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Japan agrees to pay more to keep American troops on its soil? Here's how much",
+     "s": "Japan agrees to pay more to keep American troops on its soil? Here's how much Japan has agreed in principle to spend up to 1.66 trillion yen on hosting US troops over the next five years, a 57% increase on the current agreement. The deal…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696628-japan-agrees-to-pay-more-to-keep-american-troops-on-its-soil-heres-how-much",
+     "date": "2026-12-26T16:45:00+00:00"
+    },
     {
      "cat": "World",
      "t": "JK Rowling throws shade at original 'Harry Potter' stars with reboot remark",
@@ -13,35 +53,27 @@
     },
     {
      "cat": "World",
-     "t": "10 ways Asia could come unstuck in 2027",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T16:39:01.904317+00:00"
+     "t": "Fox hunts are a contentious post-Christmas tradition in Britain",
+     "s": "Scarlet-clad riders on horseback have pursued packs of hounds at scores of Boxing Day fox hunts across the U.K. Participants say the centuries-old sport is a cherished countryside tradition and an economic lifeline for rural communities",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/fox-hunts-contentious-post-christmas-tradition-britain-139187838",
+     "date": "2026-12-26T16:38:53+00:00"
     },
     {
      "cat": "World",
-     "t": "Israeli President Herzog looks to reset ties with Europe, Arab states",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T16:39:01.904286+00:00"
+     "t": "At Turin's Molinette hospital a custom titanium jaw lets 18-year-old open his mouth",
+     "s": "A custom-made titanium jaw, created at Molinette hospital in Turin, has allowed an eighteen-year-old with a rare malformation to regain the ability to open his mouth",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth",
+     "date": "2026-12-26T16:38:43+00:00"
     },
     {
      "cat": "World",
-     "t": "Thai Airways appoints company veteran as first female CEO",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T16:39:01.904256+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Japan automakers log record China investment deficit as sales drop",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-     "date": "2026-12-26T16:39:01.904226+00:00"
+     "t": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
+     "s": "The Ukrainian president said Kyiv’s intelligence was reporting on Russian preparations for a ‘massive attack’",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+     "date": "2026-12-26T16:34:15+00:00"
     },
     {
      "cat": "World",
@@ -61,43 +93,11 @@
     },
     {
      "cat": "World",
-     "t": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
-     "s": "The Ukrainian president said Kyiv’s intelligence was reporting on Russian preparations for a ‘massive attack’",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-     "date": "2026-12-26T16:15:18+00:00"
-    },
-    {
-     "cat": "World",
      "t": "How Ukrainian soldiers are using robots to help save people from villages on the front line",
      "s": "Ukraine is using ground robots to evacuate civilians from dangerous areas",
      "src": "The Independent",
      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-robots-evacuation-kalynove-b3108588.html",
      "date": "2026-12-26T16:14:50+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "s": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T16:14:23+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Electrolux detects credit card skimming attack in Australia after nearly 4 months",
-     "s": "Payment services restored on 5 affected websites as investigation into potential data theft continues",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/asia-pacific/electrolux-detects-credit-card-skimming-attack-in-australia-after-nearly-4-months/4171976",
-     "date": "2026-12-26T16:13:55+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Military helicopter crash kills 15 in South Sudan",
-     "s": "Military says helicopter made emergency landing, then exploded in midair after taking off again",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/africa/military-helicopter-crash-kills-15-in-south-sudan/4171974",
-     "date": "2026-12-26T16:11:51+00:00"
     }
    ],
    "ur": [
@@ -297,7 +297,7 @@
      "s": "سعودی عرب کے محکمہ شہری دفاع نے تصدیق کی ہے کہ دارالحکومت ریاض میں فضا میں تباہ کیے گئے ایک کروز میزائل کا ملبہ گرنے سے دو خواتین ہلاک اور 24 افراد زخمی ہوئے ہیں۔ سعودی حکام کے مطابق یہ کروز میزائل یمن کے حوثی باغیوں کی جانب سے داغا گیا…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T16:39:37.656691+00:00",
+     "date": "2026-12-26T16:47:54.122157+00:00",
      "top": "terror"
     },
     {
@@ -397,6 +397,14 @@
    "en": [
     {
      "cat": "Business",
+     "t": "Costly electricity, flour reverse weekly inflation's declining trend",
+     "s": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
+     "date": "2026-12-26T16:44:09+00:00"
+    },
+    {
+     "cat": "Business",
      "t": "Pakistan sees decline in non-performing loans: ADB report",
      "s": "ISLAMABAD: Pakistan’s non-performing loan (NPL) stock declined from 5.36 per cent in 2025 to 4.85pc in 2026, according to the Asian Development Bank (ADB). According to the ADB’s Nonperforming Loans Watch in Asia 2026 , published in early…",
      "src": "Dawn",
@@ -434,14 +442,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
      "date": "2026-12-26T02:41:10+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Flour millers shock consumers with fresh hikes",
-     "s": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
-     "date": "2026-12-26T02:40:09+00:00"
     },
     {
      "cat": "Business",
