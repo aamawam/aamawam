@@ -144,10 +144,10 @@ html[lang="ur"] .evtable th{letter-spacing:0;text-transform:none;font-size:14px;
 .adbox p{margin:0;font-size:13px;color:var(--muted);}
 .rev{background:var(--chip);border:1px solid var(--line);}
 .note{color:var(--muted);font-size:12.5px;margin-top:14px;}
-article.card.exp,.wcard.exp{cursor:pointer;}
+article.card.exp,.wcard.exp,.lead.exp{cursor:pointer;}
 .bodytext{display:none;margin-top:2px;border-top:1px solid var(--line);padding-top:8px;}
 .bodytext p{margin:0 0 10px;font-size:14px;}
-article.card.open .bodytext{display:block;}
+article.card.open .bodytext,.lead.open .bodytext{display:block;}
 .more{color:var(--aj);font-weight:700;font-size:12.5px;}
 .wdet{display:none;border-top:1px solid var(--line);margin-top:8px;padding-top:8px;text-align:start;font-size:12.5px;}
 .wcard.open .wdet{display:block;}
@@ -828,11 +828,12 @@ function render(){
     } else if(tab==='pakistan' && topic!=='all'){
       html += `<div class="grid">${items.map(s=>storyCard(s)).join('')}</div>`;
     } else {
-    const lead = items[0], rest = items.slice(1), lf = F(lead);
-    html += `<div class="lead">
+    const lead = items[0], rest = items.slice(1), lf = F(lead), lx = bodyBlock(lead);
+    html += `<div class="lead${lx.cls}">
         <div class="meta"><span class="chip">${esc(lf.cat)}</span><span>${u.lead} · ${esc(lf.time)}</span></div>
         <h3>${esc(lf.title)}</h3>
         <p class="sum">${esc(lf.sum)}</p>
+        ${lx.html}
         <div class="src">${lf.srcLine}</div>
       </div>
       <div class="grid">${rest.map(s=>storyCard(s)).join('')}</div>`;
@@ -871,7 +872,7 @@ document.addEventListener('click',e=>{
   if(tp){ topic = tp.dataset.topic; render(); return; }
   if(e.target.id==='agri-search'){ runAgriSearch(); return; }
   if(e.target.id==='law-search'){ runLawSearch(); return; }
-  const xc = e.target.closest('article.card.exp, .wcard.exp');
+  const xc = e.target.closest('article.card.exp, .wcard.exp, .lead.exp');
   if(xc && !e.target.closest('a')){
     xc.classList.toggle('open');
     const m = xc.querySelector('.more');
