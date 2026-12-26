@@ -120,6 +120,16 @@ html[lang="ur"] .topics button{padding-top:1px;padding-bottom:0;}
 .searchbar button{background:var(--teal);color:#fff;border:0;border-radius:8px;padding:8px 16px;font:inherit;cursor:pointer;}
 .searchbar button:hover{filter:brightness(1.08);}
 .adbox{margin-top:24px;border:1px dashed var(--line);border-radius:12px;padding:12px 16px;background:var(--card);}
+.adslides{position:relative;margin-top:10px;max-width:520px;}
+.adslides img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#fff;}
+.adnav{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:8px;background:rgba(0,0,0,.45);color:#fff;border:0;border-radius:999px;width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer;font-family:var(--disp);}
+.adnav.next{inset-inline-start:auto;inset-inline-end:8px;}
+.adnav:hover,.adpause:hover{background:rgba(0,0,0,.65);}
+.adpause{position:absolute;top:8px;inset-inline-end:8px;background:rgba(0,0,0,.45);color:#fff;border:0;border-radius:999px;width:30px;height:30px;font-size:13px;cursor:pointer;}
+.adnav:focus-visible,.adpause:focus-visible{outline:2px solid var(--orange);outline-offset:2px;}
+.addots{position:absolute;bottom:8px;left:0;right:0;display:flex;gap:6px;justify-content:center;}
+.addots span{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.6);box-shadow:0 0 3px rgba(0,0,0,.4);}
+.addots span.on{background:var(--orange);}
 .adbox .adtag{font-size:11px;color:var(--orange);font-weight:700;letter-spacing:.3px;font-family:var(--disp);}
 .adbox h4{margin:4px 0;font-size:15px;}
 .adbox p{margin:0;font-size:13px;color:var(--muted);}
@@ -486,16 +496,39 @@ function ratesBoard(){
   </section>`;
 }
 
+let adIdx = 0, adPaused = false, adTimer = null;
+function adImages(){ const a = ADS[0]; return (a && Array.isArray(a.images) && a.images.length) ? a.images : null; }
+function adShow(i){
+  const imgs = adImages(), el = $('ad-img');
+  if(!imgs || !el) return;
+  adIdx = ((i % imgs.length) + imgs.length) % imgs.length;
+  el.src = imgs[adIdx];
+  const dots = $('ad-dots');
+  if(dots) [...dots.children].forEach((d,k)=>d.className = k===adIdx ? 'on' : '');
+}
+function startAdTimer(){
+  if(adTimer) clearInterval(adTimer);
+  if(adImages()) adTimer = setInterval(()=>{ if(!adPaused) adShow(adIdx+1); }, 5000);
+}
 function adsBox(){
   const a = ADS[0];
   if(!a) return '';
   const title = (a.url && a.url!=="#")
     ? `<a href="${esc(a.url)}" target="_blank" rel="noopener sponsored">${esc(a.t[lang])}</a>`
     : esc(a.t[lang]);
+  const imgs = adImages();
+  const slides = imgs ? `<div class="adslides">
+      <img id="ad-img" src="${esc(imgs[adIdx % imgs.length])}" alt="${esc(a.t[lang])}">
+      <button id="ad-prev" class="adnav" aria-label="${lang==='ur'?'پچھلی تصویر':'Previous picture'}">‹</button>
+      <button id="ad-next" class="adnav next" aria-label="${lang==='ur'?'اگلی تصویر':'Next picture'}">›</button>
+      <button id="ad-pause" class="adpause" aria-label="${lang==='ur'?'روکیں / چلائیں':'Pause / play'}">${adPaused?'▶':'⏸'}</button>
+      <div class="addots" id="ad-dots">${imgs.map((_,k)=>`<span class="${k===adIdx%imgs.length?'on':''}"></span>`).join('')}</div>
+    </div>` : '';
   return `<aside class="adbox">
     <span class="adtag">${lang==='ur'?'اشتہار':'Advertisement'}</span>
     <h4>${title}</h4><p>${esc(a.s[lang])}</p>
-    <p style="margin:6px 0 0"><a href="${TG_URL}" target="_blank" rel="noopener">${lang==='ur'
+    ${slides}
+    <p style="margin:8px 0 0"><a href="${TG_URL}" target="_blank" rel="noopener">${lang==='ur'
       ? `اشتہار کے نرخ معلوم کرنے کے لیے ٹیلی گرام پر پیغام بھیجیے: @${TG_BOT} ←`
       : `Request an ad quotation on Telegram: @${TG_BOT} →`}</a></p>
   </aside>`;
@@ -650,6 +683,7 @@ function render(){
   }
   html += adsBox();
   $('main').innerHTML = html;
+  startAdTimer();
 
   $('footcols').innerHTML = u.footer.map(([h,p])=>`<div><h4>${h}</h4><p>${p}</p></div>`).join('');
   $('copyright').textContent = u.copyright;
@@ -660,7 +694,10 @@ document.addEventListener('click',e=>{
   if(b){ tab = b.dataset.tab; topic='all'; try{history.replaceState(null,'','#'+tab);}catch(e){} render(); window.scrollTo({top:0}); return; }
   const tp = e.target.closest('button[data-topic]');
   if(tp){ topic = tp.dataset.topic; render(); return; }
-  if(e.target.id==='agri-search'){ runAgriSearch(); }
+  if(e.target.id==='agri-search'){ runAgriSearch(); return; }
+  if(e.target.id==='ad-prev'){ adShow(adIdx-1); startAdTimer(); return; }
+  if(e.target.id==='ad-next'){ adShow(adIdx+1); startAdTimer(); return; }
+  if(e.target.id==='ad-pause'){ adPaused = !adPaused; e.target.textContent = adPaused ? '▶' : '⏸'; }
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter' && e.target.id==='agri-q') runAgriSearch();

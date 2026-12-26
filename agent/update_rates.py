@@ -18,10 +18,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "rates.json")
 GROCERY = os.path.join(ROOT, "data", "manual", "grocery.json")
 
-STOOQ = "https://stooq.com/q/l/?s=xauusd,xagusd,usdpkr&f=sd2t2ohlcv&h&e=csv"
+CURRENCY_API = "https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.json"
+STOOQ_ONE = "https://stooq.com/q/l/?s={sym}&f=sd2t2ohlcv&h&e=csv"
 GRAMS_PER_OZT = 31.1034768
 GRAMS_PER_TOLA = 11.6638038
-UA = {"User-Agent": "AamAwamAgent/1.0 (+https://www.aamawam.com)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 AamAwamAgent/1.0 (+https://www.aamawam.com)"}
 
 
 def log(msg):
@@ -29,14 +30,24 @@ def log(msg):
 
 
 def fetch_quotes():
-    resp = requests.get(STOOQ, headers=UA, timeout=25)
-    resp.raise_for_status()
+    """usd->pkr, gold and silver in USD per troy ounce, from free no-key sources."""
+    try:  # primary: fawazahmed0 currency-api on jsDelivr (xau/xag are ounces per USD)
+        r = requests.get(CURRENCY_API, headers=UA, timeout=25)
+        r.raise_for_status()
+        usd = r.json()["usd"]
+        return {"usdpkr": float(usd["pkr"]),
+                "xauusd": 1.0 / float(usd["xau"]),
+                "xagusd": 1.0 / float(usd["xag"])}
+    except Exception as exc:
+        log(f"currency-api failed ({exc}); trying stooq.")
     quotes = {}
-    for row in csv.DictReader(io.StringIO(resp.text)):
-        symbol = (row.get("Symbol") or "").strip().lower()
-        close = (row.get("Close") or "").strip()
-        if symbol and close and close != "N/D":
-            quotes[symbol] = float(close)
+    for sym in ("xauusd", "xagusd", "usdpkr"):
+        resp = requests.get(STOOQ_ONE.format(sym=sym), headers=UA, timeout=25)
+        resp.raise_for_status()
+        for row in csv.DictReader(io.StringIO(resp.text)):
+            close = (row.get("Close") or "").strip()
+            if close and close != "N/D":
+                quotes[sym] = float(close)
     return quotes
 
 

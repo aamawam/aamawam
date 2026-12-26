@@ -16,10 +16,10 @@
     {"src": "The Independent",    "lang": "en", "section": "world", "url": "https://www.independent.co.uk/news/world/rss"},
     {"src": "Nikkei Asia",        "lang": "en", "section": "world", "url": "https://asia.nikkei.com/rss/feed/nar"},
     {"src": "NHK World",          "lang": "en", "section": "world", "url": "https://www3.nhk.or.jp/nhkworld/en/news/all.xml"},
-    {"src": "TRT World",          "lang": "en", "section": "world", "url": "https://www.trtworld.com/rss"},
+    {"src": "CBS News",           "lang": "en", "section": "world", "url": "https://www.cbsnews.com/latest/rss/world"},
     {"src": "Anadolu Agency",     "lang": "en", "section": "world", "url": "https://www.aa.com.tr/en/rss/default?cat=guncel"},
     {"src": "Arab News",          "lang": "en", "section": "world", "url": "https://www.arabnews.com/rss.xml"},
-    {"src": "Gulf News",          "lang": "en", "section": "world", "url": "https://gulfnews.com/rss"},
+    {"src": "ABC News (US)",      "lang": "en", "section": "world", "url": "https://abcnews.go.com/abcnews/internationalheadlines"},
     {"src": "Le Monde (English)", "lang": "en", "section": "world", "url": "https://www.lemonde.fr/en/rss/une.xml"},
 
     {"src": "Dawn",               "lang": "en", "section": "pakistan", "url": "https://www.dawn.com/feeds/pakistan"},

@@ -29,7 +29,7 @@ ARCHIVE = os.path.join(ROOT, "data", "archive", "agri.json")
 PER_FEED = 15          # entries read per feed
 PER_SECTION = 12       # stories kept per section per language
 SUMMARY_CHARS = 240
-UA = {"User-Agent": "AamAwamAgent/1.0 (+https://www.aamawam.com; news digest with source attribution)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 AamAwamAgent/1.0 (+https://www.aamawam.com; news digest with source attribution)"}
 
 
 def log(msg):
@@ -80,7 +80,7 @@ def entry_date(entry):
 
 
 def fetch_feed(url):
-    resp = requests.get(url, headers=UA, timeout=25)
+    resp = requests.get(url, headers=UA, timeout=30)
     resp.raise_for_status()
     parsed = feedparser.parse(resp.content)
     if parsed.bozo and not parsed.entries:
