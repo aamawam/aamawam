@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:44:46.947645+00:00",
+ "updated": "2026-12-26T18:47:32.062445+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T18:44:09.611154+00:00"
+     "date": "2026-12-26T18:46:53.440460+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T18:44:09.610615+00:00"
+     "date": "2026-12-26T18:46:53.439862+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T18:44:09.610137+00:00"
+     "date": "2026-12-26T18:46:53.439405+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,23 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-     "date": "2026-12-26T18:44:09.609608+00:00"
+     "date": "2026-12-26T18:46:53.438876+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "What Labor's summer of discontent means for Albanese",
+     "s": "When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges Australia now faces.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030",
+     "date": "2026-12-26T18:44:54+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "'My heart sank': Family loses $7k in Booking.com scam",
+     "s": "As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
+     "date": "2026-12-26T18:42:33+00:00"
     },
     {
      "cat": "World",
@@ -82,22 +98,6 @@
      "src": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/europe/technical-fault-disrupts-baggage-handling-at-germanys-dusseldorf-airport/4172023",
      "date": "2026-12-26T18:34:18+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "It's Hard Quiz tournament time",
-     "s": "Five rounds, 50 questions, one shot at glory. I'd say good luck but you know I don't mean it.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/hard-quiz-tournament-weekly-trivia-tom-gleeson/107477412",
-     "date": "2026-12-26T18:30:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Northwestern vs Virginia pinstripe bowl 2026: Odds, spreads, prediction",
-     "s": "Northwestern vs Virginia pinstripe bowl 2026: Odds, spreads, prediction Northwestern and Virginia close out their 2026 seasons Saturday in the Pinstripe Bowl at Yankee Stadium, with kickoff scheduled for noon ET on ABC. Northwestern is a…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696636-northwestern-vs-virginia-pinstripe-bowl-2026-odds-spreads-prediction",
-     "date": "2026-12-26T18:28:00+00:00"
     }
    ],
    "ur": [
@@ -107,7 +107,7 @@
      "s": "سعودی عرب کے محکمہ شہری دفاع نے تصدیق کی ہے کہ دارالحکومت ریاض میں فضا میں تباہ کیے گئے ایک کروز میزائل کا ملبہ گرنے سے دو خواتین ہلاک اور 24 افراد زخمی ہوئے ہیں۔ سعودی حکام کے مطابق یہ کروز میزائل یمن کے حوثی باغیوں کی جانب سے داغا گیا…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T18:44:46.293853+00:00"
+     "date": "2026-12-26T18:47:30.421467+00:00"
     },
     {
      "cat": "عالمی",
@@ -322,6 +322,15 @@
      "date": "2026-12-26T13:44:56+00:00"
     },
     {
+     "cat": "سیاست",
+     "t": "وزیراعلیٰ مریم نواز کی صاحبزادی ماہ نور صفدر کی رخصتی، ویڈیوز اور تصاویر وائرل",
+     "s": "ماہ نور صفدر کا ولیمہ لاہور کی ایک نجی سوسائٹی میں ہوگا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851310/chief-minister-maryam-nawazs-daughter-mahnoor-safdars-departure-videos-and-photos-go-viral-2851310",
+     "date": "2026-12-26T13:31:45+00:00",
+     "top": "politics"
+    },
+    {
      "cat": "پاکستان",
      "t": "مریم نسیم: آسٹریلیا کی کم عمر ترین پاکستانی نژاد رکن پارلیمان",
      "s": "پاکستانی نژاد 19 سالہ مریم نسیم نے آسٹریلیا کی پارلیمانی تاریخ میں ایک نیا باب رقم کرتے ہوئے ملک کی کم عمر ترین منتخب رکن پارلیمان بننے کا اعزاز حاصل کر لیا ہے۔ 23 دسمبر کو وکٹوریہ کی ریاستی پارلیمان میں اپنی پہلی تقریر کا آغاز انہوں نے…",
@@ -353,15 +362,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851301/lahore-gold-worth-rs-88-million-stolen-named-woman-arrested-2851301",
      "date": "2026-12-26T11:20:46+00:00"
-    },
-    {
-     "cat": "روزگار",
-     "t": "آزاد کشمیر میں شدید برفباری، کئی برسوں کا ریکارڈ ٹوٹ گیا، تودہ گرنے سے مزدور لاپتا",
-     "s": "آزاد کشمیر کی وادی نیلم میں ریکارڈ برف باری کے باعث نظام زندگی مفلوج ہوگیا ہے، حکام",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851298/ajk-heavy-snowfall-breaks-records-set-over-several-years-worker-goes-missing-after-avalanche-2851298",
-     "date": "2026-12-26T10:04:47+00:00",
-     "top": "jobs"
     },
     {
      "cat": "مہنگائی",
