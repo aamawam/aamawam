@@ -348,6 +348,27 @@ def append_archive(sections):
         json.dump({"updated": datetime.now(timezone.utc).isoformat(), "items": items}, fh,
                   ensure_ascii=False, indent=1)
     log(f"Archive: +{added} new, {len(items)} total (nothing deleted).")
+    # General news archive (all sections): every story is kept forever
+    narch = os.path.join(ROOT, "data", "archive", "news.json")
+    try:
+        with open(narch, encoding="utf-8") as fh:
+            nitems = json.load(fh).get("items", [])
+    except Exception:
+        nitems = []
+    nknown = {i.get("url") for i in nitems}
+    nadd = 0
+    for sec_id, sec in sections.items():
+        for lng in ("en", "ur"):
+            for story in sec.get(lng, []):
+                if story.get("url") and story["url"] != "#" and story["url"] not in nknown:
+                    nitems.append({**story, "sec": sec_id, "lang": lng})
+                    nknown.add(story["url"])
+                    nadd += 1
+    nitems.sort(key=lambda i: i.get("date", ""), reverse=True)
+    with open(narch, "w", encoding="utf-8") as fh:
+        json.dump({"updated": datetime.now(timezone.utc).isoformat(), "items": nitems}, fh,
+                  ensure_ascii=False, indent=1)
+    log(f"News archive: +{nadd} new, {len(nitems)} total (nothing deleted).")
 
 
 def main():

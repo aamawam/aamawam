@@ -746,6 +746,35 @@ function runAgriSearch(){
 
 const lawRow = d=>`<div class="circ"><span class="cauth">${esc(d.auth?(d.auth[lang]||d.auth.en||''):'')}</span><span style="flex:1">${esc(d.t?(d.t[lang]||d.t.en||''):'')}${d.kind?` <span class="lkind">${esc(d.kind)}</span>`:''}</span><span class="cdate">${esc(d.date||'')}</span>${d.url?`<a class="dl" href="${esc(d.url)}" target="_blank" rel="noopener">${lang==='ur'?'پی ڈی ایف ⬇':'PDF ⬇'}</a>`:''}</div>`;
 
+function archiveBlock(){
+  return `<h3 class="subhead">${lang==='ur'?'خبروں کا آرکائیو — یکم دسمبر سے':'News archive — since 1 December'}</h3>
+   <p class="note" style="margin:4px 0 8px">${lang==='ur'
+     ?'متفقہ ذرائع کی سرخیاں، ہر ایک اصل ماخذ کے لنک کے ساتھ — کچھ حذف نہیں ہوتا، آرکائیو ہر گھنٹے بڑھتا ہے۔'
+     :'Headlines from the agreed sources, each linking to its original publisher \u2014 nothing is deleted, and the archive grows hourly.'}</p>
+   <div class="searchbar"><input type="text" id="arch-q" placeholder="${lang==='ur'?'موضوع یا ذریعہ، مثلاً مہنگائی، بجلی، ڈان…':'Topic or source, e.g. inflation, electricity, Dawn…'}">
+    <input type="date" id="arch-from" aria-label="${lang==='ur'?'از تاریخ':'From date'}"><input type="date" id="arch-to" aria-label="${lang==='ur'?'تا تاریخ':'To date'}">
+    <button id="arch-search">${lang==='ur'?'تلاش کریں':'Search'}</button></div>
+   <div class="grid" id="arch-results"></div>`;
+}
+let ARCH_DATA = null;
+async function runArchSearch(){
+  const box = $('arch-results');
+  if(!ARCH_DATA){
+    box.innerHTML = `<p class="note">${lang==='ur'?'آرکائیو لوڈ ہو رہا ہے…':'Loading archive…'}</p>`;
+    try{ const r = await fetch('data/archive/news.json',{cache:'no-store'}); if(r.ok) ARCH_DATA = await r.json(); }catch(e){}
+    if(!ARCH_DATA || !Array.isArray(ARCH_DATA.items)){ box.innerHTML = `<p class="note">${lang==='ur'?'آرکائیو ابھی دستیاب نہیں۔':'Archive not available yet.'}</p>`; ARCH_DATA=null; return; }
+  }
+  const q = ($('arch-q').value||'').trim().toLowerCase();
+  const from = $('arch-from').value, to = $('arch-to').value;
+  const res = (ARCH_DATA.items||[]).filter(st=>{
+    const hay = `${typeof st.t==='object'?(st.t.en||'')+' '+(st.t.ur||''):st.t} ${st.cat||''} ${st.src||''}`.toLowerCase();
+    if(q && !hay.includes(q)) return false;
+    if(from||to){ if(!st.date) return false; const d=st.date.slice(0,10); if(from&&d<from) return false; if(to&&d>to) return false; }
+    return true;
+  }).slice(0,60);
+  box.innerHTML = res.length ? res.map(storyCard).join('') : `<p class="note">${lang==='ur'?'کوئی نتیجہ نہیں ملا۔':'No results found.'}</p>`;
+}
+
 function lawsView(){
   const note = `<div class="advisory">${lang==='ur'
     ?'ہر دستاویز براہِ راست جاری کرنے والے ادارے کی سرکاری ویب سائٹ سے کھلتی ہے — مستند نقل وہیں سے ڈاؤن لوڈ کر کے اپنے ریکارڈ میں رکھیے۔ عام عوام کوئی نقل خود شائع نہیں کرتا اور نہ کسی دستاویز میں ردوبدل کرتا ہے۔'
@@ -873,6 +902,9 @@ function render(){
       </div>
       <div class="grid">${rest.map(s=>storyCard(s)).join('')}</div>`;
     }
+    if(tab==='pakistan'){
+      html += archiveBlock();
+    }
     if(tab==='science'){
       html += `<h3 class="subhead">${lang==='ur'?'عام عوام ڈیسک کے تبصرے':'Reviews from the Aam Awam desk'}</h3>
         <div class="grid">${REVIEWS.map(r=>`
@@ -907,6 +939,7 @@ document.addEventListener('click',e=>{
   if(tp){ topic = tp.dataset.topic; render(); return; }
   if(e.target.id==='agri-search'){ runAgriSearch(); return; }
   if(e.target.id==='law-search'){ runLawSearch(); return; }
+  if(e.target.id==='arch-search'){ runArchSearch(); return; }
   const xc = e.target.closest('article.card.exp, .wcard.exp, .lead.exp');
   if(xc && !e.target.closest('a')){
     xc.classList.toggle('open');
@@ -923,6 +956,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter' && e.target.id==='agri-q') runAgriSearch();
   if(e.key==='Enter' && e.target.id==='law-q') runLawSearch();
+  if(e.key==='Enter' && e.target.id==='arch-q') runArchSearch();
 });
 $('langbtn').addEventListener('click',()=>{
   lang = UI[lang].other;
