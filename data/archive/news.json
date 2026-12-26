@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-26T17:26:37.675363+00:00",
+ "updated": "2026-12-26T18:10:40.803223+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "New Zealand wildfire destroys 16 homes , forces hundreds to evacuate",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate",
+   "date": "2026-12-26T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu",
+   "date": "2026-12-26T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "North Korea leader attends opening of ski resort with daughter in tow | Kim Jong Un News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow",
+   "date": "2026-12-26T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Arab News | Indonesian capital turns purple to welcome 180 , 000 BTS fans",
@@ -333,6 +363,116 @@
   },
   {
    "cat": "World",
+   "t": "UN Security Council recommends Catherine Pollard as interim chief",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief",
+   "date": "2026-12-22T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Anthropic updates Claude constitution to curb AI misuse | Technology News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/22/anthropic-updates-claude-constitution-to-curb-ai-misuse",
+   "date": "2026-12-22T04:00:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Poland detains four suspected of Russia - linked arson plots",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
+   "date": "2026-12-22T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Jailed Azerbaijani journalist dies in custody ; prosecutors launch probe",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe",
+   "date": "2026-12-22T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Kabila - led rebels reportedly seize key DR Congo town near Uvira | Conflict News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+   "date": "2026-12-22T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US issues travel restrictions on four members of united kingdom - based Palestine Action",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action",
+   "date": "2026-12-21T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal",
+   "date": "2026-12-21T23:30:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "British court sentences man to life for raping ex - wife in Pelicot - like case",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case",
+   "date": "2026-12-21T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes",
+   "date": "2026-12-21T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Spain traffic authority hit by cyberattack , services disrupted | Cybersecurity News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted",
+   "date": "2026-12-21T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning",
+   "date": "2026-12-21T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
    "t": "Istanbul Galata Bridge to host Gaza solidarity rally Jan . 1",
    "s": "",
    "src": "Anadolu Agency",
@@ -652,6 +792,36 @@
    "lang": "en"
   },
   {
+   "cat": "Business",
+   "t": "Rupee holds firm as $1 . 2b lands in SBP",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
+   "date": "2026-12-17T10:00:00+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "KSE - 100 index drops over 1 , 400 points amid continued selling pressure",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2646015/kse-100-index-drops-over-1400-points-amid-continued-selling-pressure",
+   "date": "2026-12-17T10:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2646010/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns",
+   "date": "2026-12-17T10:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
    "cat": "World",
    "t": "Russia and Ukraine to swap 3 , 000 prisoners in largest exchange of war",
    "s": "",
@@ -659,6 +829,66 @@
    "url": "https://www.bbc.com/news/articles/cm4gn138dl9wo",
    "date": "2026-12-15T15:30:00+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Pakistan , 3 regional powers step up Afghan diplomacy - Newspaper",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
+   "date": "2026-12-15T04:30:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Coal terminal failure threaten electricity generation - Newspaper",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+   "date": "2026-12-15T04:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Agriculture",
+   "t": "Provinces told to lift wheat - Newspaper",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2051343/provinces-told-to-lift-wheat",
+   "date": "2026-12-15T04:30:00+00:00",
+   "sec": "agri",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Apex body set to disband KP peace committees - Newspaper",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2051350/apex-body-set-to-disband-kp-peace-committees",
+   "date": "2026-12-15T04:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Senate body leans against fixed export dates for kinnow , mango - Business",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
+   "date": "2026-12-15T04:30:00+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "MQM - P persuaded to attend session amid NA agenda row - Pakistan",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2051351/mqm-p-persuaded-to-attend-session-amid-na-agenda-row",
+   "date": "2026-12-15T04:30:00+00:00",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
@@ -693,6 +923,56 @@
   },
   {
    "cat": "World",
+   "t": "Japanese First Sanseito wins local seats with tough immigration message",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message",
+   "date": "2026-12-15T03:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oracle replaces China - linked cloud deals as revenue surges 38 %",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/technology/oracle-replaces-china-linked-cloud-deals-as-revenue-surges-38",
+   "date": "2026-12-15T03:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Hasina proposed return to Bangladesh adds to instability , hits India ties",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/hasina-s-proposed-return-to-bangladesh-adds-to-instability-hits-india-ties",
+   "date": "2026-12-15T03:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US signs trade deals with Vietnam and India at G20 in Miami",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/g-20-summit-2/us-signs-trade-deals-with-vietnam-and-india-at-g20-in-miami",
+   "date": "2026-12-15T03:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Micron AI boom faces twin threats : Peak memory prices and China rival CXMT",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/micron-s-ai-boom-faces-twin-threats-peak-memory-prices-and-china-rival-cxmt",
+   "date": "2026-12-14T17:45:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
    "t": "Lacey Turner quit Strictly with suspected broken rib",
    "s": "",
    "src": "BBC",
@@ -707,6 +987,116 @@
    "s": "",
    "src": "BBC",
    "url": "https://www.bbc.com/news/articles/cqx2wzne0v47o",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Study finds soot , dust accelerating global cryosphere melt",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645375/study-finds-soot-dust-accelerating-global-cryosphere-melt",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "OpenAI unveils GPT - 6 . 3 Astra as it seeks to keep pace with Anthropic",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645373/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Britney Spears revisits Cry Me a River fallout after Justin Timberlake documentary remarks",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645383/britney-spears-revisits-cry-me-a-river-fallout-after-justin-timberlakes-documentary-remarks",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Armed men fired on Nigerian opposition leader Atiku convoy , campaign says",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645380/armed-men-fired-on-nigerian-opposition-leader-atikus-convoy-campaign-says",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "China commercial artificial sun sets new world record",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645378/chinas-commercial-artificial-sun-sets-new-world-record",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Denmark Antonsen , China Wang win season - ending badminton titles",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645390/denmarks-antonsen-chinas-wang-win-season-ending-badminton-titles",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "GTA 6 becomes hit among retirement home residents after 82 - year - old French woman takes up gaming",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645391/gta-6-becomes-hit-among-retirement-home-residents-after-82-year-old-french-woman-takes-up-gaming",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Netanyahu says Weve only just begun after protest ends in violence",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645379/netanyahu-says-weve-only-just-begun-after-protest-ends-in-violence",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UK Atomic Energy Authority hit by cyber incident",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645374/uk-atomic-energy-authority-hit-by-cyber-incident",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Kai Cenat Avengers : Doomsday livestream draws criticism over awkward cast interaction",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645394/kai-cenats-avengers-doomsday-livestream-draws-criticism-over-awkward-cast-interaction",
+   "date": "2026-12-13T16:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "6 soldiers killed in military helicopter crash in Indonesia",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645382/6-soldiers-killed-in-military-helicopter-crash-in-indonesia",
    "date": "2026-12-13T16:45:00+00:00",
    "sec": "world",
    "lang": "en"
@@ -767,6 +1157,16 @@
    "s": "",
    "src": "BBC",
    "url": "https://www.bbc.com/news/articles/c9n70n1j32m6o",
+   "date": "2026-12-13T03:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
    "date": "2026-12-13T03:00:00+00:00",
    "sec": "world",
    "lang": "en"
@@ -838,6 +1238,156 @@
    "src": "BBC",
    "url": "https://www.bbc.com/news/articles/cwx2e13md5k8o",
    "date": "2026-12-09T23:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Japan drone supply chain takes root in nation automaking hub",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-drone-supply-chain-takes-root-in-nation-s-automaking-hub",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia court extends detention of Japan journalist accused of spying",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/international-relations/russia-court-extends-detention-of-japan-journalist-accused-of-spying",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Singapore maker of portable water purifiers wins Nikkei Asia Award",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/nikkei-asia-award/singapore-maker-of-portable-water-purifiers-wins-nikkei-asia-award",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "US - focused Japan family office eyes AI , consumer investments at home",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/wealth-management/us-focused-japan-family-office-eyes-ai-consumer-investments-at-home",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "US moves to block Chinese automakers from market through 2042",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/automobiles/us-moves-to-block-chinese-automakers-from-market-through-2042",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Japan Kirin , Mercari hit by leak of AI chats from US platform Notion",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-kirin-mercari-hit-by-leak-of-ai-chats-from-us-platform-notion",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Toyota and Japan peers risk losing R & D ground to BYD , Tesla",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/automobiles/toyota-and-japan-peers-risk-losing-r-d-ground-to-byd-tesla",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Tokyo Stock Exchange eyes after - hours trading to follow US , Asian markets",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/tokyo-stock-exchange-eyes-after-hours-trading-to-follow-us-asian-markets",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Yen hits 4 - month low against dollar after Fed rate hike",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/currencies/yen-hits-4-month-low-against-dollar-after-fed-rate-hike",
+   "date": "2026-12-09T23:45:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US Supreme Court weighs Arizona proof - of - citizenship voter requirements | Courts News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements",
+   "date": "2026-12-09T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Houthi missile attack on Riyadh Kingdom Tower in Saudi Arabia injures 13 | Houthis News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site",
+   "date": "2026-12-09T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "AI is slipping beyond our control , top Microsoft executive warns | Technology",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns",
+   "date": "2026-12-09T06:30:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "EU set to unveil kill switch in case of trade war with China | Trade War News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china",
+   "date": "2026-12-09T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Protests hit Canada over bill to speed major projects",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+   "date": "2026-12-09T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "An economic reckoning ? US Treasury Bessent announces new Iran sanctions | US - Israel war on Iran News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions",
+   "date": "2026-12-09T06:30:00+00:00",
    "sec": "world",
    "lang": "en"
   },
@@ -1152,6 +1702,66 @@
    "lang": "en"
   },
   {
+   "cat": "Pakistan",
+   "t": "Reko Diq attack : Can Pakistan protect its biggest mining bet ?",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet",
+   "date": "2026-12-05T12:30:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Costs are high for Sudan voluntary food kitchens , but a lifeline for many | Humanitarian Crises News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many",
+   "date": "2026-12-05T12:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran war live : Tehran claims another US F - 16 downed US jet near Hormuz | US - Israel war on Iran News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?update=5215675",
+   "date": "2026-12-05T12:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "What next for Lebanon ; could Hezbollah clash with the government ? | Hezbollah News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+   "date": "2026-12-05T12:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US F - 16 aircraft downed near Hormuz : What happened and how ?",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+   "date": "2026-12-05T12:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Qatar PM calls for dialogue to save live in Middle East and beyond | Conflict News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond",
+   "date": "2026-12-05T12:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
    "cat": "World",
    "t": "US House Democrats form task force to investigate alleged corruption in Trump administration",
    "s": "",
@@ -1392,6 +2002,66 @@
    "lang": "en"
   },
   {
+   "cat": "World",
+   "t": "Where the gas money goes",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643770/where-the-gas-money-goes",
+   "date": "2026-12-04T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran welcomes regional security framework addressing concerns of all countries : Ghalibaf",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643860/iran-welcomes-regional-security-framework-addressing-concerns-of-all-countries-ghalibaf",
+   "date": "2026-12-04T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Bitter political reality",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643771/bitter-political-reality",
+   "date": "2026-12-04T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Contraceptives , anaemia shots fail quality tests ; DRAP orders recall",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643839/contraceptives-anaemia-shots-fail-quality-tests-drap-orders-recall",
+   "date": "2026-12-04T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "IMF stresses proactive policy response to global shocks in meeting with FinMin",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643857/imf-stresses-proactive-policy-response-to-global-shocks-in-meeting-with-aurangzeb",
+   "date": "2026-12-04T06:30:00+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "FBR officials avoid briefing on tax refunds",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643783/fbr-officials-avoid-briefing-on-tax-refunds",
+   "date": "2026-12-04T06:30:00+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
    "cat": "Business",
    "t": "Trump says Fed chair praises US economy but may push for higher interest rates",
    "s": "",
@@ -1573,6 +2243,106 @@
   },
   {
    "cat": "World",
+   "t": "Trump issues 63 pardons and commutations , White House says",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UN chief condemns drone strike on humanitarian site in Sudan",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US Muslim groups report bomb threat against mosques in North Carolina",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Can Ghana turn its raw commodities into industrial wealth ?",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump signs permitting bill for development despite environment concerns",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UNESCO approval of Algeria zellige mosaic art reignites Morocco row | Arts and Culture News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran war live : Tehran claims more tankers hitting naval mines in Hormuz | US - Israel war on Iran News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
+   "date": "2026-12-04T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Japan eyes higher bar for shareholder proposals as corporate burden grows",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/esg/japan-eyes-higher-bar-for-shareholder-proposals-as-corporate-burden-grows",
+   "date": "2026-12-03T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Japan hotel rates reach new high as visitors explore country",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/travel-leisure/japan-hotel-rates-reach-new-high-as-visitors-explore-country",
+   "date": "2026-12-03T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
    "t": "BBC Radio 1 Biggest Songs : Sam Fender and Olivia Dean top list",
    "s": "",
    "src": "BBC",
@@ -1743,6 +2513,56 @@
   },
   {
    "cat": "World",
+   "t": "Grant Gustin takes on a new challenge as doctor in Diplomatic Immunity",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643582/grant-gustin-takes-on-a-new-challenge-as-doctor-in-diplomatic-immunity",
+   "date": "2026-12-03T00:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "ADB approves $150m for Sindh rural WASH",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643589/adb-approves-150m-for-sindh-rural-wash",
+   "date": "2026-12-03T00:30:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "New details emerge about Married at First Sight star Ryan De Nino death",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643592/new-details-emerge-about-married-at-first-sight-star-ryan-de-ninos-death",
+   "date": "2026-12-03T00:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Green channel opens at Khunjerab pass",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643590/green-channel-opens-at-khunjerab-pass",
+   "date": "2026-12-03T00:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Emma DArcy joins Zendaya in Alex Garland mysterious new sci - fi film",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643581/emma-darcy-joins-zendaya-in-alex-garlands-mysterious-new-sci-fi-film",
+   "date": "2026-12-03T00:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
    "t": "Alleged Huw Edwards grooming victim calls out media over interviews",
    "s": "",
    "src": "BBC",
@@ -1768,6 +2588,206 @@
    "src": "Arab News",
    "url": "https://www.arabnews.com/ksa-today/book-community-3014984",
    "date": "2026-12-02T23:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "NA panel probes costly LPG purchase",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643393/na-panel-probes-costly-lpg-purchase",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia trip seals bonanza of deals",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643422/russia-trip-seals-bonanza-of-deals",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Q and N Leagues bury the hatchet after mudslinging duel",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643426/q-and-n-leagues-bury-the-hatchet-after-mudslinging-duel",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Agriculture",
+   "t": "Inflation stays at 9 . 7 % on high wheat prices",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643395/inflation-stays-at-97-on-high-wheat-prices",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "agri",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "PTI chief rejects secret deal rumours",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643412/pti-chief-rejects-secret-deal-rumours",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia strategic gamble to reassert influence in Afghanistan",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643379/russias-strategic-gamble-to-reassert-influence-in-afghanistan",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "JUI - F wont forget desecration of Fazl house",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643425/jui-f-wont-forget-desecration-of-fazls-house",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Margalla Dialogue : rewriting Pakistan geopolitical script",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643383/margalla-dialogue-rewriting-pakistans-geopolitical-script",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Warren Buffett , investing titan who appealed to the masses , dies at 96",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643472/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Judiciary financial autonomy not absolute , rules FCC",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643416/judiciarys-financial-autonomy-not-absolute-rules-fcc",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump says US is not looking for an agreement with Iran",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643474/trump-says-us-is-not-looking-for-an-agreement-with-iran",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Saudi - led coalition says it destroyed two ballistic missile launchers in Yemen",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643470/saudi-led-coalition-says-it-destroyed-two-ballistic-missile-launchers-in-yemen",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643476/rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643471/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Kaghan Valley closes to tourists",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643434/kaghan-valley-closes-to-tourists",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Polio worker helpline launched",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643454/polio-workers-helpline-launched",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Asif clears the air on PML - N policy on new provinces",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643424/asif-clears-the-air-on-pml-n-policy-on-new-provinces",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Tarar urges water , climate reforms",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643417/tarar-urges-water-climate-reforms",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The paradox of disability",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643385/the-paradox-of-disability",
+   "date": "2026-12-02T06:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Govt licenses 10k kite makers for Basant",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643449/govt-licenses-10k-kite-makers-for-basant",
+   "date": "2026-12-02T06:30:00+00:00",
    "sec": "world",
    "lang": "en"
   },
@@ -1803,6 +2823,46 @@
   },
   {
    "cat": "World",
+   "t": "Nvidia Huang leaves US lawmakers with questions after 12 - hour grilling",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling",
+   "date": "2026-12-02T04:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Japan is positively changing for drugmakers , industry chief says",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
+   "date": "2026-12-02T04:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "El Nino highlights India lagging battery storage as hydropower takes hit",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/energy/el-nino-highlights-india-s-lagging-battery-storage-as-hydropower-takes-hit",
+   "date": "2026-12-02T04:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Australia GDP expands 0 . 3 % in third quarter as wage growth slows",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/economy/australia-gdp-expands-0.3-in-third-quarter-as-wage-growth-slows",
+   "date": "2026-12-02T04:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
    "t": "What the cyber security risk in modern cars ?",
    "s": "",
    "src": "BBC",
@@ -1827,6 +2887,36 @@
    "s": "",
    "src": "BBC",
    "url": "https://www.bbc.com/news/articles/ckp80zv72n0lo",
+   "date": "2026-12-02T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Saudi Arabia , Qatar sign defence cooperation agreement",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement",
+   "date": "2026-12-02T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US business leaders pay tribute to legendary investor Warren Buffett",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett",
+   "date": "2026-12-02T04:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Canada reveals 125 , 000 global affairs files were breached in cyberattacks",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
    "date": "2026-12-02T04:00:00+00:00",
    "sec": "world",
    "lang": "en"
@@ -1993,6 +3083,86 @@
   },
   {
    "cat": "World",
+   "t": "Venezuela interim president announces pardons for jailed protesters | Politics News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/venezuelas-interim-president-announces-pardons-for-jailed-protesters",
+   "date": "2026-12-02T02:15:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Can Germany skills programme offer Namibia young people a way forward ? | News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward",
+   "date": "2026-12-02T02:15:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Warren Buffett , US investor who built Berkshire Hathaway , dies at 96",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96",
+   "date": "2026-12-02T02:15:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UN migration agency ends support for US deportees sent to Cameroon",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon",
+   "date": "2026-12-02T02:15:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UN General Assembly backs end to Israel unlawful presence in Palestine | Israel - Palestine conflict News",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/2/un-general-assembly-backs-end-to-israels-unlawful-presence-in-palestine",
+   "date": "2026-12-02T02:15:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Yemeni government forces attack Houthi - held territory as battles spread",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread",
+   "date": "2026-12-02T02:15:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Jack Antonoff breaks his silence as cheating speculation resurfaces after divorce",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643403/jack-antonoff-breaks-his-silence-as-cheating-speculation-resurfaces-after-divorce",
+   "date": "2026-12-02T00:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Gold falls Rs1 , 900 / tola amid stronger dollar",
+   "s": "",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2643399/gold-falls-rs1900tola-amid-stronger-dollar",
+   "date": "2026-12-02T00:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
    "t": "Arab News | Gangs kill over 50 in coordinated attack in central Nigeria : intel report , resident",
    "s": "",
    "src": "Arab News",
@@ -2108,6 +3278,16 @@
    "src": "Arab News",
    "url": "https://www.arabnews.com/world/schumer-faces-rare-leadership-challenge-as-us-democrats-weigh-future-3014685",
    "date": "2026-12-01T02:30:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "How remote surgery could transform access to healthcare in Nigeria",
+   "s": "",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria",
+   "date": "2026-12-01T01:30:00+00:00",
    "sec": "world",
    "lang": "en"
   },
