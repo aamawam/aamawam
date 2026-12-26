@@ -1,0 +1,676 @@
+{
+ "updated": "2026-12-26T14:44:41.398314+00:00",
+ "sections": {
+  "world": {
+   "en": [
+    {
+     "cat": "World",
+     "t": "Editor's Choice: News that shook Asia in 2026",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026",
+     "date": "2026-12-26T14:44:07.478111+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "10 ways Asia could come unstuck in 2027",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
+     "date": "2026-12-26T14:44:07.478090+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli President Herzog looks to reset ties with Europe, Arab states",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
+     "date": "2026-12-26T14:44:07.478068+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Thai Airways appoints company veteran as first female CEO",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
+     "date": "2026-12-26T14:44:07.478045+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Stacey Solomon sends Christmas wishes as she shares festive snap with friends",
+     "s": "Stacey Solomon sends Christmas wishes as she shares festive snap with friends Christmas is being celebrated across the world today! On the occasion of Christmas 2026, several celebrities from around the world have shared their warm wishes…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696602-stacey-solomon-sends-christmas-wishes-as-she-shares-festive-snap-with-friends",
+     "date": "2026-12-26T14:40:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "From 'six seven' to 'aura farming': the youth slang defining 2026",
+     "s": "These expressions from video games and social media dominated young people's conversations in 2026.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/from-six-seven-to-aura-farming-the-youth-slang-defining-2026",
+     "date": "2026-12-26T14:37:58+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war",
+     "s": "Grigory Sverdlin founded Get Lost to help Russians escape Putin’s meatgrinder war in Ukraine, which has been running for nearly five years, reports World Affairs Editor Sam Kiley",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/get-lost-russia-ukraine-war-b3103835.html",
+     "date": "2026-12-26T14:37:32+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Descendants honour Dakota 38 executed by Lincoln in freezing memorial run after Christmas",
+     "s": "The Dakota 38 were among 303 people initially sentenced to death in military trials that historians have described as a farce",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/dakota-38-lincoln-run-minneapolis-b3108614.html",
+     "date": "2026-12-26T14:27:28+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iraq orders highest alert for military, security forces after Kataib Hezbollah threats",
+     "s": "Forces ordered to exercise ‘utmost vigilance and caution,’ step up intelligence and field operations",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iraq-orders-highest-alert-for-military-security-forces-after-kataib-hezbollah-threats/4171874",
+     "date": "2026-12-26T14:20:35+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "South America is grappling with El Niño weather phenomenon",
+     "s": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while…",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
+     "date": "2026-12-26T14:17:16+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Aid cuts deepen Papua New Guinea’s vaccination crisis: ‘A time bomb waiting to go off’",
+     "s": "A polio outbreak in Papua New Guinea has coincided with aid for vaccinations inside the country having been slashed. Nick Ferris visits a clinic and speaks to experts to discuss what the path forward for the country should be",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/health/vaccines-papua-new-guinea-foreign-aid-cuts-b3103022.html",
+     "date": "2026-12-26T14:07:20+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iraq’s counterterrorism agency vows to confront security threats after Kataib Hezbollah warnings",
+     "s": "Agency pledges to strike with an ‘iron fist’ against anyone threatening Iraq’s security, stability",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-counterterrorism-agency-vows-to-confront-security-threats-after-kataib-hezbollah-warnings/4171854",
+     "date": "2026-12-26T14:00:01+00:00"
+    }
+   ],
+   "ur": [
+    {
+     "cat": "عالمی",
+     "t": "ترکی کے مقامی طور پر تیار کردہ ففتھ جنریشن طیارے ’کان‘ کی ’کامیاب پرواز‘ اور صدر اردوغان کی اُمید",
+     "s": "ترک صدر رجب طیب اردوغان نے کان پروٹوٹائپ کی پرواز کی ویڈیو شیئر کرتے ہوئے لکھا ہے کہ ترکی کے قومی لڑاکا طیارے نے ملک کی فضاؤں میں اپنی پہلی پرواز کی ہے۔ ان کا کہنا ہے کہ یہ پرواز اس طیارے کی بڑے پیمانے پر پیداوار کی بنیاد بنے گا۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c35yydwkknrqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T12:03:15+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "نیوزی لینڈ کے فاسٹ بولر کائل جیمیسن نے ٹیسٹ کرکٹ میں 100 وکٹیں مکمل کرلیں",
+     "s": "انہوں نے اپنے 25ویں ٹیسٹ میچ میں 100 وکٹیں مکمل کرنے کا اعزاز حاصل کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851292/new-zealand-fast-bowler-kyle-jamieson-has-reached-100-wickets-in-test-cricket-2851292",
+     "date": "2026-12-26T09:26:57+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "کرسمس تقریب میں بھگدڑ، نائیجیریا میں 20 افراد ہلاک",
+     "s": "کرسمس کے سالانہ پروگرام کے دوران تحائف تقسیم کرنے کی تقریب میں بھگدڑ مچ گئی، رپورٹ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851290/chrismas-crowd-crush-kills-at-least-20-in-nigeria-2851290",
+     "date": "2026-12-26T09:16:55+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "بگ بیش لیگ کی ٹیم خریدنے کے لیے پی ایس ایل اور آئی پی ایل کے گروپس آمنے سامنے آگئے",
+     "s": "حیدرآباد کنگزمین اور سن رائزرز حیدرآباد نے بگ بیش لیگ کی ٹیم میلبورن رینیگیڈز خریدنے میں دلچسپی ظاہر کر دی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851289/psl-and-ipl-groups-have-come-head-to-head-to-purchase-a-big-bash-league-team-2851289",
+     "date": "2026-12-26T09:09:24+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "وسیم اکرم کا پی ایس ایل اور آئی پی ایل پر تنقید کرنے والوں کو مشورہ",
+     "s": "وسیم اکرم کے مطابق مقابلہ بڑھے گا تو لیگ بہتر ہوگی اور کرکٹ مزید دلچسپ ہو جائے گی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851288/wasim-akrams-advice-to-those-criticizing-the-psl-and-ipl-2851288",
+     "date": "2026-12-26T08:53:37+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "لبنان میں پیجر دھماکے اور تہران میں اسماعیل ہنیہ کا قتل: موساد کے بھرتی کردہ مقامی افراد نے مشن کیسے انجام دیا؟ سابق سربراہ کے انکشافات",
+     "s": "موساد کے سابق سربراہ ڈیوڈ برنیع نے حماس کے سیاسی رہنما اسماعیل ہنیہ کے قتل اور حزب اللہ کے پیجرز میں ہونے والے دھماکوں سے متعلق نئی تفصیلات ظاہر کرتے ہوئے بتایا کہ تہران میں اسماعیل ہنیہ کے قتل کی کارروائی اسرائیلی ایجنٹوں کے بجائے مقامی…",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c3kggx2l9751o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T07:04:16+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "خلیجی اور عرب ممالک کی کویت پر ڈرون حملوں کی مذمت",
+     "s": "سعودی عرب سمیت خلیجی اور عرب ممالک نے عراقی علاقے سے مسلح گروہوں کے کویت پر کیے گئے ڈرون حملے کی شدید مذمت کرتے ہوئے خبردار کیا ہے کہ اس طرح کی کارروائیوں سے خطے کی سلامتی اور استحکام کو نقصان پہنچتا ہے۔ کویت کی وزارت خارجہ نے اس سے پہلے…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189367",
+     "date": "2026-12-26T04:37:40+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "شاہ رخ خان کی فلم ’کنگ‘ کا پہلے دن 100 کروڑ کا بزنس: سہانا خان کی انٹری، پرانی یادیں اور فلمی میراث کی منتقلی کی کہانی",
+     "s": "’کنگ‘ میں شاہ رخ کا کردار سہانا کے استاد اور رہنما کا ہے، لیکن پردے پر دکھایا جانے والا یہ رشتہ ان کی حقیقی زندگی میں سٹارڈم کی وراثت کی بھی علامت ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c6799z25v195o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T12:24:50+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "’وہ تو گاڑی خراب ہونے پر سونے کے لیے دوست کے کمرے میں گئے تھے‘: سعودی عرب میں انڈین شہری کو سزائے موت کیوں ہوئی؟",
+     "s": "نریندر سنگھ سعودی عرب کی ایک جیل میں قید ہیں اور ان کی اہلیہ گذشتہ ڈیڑھ سال سے اپنے شوہر کی رہائی کی منتظر ہیں۔ تاہم اب خاندان کو بتایا گیا ہے کہ نریندر سنگھ کو 15 دسمبر کو سعودی عرب میں سزائے موت سنا دی گئی ہے اور ممکن ہے کہ آئندہ 20 دنوں…",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cmwyy4gzlj6do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T03:58:00+00:00"
+    }
+   ]
+  },
+  "pakistan": {
+   "en": [
+    {
+     "cat": "Health",
+     "t": "Editorial: How Punjab can ensure its considerable spending on smog control delivers results",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053933/editorial-how-punjab-can-ensure-its-considerable-spending-on-smog-control-delivers-results",
+     "date": "2026-12-26T14:36:01+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "Politics",
+     "t": "President assents to four bills, amendment in Federal Shariat Court service rules",
+     "s": "President Asif Ali Zardari has accorded his approval to five summaries comprising four legislative bills and an amendment to the schedule of service rules for employees of the Federal Shariat Court (FSC). The president approved summaries…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455400/president-assents-to-four-bills-amendment-in-federal-shariat-court-service-rules",
+     "date": "2026-12-26T14:23:33+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Security",
+     "t": "US warship near Cuba sparks fears of another Caribbean conflict: What we know",
+     "s": "US warship near Cuba sparks fears of another Caribbean conflict: What we know The United States Federal Aviation Administration has extended temporary flight rerouting measures in southern Florida, citing unspecified “special operations”,…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696604-us-warship-near-cuba-sparks-fears-of-another-caribbean-conflict-what-we-know",
+     "date": "2026-12-26T14:06:00+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Energy",
+     "t": "KP govt plans modern surveillance system to protect forests from wildfires",
+     "s": "This undated picture shows a solar-powered surveillance camera installed in a forest area to monitor tree cover and help detect wildfires. — APP The Khyber Pakhtunkhwa government has decided to establish a modern surveillance and command…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696591-kp-govt-plans-modern-surveillance-system-to-protect-forests-from-wildfires",
+     "date": "2026-12-26T13:27:00+00:00",
+     "top": "utility"
+    },
+    {
+     "cat": "Security",
+     "t": "Israeli forces kill four in Gaza: civil defence",
+     "s": "GAZA CITY: Israeli forces killed four people in the northern Gaza Strip on Saturday, emergency workers reported, with the Israeli military saying it had targeted “terrorists” in the area. Since a ceasefire in the Gaza war began in October…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455398/israeli-forces-kill-four-in-gaza-civil-defence",
+     "date": "2026-12-26T13:22:40+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Energy",
+     "t": "President signs 4 bills into law, including one creating authority to develop federal properties",
+     "s": "ISLAMABAD: President Asif Ali Zardari on Saturday signed into law a sweeping new framework to monetise surplus federal property through private investment, creating an authority with powers to lease, mortgage, develop and eject illegal…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053923/president-signs-4-bills-into-law-including-one-creating-authority-to-develop-federal-properties",
+     "date": "2026-12-26T13:17:06+00:00",
+     "top": "utility"
+    },
+    {
+     "cat": "Investment",
+     "t": "'Emily in Paris' final goodbye comes with shocking twist",
+     "s": "'Emily in Paris' final goodbye comes with shocking twist After six seasons and 60 episodes, Emily in Paris has finally reached its last episode. The most famous show has given all its fans many love stories and funny moments with all the…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696594-emily-in-paris-final-goodbye-comes-with-shocking-twist",
+     "date": "2026-12-26T12:44:00+00:00",
+     "top": "invest"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Heavy snowfall brings GB to a standstill, leaving roads blocked and locals stranded",
+     "s": "GILGIT: Unprecedented heavy snowfall brought life to a standstill in Gilgit-Baltistan on Saturday as local authorities closed roads, leaving people in the upper areas stranded. The Karakoram Highway (KKH) and other roads were blocked by…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053917/heavy-snowfall-brings-gb-to-a-standstill-leaving-roads-blocked-and-locals-stranded",
+     "date": "2026-12-26T11:38:41+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Murder case registered after TikToker found shot dead at home near Charsadda-Mardan border",
+     "s": "CHARSADDA: A murder case was registered after popular TikToker Reda Aman, widely known as ‘Guriya Jani’ , was discovered shot dead at her house near the Charsadda-Mardan district boundary on Saturday. The victim, who had over 400,000…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053910/murder-case-registered-after-tiktoker-found-shot-dead-at-home-near-charsadda-mardan-border",
+     "date": "2026-12-26T08:52:56+00:00"
+    },
+    {
+     "cat": "Security",
+     "t": "PTI demands restoration of elected K-P government, release of detained leaders, workers",
+     "s": "Barrister Gohar calls on the federal, provincial governments to work together to eliminate terrorism",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647512/pti-demands-restoration-of-elected-k-p-government-release-of-detained-leaders-workers",
+     "date": "2026-12-26T07:32:08+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Politics",
+     "t": "PM calls for resolve for development, economic stability",
+     "s": "KARACHI: Prime Minister Muhammad Shehbaz Sharif on Friday called for collective resolve for national development, economic stability, and the promotion of merit, while stating that it was shared responsibility to bridge the gap between the…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455373/pm-calls-for-resolve-for-development-economic-stability",
+     "date": "2026-12-26T06:08:34+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Politics",
+     "t": "President Zardari gives nod to four bills, amendments to Federal Shariat Court service rules",
+     "s": "Amendments ensure representation of all provinces, Islamabad, minorities in NCRC",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647504/president-zardari-gives-nod-to-four-bills-amendments-to-federal-shariat-court-service-rules",
+     "date": "2026-12-26T04:52:51+00:00",
+     "top": "politics"
+    }
+   ],
+   "ur": [
+    {
+     "cat": "سیاست",
+     "t": "شیخ حسینہ کی واپسی کے اعلان پر بنگلہ دیش میں کشیدگی، ڈھاکہ میں 406 افراد گرفتار، سرحدی علاقے میں مظاہرے",
+     "s": "بنگلہ دیش کی سابق وزیرِ اعظم شیخ حسینہ کی انڈیا سے ممکنہ واپسی کے اعلان کے بعد سرحدی علاقے بیناپول میں کشیدگی پائی جاتی ہے، جبکہ دارالحکومت ڈھاکہ میں پولیس نے گزشتہ 24 گھنٹوں کے دوران 406 افراد کو گرفتار کرنے کی اطلاع دی ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T14:44:39.802173+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "مردان: معروف ٹک ٹاکر ’گڑیا جانی‘ گھر میں فائرنگ سے قتل، شوہر اور ساس گرفتار",
+     "s": "خیبر پختونخوا کے ضلع مردان میں ہفتے کو ٹک ٹاک پر ’گڑیا جانی‘ کے نام سے معروف 23 سالہ ردا امان کو ان کے گھر میں فائرنگ کر کے قتل کر دیا گیا۔ مقتولہ کے بھائی سمیع اللہ کی مدعیت میں تھانہ تخت بھائی میں قتل کا مقدمہ درج کر لیا گیا ہے۔ تھانہ…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189378",
+     "date": "2026-12-26T14:29:08+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "ردا امان: مردان میں ٹک ٹاکر ’گڑیا جانی‘ کا مبینہ قتل، ’بہن کو لینے پہنچا تو وہ خون میں لت پت پڑی تھی‘",
+     "s": "چارسدہ پولیس کے ترجمان فہیم جان نے بی بی سی نیوز اردو کو بتایا کہ ردا امان کے شوہر کو قتل کے واقعے سے ایک روز قبل غیر قانونی اسلحہ رکھنے کے الزام میں گرفتار کیا گیا تھا۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cr866we1nnjxo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T13:44:56+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "مریم نسیم: آسٹریلیا کی کم عمر ترین پاکستانی نژاد رکن پارلیمان",
+     "s": "پاکستانی نژاد 19 سالہ مریم نسیم نے آسٹریلیا کی پارلیمانی تاریخ میں ایک نیا باب رقم کرتے ہوئے ملک کی کم عمر ترین منتخب رکن پارلیمان بننے کا اعزاز حاصل کر لیا ہے۔ 23 دسمبر کو وکٹوریہ کی ریاستی پارلیمان میں اپنی پہلی تقریر کا آغاز انہوں نے…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189376",
+     "date": "2026-12-26T13:09:08+00:00"
+    },
+    {
+     "cat": "ایندھن",
+     "t": "شیخ حسینہ کی متوقع واپسی سے قبل بنگلہ دیش میں ہنگامے",
+     "s": "بنگلہ دیش کی معزول وزیر اعظم شیخ حسینہ کی انڈیا میں جلاوطنی سے پیر کو متوقع واپسی سے قبل ہفتے کو ان کے ہزاروں حامی سڑکوں پر نکل آئے پرتشدد مظاہرے کیے اور پیٹرول بم (مولوٹو کاک ٹیل) پھینکے، جبکہ سرحدی علاقے جیسور اور بیناپول کراسنگ پر…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189374",
+     "date": "2026-12-26T11:45:18+00:00",
+     "top": "fuel"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "لاہور: شاہی قلعے کے قریب پلازہ میں آتشزدگی",
+     "s": "دو افراد کو سانس لینے میں دشواری پر اسپتال منتقل کردیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851291/lahore-fire-breaks-out-in-a-plaza-near-the-shahi-qila-2851291",
+     "date": "2026-12-26T09:22:33+00:00"
+    },
+    {
+     "cat": "مہنگائی",
+     "t": "بلوچستان میں کلاسز کی اپ گریڈیشن پر چین کے شکرگزار: وزیراعلیٰ",
+     "s": "صوبہ بلوچستان کے وزیر اعلیٰ سرفراز بگٹی نے ہفتے کو صوبے کے تعلیمی شعبے کو مضبوط بنانے کے لیے چین، اس کی حکومت اور چینی سفارت خانے کی معاونت پر شکریہ ادا کیا ہے۔ بلوچستان کے وزیر اعلیٰ سرفراز بگٹی نے ہفتے کو ایک بیان جاری کیا جس میں ان کا…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189371",
+     "date": "2026-12-26T09:14:22+00:00",
+     "top": "prices"
+    },
+    {
+     "cat": "سلامتی",
+     "t": "بنوں؛ پولیس، سیکیورٹی فورسز کی مشترکہ کارروائی، دو دہشتگرد ہلاک، متعدد گرفتار",
+     "s": "ڈی پی او بنوں شفیع اللہ گنڈاپور کی نگرانی میں آپریشن کے دوران خارجی دہشت گردوں کے ٹھکانوں کو نشانہ بنایا گیا، پولیس",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851287/banu-police-secudity-forces-joint-operation-2-terrorists-killed-2851287",
+     "date": "2026-12-26T08:52:38+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "این سی سی آئی اے افسر کا پاکستانی صارفین کی فون گیلریوں تک رسائی اور ٹیک کمپنیوں سے معاہدوں کا دعویٰ، کمپنیوں کی پالیسیاں کیا کہتی ہیں؟",
+     "s": "کیا گوگل، میٹا اور دیگر کمپنیاں آپ کے موبائل فون کی گیلری سکین کر کے معلومات پاکستانی اداروں کو دیتی ہیں؟ این سی سی آئی اے کے افسر کے دعوے کی حقیقت کیا ہے؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cmqjjzdg8z04o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T08:07:58+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "معروف ٹک ٹاکر ’گڑیا جانی‘ کو گھر میں فائرنگ کرکے قتل کردیا گیا",
+     "s": "پولیس نے واقعے کا مقدمہ مقتولہ کے بھائی کی مدعیت میں درج کرتے ہوئے دیور اور ساس سمیت تین ملزمان کو نامزد کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851278/well-known-tiktoker-guriya-jani-was-shot-and-killed-at-her-home-2851278",
+     "date": "2026-12-26T07:09:56+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "’میچ فکس نہ کیا تو سنگین نتائج ہوں گے‘: دبئی سے پراسرار حالات میں لندن پہنچنے والے پاکستانی کرکٹر کی کہانی",
+     "s": "بی بی سی نیوز اردو سے گفتگو کرتے ہوئے 40 سالہ ذوالقرنین حیدر نے بین الاقوامی کرکٹ سے ریٹائرمنٹ کی تصدیق کرتے ہوئے کہا کہ وہ اپنے کریئر سے مطمئن ہیں اور سنہ 2010 میں اچانک پاکستانی ٹیم چھوڑنے کے فیصلے پر آج بھی اُنھیں کوئی پچھتاوا نہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c3y00ngp8zrjo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T03:51:41+00:00"
+    }
+   ]
+  },
+  "business": {
+   "en": [
+    {
+     "cat": "Business",
+     "t": "'Ex On The Beach' star Jess Impiazzi is engaged!",
+     "s": "'Ex On The Beach' star Jess Impiazzi is engaged! Jess Impiazzi is officially off the market! Taking to Instagram, the Ex On The Beach star shared the delightful news on Christmas Day that she got engaged to Formula E driver Sam Bird…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696595-ex-on-the-beach-star-jess-impiazzi-is-engaged",
+     "date": "2026-12-26T13:20:00+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Pakistan sees decline in non-performing loans: ADB report",
+     "s": "ISLAMABAD: Pakistan’s non-performing loan (NPL) stock declined from 5.36 per cent in 2025 to 4.85pc in 2026, according to the Asian Development Bank (ADB). According to the ADB’s Nonperforming Loans Watch in Asia 2026 , published in early…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report",
+     "date": "2026-12-26T13:18:07+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "PSL's overseas splurge driven by market reality, says Multan franchise owner",
+     "s": "The Pakistan Super League’s (PSL) splurge on top overseas players is driven by market realities, and local players have no reason to feel slighted, Multan Sultans owner and chief executive Gohar Shah told Reuters . The PSL has rocked…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455395/psls-overseas-splurge-driven-by-market-reality-says-multan-franchise-owner",
+     "date": "2026-12-26T12:34:30+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Real estate beats stocks, gold, and bonds to top Pakistan's asset classes in 2026: report",
+     "s": "The real estate sector emerged as the best-performing asset class in Pakistan in the outgoing year (2026), outperforming equities, fixed-income instruments and precious metals, as higher interest rates, tax relief on property transactions…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455387/real-estate-beats-stocks-gold-and-bonds-to-top-pakistans-asset-classes-in-2026-report",
+     "date": "2026-12-26T12:26:10+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "PSL's overseas splurge driven by market reality, says Multan Sultans owner",
+     "s": "The Pakistan Super League’s (PSL) splurge on top overseas players is driven by market realities, and local players have no reason to feel slighted, Multan Sultans owner and chief executive Gohar Shah told Reuters . The PSL has rocked…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053922/psls-overseas-splurge-driven-by-market-reality-says-multan-sultans-owner",
+     "date": "2026-12-26T11:45:45+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Gold price per tola drops by Rs1,000 in Pakistan",
+     "s": "Gold prices in Pakistan decreased on Saturday in line with their decline in the international market. In the local market, the gold price per tola fell to Rs386,136 after a Rs1,000 loss during the day. Similarly, 10-gram gold was sold at…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455391/gold-price-per-tola-drops-by-rs1000-in-pakistan",
+     "date": "2026-12-26T07:59:28+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
+     "date": "2026-12-26T02:41:10+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Flour millers shock consumers with fresh hikes",
+     "s": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
+     "date": "2026-12-26T02:40:09+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Rs1.5tr loan to cut industrial tariff",
+     "s": "Targets 9 US cents as sources warn of new circular debt",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647446/rs15tr-loan-to-cut-industrial-tariff",
+     "date": "2026-12-25T15:43:06+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Real estate outperforms asset classes",
+     "s": "Karachi's commercial, residential plot prices rise 24% & 22%, respectively, vs 15-18% growth in Lahore",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647447/real-estate-outperformsasset-classes",
+     "date": "2026-12-25T15:43:06+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Modest recovery seen in 2027",
+     "s": "KCCI sees room for industrial growth if costs and infrastructure are addressed",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647449/modest-recovery-seen-in-2027",
+     "date": "2026-12-25T15:43:06+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "PSX extends losing streak amid thin liquidity",
+     "s": "Year-end caution drags KSE-100 index down by 1.1%",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647452/psx-extends-losing-streak-amid-thin-liquidity",
+     "date": "2026-12-25T15:43:06+00:00"
+    }
+   ],
+   "ur": [
+    {
+     "cat": "کاروبار",
+     "t": "غیر ملکی کرکٹرز کے زیادہ معاوضوں پر پاکستانی کھلاڑی برا نہ منائیں: مالک ملتان سلطانز",
+     "s": "ملتان سلطانز کے مالک اور چیف ایگزیکٹیو گوہر شاہ نے کہا ہے کہ پاکستان سپر لیگ (پی ایس ایل) میں بڑے غیر ملکی کھلاڑیوں کو بھاری معاوضوں پر شامل کرنے کی وجہ مارکیٹ کے تقاضے ہیں اور پاکستانی کھلاڑیوں کو اس پر برا محسوس نہیں کرنا چاہیے۔ پی ایس…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189373",
+     "date": "2026-12-26T11:41:25+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "ویرات کوہلی اور انوشکا شرما کے 32 کروڑ روپے کے لگژری گھر کی منفرد خصوصیت سامنے آگئی",
+     "s": "گھر کی ایک منفرد بات یہ ہے کہ اس کے مرکزی لاؤنج میں ٹی وی یا کوئی تفریحی اسکرین موجود نہیں ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851283/a-unique-feature-of-virat-kohli-and-anushka-sharmas-luxury-home-worth-32-crore-rupees-has-been-revealed-2851283",
+     "date": "2026-12-26T08:36:37+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "شاہ رخ خان کی فلم ’کنگ‘ دو روز میں 92 کروڑ روپے کے قریب پہنچ گئی",
+     "s": "بھارتی میڈیا نے پیش گوئی کی ہے کہ ’’کنگ‘‘ جلد ہی 200 کروڑ روپے کے کلب میں شامل ہوسکتی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851282/shah-rukh-khan-film-king-has-reached-nearly-92-crore-rupees-in-two-days-2851282",
+     "date": "2026-12-26T08:14:43+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "اسلام آباد ایئرپورٹ پر اسمگلنگ کی کوشش ناکام، کروڑوں مالیت کی غیرملکی کرنسی برآمد",
+     "s": "دو ملزمان کو گرفتار کرلیا گیا ہے اور ان سے برآمد ہونے والی غیرملکی کرنسی ضبط کی گئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851281/islamabad-airport-smuggling-attempted-foiled-foreign-currency-worth-millions-seized-2851281",
+     "date": "2026-12-26T08:10:47+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "لاہور: 40 لاکھ روپے مالیت کے سونے کی چوری، 2 خواتین اوکاڑہ سے گرفتار",
+     "s": "گرفتار ملازماؤں کے قبضے سے چوری شدہ 10 تولے سونا برآمد، واقعے کا مقدمہ بھی درج",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851274/lahore-gold-theft-case-solved-2851274",
+     "date": "2026-12-26T05:49:29+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "کیا 283 روپے یومیہ میں گزارہ ممکن ہے؟",
+     "s": "اگر میاں بیوی اور تین بچوں پر مشتمل ایک خاندان ماہانہ 38 ہزار روپے خرچ کرنے کی استطاعت رکھتا ہے تو غربت کی پیمائش کے سرکاری معیار کے مطابق اس کا شمار غریب خاندانوں میں نہیں ہوگا۔ لیکن کیا اس رقم میں پانچ افراد کی خوراک، مکان کا کرایہ، بجلی…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189303",
+     "date": "2026-12-26T03:00:44+00:00"
+    }
+   ]
+  },
+  "science": {
+   "en": [
+    {
+     "cat": "Science",
+     "t": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’",
+     "s": "The US Federal Aviation Administration (FAA) on Saturday rerouted certain flights bound for South Florida, citing “special operations”, while the US Navy warship Hershel “Woody” Williams was spotted over the Christmas holiday off the coast…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053899/us-warship-spotted-off-cuba-flights-to-nearby-south-florida-rerouted-citing-special-operations",
+     "date": "2026-12-26T14:42:33+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Thousands protest in Bangladesh as ousted ex-PM Hasina plans return from exile",
+     "s": "Thousands of supporters of Bangladesh’s ousted prime minister Sheikh Hasina took to the streets on Saturday and some threw Molotov cocktails, police said, days before her planned return home from exile in India. Hasina, who faces a death…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
+     "date": "2026-12-26T14:04:38+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Amazon scores big with Guy Ritchie's new take on 'Sherlock Holmes'",
+     "s": "Amazon scores big with Guy Ritchie's new take on 'Sherlock Holmes' Guy Ritchie is once again bringing Sherlock Holmes to the screen but this time the famous detective is much younger. His new series Young Sherlock has become one of the…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696603-amazon-scores-big-with-guy-ritchies-new-take-on-sherlock-holmes",
+     "date": "2026-12-26T14:04:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "7 killed in strike on school in Yemen’s Taiz, medical sources say",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/1976395/7-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say",
+     "date": "2026-12-26T13:30:54+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Kate Garraway finds love again with late husband's friend",
+     "s": "Kate Garraway finds love again with late husband's friend Kate Garraway is slowly finding happiness again as she enjoys her new relationship with Liam Halligan. The man also knew and cared for her late husband, Derek Draper. The Good…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696598-kate-garraway-finds-love-again-with-late-husbands-friend",
+     "date": "2026-12-26T13:21:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Snow disrupts Japan air travel, over 200 flights scrapped",
+     "s": "TOKYO: Heavy snow in Japan forced airlines to cancel more than 200 flights on Saturday, as officials issued a severe blizzard alert in the north. The landscape was blanketed in white in the northern Hokkaido region, local television images…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455397/snow-disrupts-japan-air-travel-over-200-flights-scrapped",
+     "date": "2026-12-26T13:15:53+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Honeybees maintain cooling behavior even when some workers are impaired",
+     "s": "Honeybees are social, highly organized insects that work together to complete shared tasks. Like other social animals, they need to rapidly adapt to unexpected changes to ensure that the collective needs of their colony are met.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html",
+     "date": "2026-12-26T13:00:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Disney ‘Oswald' the lucky rabbit series: Trailer, release date, cast, and everything to know",
+     "s": "Disney ‘Oswald’ the lucky rabbit series: Trailer, release date, cast, and everything to know Disney has released the first teaser trailer and poster for “Oswald,” a new Disney+ series that brings Walt Disney’s original animated star back…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696596-disney-oswald-the-lucky-rabbit-series-trailer-release-date-cast-and-everything-to-know",
+     "date": "2026-12-26T12:53:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Commemorative stamps issued to mark Quaid-e-Azam's birth anniversary",
+     "s": "Pakistan Post has issued a special set of 15 commemorative postage stamps to mark the 150th birth anniversary of the Father of the Nation, Quaid-e-Azam Muhammad Ali Jinnah, state media Radio Pakistan reported on Saturday. According to a…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455396/commemorative-stamps-issued-to-mark-quaid-e-azams-birth-anniversary",
+     "date": "2026-12-26T12:46:28+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "King Charles lands on Netflix with acting legend: New poster released",
+     "s": "King Charles lands on Netflix with acting legend: New poster released King Chares has finally land on Netflix with acting legend Sir Idris Elba for a powerful new documentary, leaving fans in awe of the unexpected pairing. The film…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696587-king-charles-lands-on-netflix-with-acting-legend-new-poster-released",
+     "date": "2026-12-26T12:11:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Netanyahu calls fresh anti-govt protest one week after violent clashes",
+     "s": "Former Israeli prime minister Benjamin Netanyahu called for a new protest against his successor Gadi Eisenkot in Tel Aviv on Saturday evening, raising fears of fresh unrest a week after demonstrations that descended into violence.…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes",
+     "date": "2026-12-26T11:37:14+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Congo says Ebola outbreak death toll tops 7,000",
+     "s": "The Ebola outbreak in Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces containment efforts. Congo’s 17th outbreak, the worst in the country’s history, was declared…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455393/congo-says-ebola-outbreak-death-toll-tops-7000",
+     "date": "2026-12-26T09:43:00+00:00"
+    }
+   ],
+   "ur": [
+    {
+     "cat": "سائنس",
+     "t": "اسلام آباد میں الجزیرہ کا دفتر بند: ’یہ آزادیٔ صحافت کے خلاف اقدامات میں سنگین اضافہ ہے‘، پاکستانی حکومت سے فیصلہ واپس لینے کا مطالبہ",
+     "s": "پاکستانی حکومت کی جانب سے اسلام آباد میں الجزیرہ میڈیا نیٹ ورک کا دفتر بند کیے جانے کے بعد نیٹ ورک نے اس اقدام کی شدید مذمت کرتے ہوئے اسے آزادیٔ صحافت کے خلاف اقدامات میں ’سنگین اضافہ‘ قرار دیا ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c6d99xyzxpnyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T14:39:06+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "2026 کی حیران کن سائنسی دریافتیں",
+     "s": "ننھے ذرات سے لے کر نئی انواع کی دریافت تک سال 2026 میں سائنسی دنیا میں بہت سی حیرت انگیز کامیابیاں دیکھنے کو ملی ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851286/seven-of-the-biggest-scientific-discoveries-this-year-2851286",
+     "date": "2026-12-26T08:42:47+00:00"
+    }
+   ]
+  },
+  "agri": {
+   "en": [],
+   "ur": [
+    {
+     "cat": "زراعت",
+     "t": "عین وقت پر نشست کی تبدیلی اور عجیب مذاق: برازیلی فٹبال کلب کے طیارہ حادثے میں چھ افراد کیسے بچے؟",
+     "s": "سنہ 2019 میں امریکہ کی ایمبری ریڈل ایروناٹیکل یونیورسٹی کے محققین اور کولمبیا کی ایوی ایشن اتھارٹی کے ایک محقق کی تحقیق میں اندازہ لگایا گیا کہ حادثے کے وقت طیارے میں سوار افراد کو ایک لمحے کے لیے اپنے جسمانی وزن سے تقریباً 70 گنا زیادہ…",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c6e990088zk1o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T10:25:05+00:00"
+    },
+    {
+     "cat": "زراعت",
+     "t": "عاصم اظہر کے کنسرٹ میں ہانیہ عامر کی کرسمس اسٹائل انٹری",
+     "s": "اداکارہ کو تقریب میں مسکراتے، رقص کرتے اور عاصم اظہر کے ساتھ گانے گنگناتے دیکھا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851280/hania-amir-christmas-style-entry-at-asim-azhar-concert-2851280",
+     "date": "2026-12-26T07:41:24+00:00"
+    }
+   ]
+  },
+  "kids": {
+   "en": [],
+   "ur": []
+  }
+ }
+}
