@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:26:51.579804+00:00",
+ "updated": "2026-12-26T16:33:02.953900+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026",
-     "date": "2026-12-26T16:26:15.550261+00:00"
+     "date": "2026-12-26T16:32:27.680179+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T16:26:15.550221+00:00"
+     "date": "2026-12-26T16:32:27.680150+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T16:26:15.550173+00:00"
+     "date": "2026-12-26T16:32:27.680117+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T16:26:15.550082+00:00"
+     "date": "2026-12-26T16:32:27.680085+00:00"
     },
     {
      "cat": "World",
@@ -187,6 +187,24 @@
    "en": [
     {
      "cat": "Prices",
+     "t": "St. Petersburg stabbing: What we know about Marisol Vista apartment attack",
+     "s": "St. Petersburg stabbing: What we know about Marisol Vista apartment attack Three children and a woman were stabbed to death at a St. Petersburg, Florida, apartment complex on Saturday morning, December 26, and two other children were…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696625-st-petersburg-stabbing-what-we-know-about-marisol-vista-apartment-attack",
+     "date": "2026-12-26T16:32:00+00:00",
+     "top": "prices"
+    },
+    {
+     "cat": "Security",
+     "t": "Iraq authorities vow to respond 'with iron fist' after pro-Iran group threats",
+     "s": "Iraq’s Counter-Terrorism Service vowed on Saturday to respond “with an iron fist” to any security threats after the pro-Iran armed group Kataeb Hezbollah warned Baghdad residents to move away from the US embassy. Tehran called for…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053946/iraq-authorities-vow-to-respond-with-iron-fist-after-pro-iran-group-threats",
+     "date": "2026-12-26T16:31:59+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Prices",
      "t": "Jake Paul breaks silence after Cedric Doumbe knockout: Will he return to the ring?",
      "s": "Jake Paul breaks silence after Cedric Doumbe knockout: Will he return to the ring? Jake Paul has hinted at a return to professional boxing despite promising to retire if he lost to Cedric Doumbe. The 29-year-old American suffered a…",
      "src": "Geo News",
@@ -246,15 +264,6 @@
      "top": "terror"
     },
     {
-     "cat": "Energy",
-     "t": "President signs 4 bills into law, including one creating authority to develop federal properties",
-     "s": "ISLAMABAD: President Asif Ali Zardari on Saturday signed into law a sweeping new framework to monetise surplus federal property through private investment, creating an authority with powers to lease, mortgage, develop and eject illegal…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053923/president-signs-4-bills-into-law-including-one-creating-authority-to-develop-federal-properties",
-     "date": "2026-12-26T13:17:06+00:00",
-     "top": "utility"
-    },
-    {
      "cat": "Security",
      "t": "PTI demands restoration of elected K-P government, release of detained leaders, workers",
      "s": "Barrister Gohar calls on the federal, provincial governments to work together to eliminate terrorism",
@@ -280,15 +289,6 @@
      "url": "https://tribune.com.pk/story/2647501/talal-chaudhry-criticises-AJ-over-double-standards-in-coverage-of-terrorist-attacks-in-pakistan",
      "date": "2026-12-26T03:27:19+00:00",
      "top": "prices"
-    },
-    {
-     "cat": "Prices",
-     "t": "LEAs arrest twelve Bara attack suspects",
-     "s": "Seven more victims buried on Friday",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647482/leas-arrest-twelve-bara-attack-suspects",
-     "date": "2026-12-25T16:57:21+00:00",
-     "top": "prices"
     }
    ],
    "ur": [
@@ -298,7 +298,7 @@
      "s": "بنگلہ دیش کی سابق وزیرِ اعظم شیخ حسینہ کی انڈیا سے ممکنہ واپسی کے اعلان کے بعد سرحدی علاقے بیناپول میں کشیدگی پائی جاتی ہے، جبکہ دارالحکومت ڈھاکہ میں پولیس نے گزشتہ 24 گھنٹوں کے دوران 406 افراد کو گرفتار کرنے کی اطلاع دی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T16:26:51.127975+00:00",
+     "date": "2026-12-26T16:33:02.564272+00:00",
      "top": "politics"
     },
     {
@@ -398,14 +398,6 @@
    "en": [
     {
      "cat": "Business",
-     "t": "The Mississippi and the Indus: What two rivers can teach us about cooperation",
-     "s": "There is something profoundly evocative about standing along the banks of the Mississippi River and allowing your thoughts to travel to the Indus. The landscape changes, the languages change, the political boundaries shift, and yet the…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053936/the-mississippi-and-the-indus-what-two-rivers-can-teach-us-about-cooperation",
-     "date": "2026-12-26T16:20:09+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "Pakistan sees decline in non-performing loans: ADB report",
      "s": "ISLAMABAD: Pakistan’s non-performing loan (NPL) stock declined from 5.36 per cent in 2025 to 4.85pc in 2026, according to the Asian Development Bank (ADB). According to the ADB’s Nonperforming Loans Watch in Asia 2026 , published in early…",
      "src": "Dawn",
@@ -443,6 +435,14 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
      "date": "2026-12-26T02:41:10+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Flour millers shock consumers with fresh hikes",
+     "s": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
+     "date": "2026-12-26T02:40:09+00:00"
     },
     {
      "cat": "Business",
