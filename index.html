@@ -299,7 +299,11 @@ function slotActive(s){
   }
   return true;
 }
-function adCurrent(){ return ADS.find(slotActive) || DEFAULT_AD; }
+function adCurrent(){
+  const act = ADS.filter(slotActive);
+  if(!act.length) return DEFAULT_AD;
+  return act[Math.floor(Date.now()/60000) % act.length];  /* active ads take turns, one per minute */
+}
 const NEWS = {
  world:[
   S("Climate","ماحولیات","Climate summit ends with new global emissions accord","Delegates from 190 countries agreed on a framework to cut emissions by 2035, with new financing pledges for developing nations.","ماحولیاتی سربراہی اجلاس عالمی معاہدے پر اختتام پذیر","190 ممالک کے مندوبین نے 2035 تک اخراج میں کمی کے فریم ورک پر اتفاق کیا؛ ترقی پذیر ممالک کے لیے نئے مالی وعدے بھی شامل ہیں۔","Reuters","https://www.reuters.com","2 hours ago","2 گھنٹے قبل"),
