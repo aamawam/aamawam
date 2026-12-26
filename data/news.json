@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:44:41.398314+00:00",
+ "updated": "2026-12-26T14:50:42.336277+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026",
-     "date": "2026-12-26T14:44:07.478111+00:00"
+     "date": "2026-12-26T14:50:05.770717+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T14:44:07.478090+00:00"
+     "date": "2026-12-26T14:50:05.770701+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T14:44:07.478068+00:00"
+     "date": "2026-12-26T14:50:05.770684+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,47 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T14:44:07.478045+00:00"
+     "date": "2026-12-26T14:50:05.770666+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war",
+     "s": "Grigory Sverdlin founded Get Lost to help Russians escape Putin’s meatgrinder war in Ukraine, which has been running for nearly five years, reports World Affairs Editor Sam Kiley",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/get-lost-russia-ukraine-war-b3103835.html",
+     "date": "2026-12-26T14:47:34+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cyberattack targets dozens of Polish parish websites on Christmas Eve",
+     "s": "Attackers demand half a bitcoin to decrypt data, claim access to personal information",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/cyberattack-targets-dozens-of-polish-parish-websites-on-christmas-eve/4171903",
+     "date": "2026-12-26T14:47:07+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "LeBron, Bronny James become first father-son duo to face off in NBA history",
+     "s": "Father, son guard each other in final minutes of Philadelphia 76ers' 126-104 Christmas Day victory over Los Angeles Lakers",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/sports/lebron-bronny-james-become-first-father-son-duo-to-face-off-in-nba-history/4171902",
+     "date": "2026-12-26T14:46:32+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran voices concern over developments in Iraq, offers help to ease tensions",
+     "s": "Iraqi foreign minister reaffirms Baghdad’s commitment to avoiding ‘escalation and bloodshed,’ ministry says",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-voices-concern-over-developments-in-iraq-offers-help-to-ease-tensions/4171900",
+     "date": "2026-12-26T14:45:21+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ethiopia rejects allegations of involvement in attacks by Sudan's RSF",
+     "s": "- Foreign Ministry reaffirms commitment to securing borders, preventing its territory from being used in Sudan war",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/africa/ethiopia-rejects-allegations-of-involvement-in-attacks-by-sudans-rsf/4171899",
+     "date": "2026-12-26T14:44:02+00:00"
     },
     {
      "cat": "World",
@@ -53,51 +93,11 @@
     },
     {
      "cat": "World",
-     "t": "Inside the underground network helping thousands of Russian soldiers desert the Ukraine war",
-     "s": "Grigory Sverdlin founded Get Lost to help Russians escape Putin’s meatgrinder war in Ukraine, which has been running for nearly five years, reports World Affairs Editor Sam Kiley",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/get-lost-russia-ukraine-war-b3103835.html",
-     "date": "2026-12-26T14:37:32+00:00"
-    },
-    {
-     "cat": "World",
      "t": "Descendants honour Dakota 38 executed by Lincoln in freezing memorial run after Christmas",
      "s": "The Dakota 38 were among 303 people initially sentenced to death in military trials that historians have described as a farce",
      "src": "The Independent",
      "url": "https://www.independent.co.uk/news/world/americas/dakota-38-lincoln-run-minneapolis-b3108614.html",
      "date": "2026-12-26T14:27:28+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iraq orders highest alert for military, security forces after Kataib Hezbollah threats",
-     "s": "Forces ordered to exercise ‘utmost vigilance and caution,’ step up intelligence and field operations",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iraq-orders-highest-alert-for-military-security-forces-after-kataib-hezbollah-threats/4171874",
-     "date": "2026-12-26T14:20:35+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "South America is grappling with El Niño weather phenomenon",
-     "s": "Ecuadorian officials say at least 17 people have been killed in landslides triggered by torrential rain linked to the El Niño weather phenomenon. The disaster comes as a mudslide in neighbouring Peru has claimed more than 70 lives, while…",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/video/20261226-south-america-is-grappling-with-el-ni%C3%B1o-weather-phenomenon",
-     "date": "2026-12-26T14:17:16+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Aid cuts deepen Papua New Guinea’s vaccination crisis: ‘A time bomb waiting to go off’",
-     "s": "A polio outbreak in Papua New Guinea has coincided with aid for vaccinations inside the country having been slashed. Nick Ferris visits a clinic and speaks to experts to discuss what the path forward for the country should be",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/health/vaccines-papua-new-guinea-foreign-aid-cuts-b3103022.html",
-     "date": "2026-12-26T14:07:20+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iraq’s counterterrorism agency vows to confront security threats after Kataib Hezbollah warnings",
-     "s": "Agency pledges to strike with an ‘iron fist’ against anyone threatening Iraq’s security, stability",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iraq-s-counterterrorism-agency-vows-to-confront-security-threats-after-kataib-hezbollah-warnings/4171854",
-     "date": "2026-12-26T14:00:01+00:00"
     }
    ],
    "ur": [
@@ -108,6 +108,22 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c35yydwkknrqo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-26T12:03:15+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "بنگلادیش کا ورلڈ کپ 2027 کیلیے کپتان لٹن داس کو مستقل اوپنر بنانے پر غور",
+     "s": "لٹن داس بھی ون ڈے کرکٹ میں اوپننگ کے لیے آمادگی ظاہر کرچکے ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851296/bangladesh-considering-making-litton-das-a-permanent-opener-with-an-eye-on-the-2027-world-cup-2851296",
+     "date": "2026-12-26T09:41:28+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "روس: کرسمس شو کے دوران ایکروبیٹ بلندی سے زمین پر گِر گیا",
+     "s": "واقعہ کرسمس کے روز دارالحکومت ماسکو کے ناوکا ایرینا میں پیش آیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851295/acrobat-plummets-from-the-air-2851295",
+     "date": "2026-12-26T09:38:26+00:00"
     },
     {
      "cat": "عالمی",
@@ -124,22 +140,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851290/chrismas-crowd-crush-kills-at-least-20-in-nigeria-2851290",
      "date": "2026-12-26T09:16:55+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "بگ بیش لیگ کی ٹیم خریدنے کے لیے پی ایس ایل اور آئی پی ایل کے گروپس آمنے سامنے آگئے",
-     "s": "حیدرآباد کنگزمین اور سن رائزرز حیدرآباد نے بگ بیش لیگ کی ٹیم میلبورن رینیگیڈز خریدنے میں دلچسپی ظاہر کر دی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851289/psl-and-ipl-groups-have-come-head-to-head-to-purchase-a-big-bash-league-team-2851289",
-     "date": "2026-12-26T09:09:24+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "وسیم اکرم کا پی ایس ایل اور آئی پی ایل پر تنقید کرنے والوں کو مشورہ",
-     "s": "وسیم اکرم کے مطابق مقابلہ بڑھے گا تو لیگ بہتر ہوگی اور کرکٹ مزید دلچسپ ہو جائے گی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851288/wasim-akrams-advice-to-those-criticizing-the-psl-and-ipl-2851288",
-     "date": "2026-12-26T08:53:37+00:00"
     },
     {
      "cat": "عالمی",
@@ -291,13 +291,13 @@
      "s": "بنگلہ دیش کی سابق وزیرِ اعظم شیخ حسینہ کی انڈیا سے ممکنہ واپسی کے اعلان کے بعد سرحدی علاقے بیناپول میں کشیدگی پائی جاتی ہے، جبکہ دارالحکومت ڈھاکہ میں پولیس نے گزشتہ 24 گھنٹوں کے دوران 406 افراد کو گرفتار کرنے کی اطلاع دی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T14:44:39.802173+00:00",
+     "date": "2026-12-26T14:50:41.058094+00:00",
      "top": "politics"
     },
     {
      "cat": "پاکستان",
-     "t": "مردان: معروف ٹک ٹاکر ’گڑیا جانی‘ گھر میں فائرنگ سے قتل، شوہر اور ساس گرفتار",
-     "s": "خیبر پختونخوا کے ضلع مردان میں ہفتے کو ٹک ٹاک پر ’گڑیا جانی‘ کے نام سے معروف 23 سالہ ردا امان کو ان کے گھر میں فائرنگ کر کے قتل کر دیا گیا۔ مقتولہ کے بھائی سمیع اللہ کی مدعیت میں تھانہ تخت بھائی میں قتل کا مقدمہ درج کر لیا گیا ہے۔ تھانہ…",
+     "t": "مردان: معروف ٹک ٹاکر ’گڑیا جانی‘ کا قتل، شوہر اور ساس گرفتار",
+     "s": "صوبہ خیبر پختونخوا کے ضلع مردان میں پولیس نے ہفتے کو ٹک ٹاک پر ’گڑیا جانی‘ کے نام سے معروف 23 سالہ ردا امان کے قتل کے الزام میں ان کے شوہر اور ساس کو گرفتار کر لیا۔ ردا کو آج ان کے گھر میں فائرنگ کر کے قتل کر دیا گیا تھا جس کے بعد ان کے…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189378",
      "date": "2026-12-26T14:29:08+00:00"
@@ -513,14 +513,6 @@
     },
     {
      "cat": "کاروبار",
-     "t": "لاہور: 40 لاکھ روپے مالیت کے سونے کی چوری، 2 خواتین اوکاڑہ سے گرفتار",
-     "s": "گرفتار ملازماؤں کے قبضے سے چوری شدہ 10 تولے سونا برآمد، واقعے کا مقدمہ بھی درج",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851274/lahore-gold-theft-case-solved-2851274",
-     "date": "2026-12-26T05:49:29+00:00"
-    },
-    {
-     "cat": "کاروبار",
      "t": "کیا 283 روپے یومیہ میں گزارہ ممکن ہے؟",
      "s": "اگر میاں بیوی اور تین بچوں پر مشتمل ایک خاندان ماہانہ 38 ہزار روپے خرچ کرنے کی استطاعت رکھتا ہے تو غربت کی پیمائش کے سرکاری معیار کے مطابق اس کا شمار غریب خاندانوں میں نہیں ہوگا۔ لیکن کیا اس رقم میں پانچ افراد کی خوراک، مکان کا کرایہ، بجلی…",
      "src": "انڈپینڈنٹ اردو",
@@ -531,6 +523,14 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+     "s": "A Houthi drone strike killed seven civilians and wounded 60 others on Saturday at a school sheltering displaced people in the central Yemeni city of Taiz, the military spokesperson for Yemen’s internationally recognized government said on…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455401/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says",
+     "date": "2026-12-26T14:47:43+00:00"
+    },
     {
      "cat": "Science",
      "t": "US warship spotted off Cuba; flights to nearby South Florida rerouted citing ‘special operations’",
@@ -618,14 +618,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes",
      "date": "2026-12-26T11:37:14+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Congo says Ebola outbreak death toll tops 7,000",
-     "s": "The Ebola outbreak in Democratic Republic of Congo has killed more than 7,000 people, government data showed on Saturday, as the disease outpaces containment efforts. Congo’s 17th outbreak, the worst in the country’s history, was declared…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455393/congo-says-ebola-outbreak-death-toll-tops-7000",
-     "date": "2026-12-26T09:43:00+00:00"
     }
    ],
    "ur": [
