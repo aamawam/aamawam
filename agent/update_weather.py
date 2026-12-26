@@ -51,9 +51,9 @@ def main():
     lons = ",".join(str(c["lon"]) for c in CITIES)
     url = ("https://api.open-meteo.com/v1/forecast"
            f"?latitude={lats}&longitude={lons}"
-           "&current=temperature_2m,weather_code"
-           "&daily=temperature_2m_max,temperature_2m_min"
-           "&forecast_days=1&timezone=auto")
+           "&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code"
+           "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max"
+           "&forecast_days=4&timezone=auto")
     try:
         resp = requests.get(url, timeout=25)
         resp.raise_for_status()
@@ -68,11 +68,24 @@ def main():
     for city, res in zip(CITIES, results):
         code = int(res["current"]["weather_code"])
         ico, en_c, ur_c = describe(code)
+        daily = res["daily"]
+        days = []
+        for i in range(1, min(4, len(daily["time"]))):
+            d_ico, _, _ = describe(int(daily["weather_code"][i]))
+            rain = (daily.get("precipitation_probability_max") or [None] * 4)[i]
+            days.append({"d": daily["time"][i], "ico": d_ico,
+                         "hi": round(daily["temperature_2m_max"][i]),
+                         "lo": round(daily["temperature_2m_min"][i]),
+                         "rain": None if rain is None else round(rain)})
         cities.append({
             "en": city["en"], "ur": city["ur"],
             "t": round(res["current"]["temperature_2m"]),
-            "hi": round(res["daily"]["temperature_2m_max"][0]),
-            "lo": round(res["daily"]["temperature_2m_min"][0]),
+            "hi": round(daily["temperature_2m_max"][0]),
+            "lo": round(daily["temperature_2m_min"][0]),
+            "feels": round(res["current"].get("apparent_temperature", res["current"]["temperature_2m"])),
+            "hum": round(res["current"].get("relative_humidity_2m", 0)) or None,
+            "wind": round(res["current"].get("wind_speed_10m", 0)),
+            "days": days,
             "ico": ico, "c": {"en": en_c, "ur": ur_c},
         })
         if city["pk"] and code in (45, 48):

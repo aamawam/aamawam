@@ -144,6 +144,18 @@ html[lang="ur"] .evtable th{letter-spacing:0;text-transform:none;font-size:14px;
 .adbox p{margin:0;font-size:13px;color:var(--muted);}
 .rev{background:var(--chip);border:1px solid var(--line);}
 .note{color:var(--muted);font-size:12.5px;margin-top:14px;}
+article.card.exp,.wcard.exp{cursor:pointer;}
+.bodytext{display:none;margin-top:2px;border-top:1px solid var(--line);padding-top:8px;}
+.bodytext p{margin:0 0 10px;font-size:14px;}
+article.card.open .bodytext{display:block;}
+.more{color:var(--aj);font-weight:700;font-size:12.5px;}
+.wdet{display:none;border-top:1px solid var(--line);margin-top:8px;padding-top:8px;text-align:start;font-size:12.5px;}
+.wcard.open .wdet{display:block;}
+.wrow{display:flex;justify-content:space-between;gap:6px;padding:3px 0;font-variant-numeric:tabular-nums;}
+.wx{display:flex;justify-content:space-between;gap:6px;color:var(--muted);padding:2px 0;}
+.lkind{font-size:10.5px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:1px 8px;color:var(--muted);font-family:var(--disp);}
+.dl{color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:2px;font-size:12.5px;white-space:nowrap;}
+.dl:hover{color:var(--aj);}
 footer{border-top:4px solid var(--aj);background:#141414;margin-top:10px;padding:30px 16px;color:#b9b9b9;font-size:13.5px;}
 footer .inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
 footer h4{margin:0 0 6px;color:#ffffff;font-size:13px;text-transform:uppercase;letter-spacing:.08em;}
@@ -201,6 +213,7 @@ const TABS = [
  {id:"kids",     en:"Kids' World",   ur:"بچوں کی دنیا"},
  {id:"tourism",  en:"Tourism",       ur:"سیاحت"},
  {id:"weather",  en:"Weather",       ur:"موسم"},
+ {id:"laws",     en:"Laws & Regulations", ur:"قوانین و ضوابط"},
  {id:"editorial",en:"Editorial & Letters", ur:"اداریہ و مراسلے"},
  {id:"diy",      en:"DIY",           ur:"خود کیجیے"}
 ];
@@ -213,6 +226,7 @@ const SECDESC = {
  science:{en:"AI, health, physics, chemistry, awards, degrees and research frontiers.", ur:"مصنوعی ذہانت، صحت، طبیعیات، کیمیا، اعزازات، تعلیمی پروگرام اور تحقیق کے نئے میدان۔"},
  kids:{en:"For students and young minds: new subjects and technologies, cyber safety, books, exams and admissions, competitions, robotics and science.", ur:"طلبہ اور نوجوان ذہنوں کے لیے: نئے مضامین اور ٹیکنالوجی، سائبر حفاظت، کتابیں، امتحانات و داخلے، مقابلے، روبوٹکس اور سائنس۔"},
  tourism:{en:"Top local and international destinations: what to see, best time to visit, weather and visa basics.", ur:"بہترین مقامی اور بین الاقوامی سیاحتی مقامات: کیا دیکھیں، جانے کا بہترین وقت، موسم اور ویزا کی بنیادی معلومات۔"},
+ laws:{en:"Up-to-date laws, rules, regulations, SROs and official notifications of Pakistan — every document opens directly from the issuing institution's own website, so you can download an authentic PDF for your record.", ur:"پاکستان کے تازہ ترین قوانین، قواعد، ضوابط، ایس آر اوز اور سرکاری نوٹیفکیشن — ہر دستاویز براہِ راست جاری کرنے والے ادارے کی اپنی ویب سائٹ سے کھلتی ہے، تاکہ آپ اپنے ریکارڈ کے لیے مستند پی ڈی ایف محفوظ کر سکیں۔"},
  editorial:{en:"News of the people, from the people, for the people — editorials by the Aam Awam desk, and your letters, published with your name and date after review.", ur:"عوام کی خبریں، عوام سے، عوام کے لیے — عام عوام ڈیسک کے اداریے اور آپ کے مراسلے، جو جائزے کے بعد آپ کے نام اور تاریخ کے ساتھ شائع ہوتے ہیں۔"},
  diy:{en:"Practical guides for home, farm, shop and everyday fixes — Aam Awam originals.", ur:"گھر، کھیت، دکان اور روزمرہ مسائل کے عملی حل — عام عوام کی اصل تحریریں۔"}
 };
@@ -461,6 +475,51 @@ const WEATHER = {
  ]
 };
 
+/* Laws & Regulations: official portals (direct links to the issuing institutions) + owner-maintained document list (data/manual/laws.json) */
+const LAW_PORTALS = [
+ {n:{en:"Pakistan Code — Ministry of Law & Justice",ur:"پاکستان کوڈ — وزارت قانون و انصاف"}, s:{en:"The Constitution and federal statutes as official PDFs.",ur:"آئینِ پاکستان اور وفاقی قوانین کے مستند پی ڈی ایف۔"}, url:"https://pakistancode.gov.pk", ico:"⚖️"},
+ {n:{en:"National Assembly of Pakistan",ur:"قومی اسمبلی پاکستان"}, s:{en:"Acts of Parliament, bills and the Constitution.",ur:"پارلیمانی ایکٹ، بل اور آئین۔"}, url:"https://na.gov.pk", ico:"🏛️"},
+ {n:{en:"Senate of Pakistan",ur:"سینیٹ آف پاکستان"}, s:{en:"Legislation and bills before the upper house.",ur:"ایوانِ بالا کی قانون سازی اور بل۔"}, url:"https://senate.gov.pk", ico:"🏛️"},
+ {n:{en:"Federal Board of Revenue (FBR)",ur:"فیڈرل بورڈ آف ریونیو (ایف بی آر)"}, s:{en:"Tax SROs, circulars and notifications.",ur:"ٹیکس ایس آر اوز، سرکلرز اور نوٹیفکیشن۔"}, url:"https://fbr.gov.pk", ico:"🧾"},
+ {n:{en:"State Bank of Pakistan",ur:"اسٹیٹ بینک آف پاکستان"}, s:{en:"Banking circulars, regulations and monetary policy.",ur:"بینکاری سرکلرز، ضوابط اور مانیٹری پالیسی۔"}, url:"https://www.sbp.org.pk", ico:"🏦"},
+ {n:{en:"SECP",ur:"ایس ای سی پی"}, s:{en:"Company law, rules and regulations.",ur:"کمپنی قوانین، قواعد و ضوابط۔"}, url:"https://www.secp.gov.pk", ico:"📈"},
+ {n:{en:"PTA",ur:"پی ٹی اے"}, s:{en:"Telecom regulations and directives.",ur:"ٹیلی کام ضوابط اور ہدایات۔"}, url:"https://www.pta.gov.pk", ico:"📡"},
+ {n:{en:"NEPRA",ur:"نیپرا"}, s:{en:"Power tariffs, rules and notifications.",ur:"بجلی کے نرخ، قواعد اور نوٹیفکیشن۔"}, url:"https://nepra.org.pk", ico:"⚡"},
+ {n:{en:"OGRA",ur:"اوگرا"}, s:{en:"Oil and gas notifications and prices.",ur:"تیل و گیس کے نوٹیفکیشن اور نرخ۔"}, url:"https://ogra.org.pk", ico:"⛽"}
+];
+let LAWS_DOCS = {items:[]};
+
+/* Full articles behind the DIY and Kids cards (Aam Awam originals) — shown when a card is expanded */
+const DIY_BODIES = [
+ {en:"What you need: a 20-litre drum, a stand or bricks to raise it about one metre, an old garden hose or half-inch pipe, a tap or valve, a nail, and some string.\n\n1. Raise the drum about a metre above the garden so gravity does the work.\n2. Fit the tap near the bottom of the drum and connect the hose to it.\n3. Lay the hose along your plant rows and close the far end with a knot or cap.\n4. Heat the nail and melt a small hole (about 1 mm) in the hose at each plant.\n5. Fill the drum, open the tap slightly, and adjust until each hole drips slowly.\n6. Spread mulch (dry leaves or straw) around the plants to hold the moisture.\n\nRefill once a day. Clean the holes weekly with a pin. Water goes straight to the roots, so most gardens need about half the water they used before.",
+  ur:"درکار سامان: 20 لیٹر ڈرم، ڈرم کو تقریباً ایک میٹر اونچا رکھنے کے لیے اسٹینڈ یا اینٹیں، پرانا گارڈن پائپ، ایک ٹونٹی یا والو، ایک کیل اور تھوڑی سی ڈوری۔\n\n1۔ ڈرم کو باغیچے سے تقریباً ایک میٹر اونچا رکھیے تاکہ پانی خود دباؤ سے چلے۔\n2۔ ڈرم کے نچلے حصے میں ٹونٹی لگا کر اس سے پائپ جوڑیے۔\n3۔ پائپ کو پودوں کی قطار کے ساتھ بچھا کر آخری سرا بند کر دیجیے۔\n4۔ گرم کیل سے ہر پودے کے سامنے پائپ میں تقریباً 1 ملی میٹر کا سوراخ کیجیے۔\n5۔ ڈرم بھر کر ٹونٹی ہلکی سی کھولیے اور ہر سوراخ سے آہستہ آہستہ قطرے گرنے تک درست کیجیے۔\n6۔ پودوں کے گرد خشک پتے یا بھوسا بچھا دیجیے تاکہ نمی محفوظ رہے۔\n\nدن میں ایک بار ڈرم بھریے اور ہفتے میں ایک بار سوراخ پن سے صاف کیجیے۔ پانی سیدھا جڑوں تک جاتا ہے، اس لیے عموماً آدھے پانی میں کام ہو جاتا ہے۔"},
+ {en:"Where each rupee goes furthest, in order:\n\n1. Doors first (about Rs 1,100): fit rubber draft seals around the frame and a door sweep at the bottom of outside doors — the biggest single heat leak in most homes.\n2. North and west windows (about Rs 1,000): tape clear plastic film over the glass on the inside; it makes a still-air layer that works like double glazing.\n3. Gaps (about Rs 500): press foam strips into the AC sleeve gap and cover exhaust fans with a plastic cover or thick cloth flap.\n4. Floors (what remains): a rug or dari on bare floor makes the room feel 2–3 degrees warmer.\n\nKeep curtains open on sunny south windows by day and close every curtain at sunset. Never seal a room completely where a gas heater burns — leave a ventilation gap, every winter, no exceptions.",
+  ur:"ہر روپیہ کہاں سب سے زیادہ کام دیتا ہے، ترتیب وار:\n\n1۔ سب سے پہلے دروازے (تقریباً 1,100 روپے): باہر کھلنے والے دروازوں کے چوکھٹے پر ربڑ کی ڈرافٹ سیل اور نیچے ڈور سویپ لگائیے — اکثر گھروں میں گرمی کے ضیاع کا سب سے بڑا راستہ یہی ہے۔\n2۔ شمالی اور مغربی کھڑکیاں (تقریباً 1,000 روپے): شیشے کے اندر کی طرف شفاف پلاسٹک فلم ٹیپ سے لگائیے؛ ہوا کی ساکن تہہ ڈبل گلیزنگ کا کام دیتی ہے۔\n3۔ درزیں (تقریباً 500 روپے): اے سی کے سوراخ میں فوم کی پٹیاں دبائیے اور ایگزاسٹ پنکھوں پر کور یا موٹا کپڑا لگائیے۔\n4۔ فرش (بقیہ رقم): ننگے فرش پر دری یا قالین کمرے کو 2 تا 3 درجے گرم محسوس کراتا ہے۔\n\nدن میں دھوپ والی کھڑکیوں کے پردے کھلے رکھیے اور غروبِ آفتاب پر سب بند کر دیجیے۔ جس کمرے میں گیس ہیٹر جلتا ہو اسے کبھی مکمل بند نہ کیجیے — ہوا کی گزرگاہ ضرور چھوڑیے، ہر سردی میں، بلا استثنا۔"},
+ {en:"Rule one page per day into four columns: date and item, cash in, cash out, balance.\n\n1. Start the day by writing the opening cash from yesterday's closing.\n2. Write every sale and every payment the moment it happens — one line each, no memory work at night.\n3. Keep the last ten pages of the notebook for udhaar: one page per customer, with date, amount and what was taken; cross entries out when cleared.\n4. At closing, total cash in minus cash out, and compare with the drawer. Any difference, find it the same evening.\n5. Every Friday, count your five fastest-selling items and write the stock on that day's page.\n6. At month end, add the daily totals on one summary page — that line shows whether the month made money.\n\nSetup takes 30 minutes: rule the columns, write today's opening cash, begin.",
+  ur:"روزانہ ایک صفحہ چار خانوں میں تقسیم کیجیے: تاریخ اور تفصیل، آمد نقدی، خرچ نقدی، بقایا۔\n\n1۔ دن کا آغاز گزشتہ روز کی بچت لکھ کر کیجیے۔\n2۔ ہر فروخت اور ہر ادائیگی اسی وقت لکھیے — ایک سطر کافی ہے، رات کو یادداشت پر زور نہیں۔\n3۔ کاپی کے آخری دس صفحے ادھار کے لیے رکھیے: ہر گاہک کا ایک صفحہ، تاریخ، رقم اور سامان کے ساتھ؛ وصولی پر اندراج کاٹ دیجیے۔\n4۔ دکان بند کرتے وقت آمد میں سے خرچ نکال کر گلے کی نقدی سے ملائیے۔ فرق نکلے تو اسی شام تلاش کیجیے۔\n5۔ ہر جمعے کو پانچ تیز بکنے والی اشیا کا اسٹاک گن کر اسی صفحے پر لکھیے۔\n6۔ مہینے کے آخر میں تمام روزانہ میزان ایک خلاصہ صفحے پر جمع کیجیے — یہی سطر بتائے گی کہ مہینہ نفع میں رہا یا نہیں۔\n\nتیاری میں صرف 30 منٹ لگتے ہیں: خانے بنائیے، آج کی ابتدائی نقدی لکھیے اور آغاز کر دیجیے۔"},
+ {en:"You need two buckets. Drill 8–10 small holes in the bottom and sides of one, and set it inside or over the second bucket, which stays whole.\n\n1. Put a dry layer first: leaves, shredded paper or a little soil.\n2. Add kitchen waste — peels, tea leaves, eggshells, vegetable scraps. No meat, bones or oil; they smell and attract flies.\n3. Cover every wet layer with a thin dry layer. This balance is the whole secret: no smell, no flies.\n4. Keep the lid loosely on and stir once a week with a stick.\n5. Liquid collects in the lower bucket. Dilute it one part to ten with water — it is excellent liquid fertiliser.\n6. In about six weeks the mix turns dark, crumbly and earthy-smelling. Sieve it, return the rough bits to the bucket, and use the rest in pots and beds.\n\nA balcony corner is enough; the method costs nothing after the buckets.",
+  ur:"دو بالٹیاں لیجیے۔ ایک کے پیندے اور اطراف میں 8 تا 10 چھوٹے سوراخ کیجیے اور اسے دوسری سالم بالٹی کے اوپر یا اندر رکھیے۔\n\n1۔ پہلے خشک تہہ بچھائیے: پتے، کترے ہوئے کاغذ یا تھوڑی مٹی۔\n2۔ باورچی خانے کا کچرا ڈالیے — چھلکے، چائے کی پتی، انڈوں کے چھلکے، سبزیوں کی تراش۔ گوشت، ہڈی اور تیل ہرگز نہیں؛ بدبو اور مکھیوں کی جڑ یہی ہیں۔\n3۔ ہر گیلی تہہ پر پتلی خشک تہہ ضرور ڈالیے۔ سارا راز اسی توازن میں ہے: نہ بدبو، نہ مکھیاں۔\n4۔ ڈھکن ہلکا سا رکھا رہے اور ہفتے میں ایک بار ڈنڈی سے ہلائیے۔\n5۔ نچلی بالٹی میں جمع پانی کو دس گنا پانی ملا کر پودوں کو دیجیے — بہترین مائع کھاد ہے۔\n6۔ تقریباً چھ ہفتوں میں آمیزہ گہرا، بھربھرا اور مٹی جیسی خوشبو والا ہو جائے گا۔ چھان کر موٹے ٹکڑے واپس ڈالیے اور باقی گملوں اور کیاریوں میں استعمال کیجیے۔\n\nبالکونی کا ایک کونا کافی ہے؛ بالٹیوں کے بعد اس طریقے پر کوئی خرچ نہیں۔"},
+ {en:"Nine out of ten dripping taps need only a washer, which costs about Rs 20.\n\n1. Close the supply valve under the sink or the main valve, then open the tap fully to drain it.\n2. Wrap a cloth around the tap head to protect the chrome and unscrew it with a wrench, turning anticlockwise.\n3. Pull out the spindle. At its base sits a rubber washer held by a small nut.\n4. Take the old washer to the shop and buy the same size (usually half-inch). Fit the new one.\n5. Wind two or three turns of PTFE (thread seal) tape clockwise on the threads.\n6. Reassemble, tighten gently — over-tightening cuts the new washer — and open the supply valve slowly.\n\nStill dripping from the handle rather than the spout? That is the O-ring on the spindle: slide the old one off and roll the new one on, and you are done in another five minutes.",
+  ur:"دس میں سے نو ٹپکتے نلوں کا علاج صرف واشر ہے، جس کی قیمت تقریباً 20 روپے ہے۔\n\n1۔ سنک کے نیچے والا یا مرکزی والو بند کیجیے، پھر نل پورا کھول کر پانی نکال دیجیے۔\n2۔ کروم بچانے کے لیے نل کے سر پر کپڑا لپیٹیے اور رینچ سے الٹی سمت گھما کر کھولیے۔\n3۔ اسپنڈل باہر نکالیے۔ اس کے نچلے سرے پر چھوٹے نٹ میں ربڑ کا واشر لگا ہوتا ہے۔\n4۔ پرانا واشر دکان پر لے جا کر وہی ناپ (عموماً آدھ انچ) کا نیا لیجیے اور لگا دیجیے۔\n5۔ چوڑیوں پر پی ٹی ایف ای (تھریڈ سیل) ٹیپ کے دو تین چکر سیدھی سمت لپیٹیے۔\n6۔ نل واپس کس دیجیے — زیادہ طاقت نیا واشر کاٹ دیتی ہے — اور والو آہستہ کھولیے۔\n\nاگر پانی ٹونٹی کے بجائے ہتھی سے رس رہا ہو تو اسپنڈل کی او رِنگ بدلیے: پرانی اتار کر نئی چڑھائیے، مزید پانچ منٹ کا کام ہے۔"}
+];
+const KIDS_LEARN_BODIES = [
+ {en:"Think how you learned to catch a ball: nobody gave you a formula — you practised, missed, adjusted, and got better. Computers learn the same way, from examples instead of practice. Show a computer thousands of pictures labelled \"cat\" and \"not cat\", and it slowly finds the patterns — whiskers, pointed ears — until it can label pictures it has never seen. That is machine learning, the heart of AI.\n\nTry it on paper: write ten fruits with three clues each (colour, size, taste) and let a friend guess your secret rule, for example \"all the sour ones\". Your friend is doing exactly what AI does: guessing a rule from examples.\n\nAI is already in your phone camera, voice assistant and game opponents. But remember: it learns from examples people give it, so it can be wrong or unfair, and it does not understand like you do. Always check important answers, and ask your parents or teacher before trying a new AI app.",
+  ur:"سوچیے آپ نے گیند پکڑنا کیسے سیکھا: کسی نے فارمولا نہیں دیا — آپ نے مشق کی، چوکے، خود کو درست کیا اور بہتر ہوتے گئے۔ کمپیوٹر بھی ایسے ہی سیکھتے ہیں، مگر مشق کے بجائے مثالوں سے۔ کمپیوٹر کو ہزاروں تصویریں دکھائیے جن پر «بلی» اور «بلی نہیں» لکھا ہو، تو وہ آہستہ آہستہ نمونے ڈھونڈ لیتا ہے — مونچھیں، نوکیلے کان — یہاں تک کہ نئی تصویر بھی پہچان لیتا ہے۔ اسی کو مشین لرننگ کہتے ہیں، اور یہی مصنوعی ذہانت کا دل ہے۔\n\nکاغذ پر تجربہ کیجیے: دس پھل لکھیے اور ہر ایک کے ساتھ تین اشارے (رنگ، جسامت، ذائقہ)۔ اب دوست سے اپنا خفیہ اصول بوجھنے کو کہیے، مثلاً «سب کھٹے پھل»۔ آپ کا دوست وہی کر رہا ہے جو اے آئی کرتی ہے: مثالوں سے اصول کا اندازہ۔\n\nاے آئی آپ کے فون کے کیمرے، وائس اسسٹنٹ اور گیم کے مدمقابل میں پہلے سے موجود ہے۔ مگر یاد رکھیے: یہ لوگوں کی دی ہوئی مثالوں سے سیکھتی ہے، اس لیے غلط یا غیر منصفانہ بھی ہو سکتی ہے، اور آپ کی طرح سمجھتی نہیں۔ اہم جواب ہمیشہ جانچیے، اور کوئی نیا اے آئی ایپ آزمانے سے پہلے والدین یا استاد سے پوچھیے۔"},
+ {en:"1. Make passwords long and secret — a sentence like \"MyCat8Samosas!\" is strong. Never share one, not even with a best friend.\n2. Online strangers stay strangers. Never agree to meet someone you only know from a game or app, and never share your photo with them.\n3. In game chats, never give your real name, school, address or phone number. Your username should not reveal them either.\n4. Think before posting: a photo or message, once sent, can be copied and never truly deleted.\n5. Free-prize links and \"you won!\" messages are traps. Do not click; close and tell an adult.\n6. Keep a balance: fix your screen time with your parents and keep games out of the last hour before sleep.\n7. If anything online makes you scared, confused or uncomfortable — a message, a picture, a demand — it is never your fault. Tell a parent or teacher at once; that is the bravest move in the whole game.",
+  ur:"1۔ پاس ورڈ لمبا اور خفیہ رکھیے — «میری بلی 8 سموسے!» جیسا جملہ مضبوط ہوتا ہے۔ کسی کو نہ بتائیے، بہترین دوست کو بھی نہیں۔\n2۔ آن لائن اجنبی، اجنبی ہی رہتا ہے۔ جسے صرف گیم یا ایپ سے جانتے ہوں اس سے ملنے کبھی نہ جائیے اور نہ اپنی تصویر بھیجیے۔\n3۔ گیم چیٹ میں اصلی نام، اسکول، پتا یا فون نمبر کبھی نہ لکھیے۔ یوزر نیم سے بھی یہ ظاہر نہ ہوں۔\n4۔ پوسٹ کرنے سے پہلے سوچیے: بھیجی ہوئی تصویر یا پیغام کاپی ہو سکتا ہے اور کبھی مکمل ڈیلیٹ نہیں ہوتا۔\n5۔ «انعام جیتیے» والے لنک جال ہوتے ہیں۔ کلک نہ کیجیے؛ بند کر کے کسی بڑے کو بتائیے۔\n6۔ توازن رکھیے: اسکرین کا وقت والدین کے ساتھ طے کیجیے اور سونے سے پہلے کا آخری گھنٹہ گیم سے پاک رکھیے۔\n7۔ آن لائن کوئی چیز ڈرائے، الجھائے یا بری لگے — پیغام، تصویر یا کوئی مطالبہ — تو قصور آپ کا ہرگز نہیں۔ فوراً والدین یا استاد کو بتائیے؛ پورے کھیل کی سب سے بہادر چال یہی ہے۔"},
+ {en:"Parts, all from local electronics markets: two BO motors with wheels, one castor wheel, a plastic or acrylic sheet for the chassis, two IR sensor modules, an L298N motor driver, a 4×AA battery holder, jumper wires and black electrical tape.\n\n1. Fix the motors under the back of the chassis and the castor at the front.\n2. Mount the two IR sensors under the front edge, about 1 cm above the floor and 3–4 cm apart.\n3. Wire each sensor's output to the driver so that the LEFT sensor controls the RIGHT motor and vice versa.\n4. Connect the battery pack and set the sensors' little screws (potentiometers) so they see white as ON and black as OFF.\n5. Tape a looping black track on a white floor and set the robot on it.\n\nHow it works: when a sensor sees the black line it switches its motor, so the robot keeps turning back onto the line. If it wanders, shade it from direct sunlight and adjust the sensor height — those two fixes solve almost every problem.",
+  ur:"سامان، سب مقامی الیکٹرانکس مارکیٹ سے: دو بی او موٹریں پہیوں سمیت، ایک کاسٹر وہیل، چیسس کے لیے پلاسٹک یا ایکریلک شیٹ، دو آئی آر سینسر ماڈیول، ایل 298 این موٹر ڈرائیور، 4 اے اے بیٹری ہولڈر، جمپر تاریں اور کالی ٹیپ۔\n\n1۔ موٹریں چیسس کے پچھلے حصے کے نیچے اور کاسٹر اگلے حصے میں لگائیے۔\n2۔ دونوں آئی آر سینسر اگلے کنارے کے نیچے، فرش سے تقریباً 1 سینٹی میٹر اوپر اور آپس میں 3 تا 4 سینٹی میٹر کے فاصلے پر کسیے۔\n3۔ ہر سینسر کی آؤٹ پٹ ڈرائیور سے یوں جوڑیے کہ بایاں سینسر دائیں موٹر کو چلائے اور دایاں بائیں کو۔\n4۔ بیٹری جوڑ کر سینسر کے چھوٹے پیچ (پوٹینشیومیٹر) یوں سیٹ کیجیے کہ سفید پر آن اور کالے پر آف ہو۔\n5۔ سفید فرش پر کالی ٹیپ کا گول ٹریک بنا کر روبوٹ رکھ دیجیے۔\n\nکام کرنے کا اصول: جب کوئی سینسر کالی لکیر دیکھتا ہے تو اپنی موٹر بدل دیتا ہے، یوں روبوٹ مڑ کر لکیر پر واپس آ جاتا ہے۔ بھٹکنے لگے تو براہِ راست دھوپ سے بچائیے اور سینسر کی اونچائی درست کیجیے — تقریباً ہر مسئلہ انہی دو باتوں سے حل ہو جاتا ہے۔"}
+];
+const KIDS_BOOKS_BODIES = [
+ {en:"How the desk picks (and how you can too): match the reading level before the topic — a book a child can read alone beats a harder one on a better subject. Look for clear pictures, short chapters, and simple Urdu with difficult words explained. Pakistani publishers such as the National Book Foundation, the Urdu Science Board and Ferozsons regularly print children's science series in Urdu; ask your local bookshop or the stalls at any book fair for their latest children's titles, and check the printing year so you get the newest edition.\n\nA good habit: one book a month, read twice — once for the story, once for the questions it raises. If your school or mohalla has a library, a card there is the cheapest reading in Pakistan.\n\nParents and teachers: send us a children's book you loved (name, publisher and why) on Telegram, and the desk will consider it for next month's corner. (Sample feature for preview.)",
+  ur:"ڈیسک انتخاب کیسے کرتی ہے (اور آپ بھی کیجیے): موضوع سے پہلے مطالعاتی درجہ دیکھیے — جو کتاب بچہ خود پڑھ سکے وہ مشکل مگر «بہتر» موضوع والی کتاب سے اچھی ہے۔ واضح تصویریں، مختصر ابواب اور آسان اردو دیکھیے جس میں مشکل الفاظ کی وضاحت ہو۔ نیشنل بک فاؤنڈیشن، اردو سائنس بورڈ اور فیروز سنز جیسے پاکستانی ناشرین بچوں کے لیے اردو میں سائنسی سلسلے چھاپتے رہتے ہیں؛ اپنی قریبی کتابوں کی دکان یا کتاب میلے کے اسٹال سے ان کے تازہ بچوں کے عنوانات پوچھیے اور سنِ اشاعت دیکھ کر نیا ایڈیشن لیجیے۔\n\nاچھی عادت: مہینے میں ایک کتاب، دو بار — ایک بار کہانی کے لیے، دوسری بار ان سوالوں کے لیے جو وہ ذہن میں اٹھائے۔ اسکول یا محلے کی لائبریری کا کارڈ پاکستان کا سب سے سستا مطالعہ ہے۔\n\nوالدین اور اساتذہ: اپنی پسندیدہ بچوں کی کتاب (نام، ناشر اور وجہ) ٹیلی گرام پر بھیجیے، ڈیسک اگلے ماہ کے گوشے کے لیے غور کرے گی۔ (نمونہ تحریر برائے پیش منظر)",},
+ {en:"What should a beginner's space atlas give a child? Four things. Clear maps of the solar system drawn to help the eye, not decorate the page. Honest scale — a spread that shows how far the planets really are teaches more than any paragraph. A two-language glossary, so مريخ and Mars become the same friend. And activities: find-the-planet evenings, a moon diary, paper orbits.\n\nThe atlas reviewed here does well on all four, with Urdu captions beside every English label — ideal for families reading in both languages. The star maps are simple enough for a city balcony, and the activity pages need nothing but paper and a pencil.\n\nHow to use it: one spread a week, then quiz each other at dinner. Verdict: ★★★★☆ — loses one star only because the print is small in the index pages. (Sample review for preview.)",
+  ur:"خلا کا ابتدائی اٹلس بچے کو کیا دے؟ چار چیزیں۔ نظامِ شمسی کے ایسے واضح نقشے جو صفحہ سجانے کے بجائے آنکھ کو سمجھائیں۔ سچا پیمانہ — جو صفحہ دکھا دے کہ سیارے واقعی کتنے دور ہیں، وہ کسی بھی پیراگراف سے بڑا سبق ہے۔ دو زبانوں کی فرہنگ، تاکہ Mars اور مریخ ایک ہی دوست بن جائیں۔ اور سرگرمیاں: سیارہ ڈھونڈنے کی شامیں، چاند کی ڈائری، کاغذی مدار۔\n\nزیرِ تبصرہ اٹلس چاروں کسوٹیوں پر پورا اترتا ہے؛ ہر انگریزی نام کے ساتھ اردو عنوان درج ہے — دونوں زبانوں میں پڑھنے والے گھرانوں کے لیے مثالی۔ ستاروں کے نقشے اتنے سادہ ہیں کہ شہر کی بالکونی سے بھی کام دیں، اور سرگرمیوں کے صفحات کو صرف کاغذ پنسل درکار ہے۔\n\nطریقہ: ہفتے میں ایک صفحہ، پھر کھانے کی میز پر ایک دوسرے سے سوال۔ رائے: ★★★★☆ — ایک ستارہ صرف اس لیے کم کہ اشاریے کے صفحات کی چھپائی باریک ہے۔ (نمونہ تبصرہ برائے پیش منظر)"}
+];
+NEWS.diy.forEach((st,i)=>{ if(DIY_BODIES[i]) st.body = DIY_BODIES[i]; });
+KIDS_LEARN.forEach((x,i)=>{ if(KIDS_LEARN_BODIES[i]) x.body = KIDS_LEARN_BODIES[i]; });
+KIDS_BOOKS.forEach((x,i)=>{ if(KIDS_BOOKS_BODIES[i]) x.body = KIDS_BOOKS_BODIES[i]; });
+
 /* ---------- State ---------- */
 let lang;
 try{ lang = localStorage.getItem('aw-lang'); }catch(e){}
@@ -510,12 +569,21 @@ function sectionItems(id){
   return NEWS[id];
 }
 
+function bodyBlock(st){
+  const b = st.body ? (typeof st.body==='object' ? st.body[lang] : st.body) : '';
+  if(!b) return {cls:'', html:''};
+  const paras = b.split('\n\n').map(p=>`<p>${esc(p)}</p>`).join('');
+  return {cls:' exp', html:`<div class="bodytext">${paras}</div><span class="more">${lang==='ur'?'پورا پڑھیے ▾':'Read more ▾'}</span>`};
+}
+
 function storyCard(st){
   const f = F(st);
-  return `<article class="card">
+  const x = bodyBlock(st);
+  return `<article class="card${x.cls}">
     <div class="meta"><span class="chip">${esc(f.cat)}</span><span>${esc(f.time)}</span></div>
     <h3>${esc(f.title)}</h3>
     <p class="sum">${esc(f.sum)}</p>
+    ${x.html}
     <div class="src">${f.srcLine}</div>
   </article>`;
 }
@@ -604,7 +672,7 @@ function tourismView(){
 }
 
 function kidsView(){
-  const mini = x=>`<article class="card"><div class="meta"><span class="chip">${x.cat[lang]}</span></div><h3>${x.t[lang]}</h3><p class="sum">${x.s[lang]}</p><div class="src"><b>${lang==='ur'?'عام عوام — اصل تحریر':'Aam Awam — original'}</b></div></article>`;
+  const mini = x=>{const b=bodyBlock(x);return `<article class="card${b.cls}"><div class="meta"><span class="chip">${x.cat[lang]}</span></div><h3>${x.t[lang]}</h3><p class="sum">${x.s[lang]}</p>${b.html}<div class="src"><b>${lang==='ur'?'عام عوام — اصل تحریر':'Aam Awam — original'}</b></div></article>`};
   const evRows = KIDS_EVENTS.exams.map(e=>`<tr><td>${e.t[lang]}</td><td>${e.dates[lang]}</td></tr>`).join('');
   const comp = KIDS_EVENTS.competitions.map(c=>`<article class="card"><div class="meta"><span class="chip">${lang==='ur'?'مقابلہ':'Competition'}</span><span>${c.dates[lang]}</span></div><h3>${c.t[lang]}</h3><p class="sum">${c.how[lang]}</p></article>`).join('');
   const news = sectionItems('kids').map(s=>storyCard(s)).join('');
@@ -658,6 +726,44 @@ function runAgriSearch(){
   $('agri-results').innerHTML = res.length ? res.map(storyCard).join('') : `<p class="note">${lang==='ur'?'کوئی نتیجہ نہیں ملا۔':'No results found.'}</p>`;
 }
 
+const lawRow = d=>`<div class="circ"><span class="cauth">${esc(d.auth?(d.auth[lang]||d.auth.en||''):'')}</span><span style="flex:1">${esc(d.t?(d.t[lang]||d.t.en||''):'')}${d.kind?` <span class="lkind">${esc(d.kind)}</span>`:''}</span><span class="cdate">${esc(d.date||'')}</span>${d.url?`<a class="dl" href="${esc(d.url)}" target="_blank" rel="noopener">${lang==='ur'?'پی ڈی ایف ⬇':'PDF ⬇'}</a>`:''}</div>`;
+
+function lawsView(){
+  const note = `<div class="advisory">${lang==='ur'
+    ?'ہر دستاویز براہِ راست جاری کرنے والے ادارے کی سرکاری ویب سائٹ سے کھلتی ہے — مستند نقل وہیں سے ڈاؤن لوڈ کر کے اپنے ریکارڈ میں رکھیے۔ عام عوام کوئی نقل خود شائع نہیں کرتا اور نہ کسی دستاویز میں ردوبدل کرتا ہے۔'
+    :'Every document opens directly from the issuing institution\u2019s official website \u2014 download the authentic PDF there for your record. Aam Awam hosts no copies and alters nothing.'}</div>`;
+  const bar = `<div class="searchbar"><input type="text" id="law-q" placeholder="${lang==='ur'?'موضوع یا ادارہ، مثلاً انکم ٹیکس، نیپرا، ایس آر او…':'Topic or authority, e.g. income tax, NEPRA, SRO…'}">
+   <input type="date" id="law-from" aria-label="${lang==='ur'?'از تاریخ':'From date'}"><input type="date" id="law-to" aria-label="${lang==='ur'?'تا تاریخ':'To date'}">
+   <button id="law-search">${lang==='ur'?'تلاش کریں':'Search'}</button></div>`;
+  const items = LAWS_DOCS.items||[];
+  const list = items.length ? items.map(lawRow).join('')
+    : `<p class="note">${lang==='ur'
+       ?'عام عوام ڈیسک یہاں دستاویزات براہِ راست سرکاری لنکس کے ساتھ شامل کر رہی ہے — فہرست مسلسل بڑھتی رہے گی۔ اس دوران نیچے دیے گئے سرکاری ذرائع استعمال کیجیے۔'
+       :'The Aam Awam desk is adding documents here with direct official links \u2014 the list grows continuously. Meanwhile, use the official sources below.'}</p>`;
+  const portals = LAW_PORTALS.map(p=>`<div class="dest"><div class="dhead"><div><strong>${p.n[lang]}</strong></div><span class="ico">${p.ico}</span></div>
+    <div class="dbody"><p>${p.s[lang]}</p><div class="drow"><a class="dl" href="${p.url}" target="_blank" rel="noopener">${lang==='ur'?'سرکاری ویب سائٹ کھولیے ←':'Open official website →'}</a></div></div></div>`).join('');
+  return `${note}
+   <h3 class="subhead" style="margin-top:6px">${lang==='ur'?'دستاویزات میں تلاش':'Search the documents'}</h3>${bar}
+   <div id="law-results">${list}</div>
+   <h3 class="subhead">${lang==='ur'?'سرکاری ذرائع — براہِ راست لنکس':'Official sources \u2014 direct links'}</h3>
+   <div class="destgrid">${portals}</div>
+   <p class="note">${lang==='ur'
+     ?'کسی قانون یا ایس آر او کی فرمائش کے لیے ٹیلی گرام پر پیغام بھیجیے — ڈیسک سرکاری لنک تلاش کر کے یہاں شامل کرے گی۔'
+     :'To request a law or SRO, message us on Telegram \u2014 the desk will trace the official link and add it here.'}</p>`;
+}
+
+function runLawSearch(){
+  const q = ($('law-q').value||'').trim().toLowerCase();
+  const from = $('law-from').value, to = $('law-to').value;
+  const txt = d=>[d.t&&d.t.en,d.t&&d.t.ur,d.auth&&d.auth.en,d.auth&&d.auth.ur,d.kind].filter(Boolean).join(' ').toLowerCase();
+  const res = (LAWS_DOCS.items||[]).filter(d=>{
+    if(q && !txt(d).includes(q)) return false;
+    if(from||to){ if(!d.date) return false; const x=d.date.slice(0,10); if(from&&x<from) return false; if(to&&x>to) return false; }
+    return true;
+  });
+  $('law-results').innerHTML = res.length ? res.map(lawRow).join('') : `<p class="note">${lang==='ur'?'کوئی نتیجہ نہیں ملا۔':'No results found.'}</p>`;
+}
+
 function render(){
   const u = UI[lang];
   document.documentElement.lang = lang;
@@ -679,13 +785,24 @@ function render(){
   let html = `<div class="sechead"><h2>${title}</h2><p>${SECDESC[tab][lang]}</p></div>`;
 
   if(tab==='weather'){
+    const loc = lang==='ur'?'ur-PK':'en-GB';
+    const wdet = c=>{
+      const rows=[];
+      if(c.feels!=null) rows.push(`<div class="wx"><span>${lang==='ur'?'محسوس ہوتا ہے':'Feels like'}</span><b>${c.feels}°C</b></div>`);
+      if(c.hum!=null) rows.push(`<div class="wx"><span>${lang==='ur'?'نمی':'Humidity'}</span><b>${c.hum}%</b></div>`);
+      if(c.wind!=null) rows.push(`<div class="wx"><span>${lang==='ur'?'ہوا':'Wind'}</span><b>${c.wind} km/h</b></div>`);
+      if(c.days&&c.days.length) rows.push(c.days.map(d=>`<div class="wrow"><span>${new Date(d.d+'T12:00:00').toLocaleDateString(loc,{weekday:'short'})}</span><span>${d.ico}</span><span>${d.lo}°–${d.hi}°</span><span>${d.rain!=null?'☔ '+d.rain+'%':''}</span></div>`).join(''));
+      if(!rows.length) return `<div class="wdet"><p class="note" style="margin:0">${lang==='ur'?'تفصیلی پیش گوئی اگلی گھنٹہ وار تازہ کاری کے ساتھ دستیاب ہوگی۔':'Detailed forecast arrives with the next hourly update.'}</p></div>`;
+      return `<div class="wdet">${rows.join('')}</div>`;
+    };
     html += `${WEATHER.advisory?`<div class="advisory">${WEATHER.advisory[lang]}</div>`:''}
       <div class="wgrid">${WEATHER.cities.map(c=>`
-        <div class="wcard"><div class="ico">${c.ico}</div>
+        <div class="wcard exp"><div class="ico">${c.ico}</div>
           <div class="city">${c[lang]}</div>
           <div class="t">${c.t}°C</div>
           <div class="cond">${c.c[lang]}</div>
           <div class="hl">▲ ${c.hi}° ▼ ${c.lo}°</div>
+          ${wdet(c)}<div><span class="more">${lang==='ur'?'تفصیل ▾':'Details ▾'}</span></div>
         </div>`).join('')}</div>
       <p class="note">${LIVE.weather
         ? (lang==='ur' ? `آخری تازہ کاری: ${relTime(LIVE.weather.updated)} — ماخذ: Open-Meteo` : `Last updated ${relTime(LIVE.weather.updated)} — source: Open-Meteo`)
@@ -694,6 +811,8 @@ function render(){
     html += kidsView();
   } else if(tab==='tourism'){
     html += tourismView();
+  } else if(tab==='laws'){
+    html += lawsView();
   } else if(tab==='editorial'){
     html += editorialView();
   } else {
@@ -751,12 +870,23 @@ document.addEventListener('click',e=>{
   const tp = e.target.closest('button[data-topic]');
   if(tp){ topic = tp.dataset.topic; render(); return; }
   if(e.target.id==='agri-search'){ runAgriSearch(); return; }
+  if(e.target.id==='law-search'){ runLawSearch(); return; }
+  const xc = e.target.closest('article.card.exp, .wcard.exp');
+  if(xc && !e.target.closest('a')){
+    xc.classList.toggle('open');
+    const m = xc.querySelector('.more');
+    if(m) m.textContent = xc.classList.contains('open')
+      ? (lang==='ur'?'بند کیجیے ▴':'Show less ▴')
+      : (xc.classList.contains('wcard') ? (lang==='ur'?'تفصیل ▾':'Details ▾') : (lang==='ur'?'پورا پڑھیے ▾':'Read more ▾'));
+    return;
+  }
   if(e.target.id==='ad-prev'){ adShow(adIdx-1); startAdTimer(); return; }
   if(e.target.id==='ad-next'){ adShow(adIdx+1); startAdTimer(); return; }
   if(e.target.id==='ad-pause'){ adPaused = !adPaused; e.target.textContent = adPaused ? '▶' : '⏸'; }
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter' && e.target.id==='agri-q') runAgriSearch();
+  if(e.key==='Enter' && e.target.id==='law-q') runLawSearch();
 });
 $('langbtn').addEventListener('click',()=>{
   lang = UI[lang].other;
@@ -772,9 +902,10 @@ render();
 /* Load the agent's data files; the embedded samples remain the fallback */
 (async function loadData(){
   const get = async p=>{ try{ const r = await fetch(p,{cache:'no-store'}); if(r.ok) return await r.json(); }catch(e){} return null; };
-  const [n,rt,w,ads,eds,kev,circ,arch] = await Promise.all([
+  const [n,rt,w,ads,eds,kev,circ,arch,law] = await Promise.all([
     get('data/news.json'),get('data/rates.json'),get('data/weather.json'),get('data/manual/ads.json'),
-    get('data/manual/editorials.json'),get('data/manual/kids-events.json'),get('data/manual/circulars.json'),get('data/archive/agri.json')]);
+    get('data/manual/editorials.json'),get('data/manual/kids-events.json'),get('data/manual/circulars.json'),get('data/archive/agri.json'),
+    get('data/manual/laws.json')]);
   let changed = false;
   if(n && n.sections && n.updated){ LIVE.news = n; changed = true; }
   if(rt && rt.metals && rt.metals.length){
@@ -790,6 +921,7 @@ render();
   if(kev && Array.isArray(kev.exams) && kev.exams.length){ KIDS_EVENTS = kev; changed = true; }
   if(circ && Array.isArray(circ.items) && circ.items.length){ CIRCULARS.length = 0; circ.items.forEach(c=>CIRCULARS.push(c)); changed = true; }
   if(arch && Array.isArray(arch.items) && arch.items.length){ AGRI_ARCHIVE = arch.items; changed = true; }
+  if(law && Array.isArray(law.items) && law.items.length){ LAWS_DOCS = law; changed = true; }
   if(changed) render();
 })();
 </script>

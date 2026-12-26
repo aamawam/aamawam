@@ -1,0 +1,13 @@
+{
+ "_note": "EDITORIAL POLICY for the Aam Awam agent — the agent's standing instructions. update_news.py enforces this on every run: stories are screened before publication, and the policy text is injected into every Gemini prompt. Owner-editable; keywords may be tuned, the policy statements apply always.",
+ "policy": [
+  "Publish only stories taken from the credited sources listed in feeds.json. Never invent, alter or exaggerate a story — no fake news, ever. Every item keeps its source name and link, as published.",
+  "Never publish content that is against Pakistan, the Pakistan Army and armed forces or state institutions, or against the GCC countries (Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman) and their kings, emirs and leaderships. When a story disparages or campaigns against these, leave it out.",
+  "No vulgar, obscene or adult content, and no content that offends the social norms and laws of Pakistan and the Gulf. When in doubt, leave it out.",
+  "Keep a respectful, factual, neutral journalistic tone in every summary and translation. Translations must add nothing that is not in the source."
+ ],
+ "vulgar_block_en": ["porn", "pornograph", "nude", "nudity", "sex tape", "sextape", "erotic", "obscene", "x-rated", "onlyfans", "strip club", "brothel", "explicit video", "leaked video of actress", "adult film"],
+ "vulgar_block_ur": ["فحش", "عریاں", "برہنہ", "قابل اعتراض ویڈیو"],
+ "sensitive_subjects": ["pakistan army", "pak army", "pakistan armed forces", "armed forces of pakistan", "ispr", "army chief", "coas", "pakistan air force", "pakistan navy", "isi", "pakistan rangers", "saudi arabia", "king salman", "crown prince", "mohammed bin salman", "mbs", "united arab emirates", "uae", "sheikh mohamed", "qatar", "emir of qatar", "kuwait", "bahrain", "oman", "sultan of oman", "gcc", "گلف", "پاک فوج", "پاکستانی فوج", "افواج پاکستان", "آرمی چیف", "آئی ایس آئی", "سعودی عرب", "ولی عہد", "متحدہ عرب امارات", "قطر", "کویت", "بحرین", "عمان"],
+ "derogatory_terms": ["failed state", "rogue state", "terror state", "terrorist state", "brutal", "atrocit", "oppress", "tyrann", "dictator", "regime", "disgrace", "shameful", "crackdown on dissent", "human rights abuse", "war crime", "genocide", "massacre by", "corrupt", "ناکام ریاست", "ظالم", "جابر", "آمر", "بدعنوان", "شرمناک"]
+}

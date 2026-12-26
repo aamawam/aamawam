@@ -1,0 +1,4 @@
+{
+ "_note": "OWNER-MAINTAINED FILE — Laws & Regulations documents shown on the site. Every entry must link DIRECTLY to the PDF or official page on the issuing institution's own website (na.gov.pk, pakistancode.gov.pk, fbr.gov.pk, sbp.org.pk, secp.gov.pk, pta.gov.pk, nepra.org.pk, ogra.org.pk, provincial departments, etc.) — never a copy hosted elsewhere. Entry format: {\"auth\": {\"en\": \"Issuing authority\", \"ur\": \"...\"}, \"t\": {\"en\": \"Document title\", \"ur\": \"...\"}, \"kind\": \"Act|Rules|Regulation|SRO|Notification|Circular\", \"date\": \"YYYY-MM-DD\", \"url\": \"https://official-institution-link/document.pdf\"}",
+ "items": []
+}

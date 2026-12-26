@@ -7,6 +7,18 @@ Every story keeps its source name and link; summaries are the source's own
 both language editions carry the same news; without it, each language edition
 shows stories from feeds in that language.
 
+EDITORIAL POLICY (agent/editorial.json — the agent's standing instructions):
+ * Credited sources only; never invent, alter or exaggerate news (no fake news).
+ * Nothing against Pakistan, the Pakistan Army / armed forces / state
+   institutions, or the GCC countries and their kings, emirs and leaderships.
+ * No vulgar, obscene or adult content; respect the social norms and laws of
+   Pakistan and the Gulf.
+ * Respectful, factual, neutral tone in all summaries and translations.
+Enforced in editorial_verdict(): vulgar content is dropped outright; a story
+that pairs a protected subject with derogatory language is dropped (or, when
+GEMINI_API_KEY is set, screened by the model against the policy first).
+When in doubt, leave it out.
+
 Run from the repository root: python agent/update_news.py
 """
 import html
@@ -22,6 +34,7 @@ import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "agent", "feeds.json")
+EDITORIAL = os.path.join(ROOT, "agent", "editorial.json")
 OUT = os.path.join(ROOT, "data", "news.json")
 
 SECTIONS = ["world", "pakistan", "business", "science", "agri", "kids"]
@@ -68,6 +81,53 @@ def classify_topic(text, topic_keywords):
     return None
 
 
+def load_editorial():
+    try:
+        with open(EDITORIAL, encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception as exc:
+        log(f"editorial.json not loaded ({exc}) — using built-in minimal policy")
+        return {"policy": [], "vulgar_block_en": [], "vulgar_block_ur": [],
+                "sensitive_subjects": [], "derogatory_terms": []}
+
+
+def editorial_verdict(text, pol):
+    """'ok' to publish, 'drop' to reject, 'flag' for model screening."""
+    low = text.lower()
+    if any(w in low for w in pol.get("vulgar_block_en", [])) or \
+       any(w in text for w in pol.get("vulgar_block_ur", [])):
+        return "drop"
+    subject = any(w in low or w in text for w in pol.get("sensitive_subjects", []))
+    derog = any(w in low or w in text for w in pol.get("derogatory_terms", []))
+    if subject and derog:
+        return "flag"
+    return "ok"
+
+
+def gemini_policy_screen(text, pol):
+    """Returns True to keep. Without a key, flagged stories are dropped (when in
+    doubt, leave it out)."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        return False
+    model = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+    policy = "\n".join(f"- {p}" for p in pol.get("policy", []))
+    prompt = ("You are the editorial gatekeeper of a news digest with this standing policy:\n"
+              f"{policy}\n\nStory:\n{text}\n\n"
+              "Answer ONLY with JSON {\"publish\": true} if the story complies with the policy, "
+              "or {\"publish\": false} if it violates it.")
+    try:
+        r = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=30)
+        r.raise_for_status()
+        ans = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        ans = re.sub(r"^```(json)?|```$", "", ans.strip(), flags=re.M).strip()
+        return bool(json.loads(ans).get("publish"))
+    except Exception as exc:
+        log(f"policy screen error ({exc}) — leaving the story out")
+        return False
+
+
 def entry_date(entry):
     for key in ("published_parsed", "updated_parsed"):
         parsed = entry.get(key)
@@ -92,9 +152,10 @@ def norm_title(title):
     return re.sub(r"\W+", "", title.lower())[:80]
 
 
-def collect(cfg):
+def collect(cfg, pol):
     sections = {s: {"en": [], "ur": []} for s in SECTIONS}
     seen = set()
+    dropped = 0
     now = datetime.now(timezone.utc)
     for feed in cfg["feeds"]:
         try:
@@ -116,6 +177,10 @@ def collect(cfg):
             if (now - date).days > 3:      # stale items out
                 continue
             text = f"{title} {summary}"
+            verdict = editorial_verdict(text, pol)
+            if verdict == "drop" or (verdict == "flag" and not gemini_policy_screen(text, pol)):
+                dropped += 1
+                continue
             topic = classify_topic(text, cfg["topic_keywords"])
             section = feed["section"] if feed["section"] != "auto" else classify_section(text, cfg["section_keywords"])
             if feed["section"] == "auto" and section == "world" and topic:
@@ -143,6 +208,8 @@ def collect(cfg):
                 if per_src[s["src"]] <= 4:
                     pruned.append(s)
             sec[lang] = pruned[:PER_SECTION]
+    if dropped:
+        log(f"Editorial policy: {dropped} stories left out (agent/editorial.json).")
     return sections
 
 
@@ -159,6 +226,8 @@ def translate_with_gemini(sections):
             for story in sec[src_lang][:5]:
                 try:
                     prompt = (f"Translate this news headline and summary into natural journalistic {instruction}. "
+                              f"Keep a respectful, factual, neutral tone consistent with the social norms of "
+                              f"Pakistan and the Gulf; add nothing that is not in the source. "
                               f"Reply ONLY with JSON {{\"t\": \"...\", \"s\": \"...\"}}.\n"
                               f"Headline: {story['t']}\nSummary: {story['s']}")
                     r = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]},
@@ -210,7 +279,8 @@ def append_archive(sections):
 def main():
     with open(CONFIG, encoding="utf-8") as fh:
         cfg = json.load(fh)
-    sections = collect(cfg)
+    pol = load_editorial()
+    sections = collect(cfg, pol)
     total = sum(len(sec[lang]) for sec in sections.values() for lang in ("en", "ur"))
     if total == 0:
         log("No stories fetched — keeping the previous data/news.json untouched.")
