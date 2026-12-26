@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:11:08.453649+00:00",
+ "updated": "2026-12-26T17:18:11.211361+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T17:10:32.052916+00:00"
+     "date": "2026-12-26T17:17:34.512817+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T17:10:32.052661+00:00"
+     "date": "2026-12-26T17:17:34.512396+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T17:10:32.052424+00:00"
+     "date": "2026-12-26T17:17:34.511997+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,31 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-     "date": "2026-12-26T17:10:32.052161+00:00"
+     "date": "2026-12-26T17:17:34.511577+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Yemen calls for urgent international action to stop Houthi attacks on civilians in Taiz",
+     "s": "Government says attacks amount to ‘war crimes’ after strike on school sheltering displaced families kills 7 civilians, injures 60",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/yemen-calls-for-urgent-international-action-to-stop-houthi-attacks-on-civilians-in-taiz/4172006",
+     "date": "2026-12-26T17:16:39+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "s": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "date": "2026-12-26T17:15:53+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "s": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+     "src": "NPR World",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "date": "2026-12-26T17:13:16+00:00"
     },
     {
      "cat": "World",
@@ -61,43 +85,19 @@
     },
     {
      "cat": "World",
+     "t": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+     "s": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+     "date": "2026-12-26T17:05:04+00:00"
+    },
+    {
+     "cat": "World",
      "t": "20 women killed in second Nigeria stampede during Christmas food distribution",
      "s": "At least 20 women have been killed in a stampede in Bauchi, Nigeria, during a food distribution event",
      "src": "ABC News (US)",
      "url": "https://abcnews.com/International/wireStory/20-women-killed-nigeria-stampede-christmas-food-distribution-139186059",
      "date": "2026-12-26T17:03:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Prince William, Princess Kate reduced to tears by King Charles' decision",
-     "s": "Prince William, Princess Kate reduced to tears by King Charles' decision Prince William and Kate Middleton were moved to tears as the British monarch saved their charm, shine and smiles with the bitter decision to put Harry and Meghan in…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696627-prince-william-princess-kate-reduced-to-tears-by-king-charles-decision",
-     "date": "2026-12-26T17:03:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-     "s": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-     "date": "2026-12-26T17:02:36+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Fire in a Brazilian retirement home kills 14 people",
-     "s": "A fire in a retirement home in southern Brazil has killed 14 people",
-     "src": "ABC News (US)",
-     "url": "https://abcnews.com/International/wireStory/fire-brazilian-retirement-home-kills-14-people-139186393",
-     "date": "2026-12-26T17:02:36+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Serbia to hold presidential election",
-     "s": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić,…",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election",
-     "date": "2026-12-26T17:00:48+00:00"
     }
    ],
    "ur": [
@@ -107,7 +107,7 @@
      "s": "سعودی عرب کے محکمہ شہری دفاع نے تصدیق کی ہے کہ دارالحکومت ریاض میں فضا میں تباہ کیے گئے ایک کروز میزائل کا ملبہ گرنے سے دو خواتین ہلاک اور 24 افراد زخمی ہوئے ہیں۔ سعودی حکام کے مطابق یہ کروز میزائل یمن کے حوثی باغیوں کی جانب سے داغا گیا…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T17:11:07.760536+00:00"
+     "date": "2026-12-26T17:18:10.537175+00:00"
     },
     {
      "cat": "عالمی",
@@ -260,6 +260,14 @@
      "date": "2026-12-26T12:46:28+00:00"
     },
     {
+     "cat": "Pakistan",
+     "t": "Rain, snowfall, fog disrupt life, travel across Pakistan",
+     "s": "Landslides feared in north until Sunday, over 70 feeders trip in Lahore, motorway sections closed to heavy vehicles",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647522/rain-snowfall-fog-disrupt-life-travel-across-pakistan",
+     "date": "2026-12-26T10:26:21+00:00"
+    },
+    {
      "cat": "Politics",
      "t": "Karachi Port accommodates deepest-draft container vessel in its history",
      "s": "Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has described the successful berthing of the container vessel MSC MICOL with a record draft of 15.90 metres at Karachi Port as a significant milestone in maritime…",
@@ -269,13 +277,13 @@
      "top": "politics"
     },
     {
-     "cat": "Jobs",
+     "cat": "Security",
      "t": "PTI demands restoration of elected K-P government, release of detained leaders, workers",
      "s": "Barrister Gohar calls on the federal, provincial governments to work together to eliminate terrorism",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647512/pti-demands-restoration-of-elected-k-p-government-release-of-detained-leaders-workers",
      "date": "2026-12-26T07:32:08+00:00",
-     "top": "jobs"
+     "top": "terror"
     },
     {
      "cat": "Politics",
@@ -287,20 +295,13 @@
      "top": "politics"
     },
     {
-     "cat": "Pakistan",
+     "cat": "Security",
      "t": "Talal Chaudhry criticises Al Jazeera over 'double standards' in coverage of terrorist attacks in Pakistan",
      "s": "Says 'arbitrary' use of language has nothing to do with journalistic ethics but reflects policy guided by 'hypocrisy'",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647501/talal-chaudhry-criticises-AJ-over-double-standards-in-coverage-of-terrorist-attacks-in-pakistan",
-     "date": "2026-12-26T03:27:19+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "LEAs arrest twelve Bara attack suspects",
-     "s": "Seven more victims buried on Friday",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647482/leas-arrest-twelve-bara-attack-suspects",
-     "date": "2026-12-25T16:57:21+00:00"
+     "date": "2026-12-26T03:27:19+00:00",
+     "top": "terror"
     }
    ],
    "ur": [
@@ -355,12 +356,13 @@
      "top": "jobs"
     },
     {
-     "cat": "پاکستان",
+     "cat": "سیاست",
      "t": "خیبرپختونخوا میں گورنر راج بھی بدامنی ختم کرنے میں ناکام ہوگیا ہے، جمعیت علمائے اسلام",
      "s": "تحریک چلانا اور احتجاج کرنا بھی جانتے ہیں لیکن ہم کسی کی خواہش پر طیش میں نہیں آئیں گے، مولانا عطاالرحمان",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851297/kp-governor-rule-also-failed-to-end-unrest-2851297",
-     "date": "2026-12-26T09:42:44+00:00"
+     "date": "2026-12-26T09:42:44+00:00",
+     "top": "politics"
     },
     {
      "cat": "مہنگائی",
@@ -396,24 +398,26 @@
      "date": "2026-12-26T02:56:30+00:00"
     },
     {
-     "cat": "پاکستان",
+     "cat": "سلامتی",
      "t": "باڑہ خودکش حملے میں ہلاک ہونے والے نوجوانوں کی شناخت کی دردناک کہانیاں: ’ہم صرف اس بات پر مطمئن ہیں کہ ہمیں میت مل گئی‘",
      "s": "صوبہ خیبرپختونخوا کے علاقے برقمبر خیل میں ہونے والے خودکش حملے میں ہلاک ہونے والوں کے اہلخانہ کے لیے اپنے پیاروں کی موت کی خبر ملنا ہی تکلیف دہ نہیں تھا بلکہ بعض خاندانوں کو اپنے بچوں کی لاشیں تلاش کرنے اور شناخت کرنے کے لیے بھی کئی گھنٹے…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cwm22e0vg811o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-25T15:11:31+00:00"
+     "date": "2026-12-25T15:11:31+00:00",
+     "top": "terror"
     }
    ]
   },
   "business": {
    "en": [
     {
-     "cat": "Business",
+     "cat": "Energy",
      "t": "Costly electricity, flour reverse weekly inflation's declining trend",
      "s": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
-     "date": "2026-12-26T16:44:09+00:00"
+     "date": "2026-12-26T16:44:09+00:00",
+     "top": "utility"
     },
     {
      "cat": "Business",
@@ -424,12 +428,13 @@
      "date": "2026-12-26T13:18:07+00:00"
     },
     {
-     "cat": "Business",
+     "cat": "Prices",
      "t": "Gold price per tola drops by Rs1,000 in Pakistan",
      "s": "Gold prices in Pakistan decreased on Saturday in line with their decline in the international market. In the local market, the gold price per tola fell to Rs386,136 after a Rs1,000 loss during the day. Similarly, 10-gram gold was sold at…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455391/gold-price-per-tola-drops-by-rs1000-in-pakistan",
-     "date": "2026-12-26T07:59:28+00:00"
+     "date": "2026-12-26T07:59:28+00:00",
+     "top": "prices"
     },
     {
      "cat": "Business",
@@ -440,12 +445,13 @@
      "date": "2026-12-26T02:41:10+00:00"
     },
     {
-     "cat": "Business",
+     "cat": "Prices",
      "t": "Flour millers shock consumers with fresh hikes",
      "s": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
-     "date": "2026-12-26T02:40:09+00:00"
+     "date": "2026-12-26T02:40:09+00:00",
+     "top": "prices"
     },
     {
      "cat": "Business",
@@ -456,12 +462,13 @@
      "date": "2026-12-25T15:43:06+00:00"
     },
     {
-     "cat": "Business",
+     "cat": "Prices",
      "t": "Real estate outperforms asset classes",
      "s": "Karachi's commercial, residential plot prices rise 24% & 22%, respectively, vs 15-18% growth in Lahore",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647447/real-estate-outperformsasset-classes",
-     "date": "2026-12-25T15:43:06+00:00"
+     "date": "2026-12-25T15:43:06+00:00",
+     "top": "prices"
     },
     {
      "cat": "Business",
