@@ -1,6 +1,189 @@
 {
- "updated": "2026-12-26T20:38:24.935694+00:00",
+ "updated": "2026-12-26T21:36:17.779318+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Japan greenlights draft budget with record spending hikes",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
+   "date": "2026-12-26T21:35:42.408126+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Locals, visitors urged to leave Wimmera before catastrophic fire day",
+   "s": "Authorities say extreme heat and gusty winds will put lives at risk if a fire breaks out in western Victoria on Tuesday.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640",
+   "date": "2026-12-26T21:25:37+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Is their new beef brewing between Jennifer Lawrence, Kim Kardashian?",
+   "s": "Is their new beef brewing between Jennifer Lawrence, Kim Kardashian? Kim Kardashian isn't letting plastic surgery rumours ruin her beauty routine, but Jennifer Lawrence certainly wasn't going to let her escape an awkward conversation…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696658-is-their-new-beef-brewing-between-jennifer-lawrence-kim-kardashian",
+   "date": "2026-12-26T21:22:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Hand signal saves pregnant domestic abuse victim in the UK",
+   "s": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+   "date": "2026-12-26T21:21:51+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli military says it has ‘struck and eliminated’ Hezbollah’s chief of staff in strikes on Lebanon",
+   "s": "The Israeli military said it has “struck and eliminated” Hezbollah’s chief of staff in the Mount Lebanon area near Beirut, the closest Israeli attack to the Lebanese capital in several months.",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/middle-east/lebabon-israel-strikes-hezbollah-beirut-b3108719.html",
+   "date": "2026-12-26T21:15:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Finland calls Russia top 'security threat', says direct talks with Putin needed",
+   "s": "Finnish president defends his phone call with Russian leader, urges continued military pressure and diplomatic efforts",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/finland-calls-russia-top-security-threat-says-direct-talks-with-putin-needed/4172110",
+   "date": "2026-12-26T21:13:40+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+   "s": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said. Two more holiday truces are planned, although President Volodymyr Zelensky…",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+   "date": "2026-12-26T21:11:33+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+   "s": "The Mongoose presents the bush settings of regional Victoria as Arkansas and Texas and expects the viewer to play along. But experts say it is not easy to determine the relative benefits of such a film for the Australian industry.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
+   "date": "2026-12-26T21:10:42+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Brazil swelters under intense Christmas Day heat wave",
+   "s": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
+   "date": "2026-12-26T21:10:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fire experts warn of dangers lurking in popular Christmas gifts",
+   "s": "Modifying e-bikes and e-scooters, using unsuitable batteries or leaving devices charging unsupervised could prove fatal, according to fire investigators.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094",
+   "date": "2026-12-26T21:09:19+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Sindh CM hails a 60pc success rate in embryo transfer project",
+   "s": "KARACHI: Sindh Chief MinisterSyed Murad Ali Shah has welcomed the encouraging results of a pilot Embryo Transfer (ET) project, under which three out of five surrogate animals have successfully conceived, achieving a 60 percent success…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455422/sindh-cm-hails-a-60pc-success-rate-in-embryo-transfer-project",
+   "date": "2026-12-26T21:08:36+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Health",
+   "t": "Minister visits Rescue HQs to review progress on development projects",
+   "s": "LAHORE: Provincial Minister for Health and Emergency Services, Khawaja Salman Rafique, visited the Rescue Headquarters and conducted a detailed review of the progress on ongoing development projects. The Secretary of the Emergency Services…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455423/minister-visits-rescue-hqs-to-review-progress-on-development-projects",
+   "date": "2026-12-26T21:08:36+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM expresses grief over death of PML-N leader Sohail Butt",
+   "s": "LAHORE: Prime Minister Muhammad Shehbaz Sharif on Saturday expressed deep grief and sorrow over the death of senior Pakistan Muslim League-Nawaz (PML-N) leader and former Member of the Punjab Assembly Sohail Zia Butt, who passed away here…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455424/pm-expresses-grief-over-death-of-pml-n-leader-sohail-butt",
+   "date": "2026-12-26T21:08:36+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Naqvi attends funeral of PML-N leader",
+   "s": "LAHORE: Namaz-e-Janaza of the Pakistan Muslim League-Nawaz leader and former Member of the Punjab Assembly, Sohail Zia Butt, who passed away here on Saturday after protracted illness, was offered here at Ittefaq Mosque. Among others,…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455425/naqvi-attends-funeral-of-pml-n-leader",
+   "date": "2026-12-26T21:08:36+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Punjab plans interest-free loans to boost small businesses",
+   "s": "LAHORE: The Punjab government is preparing a five-year strategy to strengthen small and medium enterprises (SMEs), focusing on easier access to finance, industrial infrastructure, skills development and export promotion, with a proposed…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455428/punjab-plans-interest-free-loans-to-boost-small-businesses",
+   "date": "2026-12-26T21:08:36+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Agriculture",
+   "t": "Indonesian agro-industry explores joint research with SAU",
+   "s": "HYDERABAD: Indonesian agricultural industry representatives have expressed interest in joint research and technology development with Pakistani experts at Sindh Agriculture University (SAU), Tandojam, focusing on innovative fertilizers,…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455432/indonesian-agro-industry-explores-joint-research-with-sau",
+   "date": "2026-12-26T21:08:36+00:00",
+   "sec": "agri",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+   "s": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
+   "date": "2026-12-26T20:52:43+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Astronauts to take second spacewalk to replace ISS cooling pump",
+   "s": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
+   "date": "2026-12-26T20:52:03+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
