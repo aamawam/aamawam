@@ -62,9 +62,22 @@ def truncate(text, limit):
     return cut + "…"
 
 
+_KW_RE = {}
+
+
+def _kw_re(word):
+    """Whole-word match (Latin and Urdu), so 'ai' no longer matches 'Ukraine'
+    and 'rabi' no longer matches 'Arabia'."""
+    rex = _KW_RE.get(word)
+    if rex is None:
+        rex = re.compile(r"(?<!\w)" + re.escape(word.lower()) + r"(?!\w)")
+        _KW_RE[word] = rex
+    return rex
+
+
 def contains_any(text, words):
     low = text.lower()
-    return any(w in low for w in words)
+    return any(_kw_re(w).search(low) for w in words or [])
 
 
 def classify_section(text, keywords):
@@ -216,10 +229,22 @@ def collect(cfg, pol):
                 army_dropped += 1
                 continue
             topic = classify_topic(text, cfg["topic_keywords"])
-            section = feed["section"] if feed["section"] != "auto" else classify_section(text, cfg["section_keywords"])
-            if feed["section"] == "auto" and section == "world" and topic:
-                section = "pakistan"      # a hot-topic hit (bijli, pani, fuel…) is a domestic story
-            if section != "pakistan":
+            pak = contains_any(text, cfg.get("pak_markers", []))
+            foreign = contains_any(text, cfg.get("foreign_markers", []))
+            offtopic = contains_any(text, cfg.get("offtopic_markers", []))
+            if feed["section"] == "auto":
+                section = classify_section(text, cfg["section_keywords"])
+                if offtopic:
+                    section = "world"      # showbiz/sport never lands in topical sections
+                elif section == "pakistan" and not pak:
+                    section = "world"      # Pakistan section only for stories ABOUT Pakistan
+                elif section == "world" and topic and pak:
+                    section = "pakistan"   # a hot-topic hit (bijli, pani, fuel…) in a Pakistani story
+            else:
+                section = feed["section"]
+                if section == "pakistan" and foreign and not pak:
+                    section = "world"      # foreign items inside a Pakistani outlet's feed
+            if section != "pakistan" or not pak:
                 topic = None
             lang = feed["lang"]
             cat = (cfg["topic_labels"].get(topic, {}) or cfg["section_labels"][section])[lang] \
