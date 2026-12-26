@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T16:33:02.953900+00:00",
+ "updated": "2026-12-26T16:39:39.330838+00:00",
  "sections": {
   "world": {
    "en": [
     {
      "cat": "World",
-     "t": "Editor's Choice: News that shook Asia in 2026",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-news-that-shook-asia-in-2026",
-     "date": "2026-12-26T16:32:27.680179+00:00"
+     "t": "JK Rowling throws shade at original 'Harry Potter' stars with reboot remark",
+     "s": "JK Rowling throws shade at original 'Harry Potter' stars with reboot remark JK Rowling sparked massive buzz among Harry Potter fans after making a comment about the new TV series that many believe was about at the original films and their…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696617-jk-rowling-throws-shade-at-original-harry-potter-stars-with-reboot-remark",
+     "date": "2026-12-26T16:40:00+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T16:32:27.680150+00:00"
+     "date": "2026-12-26T16:39:01.904317+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T16:32:27.680117+00:00"
+     "date": "2026-12-26T16:39:01.904286+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,15 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T16:32:27.680085+00:00"
+     "date": "2026-12-26T16:39:01.904256+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Japan automakers log record China investment deficit as sales drop",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
+     "date": "2026-12-26T16:39:01.904226+00:00"
     },
     {
      "cat": "World",
@@ -90,14 +98,6 @@
      "src": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/africa/military-helicopter-crash-kills-15-in-south-sudan/4171974",
      "date": "2026-12-26T16:11:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "King Charles' clear message to Harry, Meghan: 'No free pass'",
-     "s": "King Charles' clear message to Harry, Meghan: 'No free pass' King Charles has made it clear to Prince Harry and Meghan Markle that his job is not to make them happy, but to protect the Crown, issuing the Sussexes a new warning that his…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696616-king-charles-clear-message-to-harry-meghan-no-free-pass",
-     "date": "2026-12-26T16:11:00+00:00"
     }
    ],
    "ur": [
@@ -185,6 +185,14 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Xbox Game Pass removes eight games on December 31, including four JRPGs",
+     "s": "Xbox Game Pass removes eight games on December 31, including four JRPGs Microsoft will remove eight games from Xbox Game Pass on December 31, 2026, marking the subscription service’s final scheduled catalog departures of the year. The…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696626-xbox-game-pass-removes-eight-games-on-december-31-including-four-jrpgs",
+     "date": "2026-12-26T16:36:00+00:00"
+    },
     {
      "cat": "Prices",
      "t": "St. Petersburg stabbing: What we know about Marisol Vista apartment attack",
@@ -280,26 +288,17 @@
      "url": "https://tribune.com.pk/story/2647504/president-zardari-gives-nod-to-four-bills-amendments-to-federal-shariat-court-service-rules",
      "date": "2026-12-26T04:52:51+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Prices",
-     "t": "Talal Chaudhry criticises Al Jazeera over 'double standards' in coverage of terrorist attacks in Pakistan",
-     "s": "Says 'arbitrary' use of language has nothing to do with journalistic ethics but reflects policy guided by 'hypocrisy'",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647501/talal-chaudhry-criticises-AJ-over-double-standards-in-coverage-of-terrorist-attacks-in-pakistan",
-     "date": "2026-12-26T03:27:19+00:00",
-     "top": "prices"
     }
    ],
    "ur": [
     {
-     "cat": "سیاست",
-     "t": "شیخ حسینہ کی واپسی کے اعلان پر بنگلہ دیش میں کشیدگی، ڈھاکہ میں 406 افراد گرفتار، سرحدی علاقے میں مظاہرے",
-     "s": "بنگلہ دیش کی سابق وزیرِ اعظم شیخ حسینہ کی انڈیا سے ممکنہ واپسی کے اعلان کے بعد سرحدی علاقے بیناپول میں کشیدگی پائی جاتی ہے، جبکہ دارالحکومت ڈھاکہ میں پولیس نے گزشتہ 24 گھنٹوں کے دوران 406 افراد کو گرفتار کرنے کی اطلاع دی ہے۔",
+     "cat": "سلامتی",
+     "t": "سعودی دارالحکومت ریاض میں حوثیوں کا کروز میزائل حملہ: ملبہ گرنے سے دو خواتین ہلاک، 24 افراد زخمی",
+     "s": "سعودی عرب کے محکمہ شہری دفاع نے تصدیق کی ہے کہ دارالحکومت ریاض میں فضا میں تباہ کیے گئے ایک کروز میزائل کا ملبہ گرنے سے دو خواتین ہلاک اور 24 افراد زخمی ہوئے ہیں۔ سعودی حکام کے مطابق یہ کروز میزائل یمن کے حوثی باغیوں کی جانب سے داغا گیا…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T16:33:02.564272+00:00",
-     "top": "politics"
+     "date": "2026-12-26T16:39:37.656691+00:00",
+     "top": "terror"
     },
     {
      "cat": "پاکستان",
@@ -655,14 +654,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455403/two-women-killed-by-shrapnel-from-intercepted-houthi-missile-in-riyadh-region-saudi-authorities-say",
      "date": "2026-12-26T15:18:31+00:00"
-    },
-    {
-     "cat": "Agriculture",
-     "t": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, says govt",
-     "s": "A part of a drone wing in the courtyard of Al-Ashwal Cookware Factory three days after it was hit by a drone strike amid escalating hostilities between Saudi Arabia and the Houthis, in Sanaa, Yemen, December 26, 2026. — ReutersResidential…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696606-seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-says-govt",
-     "date": "2026-12-26T14:53:00+00:00"
     }
    ],
    "ur": [
