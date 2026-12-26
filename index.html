@@ -257,8 +257,12 @@ function slotActive(s){
   if(sc.from && ymd < sc.from) return false;
   if(sc.to && ymd > sc.to) return false;
   if(sc.hours){
-    const m = String(sc.hours).match(/(\d{1,2})\s*-\s*(\d{1,2})/);
-    if(m){ const h = n.getHours(), a = +m[1], b = +m[2]; if(!(h >= a && h < b)) return false; }
+    const m = String(sc.hours).match(/(\d{1,2})(?::(\d{2}))?\s*-\s*(\d{1,2})(?::(\d{2}))?/);
+    if(m){
+      const cur = n.getHours()*60 + n.getMinutes();
+      const a = (+m[1])*60 + (+(m[2]||0)), b = (+m[3])*60 + (+(m[4]||0));
+      if(!(cur >= a && cur < b)) return false;
+    }
   }
   return true;
 }

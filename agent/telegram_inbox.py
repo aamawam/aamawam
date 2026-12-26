@@ -68,26 +68,39 @@ def kind_of(text):
 
 # ---------- owner ad commands ----------
 
+def norm_slug(word):
+    return re.sub(r"[^a-z0-9-]", "-", (word or "").lower())[:40] or None
+
+
 def parse_ad_command(text):
-    """First line '/ad', '/ad list', '/ad stop slug' or '/ad slug'; later lines key: value."""
-    lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
-    if not lines or not lines[0].lower().startswith("/ad"):
+    """First line '/ad <name>', '/ad list', '/stopad <name>' (or '/ad stop <name>');
+    later lines 'key: value'. Also on one line separated by commas. Keys accepted:
+    from, to, hours (6-18), hours from / hours to (06:00), seconds / display per round,
+    title, title_ur, text, text_ur."""
+    raw = (text or "").strip()
+    if not raw.lower().startswith(("/ad", "/stopad", "/listad")):
         return None
+    parts = re.split(r"[\n,]+", raw)
+    lines = [l.strip().strip("`'\"") for l in parts if l.strip().strip("`'\"")]
     head = lines[0].split()
-    cmd = {"action": "set", "slug": None, "fields": {}}
-    if len(head) > 1 and head[1].lower() == "list":
-        cmd["action"] = "list"
-        return cmd
+    first = head[0].lower()
+    if first == "/stopad":
+        return {"action": "stop", "slug": norm_slug(head[1]) if len(head) > 1 else None}
+    if first == "/listad" or (len(head) > 1 and head[1].lower() == "list"):
+        return {"action": "list"}
     if len(head) > 1 and head[1].lower() == "stop":
-        cmd["action"] = "stop"
-        cmd["slug"] = head[2].lower() if len(head) > 2 else None
-        return cmd
-    if len(head) > 1:
-        cmd["slug"] = re.sub(r"[^a-z0-9-]", "-", head[1].lower())[:40]
+        return {"action": "stop", "slug": norm_slug(head[2]) if len(head) > 2 else None}
+    cmd = {"action": "set", "slug": norm_slug(head[1]) if len(head) > 1 else None, "fields": {}}
     for line in lines[1:]:
-        m = re.match(r"([a-z_]+)\s*[:=]\s*(.+)", line, re.I)
+        m = re.match(r"([a-z_ ]+?)\s*[:=]\s*(.+)", line, re.I)
         if m:
-            cmd["fields"][m.group(1).lower()] = m.group(2).strip()
+            key = re.sub(r"\s+", "_", m.group(1).strip().lower())
+            cmd["fields"][key] = m.group(2).strip()
+    f = cmd["fields"]
+    if "display_per_round" in f:                      # 'display per round: 5 sec'
+        f.setdefault("seconds", f["display_per_round"])
+    if "hours_from" in f or "hours_to" in f:          # 'hours from: 06:00' / 'hours to: 18:00'
+        f.setdefault("hours", f"{f.get('hours_from', '0:00')}-{f.get('hours_to', '24:00')}")
     return cmd
 
 
@@ -197,13 +210,11 @@ def handle_owner_ads(api, token, owner, owner_msgs):
     slot["s"] = {"en": text_en, "ur": f.get("text_ur") or (slot.get("s") or {}).get("ur") or text_en}
     if files:
         slot["images"] = files
-    try:
-        slot["seconds"] = max(2, min(60, int(f.get("seconds", slot.get("seconds", 5)))))
-    except ValueError:
-        slot["seconds"] = 5
+    sec = re.search(r"\d+", str(f.get("seconds", slot.get("seconds", 5))))
+    slot["seconds"] = max(2, min(60, int(sec.group()))) if sec else 5
     old = slot.get("schedule") or {}
-    hours = f.get("hours", old.get("hours", "0-24"))
-    if not re.match(r"^\d{1,2}\s*-\s*\d{1,2}$", hours):
+    hours = str(f.get("hours", old.get("hours", "0-24")))
+    if not re.match(r"^\d{1,2}(:\d{2})?\s*-\s*\d{1,2}(:\d{2})?$", hours):
         hours = "0-24"
     slot["schedule"] = {"from": f.get("from", old.get("from", today)),
                         "to": f.get("to", old.get("to", today)),
