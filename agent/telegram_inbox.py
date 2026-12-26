@@ -154,21 +154,41 @@ def describe_slot(s):
 
 
 def handle_owner_ads(api, token, owner, owner_msgs):
-    """owner_msgs: list of this run's messages from the owner's chat that start an
-    /ad command or belong to its media album. Returns reply text or None."""
-    cmd, media = None, []
+    """owner_msgs: this run's messages from the owner's chat. Messages are grouped
+    in order: each /ad command starts a group and takes the media that follows it
+    (or the media sent just before it, for albums sent first). Several commands in
+    one batch are handled separately. Returns reply text or None."""
+    groups, cur = [], None
     for msg in owner_msgs:
         text = msg.get("text") or msg.get("caption") or ""
         parsed = parse_ad_command(text)
         if parsed:
-            cmd = parsed
+            cur = {"cmd": parsed, "media": []}
+            groups.append(cur)
+        if cur is None and (msg.get("photo") or msg.get("video") or msg.get("animation")):
+            cur = {"cmd": None, "media": []}
+            groups.append(cur)
         if msg.get("photo"):
-            media.append(("photo", msg["photo"][-1]["file_id"]))
+            cur["media"].append(("photo", msg["photo"][-1]["file_id"]))
         for key in ("video", "animation"):
             if msg.get(key):
-                media.append(("video", msg[key]["file_id"]))
-    if not cmd:
-        return None
+                cur["media"].append(("video", msg[key]["file_id"]))
+    merged = []
+    for g in groups:
+        if merged and merged[-1]["cmd"] is None and g["cmd"] and not g["media"]:
+            g["media"] = merged.pop()["media"]
+        merged.append(g)
+    replies = []
+    for g in merged:
+        if g["cmd"] is None:
+            continue
+        reply = apply_owner_ad(api, token, g["cmd"], g["media"])
+        if reply:
+            replies.append(reply)
+    return "\n\n".join(replies) if replies else None
+
+
+def apply_owner_ad(api, token, cmd, media):
     ads = load_ads()
     if cmd["action"] == "list":
         slots = ads.get("slots", [])
