@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-26T18:47:32.062445+00:00",
+ "updated": "2026-12-26T19:39:36.207672+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "10 ways Asia could come unstuck in 2027",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/opinion/10-ways-asia-could-come-unstuck-in-2027",
-     "date": "2026-12-26T18:46:53.440460+00:00"
-    },
     {
      "cat": "World",
      "t": "Israeli President Herzog looks to reset ties with Europe, Arab states",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/israeli-president-herzog-looks-to-reset-ties-with-europe-arab-states",
-     "date": "2026-12-26T18:46:53.439862+00:00"
+     "date": "2026-12-26T19:39:00.272212+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T18:46:53.439405+00:00"
+     "date": "2026-12-26T19:39:00.271745+00:00"
     },
     {
      "cat": "World",
@@ -33,82 +25,82 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-     "date": "2026-12-26T18:46:53.438876+00:00"
+     "date": "2026-12-26T19:39:00.271257+00:00"
     },
     {
      "cat": "World",
-     "t": "What Labor's summer of discontent means for Albanese",
-     "s": "When parliament resumes, there will be little more than a year until the next federal election is due, and even less time for the prime minister to pursue policies that address the challenges Australia now faces.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030",
-     "date": "2026-12-26T18:44:54+00:00"
+     "t": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
+     "date": "2026-12-26T19:39:00.270699+00:00"
     },
     {
      "cat": "World",
-     "t": "'My heart sank': Family loses $7k in Booking.com scam",
-     "s": "As Australians head off on summer getaways, sophisticated scams are exploiting genuine accommodation reservations and fooling travellers.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/booking-com-under-fire-travel-scams-warning/107428556",
-     "date": "2026-12-26T18:42:33+00:00"
+     "t": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+     "s": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+     "date": "2026-12-26T19:36:14+00:00"
     },
     {
      "cat": "World",
-     "t": "Cuban revolutionary group warns US military aggression would cause ‘bloodbath’",
-     "s": "‘Today, the empire threatens us with military aggression that would cause a bloodbath,’ says Committees for Defense of Revolution",
+     "t": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
+     "s": "Two women were killed and 24 people were injured on Saturday by falling debris from a Houthi cruise missile intercepted over Saudi Arabia’s Riyadh region, authorities said. In a statement, the Saudi Civil Defence’s spokesperson said the…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+     "date": "2026-12-26T19:29:58+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US Embassy praises Finland's 'resolve to defend sovereignty' after airspace violation",
+     "s": "Embassy praises Finland's response, highlights NATO allies' collective security",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/cuban-revolutionary-group-warns-us-military-aggression-would-cause-bloodbath-/4172030",
-     "date": "2026-12-26T18:42:22+00:00"
+     "url": "https://www.aa.com.tr/en/americas/us-embassy-praises-finlands-resolve-to-defend-sovereignty-after-airspace-violation/4172057",
+     "date": "2026-12-26T19:29:12+00:00"
     },
     {
      "cat": "World",
-     "t": "Japan announces military safety reforms after officer’s death",
-     "s": "Defense minister orders suspension of dangerous off-duty group activities, acknowledges reporting failures",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/asia-pacific/japan-announces-military-safety-reforms-after-officer-s-death/4172029",
-     "date": "2026-12-26T18:40:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Lebanon’s Middle East Airlines cancels Doha flight amid Hezbollah supporters’ protests",
-     "s": "Protesters block roads leading to Beirut airport as Lebanese army helps stranded passengers",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/lebanon-s-middle-east-airlines-cancels-doha-flight-amid-hezbollah-supporters-protests/4172025",
-     "date": "2026-12-26T18:37:01+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Zhang Linghe faces threat as rivals fight for his top spot",
-     "s": "Zhang Linghe faces threat as rivals fight for his top spot Zhang Linghe become one of the biggest stars in China this year but he is not the only actor making a name for himself. Many other young stars are also getting popular and their…",
+     "t": "Flight cancellations and delays: Full list of airports, routes affected by US Christmas storm",
+     "s": "Flight cancellations and delays: Full list of airports, routes affected by US Christmas storm A powerful Christmas storm has disrupted holiday travel across the United States, triggering thousands of flight delays and cancellations at some…",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696637-zhang-linghe-faces-threat-as-rivals-fight-for-his-top-spot",
-     "date": "2026-12-26T18:35:00+00:00"
+     "url": "https://www.geo.tv/latest/696645-flight-cancellations-and-delays-full-list-of-airports-routes-affected-by-us-christmas-storm",
+     "date": "2026-12-26T19:25:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Ukraine's Lviv-Kremenchuk night train on Christmas Eve: 'I only wish for one thing: a sky without Russian missiles'",
-     "s": "On the evening of December 24, taking advantage of a 48-hour truce between Ukraine and Russia, around 500 passengers boarded the train linking Lviv, in the west, to Kremenchuk, on the banks of the Dnipro River. Displaced people, retirees,…",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/26/ukraine-s-lviv-kremenchuk-night-train-on-christmas-eve-i-only-wish-for-one-thing-a-sky-without-russian-missiles_6813589_4.html",
-     "date": "2026-12-26T18:34:28+00:00"
+     "t": "Viral pygmy hippo Poppy gets a baby brother for Christmas",
+     "s": "Viral pygmy hippo Poppy gets a baby brother for Christmas Poppy, the pygmy hippo whose videos drew more than 62 million views in her first year, has a baby brother just days after she turned two. The Metro Richmond Zoo in Virginia…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696644-viral-pygmy-hippo-poppy-gets-a-baby-brother-for-christmas",
+     "date": "2026-12-26T19:19:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Technical fault disrupts baggage handling at Germany's Dusseldorf Airport",
-     "s": "Hundreds of passengers affected, several flights delayed but none canceled",
+     "t": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall",
+     "s": "An avalanche killed at least three people in India-occupied Kashmir on Saturday, while a falling boulder struck a vehicle and killed four others, as heavy snowfall disrupted highway and airport operations in the region. The region…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053956/avalanche-falling-boulder-kill-7-in-india-occupied-kashmir-after-heavy-snowfall",
+     "date": "2026-12-26T19:16:20+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Rotherham vs Rochdale stopped after fan rushed to hospital: Here's everything to know",
+     "s": "Rotherham vs Rochdale stopped after fan rushed to hospital: Here’s everything to know Rochdale moved further away from trouble with a last-gasp 3-2 win over League Two’s bottom club Rotherham on Boxing Day, in a match delayed for more than…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696642-rotherham-vs-rochdale-stopped-after-fan-rushed-to-hospital-heres-everything-to-know",
+     "date": "2026-12-26T19:12:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Sudanese army claims it inflicted ‘heavy losses’ on RSF in West Kordofan",
+     "s": "Army says it conducted operations alongside allied armed groups in Abu Zabad locality",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/technical-fault-disrupts-baggage-handling-at-germanys-dusseldorf-airport/4172023",
-     "date": "2026-12-26T18:34:18+00:00"
+     "url": "https://www.aa.com.tr/en/africa/sudanese-army-claims-it-inflicted-heavy-losses-on-rsf-in-west-kordofan/4172050",
+     "date": "2026-12-26T19:11:27+00:00"
     }
    ],
    "ur": [
-    {
-     "cat": "عالمی",
-     "t": "سعودی دارالحکومت ریاض میں حوثیوں کا کروز میزائل حملہ: ملبہ گرنے سے دو خواتین ہلاک، 24 افراد زخمی",
-     "s": "سعودی عرب کے محکمہ شہری دفاع نے تصدیق کی ہے کہ دارالحکومت ریاض میں فضا میں تباہ کیے گئے ایک کروز میزائل کا ملبہ گرنے سے دو خواتین ہلاک اور 24 افراد زخمی ہوئے ہیں۔ سعودی حکام کے مطابق یہ کروز میزائل یمن کے حوثی باغیوں کی جانب سے داغا گیا…",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T18:47:30.421467+00:00"
-    },
     {
      "cat": "عالمی",
      "t": "ریاض میں روکے گئے حوثی میزائل کا ملبہ گرنے سے 2 خواتین کی موت، 24 زخمی",
@@ -175,14 +167,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "بنگلادیش کا ورلڈ کپ 2027 کیلیے کپتان لٹن داس کو مستقل اوپنر بنانے پر غور",
-     "s": "لٹن داس بھی ون ڈے کرکٹ میں اوپننگ کے لیے آمادگی ظاہر کرچکے ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851296/bangladesh-considering-making-litton-das-a-permanent-opener-with-an-eye-on-the-2027-world-cup-2851296",
-     "date": "2026-12-26T09:41:28+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "لبنان میں پیجر دھماکے اور تہران میں اسماعیل ہنیہ کا قتل: موساد کے بھرتی کردہ مقامی افراد نے مشن کیسے انجام دیا؟ سابق سربراہ کے انکشافات",
      "s": "موساد کے سابق سربراہ ڈیوڈ برنیع نے حماس کے سیاسی رہنما اسماعیل ہنیہ کے قتل اور حزب اللہ کے پیجرز میں ہونے والے دھماکوں سے متعلق نئی تفصیلات ظاہر کرتے ہوئے بتایا کہ تہران میں اسماعیل ہنیہ کے قتل کی کارروائی اسرائیلی ایجنٹوں کے بجائے مقامی…",
      "src": "بی بی سی اردو",
@@ -196,6 +180,14 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189368",
      "date": "2026-12-26T06:06:26+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "’میچ فکس نہ کیا تو سنگین نتائج ہوں گے‘: دبئی سے پراسرار حالات میں لندن پہنچنے والے پاکستانی کرکٹر کی کہانی",
+     "s": "بی بی سی نیوز اردو سے گفتگو کرتے ہوئے 40 سالہ ذوالقرنین حیدر نے بین الاقوامی کرکٹ سے ریٹائرمنٹ کی تصدیق کرتے ہوئے کہا کہ وہ اپنے کریئر سے مطمئن ہیں اور سنہ 2010 میں اچانک پاکستانی ٹیم چھوڑنے کے فیصلے پر آج بھی اُنھیں کوئی پچھتاوا نہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c3y00ngp8zrjo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T03:51:41+00:00"
     }
    ]
   },
@@ -306,12 +298,45 @@
    ],
    "ur": [
     {
+     "cat": "سلامتی",
+     "t": "پاکستان کی ریاض پر حوثی میزائل حملے کی مذمت: ’یہ کارروائیاں علاقائی امن و سلامتی کے لیے سنگین خطرہ ہیں‘",
+     "s": "پاکستان نے سعودی عرب کے دارالحکومت ریاض پر حوثیوں کے میزائل حملے کی مذمت کرتے ہوئے کہا ہے کہ ایسی کارروائیاں علاقائی امن و سلامتی کے لیے سنگین خطرہ ہیں۔ اس سے قبل سعودی حکام نے تصدیق کی تھی کہ دارالحکومت میں فضا میں تباہ کیے گئے ایک کروز…",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T19:39:35.335805+00:00",
+     "top": "terror"
+    },
+    {
      "cat": "پاکستان",
      "t": "مردان: معروف ٹک ٹاکر ’گڑیا جانی‘ کا قتل، شوہر اور ساس گرفتار",
      "s": "صوبہ خیبر پختونخوا کے ضلع مردان میں پولیس نے ہفتے کو ٹک ٹاک پر ’گڑیا جانی‘ کے نام سے معروف 23 سالہ ردا امان کے قتل کے الزام میں ان کے شوہر اور ساس کو گرفتار کر لیا۔ ردا کو آج ان کے گھر میں فائرنگ کر کے قتل کر دیا گیا تھا جس کے بعد ان کے…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189378",
      "date": "2026-12-26T14:29:08+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "پاکستانیوں کی خاموش سخاوت",
+     "s": "سخاوت کا جذبہ معاشرے کے تمام معاشی طبقات میں موجود ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851314/the-silent-generosity-of-pakistanis-2851314",
+     "date": "2026-12-26T14:24:54+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "چیف آف دی نیول اسٹاف اوپن شوٹنگ چیمپین شپ کا آخری ایونٹ پاکستان نیوی نے جیت لیا",
+     "s": "پاکستان نیوی نے چیمپین شپ میں مجموعی طور پر 28 میڈلز اپنے نام کیے ، ان میں13 گولڈ، 10 سلور اور 5 برانز میڈلز شامل ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851313/pakistan-navy-won-the-final-event-of-the-chief-of-the-naval-staff-open-shooting-championship-2851313",
+     "date": "2026-12-26T14:22:52+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "بنکاک: ایشین اسنوکر ٹیم چیمپین شپ، پاکستان ون سیمی فائنل میں پہنچ گیا",
+     "s": "پاکستان ٹو کو کوارٹر فائنل میں بھارت کے ہاتھوں شکست کا سامنا کرنا پڑا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851312/asian-snooker-team-championship-pakistan-1-reaches-the-semi-finals-2851312",
+     "date": "2026-12-26T14:12:55+00:00"
     },
     {
      "cat": "پاکستان",
@@ -337,31 +362,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189376",
      "date": "2026-12-26T13:09:08+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "پی ایس ایل میں بھاری معاوضے، انگلش بورڈ بھارت کی زبان بولنے لگا",
-     "s": "بالکل اندازہ نہیں کہ پاکستان اتنی بڑی رقوم کا انتظام کیسے کر رہا ہے: ای سی بی چیف",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851305/ecb-psl-2851305",
-     "date": "2026-12-26T12:25:26+00:00"
-    },
-    {
-     "cat": "روزگار",
-     "t": "ملازمت کیلیے ایران کے نام پر بیرون ملک لے جاکر تاوان وصول کرنے والے گینگ کا کارندہ گرفتار",
-     "s": "ایف آئی اے نے کراچی میں کارروائی کر کے ملزم کو گرفتار کیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851302/member-of-a-gang-that-took-people-abroadunder-the-pretext-of-employment-in-iranto-extort-ransom-has-been-arrested-2851302",
-     "date": "2026-12-26T12:04:47+00:00",
-     "top": "jobs"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "لاہور؛ 88 لاکھ روپے مالیت کا سونا چوری، نامزد خاتون گرفتار",
-     "s": "شہریوں سے مال و جان کو نقصان پہنچانے والے کسی رعایت کے مستحق نہیں ہیں، ڈی آئی جی فیصل کامران",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851301/lahore-gold-worth-rs-88-million-stolen-named-woman-arrested-2851301",
-     "date": "2026-12-26T11:20:46+00:00"
     },
     {
      "cat": "مہنگائی",
@@ -395,15 +395,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c8wyy3x5xey2o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-26T02:56:30+00:00"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "باڑہ خودکش حملے میں ہلاک ہونے والے نوجوانوں کی شناخت کی دردناک کہانیاں: ’ہم صرف اس بات پر مطمئن ہیں کہ ہمیں میت مل گئی‘",
-     "s": "صوبہ خیبرپختونخوا کے علاقے برقمبر خیل میں ہونے والے خودکش حملے میں ہلاک ہونے والوں کے اہلخانہ کے لیے اپنے پیاروں کی موت کی خبر ملنا ہی تکلیف دہ نہیں تھا بلکہ بعض خاندانوں کو اپنے بچوں کی لاشیں تلاش کرنے اور شناخت کرنے کے لیے بھی کئی گھنٹے…",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cwm22e0vg811o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-25T15:11:31+00:00",
-     "top": "terror"
     }
    ]
   },
@@ -486,7 +477,16 @@
      "date": "2026-12-25T15:43:06+00:00"
     }
    ],
-   "ur": []
+   "ur": [
+    {
+     "cat": "کاروبار",
+     "t": "امریکا: خاتون ٹیچر پر طالبعلم کیساتھ نامناسب تعلقات کا الزام، طالبعلم کی بعد ازاں خودکشی",
+     "s": "ٹیچر اور طالب علم کے درمیان مبینہ طور پر صرف ایک ماہ کے دوران 100 سے زائد ٹیکسٹ پیغامات کا تبادلہ ہوا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851311/a-new-york-teacher-2851311",
+     "date": "2026-12-26T13:50:25+00:00"
+    }
+   ]
   },
   "science": {
    "en": [
@@ -629,14 +629,6 @@
   },
   "kids": {
    "en": [
-    {
-     "cat": "Education",
-     "t": "7 killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, govt says",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/7-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-govt-says",
-     "date": "2026-12-26T17:21:29+00:00"
-    },
     {
      "cat": "Education",
      "t": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",

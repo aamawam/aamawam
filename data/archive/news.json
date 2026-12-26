@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-26T18:47:32.060255+00:00",
+ "updated": "2026-12-26T19:39:36.199951+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
+   "date": "2026-12-26T19:39:00.270699+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+   "s": "Polled at under 2% for the 2027 presidential election, the independent candidate holds his first rally in Guadeloupe. In November, he caused controversy by saying that Ukraine \"is not our war\".",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles",
+   "date": "2026-12-26T19:36:14+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
+   "s": "Two women were killed and 24 people were injured on Saturday by falling debris from a Houthi cruise missile intercepted over Saudi Arabia’s Riyadh region, authorities said. In a statement, the Saudi Civil Defence’s spokesperson said the…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+   "date": "2026-12-26T19:29:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US Embassy praises Finland's 'resolve to defend sovereignty' after airspace violation",
+   "s": "Embassy praises Finland's response, highlights NATO allies' collective security",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/us-embassy-praises-finlands-resolve-to-defend-sovereignty-after-airspace-violation/4172057",
+   "date": "2026-12-26T19:29:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Flight cancellations and delays: Full list of airports, routes affected by US Christmas storm",
+   "s": "Flight cancellations and delays: Full list of airports, routes affected by US Christmas storm A powerful Christmas storm has disrupted holiday travel across the United States, triggering thousands of flight delays and cancellations at some…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696645-flight-cancellations-and-delays-full-list-of-airports-routes-affected-by-us-christmas-storm",
+   "date": "2026-12-26T19:25:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Viral pygmy hippo Poppy gets a baby brother for Christmas",
+   "s": "Viral pygmy hippo Poppy gets a baby brother for Christmas Poppy, the pygmy hippo whose videos drew more than 62 million views in her first year, has a baby brother just days after she turned two. The Metro Richmond Zoo in Virginia…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696644-viral-pygmy-hippo-poppy-gets-a-baby-brother-for-christmas",
+   "date": "2026-12-26T19:19:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Avalanche, falling boulder kill 7 in India-occupied Kashmir after heavy snowfall",
+   "s": "An avalanche killed at least three people in India-occupied Kashmir on Saturday, while a falling boulder struck a vehicle and killed four others, as heavy snowfall disrupted highway and airport operations in the region. The region…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2053956/avalanche-falling-boulder-kill-7-in-india-occupied-kashmir-after-heavy-snowfall",
+   "date": "2026-12-26T19:16:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Rotherham vs Rochdale stopped after fan rushed to hospital: Here's everything to know",
+   "s": "Rotherham vs Rochdale stopped after fan rushed to hospital: Here’s everything to know Rochdale moved further away from trouble with a last-gasp 3-2 win over League Two’s bottom club Rotherham on Boxing Day, in a match delayed for more than…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696642-rotherham-vs-rochdale-stopped-after-fan-rushed-to-hospital-heres-everything-to-know",
+   "date": "2026-12-26T19:12:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sudanese army claims it inflicted ‘heavy losses’ on RSF in West Kordofan",
+   "s": "Army says it conducted operations alongside allied armed groups in Abu Zabad locality",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/africa/sudanese-army-claims-it-inflicted-heavy-losses-on-rsf-in-west-kordofan/4172050",
+   "date": "2026-12-26T19:11:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "What Labor's summer of discontent means for Albanese",
@@ -304,6 +394,16 @@
    "lang": "ur"
   },
   {
+   "cat": "پاکستان",
+   "t": "پاکستانیوں کی خاموش سخاوت",
+   "s": "سخاوت کا جذبہ معاشرے کے تمام معاشی طبقات میں موجود ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851314/the-silent-generosity-of-pakistanis-2851314",
+   "date": "2026-12-26T14:24:54+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Politics",
    "t": "President assents to four bills, amendment in Federal Shariat Court service rules",
    "s": "President Asif Ali Zardari has accorded his approval to five summaries comprising four legislative bills and an amendment to the schedule of service rules for employees of the Federal Shariat Court (FSC). The president approved summaries…",
@@ -313,6 +413,36 @@
    "top": "politics",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "چیف آف دی نیول اسٹاف اوپن شوٹنگ چیمپین شپ کا آخری ایونٹ پاکستان نیوی نے جیت لیا",
+   "s": "پاکستان نیوی نے چیمپین شپ میں مجموعی طور پر 28 میڈلز اپنے نام کیے ، ان میں13 گولڈ، 10 سلور اور 5 برانز میڈلز شامل ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851313/pakistan-navy-won-the-final-event-of-the-chief-of-the-naval-staff-open-shooting-championship-2851313",
+   "date": "2026-12-26T14:22:52+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "بنکاک: ایشین اسنوکر ٹیم چیمپین شپ، پاکستان ون سیمی فائنل میں پہنچ گیا",
+   "s": "پاکستان ٹو کو کوارٹر فائنل میں بھارت کے ہاتھوں شکست کا سامنا کرنا پڑا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851312/asian-snooker-team-championship-pakistan-1-reaches-the-semi-finals-2851312",
+   "date": "2026-12-26T14:12:55+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "امریکا: خاتون ٹیچر پر طالبعلم کیساتھ نامناسب تعلقات کا الزام، طالبعلم کی بعد ازاں خودکشی",
+   "s": "ٹیچر اور طالب علم کے درمیان مبینہ طور پر صرف ایک ماہ کے دوران 100 سے زائد ٹیکسٹ پیغامات کا تبادلہ ہوا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851311/a-new-york-teacher-2851311",
+   "date": "2026-12-26T13:50:25+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "پاکستان",
@@ -652,6 +782,16 @@
    "top": "politics",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "’میچ فکس نہ کیا تو سنگین نتائج ہوں گے‘: دبئی سے پراسرار حالات میں لندن پہنچنے والے پاکستانی کرکٹر کی کہانی",
+   "s": "بی بی سی نیوز اردو سے گفتگو کرتے ہوئے 40 سالہ ذوالقرنین حیدر نے بین الاقوامی کرکٹ سے ریٹائرمنٹ کی تصدیق کرتے ہوئے کہا کہ وہ اپنے کریئر سے مطمئن ہیں اور سنہ 2010 میں اچانک پاکستانی ٹیم چھوڑنے کے فیصلے پر آج بھی اُنھیں کوئی پچھتاوا نہیں۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/c3y00ngp8zrjo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-26T03:51:41+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Security",
