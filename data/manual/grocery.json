@@ -1,0 +1,13 @@
+{
+  "_note": "OWNER-MAINTAINED grocery and fuel rates (no reliable free API exists for Pakistani retail prices). Update v (value), d (1 up / -1 down / 0 flat) and chg after each market survey or OGRA announcement; the agent merges this list into data/rates.json every hour. Good free references: PBS weekly SPI bulletin (pbs.gov.pk) and city market committee lists.",
+  "staples": [
+    {"en": "Wheat flour (20 kg bag)", "ur": "آٹا (20 کلو تھیلا)",   "v": "Rs 2,950",  "d": -1, "chg": "−50"},
+    {"en": "Sugar (per kg)",          "ur": "چینی (فی کلو)",        "v": "Rs 178",    "d": 1,  "chg": "+3"},
+    {"en": "Ghee / cooking oil (1 kg)","ur": "گھی / کوکنگ آئل (1 کلو)","v": "Rs 540",  "d": 0,  "chg": "0"},
+    {"en": "Basmati rice (per kg)",   "ur": "باسمتی چاول (فی کلو)", "v": "Rs 400",    "d": 1,  "chg": "+5"},
+    {"en": "Milk (per litre)",        "ur": "دودھ (فی لیٹر)",       "v": "Rs 220",    "d": 0,  "chg": "0"},
+    {"en": "Eggs (per dozen)",        "ur": "انڈے (فی درجن)",       "v": "Rs 350",    "d": 1,  "chg": "+10"},
+    {"en": "Petrol (per litre)",      "ur": "پیٹرول (فی لیٹر)",     "v": "Rs 268.40", "d": -1, "chg": "−1.50"},
+    {"en": "Diesel (per litre)",      "ur": "ڈیزل (فی لیٹر)",       "v": "Rs 275.10", "d": 0,  "chg": "0.00"}
+  ]
+}

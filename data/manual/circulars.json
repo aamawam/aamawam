@@ -1,0 +1,17 @@
+{
+  "_note": "OWNER-MAINTAINED. Federal and provincial agriculture circulars/notifications shown on the Agriculture tab, archived by date, never deleted. Government departments rarely publish RSS, so add entries here from official websites (mnfsr.gov.pk, agripunjab.gov.pk, sindhagri.gov.pk, etc.), each with its official link in url.",
+  "items": [
+    {"auth": {"en": "Ministry of National Food Security & Research (Federal)", "ur": "وفاقی وزارت برائے قومی غذائی تحفظ و تحقیق"},
+     "t": {"en": "Circular: Wheat procurement policy 2026–27 — support price and procurement targets",
+           "ur": "سرکلر: گندم خریداری پالیسی 27–2026 — امدادی قیمت اور خریداری اہداف"},
+     "date": "2026-12-18", "url": "#"},
+    {"auth": {"en": "Punjab Agriculture Department", "ur": "محکمہ زراعت پنجاب"},
+     "t": {"en": "Advisory: rice stubble management during smog season — approved alternatives to burning",
+           "ur": "ایڈوائزری: اسموگ کے موسم میں دھان کے مڈھوں کا انتظام — جلانے کے منظور شدہ متبادل"},
+     "date": "2026-12-10", "url": "#"},
+    {"auth": {"en": "Sindh Agriculture Department", "ur": "محکمہ زراعت سندھ"},
+     "t": {"en": "Notification: applications open for subsidised drip irrigation scheme (2026–27)",
+           "ur": "نوٹیفکیشن: رعایتی ڈرپ اریگیشن اسکیم (27–2026) کے لیے درخواستیں طلب"},
+     "date": "2026-12-02", "url": "#"}
+  ]
+}

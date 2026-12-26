@@ -1,0 +1,21 @@
+{
+  "_note": "OWNER-MAINTAINED. Exam/admission dates and competitions shown on the Kids' World tab. Update from board, HEC, ICAP and ICMAP announcements. The agent never writes here.",
+  "exams": [
+    {"t": {"en": "Matric (Class 9–10) annual exam forms — Punjab boards", "ur": "میٹرک (نہم و دہم) سالانہ امتحانی فارم — پنجاب بورڈز"},
+     "dates": {"en": "Forms: Jan 5 – Feb 10 · Exams expected from March", "ur": "فارم: 5 جنوری تا 10 فروری · امتحانات متوقع: مارچ سے"}},
+    {"t": {"en": "Intermediate (Class 11–12) admissions — late fee phase", "ur": "انٹرمیڈیٹ (گیارہویں و بارہویں) داخلے — تاخیری فیس مرحلہ"},
+     "dates": {"en": "Till Jan 20 with late fee", "ur": "تاخیری فیس کے ساتھ 20 جنوری تک"}},
+    {"t": {"en": "ICAP CA spring attempt", "ur": "آئی سی اے پی — سی اے بہار کا امتحان"},
+     "dates": {"en": "Forms open next month · Exams: March", "ur": "فارم اگلے ماہ سے · امتحانات: مارچ"}},
+    {"t": {"en": "ICMAP admissions (spring session)", "ur": "آئی سی ایم اے پی داخلے (بہار سیشن)"},
+     "dates": {"en": "Applications till Feb 15", "ur": "درخواستیں 15 فروری تک"}}
+  ],
+  "competitions": [
+    {"t": {"en": "National STEM Olympiad", "ur": "قومی اسٹیم اولمپیاڈ"},
+     "dates": {"en": "Register by Jan 31 · School rounds: Feb", "ur": "رجسٹریشن 31 جنوری تک · اسکول مرحلہ: فروری"},
+     "how": {"en": "Schools register teams online; individual entries through your science teacher.", "ur": "اسکول آن لائن ٹیمیں رجسٹر کرائیں؛ انفرادی شرکت اپنے سائنس ٹیچر کے ذریعے۔"}},
+    {"t": {"en": "International Kangaroo Mathematics Contest (Pakistan)", "ur": "بین الاقوامی کینگرو ریاضی مقابلہ (پاکستان)"},
+     "dates": {"en": "Register by Feb 20 · Contest: March", "ur": "رجسٹریشن 20 فروری تک · مقابلہ: مارچ"},
+     "how": {"en": "Entries go through participating schools; ask your school to enrol.", "ur": "شرکت رجسٹرڈ اسکولوں کے ذریعے؛ اپنے اسکول سے اندراج کی درخواست کریں۔"}}
+  ]
+}

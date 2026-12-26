@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aam Awam</title>
+<meta name="claude:search" content="Aam Awam (عام عوام) is a bilingual Urdu and English news portal prototype for aamawam.com, styled like BBC Urdu. It has ten sections: International, Pakistan, Business and Economy, Agriculture (with government circulars and a searchable permanent archive), Science and Technology, Kids' World (exams, admissions, competitions, robotics), Tourism, Weather, Editorial and Letters from readers, and DIY guides. A toggle switches the whole site between Urdu (right-to-left, Nastaliq) and English, and every sample story shows its credited source with an as-published disclaimer. The Pakistan tab has a hot-topics filter for issues that affect daily life (inflation, electricity and gas, water, fuel, security, jobs) and a rates board for gold, silver, the dollar and kitchen staples. Ads appear only when placed by the site owner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: masthead + sticky tab nav + per-section card grids; brand from the Aam Awam logo */
+--teal:#17817e; --orange:#ef7b1a; --ink:#20272a; --muted:#5d6b70; --paper:#f7f6f2; --card:#ffffff; --line:#e3e1d9;
+--chip:#e6f2f1; --accent-soft:#fdeedd;
+--disp:'Libre Franklin',Arial,sans-serif; --body:'Libre Franklin',Arial,sans-serif; --urdu:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+--teal:#3db3af; --orange:#f79140; --ink:#e8ecec; --muted:#9fadb1; --paper:#15191b; --card:#1d2326; --line:#313a3e; --chip:#193b3a; --accent-soft:#3a2819; color-scheme:dark; } }
+:root[data-theme="dark"]{ --teal:#3db3af; --orange:#f79140; --ink:#e8ecec; --muted:#9fadb1; --paper:#15191b; --card:#1d2326; --line:#313a3e; --chip:#193b3a; --accent-soft:#3a2819; color-scheme:dark; }
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;}
+html[lang="ur"] body{font-family:var(--urdu);line-height:2.1;font-size:15.5px;}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.stripe{height:6px;background:repeating-linear-gradient(90deg,var(--teal) 0 48px,var(--orange) 48px 96px,#d6336c 96px 120px,#2f9e44 120px 144px);}
+header.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--card);}
+.brandtxt h1{margin:0;font-size:30px;font-family:var(--disp);font-weight:900;}
+.brandtxt h1 .b2{color:var(--orange);} .brandtxt h1 .b1{color:var(--teal);}
+html[lang="ur"] .brandtxt h1{font-family:var(--urdu);font-size:25px;font-weight:700;line-height:1.7;}
+.logochip{flex:0 0 auto;background:#fff;border:1px solid var(--line);border-radius:14px;padding:4px 12px;}
+.logochip img{height:76px;display:block;}
+.tagline{margin:4px 0 2px;color:var(--muted);font-size:13.5px;}
+.dateline{color:var(--muted);font-size:12px;margin:0;}
+.langbtn{flex:0 0 auto;align-self:center;margin-inline-start:10px;background:var(--teal);color:#fff;border:0;border-radius:999px;padding:6px 14px;font-size:13.5px;cursor:pointer;font-family:var(--disp);}
+.langbtn:hover{filter:brightness(1.08);} .langbtn:focus-visible{outline:3px solid var(--orange);outline-offset:2px;}
+nav.tabs{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:2px solid var(--line);display:flex;align-items:stretch;padding:0 10px;}
+.tabstrip{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin;flex:1;}
+.tabstrip button{flex:0 0 auto;background:none;border:0;border-bottom:3px solid transparent;padding:12px 12px 9px;font:inherit;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap;}
+html[lang="ur"] .tabstrip button{font-weight:700;padding-top:8px;padding-bottom:4px;}
+.tabstrip button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--orange);}
+.tabstrip button:hover{color:var(--teal);} .tabstrip button:focus-visible{outline:2px solid var(--teal);outline-offset:-2px;}
+.notice{background:var(--accent-soft);border-bottom:1px solid var(--line);color:var(--ink);font-size:13px;padding:7px 16px;text-align:center;}
+</style>
+
+<div class="stripe"></div>
+<header class="mast">
+  <div class="brandtxt">
+    <h1 id="brandname"><span class="b1">Aam</span> <span class="b2">Awam</span></h1>
+    <p class="tagline" id="tagline"></p>
+    <p class="dateline" id="dateline"></p>
+  </div>
+  <span class="logochip"><img src="logo.jpg" alt="Aam Awam — عام عوام"></span>
+</header>
+<nav class="tabs">
+  <div class="tabstrip" id="tabs" role="tablist"></div>
+  <button class="langbtn" id="langbtn" aria-label="Switch language">اردو</button>
+</nav>
+<div class="notice" id="notice"></div>
+
+<style>
+main{max-width:1060px;margin:0 auto;padding:22px 16px 40px;}
+.sechead h2{margin:0;font-size:26px;font-family:var(--disp);} html[lang="ur"] .sechead h2{font-family:var(--urdu);font-size:23px;}
+.sechead p{margin:2px 0 18px;color:var(--muted);font-size:14px;}
+.lead{background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--teal);border-radius:12px;padding:18px 20px;margin-bottom:18px;}
+.lead h3{margin:4px 0 6px;font-size:22px;line-height:1.3;} html[lang="ur"] .lead h3{line-height:1.9;font-size:20px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;}
+article.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;}
+.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--muted);}
+.chip{background:var(--chip);color:var(--teal);font-weight:600;border-radius:999px;padding:2px 10px;font-size:11.5px;letter-spacing:.2px;}
+article.card h3{margin:0;font-size:16.5px;line-height:1.35;} html[lang="ur"] article.card h3{line-height:1.9;}
+article.card p.sum{margin:0;color:var(--muted);font-size:14px;flex:1;}
+.src{border-top:1px dashed var(--line);padding-top:8px;font-size:12.5px;color:var(--muted);}
+.src b{color:var(--ink);font-weight:600;}
+.src a{color:var(--teal);text-decoration:none;font-weight:600;white-space:nowrap;}
+.src a:hover{text-decoration:underline;}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:6px;}
+.wcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-align:center;}
+.wcard .ico{font-size:28px;} .wcard .city{font-weight:700;margin:2px 0;} .wcard .t{font-size:26px;font-weight:700;font-family:var(--disp);font-variant-numeric:tabular-nums;}
+.wcard .cond,.wcard .hl{font-size:12.5px;color:var(--muted);}
+.advisory{background:var(--accent-soft);border:1px solid var(--line);border-inline-start:5px solid var(--orange);border-radius:12px;padding:12px 16px;margin-bottom:14px;font-size:14px;}
+.subhead{margin:26px 0 10px;font-size:19px;border-inline-start:4px solid var(--orange);padding-inline-start:10px;}
+.topics{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px;}
+.topics button{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 14px;font:inherit;font-size:13px;color:var(--muted);cursor:pointer;}
+html[lang="ur"] .topics button{padding-top:1px;padding-bottom:0;}
+.topics button:hover{border-color:var(--teal);color:var(--teal);}
+.topics button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#fff;font-weight:600;}
+.topics button[aria-pressed="true"]:hover{color:#fff;}
+.topics button:focus-visible{outline:2px solid var(--teal);outline-offset:2px;}
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:4px 24px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:18px;}
+.rates .note{grid-column:1/-1;margin:8px 0 0;}
+.rgroup h3{margin:0 0 6px;font-size:15px;}
+.rtag{font-size:10.5px;color:#fff;background:var(--teal);border-radius:999px;padding:2px 8px;font-weight:600;font-family:var(--disp);vertical-align:middle;margin-inline-start:6px;}
+.rate{display:flex;align-items:baseline;gap:8px;padding:4px 0;border-top:1px dashed var(--line);font-size:13.5px;}
+.rname{flex:1;color:var(--muted);}
+.rval{font-weight:700;font-family:var(--disp);font-variant-numeric:tabular-nums;}
+.rchg{font-size:12px;font-family:var(--disp);min-width:58px;text-align:end;font-variant-numeric:tabular-nums;}
+.rchg.up{color:#d6453d;} .rchg.down{color:#2f9e44;} .rchg.flat{color:var(--muted);}
+.destgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;}
+.dest{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;}
+.dest .dhead{background:linear-gradient(120deg,var(--teal),var(--orange));color:#fff;padding:13px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.dest .dhead .ico{font-size:30px;}
+.dest .dbody{padding:12px 16px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;flex:1;}
+.dest .dbody p{margin:0;color:var(--muted);}
+.dest .drow b{color:var(--teal);font-weight:600;}
+.letter{background:var(--card);border:1px solid var(--line);border-inline-start:5px solid var(--orange);border-radius:12px;padding:16px 18px;margin-bottom:14px;}
+.letter h3{margin:6px 0;} .letter .sum{margin:0;color:var(--muted);font-size:14px;}
+.submitbox{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:20px;}
+.evtable{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);font-size:14px;}
+.evtable th,.evtable td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:start;}
+.evtable th{background:var(--chip);color:var(--teal);}
+.circ{display:flex;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:8px;font-size:14px;flex-wrap:wrap;}
+.circ .cauth{color:var(--orange);font-weight:600;font-size:12.5px;}
+.circ .cdate{color:var(--muted);font-size:12px;font-family:var(--disp);}
+.searchbar{display:flex;gap:8px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0 12px;align-items:center;}
+.searchbar input{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);}
+.searchbar input[type=text]{flex:1;min-width:160px;}
+.searchbar button{background:var(--teal);color:#fff;border:0;border-radius:8px;padding:8px 16px;font:inherit;cursor:pointer;}
+.searchbar button:hover{filter:brightness(1.08);}
+.adbox{margin-top:24px;border:1px dashed var(--line);border-radius:12px;padding:12px 16px;background:var(--card);}
+.adbox .adtag{font-size:11px;color:var(--orange);font-weight:700;letter-spacing:.3px;font-family:var(--disp);}
+.adbox h4{margin:4px 0;font-size:15px;}
+.adbox p{margin:0;font-size:13px;color:var(--muted);}
+.rev{background:var(--chip);border:1px solid var(--line);}
+.note{color:var(--muted);font-size:12.5px;margin-top:14px;}
+footer{border-top:2px solid var(--line);background:var(--card);margin-top:10px;padding:26px 16px;color:var(--muted);font-size:13.5px;}
+footer .inner{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+footer h4{margin:0 0 6px;color:var(--ink);font-size:14.5px;}
+footer p{margin:0 0 6px;}
+.copyright{max-width:1060px;margin:18px auto 0;border-top:1px dashed var(--line);padding-top:12px;text-align:center;}
+</style>
+
+<main id="main"></main>
+
+<footer>
+  <div class="inner" id="footcols"></div>
+  <div class="copyright" id="copyright"></div>
+</footer>
+
+<script>
+/* ---------- UI strings ---------- */
+const UI = {
+ en:{tagline:"News of the people, from the people, for the people",
+     notice:"Design prototype — the headlines below are sample content for preview. On the live site, the Aam Awam agent refreshes every section hourly from credited sources.",
+     source:"Source", asPub:"as published", read:"Read at source →", lead:"Top story",
+     dir:"ltr", langBtn:"اردو", other:"ur",
+     footer:[["About Aam Awam","Aam Awam (عام عوام) is an automated bilingual news digest. An editorial agent scans credited publications every hour and summarises what matters, in Urdu and English."],
+             ["Our sources","Every item names its original publisher and links to it. Summaries reflect reports as published by the source; Aam Awam does not independently verify them. Reviews and DIY guides are Aam Awam originals."],
+             ["Advertising","Sponsored content and third-party links appear only when placed by the site owner. Aam Awam has no public posting, comments or ad submissions — the agent publishes news only."],
+             ["Contact","Feedback, ad quotations, editorials and letters — message @aam_awam_bot on Telegram (t.me/aam_awam_bot). Corrections welcome."]],
+     copyright:"© 2026 Aam Awam · aamawam.com — prototype build"},
+ ur:{tagline:"عوام کی خبریں، عوام سے، عوام کے لیے",
+     notice:"ڈیزائن پروٹوٹائپ — نیچے دی گئی سرخیاں صرف نمونے کے طور پر ہیں۔ اصل ویب سائٹ پر عام عوام ایجنٹ ہر گھنٹے مستند ذرائع سے ہر سیکشن تازہ کرے گا۔",
+     source:"ماخذ", asPub:"بمطابق اصل اشاعت", read:"اصل ماخذ پر پڑھیے ←", lead:"اہم ترین خبر",
+     dir:"rtl", langBtn:"English", other:"en",
+     footer:[["عام عوام کے بارے میں","عام عوام ایک خودکار دو لسانی خبری خلاصہ ہے۔ ایک ادارتی ایجنٹ ہر گھنٹے مستند اشاعتوں کا جائزہ لے کر اہم خبروں کا خلاصہ اردو اور انگریزی میں پیش کرتا ہے۔"],
+             ["ہمارے ذرائع","ہر خبر کے ساتھ اصل اشاعتی ادارے کا نام اور لنک موجود ہے۔ خلاصے اصل ماخذ کی اشاعت کے مطابق ہیں؛ عام عوام ان کی آزادانہ تصدیق نہیں کرتا۔ تبصرے اور 'خود کیجیے' رہنما عام عوام کی اصل تحریریں ہیں۔"],
+             ["اشتہارات","اسپانسرڈ مواد اور بیرونی لنکس صرف سائٹ کے مالک کی جانب سے شائع ہوتے ہیں۔ عام عوام پر عوامی پوسٹنگ، تبصروں یا اشتہار جمع کرانے کی کوئی سہولت نہیں — ایجنٹ صرف خبریں شائع کرتا ہے۔"],
+             ["رابطہ","رائے، اشتہار کے نرخ، اداریے اور مراسلے — ٹیلی گرام پر @aam_awam_bot کو پیغام بھیجیے (t.me/aam_awam_bot)۔ تصحیح کے لیے ضرور لکھیے۔"]],
+     copyright:"© 2026 عام عوام · aamawam.com — پروٹوٹائپ"}
+};
+
+/* ---------- Sections ---------- */
+const TABS = [
+ {id:"world",    en:"International", ur:"عالمی"},
+ {id:"pakistan", en:"Pakistan",      ur:"پاکستان"},
+ {id:"business", en:"Business",      ur:"کاروبار و معیشت"},
+ {id:"agri",     en:"Agriculture",   ur:"زراعت"},
+ {id:"science",  en:"Science & Tech",ur:"سائنس و ٹیکنالوجی"},
+ {id:"kids",     en:"Kids' World",   ur:"بچوں کی دنیا"},
+ {id:"tourism",  en:"Tourism",       ur:"سیاحت"},
+ {id:"weather",  en:"Weather",       ur:"موسم"},
+ {id:"editorial",en:"Editorial & Letters", ur:"اداریہ و مراسلے"},
+ {id:"diy",      en:"DIY",           ur:"خود کیجیے"}
+];
+const SECDESC = {
+ world:{en:"Top stories from the world's leading news channels: economy, war, politics, research and international relations.", ur:"دنیا کے صفِ اول کے نشریاتی اداروں کی اہم خبریں: معیشت، جنگ، سیاست، تحقیق اور بین الاقوامی تعلقات۔"},
+ pakistan:{en:"Politics, courts, crime and public policy across Pakistan.", ur:"پاکستان بھر سے سیاست، عدالتیں، جرائم اور عوامی پالیسی۔"},
+ business:{en:"Markets, the rupee, and the national and global economy.", ur:"منڈیاں، روپیہ، اور قومی و عالمی معیشت۔"},
+ agri:{en:"Pakistan's farms: crops, rain and drought, inputs and pests — plus official circulars. Nothing is deleted; the archive is searchable by date and topic.", ur:"پاکستان کی زراعت: فصلیں، بارش و خشک سالی، کھاد و زرعی ادویات — مع سرکاری مراسلات۔ کوئی خبر حذف نہیں ہوتی؛ آرکائیو تاریخ اور موضوع سے قابلِ تلاش ہے۔"},
+ weather:{en:"Forecasts for Pakistan's cities and key world centres.", ur:"پاکستان کے شہروں اور اہم عالمی مراکز کا موسم۔"},
+ science:{en:"AI, health, physics, chemistry, awards, degrees and research frontiers.", ur:"مصنوعی ذہانت، صحت، طبیعیات، کیمیا، اعزازات، تعلیمی پروگرام اور تحقیق کے نئے میدان۔"},
+ kids:{en:"For students and young minds: new subjects and technologies, cyber safety, books, exams and admissions, competitions, robotics and science.", ur:"طلبہ اور نوجوان ذہنوں کے لیے: نئے مضامین اور ٹیکنالوجی، سائبر حفاظت، کتابیں، امتحانات و داخلے، مقابلے، روبوٹکس اور سائنس۔"},
+ tourism:{en:"Top local and international destinations: what to see, best time to visit, weather and visa basics.", ur:"بہترین مقامی اور بین الاقوامی سیاحتی مقامات: کیا دیکھیں، جانے کا بہترین وقت، موسم اور ویزا کی بنیادی معلومات۔"},
+ editorial:{en:"News of the people, from the people, for the people — editorials by the Aam Awam desk, and your letters, published with your name and date after review.", ur:"عوام کی خبریں، عوام سے، عوام کے لیے — عام عوام ڈیسک کے اداریے اور آپ کے مراسلے، جو جائزے کے بعد آپ کے نام اور تاریخ کے ساتھ شائع ہوتے ہیں۔"},
+ diy:{en:"Practical guides for home, farm, shop and everyday fixes — Aam Awam originals.", ur:"گھر، کھیت، دکان اور روزمرہ مسائل کے عملی حل — عام عوام کی اصل تحریریں۔"}
+};
+
+/* ---------- Sample stories (prototype content) ---------- */
+const S = (cat_en,cat_ur,t_en,s_en,t_ur,s_ur,src,url,time_en,time_ur,top)=>({cat:{en:cat_en,ur:cat_ur},t:{en:t_en,ur:t_ur},s:{en:s_en,ur:s_ur},src,url,time:{en:time_en,ur:time_ur},top});
+
+/* Hot topics for the Pakistan section — the issues that touch daily life, as covered by the leading papers */
+const TOPICS = [
+ {id:"all",en:"All",ur:"تمام"},
+ {id:"prices",en:"Inflation & prices",ur:"مہنگائی و قیمتیں"},
+ {id:"utility",en:"Electricity & gas",ur:"بجلی و گیس"},
+ {id:"water",en:"Water",ur:"پانی"},
+ {id:"fuel",en:"Petrol & diesel",ur:"پیٹرول و ڈیزل"},
+ {id:"terror",en:"War on terrorism",ur:"دہشت گردی کے خلاف جنگ"},
+ {id:"jobs",en:"Jobs & wages",ur:"روزگار"},
+ {id:"health",en:"Health & smog",ur:"صحت و اسموگ"},
+ {id:"politics",en:"Politics",ur:"سیاست"},
+ {id:"invest",en:"Investment in Pakistan",ur:"سرمایہ کاری"}
+];
+
+/* Daily rates board — sample figures; the live agent refreshes gold/silver/dollar hourly, groceries daily */
+const RATES = {
+ metals:[
+  {en:"Gold (24k, per tola)",ur:"سونا (24 قیراط، فی تولہ)",v:"Rs 448,500",d:1,chg:{en:"+1,200",ur:"+1,200"}},
+  {en:"Silver (per tola)",ur:"چاندی (فی تولہ)",v:"Rs 5,850",d:1,chg:{en:"+40",ur:"+40"}},
+  {en:"US Dollar (interbank)",ur:"امریکی ڈالر (انٹر بینک)",v:"Rs 284.75",d:-1,chg:{en:"−0.15",ur:"−0.15"}},
+  {en:"US Dollar (open market)",ur:"امریکی ڈالر (اوپن مارکیٹ)",v:"Rs 286.50",d:0,chg:{en:"0.00",ur:"0.00"}}
+ ],
+ staples:[
+  {en:"Wheat flour (20 kg bag)",ur:"آٹا (20 کلو تھیلا)",v:"Rs 2,950",d:-1,chg:{en:"−50",ur:"−50"}},
+  {en:"Sugar (per kg)",ur:"چینی (فی کلو)",v:"Rs 178",d:1,chg:{en:"+3",ur:"+3"}},
+  {en:"Ghee / cooking oil (1 kg)",ur:"گھی / کوکنگ آئل (1 کلو)",v:"Rs 540",d:0,chg:{en:"0",ur:"0"}},
+  {en:"Basmati rice (per kg)",ur:"باسمتی چاول (فی کلو)",v:"Rs 400",d:1,chg:{en:"+5",ur:"+5"}},
+  {en:"Milk (per litre)",ur:"دودھ (فی لیٹر)",v:"Rs 220",d:0,chg:{en:"0",ur:"0"}},
+  {en:"Eggs (per dozen)",ur:"انڈے (فی درجن)",v:"Rs 350",d:1,chg:{en:"+10",ur:"+10"}},
+  {en:"Petrol (per litre)",ur:"پیٹرول (فی لیٹر)",v:"Rs 268.40",d:-1,chg:{en:"−1.50",ur:"−1.50"}},
+  {en:"Diesel (per litre)",ur:"ڈیزل (فی لیٹر)",v:"Rs 275.10",d:0,chg:{en:"0.00",ur:"0.00"}}
+ ]
+};
+
+/* Sponsored slots — edited ONLY by the site owner; readers cannot post ads or links */
+const ADS = [
+ {t:{en:"Space to let — advertise your business here",ur:"جگہ خالی ہے — یہاں اپنے کاروبار کا اشتہار دیجیے"},
+  s:{en:"Reach Aam Awam readers in Urdu and English.",
+     ur:"اردو اور انگریزی میں عام عوام کے قارئین تک پہنچیے۔"},
+  url:"#"}
+];
+const NEWS = {
+ world:[
+  S("Climate","ماحولیات","Climate summit ends with new global emissions accord","Delegates from 190 countries agreed on a framework to cut emissions by 2035, with new financing pledges for developing nations.","ماحولیاتی سربراہی اجلاس عالمی معاہدے پر اختتام پذیر","190 ممالک کے مندوبین نے 2035 تک اخراج میں کمی کے فریم ورک پر اتفاق کیا؛ ترقی پذیر ممالک کے لیے نئے مالی وعدے بھی شامل ہیں۔","Reuters","https://www.reuters.com","2 hours ago","2 گھنٹے قبل"),
+  S("Diplomacy","سفارت کاری","UN Security Council meets over ceasefire proposals","Members discussed a draft resolution as mediators pressed for a humanitarian corridor.","سلامتی کونسل کا جنگ بندی تجاویز پر اجلاس","ثالثوں کے انسانی راہداری پر زور کے دوران ارکان نے قرارداد کے مسودے پر غور کیا۔","BBC World","https://www.bbc.com/news/world","4 hours ago","4 گھنٹے قبل"),
+  S("Region","خطہ","South Asian leaders gather for regional cooperation summit","Trade, water sharing and connectivity top the agenda of the two-day meeting.","جنوبی ایشیائی رہنما علاقائی تعاون کانفرنس میں جمع","دو روزہ اجلاس کے ایجنڈے میں تجارت، پانی کی تقسیم اور رابطہ سرِفہرست ہیں۔","Al Jazeera","https://www.aljazeera.com","6 hours ago","6 گھنٹے قبل"),
+  S("Environment","ماحول","Arctic sea ice hits record winter low, scientists warn","Researchers say the trend could reshape weather patterns across the northern hemisphere.","قطبِ شمالی کی برف ریکارڈ کم ترین سطح پر، سائنس دانوں کا انتباہ","محققین کے مطابق یہ رجحان شمالی نصف کرے کے موسمی نظام کو بدل سکتا ہے۔","The Guardian","https://www.theguardian.com","9 hours ago","9 گھنٹے قبل"),
+  S("Trade","تجارت","Japan and EU sign expanded trade framework","The agreement covers semiconductors, clean energy and digital services.","جاپان اور یورپی یونین کے وسیع تجارتی فریم ورک پر دستخط","معاہدے میں سیمی کنڈکٹرز، صاف توانائی اور ڈیجیٹل خدمات شامل ہیں۔","Nikkei Asia","https://asia.nikkei.com","11 hours ago","11 گھنٹے قبل")
+ ],
+ pakistan:[
+  S("Politics","سیاست","Parliament passes local government reform bill","The bill devolves budget powers to elected councils; the opposition seeks amendments in the Senate.","پارلیمنٹ نے بلدیاتی اصلاحات کا بل منظور کر لیا","بل کے تحت بجٹ کے اختیارات منتخب کونسلوں کو منتقل ہوں گے؛ حزبِ اختلاف سینیٹ میں ترامیم چاہتی ہے۔","Dawn","https://www.dawn.com","1 hour ago","1 گھنٹہ قبل","politics"),
+  S("Crime","جرائم","Karachi police begin city-wide crackdown on street crime","New patrol units and CCTV monitoring target high-incident corridors.","کراچی پولیس کی اسٹریٹ کرائم کے خلاف شہر گیر کارروائی","نئے گشتی یونٹ اور سی سی ٹی وی نگرانی زیادہ وارداتوں والے علاقوں پر مرکوز ہے۔","Geo News","https://www.geo.tv","3 hours ago","3 گھنٹے قبل"),
+  S("Courts","عدالت","Supreme Court hears provincial resource-sharing case","Arguments focused on the NFC award formula and royalties.","سپریم کورٹ میں صوبائی وسائل کی تقسیم کے مقدمے کی سماعت","دلائل این ایف سی ایوارڈ کے فارمولے اور رائلٹی پر مرکوز رہے۔","The Express Tribune","https://tribune.com.pk","5 hours ago","5 گھنٹے قبل"),
+  S("Energy","توانائی","Punjab announces solar panel scheme for low-income households","The first phase covers 500,000 homes with subsidised installation.","پنجاب کا کم آمدنی والے گھرانوں کے لیے سولر اسکیم کا اعلان","پہلے مرحلے میں 5 لاکھ گھروں کو رعایتی تنصیب فراہم کی جائے گی۔","ARY News","https://arynews.tv","7 hours ago","7 گھنٹے قبل","utility"),
+  S("Politics","سیاست","Senate committee reviews election commission report","Members called for faster rollout of electronic voter verification.","سینیٹ کمیٹی کا الیکشن کمیشن کی رپورٹ کا جائزہ","ارکان نے ووٹر کی الیکٹرانک تصدیق کے نظام کو جلد مکمل کرنے پر زور دیا۔","The News","https://www.thenews.com.pk","10 hours ago","10 گھنٹے قبل","politics"),
+  S("Prices","مہنگائی","Weekly inflation edges up on food prices","Chicken and vegetables led the rise, market surveys show; flour and pulses stayed stable.","اشیائے خوردونوش کی قیمتوں سے ہفتہ وار مہنگائی میں اضافہ","سروے کے مطابق مرغی اور سبزیوں کی قیمتیں بڑھیں؛ آٹا اور دالیں مستحکم رہیں۔","The News","https://www.thenews.com.pk","2 hours ago","2 گھنٹے قبل","prices"),
+  S("Energy","توانائی","Winter power package announced for households","Off-peak rates cut for three months to use surplus electricity; January gas load-management schedule issued.","گھریلو صارفین کے لیے سرمائی بجلی پیکج کا اعلان","فاضل بجلی کے استعمال کے لیے تین ماہ آف پیک نرخوں میں کمی؛ جنوری کا گیس لوڈ مینجمنٹ شیڈول جاری۔","Business Recorder","https://www.brecorder.com","4 hours ago","4 گھنٹے قبل","utility"),
+  S("Water","پانی","IRSA warns of rabi shortfall as provinces debate canals","The water regulator urged sowing adjustments; Sindh and Punjab differ over Indus flows.","ارسا کا ربیع میں پانی کی قلت کا انتباہ، صوبوں میں نہروں پر بحث","آبی ریگولیٹر نے بوائی میں ردوبدل پر زور دیا؛ دریائے سندھ کے بہاؤ پر سندھ اور پنجاب میں اختلاف ہے۔","Dawn","https://www.dawn.com","6 hours ago","6 گھنٹے قبل","water"),
+  S("Fuel","ایندھن","Fuel prices under review ahead of fortnightly announcement","The working summary suggests a small petrol cut and unchanged diesel, officials say.","پندرہ روزہ اعلان سے قبل ایندھن کی قیمتوں کا جائزہ","حکام کے مطابق ورکنگ سمری میں پیٹرول میں معمولی کمی اور ڈیزل کی قیمت برقرار رکھنے کی تجویز ہے۔","Geo News","https://www.geo.tv","5 hours ago","5 گھنٹے قبل","fuel"),
+  S("Security","سلامتی","Security forces complete operation in KP border district","Officials say the operation targeted militant hideouts; reinforcements deployed on key routes.","سیکیورٹی فورسز کی خیبر پختونخوا کے سرحدی ضلع میں کارروائی مکمل","حکام کے مطابق کارروائی میں شدت پسندوں کے ٹھکانوں کو نشانہ بنایا گیا؛ اہم راستوں پر اضافی نفری تعینات۔","The Express Tribune","https://tribune.com.pk","8 hours ago","8 گھنٹے قبل","terror"),
+  S("Jobs","روزگار","Free technical training programme reopens for 40 districts","Courses in solar installation, welding and IT target youth employment; online applications open till February.","40 اضلاع کے لیے مفت فنی تربیتی پروگرام دوبارہ شروع","سولر تنصیب، ویلڈنگ اور آئی ٹی کے کورسز نوجوانوں کے روزگار کے لیے؛ آن لائن درخواستیں فروری تک۔","APP","https://www.app.com.pk","12 hours ago","12 گھنٹے قبل","jobs"),
+  S("Health","صحت","Lahore smog persists; school timings shifted","Air quality stayed hazardous for a third day; health officials advise masks outdoors and warn of rising chest infections.","لاہور میں اسموگ برقرار، اسکولوں کے اوقات تبدیل","فضائی معیار مسلسل تیسرے روز مضرِ صحت رہا؛ محکمہ صحت کا ماسک کا مشورہ اور سینے کے امراض بڑھنے کا انتباہ۔","Geo News","https://www.geo.tv","10 hours ago","10 گھنٹے قبل","health"),
+  S("Investment","سرمایہ کاری","Pakistan, Gulf investors sign MoUs on minerals and farming","The agreements cover copper exploration and corporate farming under SIFC facilitation.","پاکستان اور خلیجی سرمایہ کاروں کے معدنیات و زراعت کے معاہدوں پر دستخط","ایس آئی ایف سی کے تحت معاہدوں میں تانبے کی تلاش اور کارپوریٹ فارمنگ شامل ہیں۔","Business Recorder","https://www.brecorder.com","9 hours ago","9 گھنٹے قبل","invest")
+ ],
+ business:[
+  S("Economy","معیشت","State Bank holds policy rate as inflation eases","The central bank kept the rate unchanged, citing a stabilising rupee and single-digit inflation.","مہنگائی میں کمی پر اسٹیٹ بینک نے شرحِ سود برقرار رکھی","مرکزی بینک نے مستحکم روپے اور یک ہندسی مہنگائی کا حوالہ دیتے ہوئے شرح برقرار رکھی۔","Business Recorder","https://www.brecorder.com","2 hours ago","2 گھنٹے قبل"),
+  S("Currency","کرنسی","Rupee steady against dollar in interbank trade","Dealers cite improved remittance inflows ahead of the new year.","انٹر بینک میں روپیہ ڈالر کے مقابلے مستحکم","ڈیلرز کے مطابق نئے سال سے قبل ترسیلاتِ زر میں بہتری آئی ہے۔","Dawn Business","https://www.dawn.com/business","3 hours ago","3 گھنٹے قبل"),
+  S("IMF","آئی ایم ایف","IMF review talks continue; officials upbeat on next tranche","Technical discussions covered revenue targets and energy-sector reform.","آئی ایم ایف مذاکرات جاری، اگلی قسط پر حکام پرامید","تکنیکی بات چیت میں محصولات کے اہداف اور توانائی شعبے کی اصلاحات زیرِ غور آئیں۔","Reuters","https://www.reuters.com/markets","6 hours ago","6 گھنٹے قبل"),
+  S("Global markets","عالمی منڈی","Oil prices dip as supply outlook improves","Brent crude slipped below recent highs on rising inventories.","رسد کے بہتر امکانات پر تیل کی قیمتوں میں کمی","ذخائر بڑھنے پر برینٹ خام تیل حالیہ بلند سطح سے نیچے آ گیا۔","Bloomberg","https://www.bloomberg.com","8 hours ago","8 گھنٹے قبل"),
+  S("Technology","ٹیکنالوجی","IT exports cross record monthly figure","Freelance and software services led the growth, trade bodies say.","آئی ٹی برآمدات ریکارڈ ماہانہ سطح عبور کر گئیں","تجارتی تنظیموں کے مطابق فری لانس اور سافٹ ویئر خدمات نے نمو میں قیادت کی۔","Profit / Pakistan Today","https://profit.pakistantoday.com.pk","12 hours ago","12 گھنٹے قبل")
+ ],
+ science:[
+  S("AI","مصنوعی ذہانت","AI models speed up medical diagnosis research","New studies show machine-learning tools matching specialists in early screening tasks; researchers urge careful clinical trials.","اے آئی ماڈلز طبی تشخیص کی تحقیق میں تیزی لے آئے","نئی تحقیق کے مطابق مشین لرننگ ٹولز ابتدائی اسکریننگ میں ماہرین کے ہم پلہ ہیں؛ محققین محتاط کلینیکل ٹرائلز پر زور دیتے ہیں۔","MIT Technology Review","https://www.technologyreview.com","2 hours ago","2 گھنٹے قبل"),
+  S("Physics","طبیعیات","CERN approves detector upgrade programme","The upgrade aims at higher-precision measurement of rare particle decays.","سرن نے ڈیٹیکٹر اپ گریڈ پروگرام کی منظوری دے دی","اپ گریڈ کا مقصد نایاب ذراتی تنزل کی زیادہ درست پیمائش ہے۔","Nature","https://www.nature.com","5 hours ago","5 گھنٹے قبل"),
+  S("Chemistry","کیمیا","Solid-state battery chemistry breakthrough reported","Lab cells retained 90% capacity after 1,000 cycles, the team reports.","سالڈ اسٹیٹ بیٹری کیمسٹری میں اہم پیش رفت","ٹیم کے مطابق تجرباتی سیلز نے ایک ہزار سائیکلز کے بعد 90 فیصد گنجائش برقرار رکھی۔","Science","https://www.science.org","8 hours ago","8 گھنٹے قبل"),
+  S("Research","تحقیق","Researchers call for global AI research standards","A joint letter proposes shared safety benchmarks and open evaluation.","محققین کا عالمی اے آئی تحقیقی معیارات کا مطالبہ","مشترکہ خط میں سانجھے حفاظتی معیارات اور کھلی جانچ کی تجویز دی گئی ہے۔","BBC Science","https://www.bbc.com/news/science_and_environment","10 hours ago","10 گھنٹے قبل"),
+  S("Education","تعلیم","New STEM scholarships open for students in developing countries","Applications for the 2027 cohort close in March; priority areas include climate science and public health.","ترقی پذیر ممالک کے طلبہ کے لیے نئے اسٹیم وظائف","2027ء کے لیے درخواستیں مارچ تک وصول ہوں گی؛ ترجیحی شعبوں میں ماحولیاتی سائنس اور صحتِ عامہ شامل ہیں۔","UNESCO","https://www.unesco.org","14 hours ago","14 گھنٹے قبل")
+ ],
+ diy:[
+  S("Agriculture","زراعت","Build a drip irrigation system for your kitchen garden","A weekend project using pipe offcuts and a 20-litre drum that cuts water use by half. Full step-by-step guide.","اپنے باغیچے کے لیے ڈرپ اریگیشن نظام خود بنائیے","پائپ کے ٹکڑوں اور 20 لیٹر ڈرم سے ویک اینڈ کا منصوبہ جو پانی کا استعمال آدھا کر دیتا ہے۔ مکمل مرحلہ وار رہنمائی۔","Aam Awam Guide — original","#","Weekend · Easy","ویک اینڈ · آسان"),
+  S("Home","گھر","Winter-proof your home for under Rs 5,000","Draft seals, window film and door sweeps: where each rupee goes furthest.","پانچ ہزار روپے سے کم میں گھر کو سردی سے محفوظ بنائیے","ڈرافٹ سیل، کھڑکی کی فلم اور ڈور سویپ: ہر روپیہ کہاں سب سے زیادہ کام آتا ہے۔","Aam Awam Guide — original","#","2 hours · Easy","2 گھنٹے · آسان"),
+  S("Shops","دکان داری","A one-notebook bookkeeping system for small shops","Track sales, credit (udhaar) and stock with a single daily page.","چھوٹی دکانوں کے لیے ایک کاپی والا حسابی نظام","ایک روزانہ صفحے پر فروخت، ادھار اور اسٹاک کا حساب رکھیے۔","Aam Awam Guide — original","#","30 min setup","30 منٹ"),
+  S("Farming","کاشت کاری","Compost kitchen waste into fertiliser in six weeks","A two-bucket method that works on a balcony — no smell, no cost.","چھ ہفتوں میں باورچی خانے کے کچرے سے کھاد بنائیے","دو بالٹیوں کا طریقہ جو بالکونی پر بھی چلتا ہے؛ نہ بدبو، نہ خرچ۔","Aam Awam Guide — original","#","6 weeks · Easy","6 ہفتے · آسان"),
+  S("Repairs","مرمت","Fix a leaking tap in 15 minutes","The washer swap that solves nine out of ten drips, with photos of each step.","ٹپکتا نل 15 منٹ میں ٹھیک کیجیے","واشر کی تبدیلی جو دس میں سے نو مسائل حل کر دیتی ہے؛ ہر مرحلے کی تصویر کے ساتھ۔","Aam Awam Guide — original","#","15 min","15 منٹ")
+ ],
+ agri:[
+  S("Crops","فصلیں","Wheat sowing hits target in Punjab as winter rains help","Agriculture department says 16.5m acres sown; late varieties recommended for remaining areas.","بارشوں کی مدد سے پنجاب میں گندم کی کاشت کا ہدف مکمل","محکمہ زراعت کے مطابق ایک کروڑ 65 لاکھ ایکڑ پر کاشت مکمل؛ بقیہ رقبے کے لیے دیر سے پکنے والی اقسام تجویز۔","Business Recorder","https://www.brecorder.com","3 hours ago","3 گھنٹے قبل"),
+  S("Pests","کیڑے مکوڑے","Locust surveillance stepped up in Balochistan border belt","Joint teams deployed after swarms reported across the border; farmers asked to report sightings.","بلوچستان کی سرحدی پٹی میں ٹڈی دل کی نگرانی سخت","سرحد پار جھنڈ کی اطلاعات کے بعد مشترکہ ٹیمیں تعینات؛ کسانوں سے نشاندہی کی اپیل۔","Dawn","https://www.dawn.com","5 hours ago","5 گھنٹے قبل"),
+  S("Inputs","زرعی مداخل","Fertiliser offtake rises; urea prices stable","December offtake up on wheat demand; DAP eased slightly on international prices.","کھاد کی فروخت میں اضافہ، یوریا کی قیمت مستحکم","گندم کی طلب پر دسمبر میں فروخت بڑھی؛ عالمی قیمتوں کے باعث ڈی اے پی قدرے سستی۔","The News","https://www.thenews.com.pk","7 hours ago","7 گھنٹے قبل"),
+  S("Advisory","مشورہ","Sindh issues advisory on cotton pest management","Growers told to complete stalk shredding and field sanitation before January to break the pink bollworm cycle.","سندھ کا کپاس کے کیڑوں کے انسداد سے متعلق مشورہ نامہ","گلابی سنڈی کا سلسلہ توڑنے کے لیے کاشتکاروں کو جنوری سے پہلے چھڑیوں کی تلفی اور کھیت کی صفائی کی ہدایت۔","APP","https://www.app.com.pk","9 hours ago","9 گھنٹے قبل"),
+  S("Drought","خشک سالی","Drought watch: Tharparkar rainfall stays below average","Met office seasonal outlook keeps southeast Sindh under watch; fodder support urged.","خشک سالی: تھرپارکر میں بارش معمول سے کم","محکمہ موسمیات کے موسمی جائزے میں جنوب مشرقی سندھ زیرِ نگرانی؛ چارے کی فراہمی پر زور۔","Dawn","https://www.dawn.com","12 hours ago","12 گھنٹے قبل")
+ ],
+ kids:[
+  S("Education","تعلیم","ICAP announces CA exam schedule for the spring attempt","Forms open next month; the institute also published revised fee concessions for high scorers.","آئی سی اے پی نے بہار کے سی اے امتحانات کا شیڈول جاری کر دیا","فارم اگلے ماہ سے جمع ہوں گے؛ نمایاں نمبر لینے والوں کے لیے فیس رعایت بھی جاری۔","The News","https://www.thenews.com.pk","4 hours ago","4 گھنٹے قبل"),
+  S("Scholarships","وظائف","HEC opens undergraduate scholarship applications","Need-based awards cover tuition and a stipend; online portal open till end of February.","ایچ ای سی کی انڈر گریجویٹ اسکالرشپ درخواستیں شروع","ضرورت کی بنیاد پر وظائف میں فیس اور ماہانہ الاؤنس شامل؛ آن لائن پورٹل فروری کے آخر تک کھلا۔","APP","https://www.app.com.pk","8 hours ago","8 گھنٹے قبل"),
+  S("Robotics","روبوٹکس","National robotics contest opens school registrations","Teams of three, ages 10–16; district rounds in March, national final in May.","قومی روبوٹکس مقابلے کے لیے اسکولوں کی رجسٹریشن شروع","تین رکنی ٹیمیں، عمر 10 تا 16 سال؛ ضلعی مرحلے مارچ میں، قومی فائنل مئی میں۔","Dawn","https://www.dawn.com","11 hours ago","11 گھنٹے قبل")
+ ]
+};
+
+/* Agriculture: official circulars (owner-maintained on the live site) and the permanent archive */
+const CIRCULARS = [
+ {auth:{en:"Ministry of National Food Security & Research (Federal)",ur:"وفاقی وزارت برائے قومی غذائی تحفظ و تحقیق"},
+  t:{en:"Circular: Wheat procurement policy 2026–27 — support price and procurement targets",ur:"سرکلر: گندم خریداری پالیسی 27–2026 — امدادی قیمت اور خریداری اہداف"},
+  date:"2026-12-18", url:"#"},
+ {auth:{en:"Punjab Agriculture Department",ur:"محکمہ زراعت پنجاب"},
+  t:{en:"Advisory: rice stubble management during smog season — approved alternatives to burning",ur:"ایڈوائزری: اسموگ کے موسم میں دھان کے مڈھوں کا انتظام — جلانے کے منظور شدہ متبادل"},
+  date:"2026-12-10", url:"#"},
+ {auth:{en:"Sindh Agriculture Department",ur:"محکمہ زراعت سندھ"},
+  t:{en:"Notification: applications open for subsidised drip irrigation scheme (2026–27)",ur:"نوٹیفکیشن: رعایتی ڈرپ اریگیشن اسکیم (27–2026) کے لیے درخواستیں طلب"},
+  date:"2026-12-02", url:"#"}
+];
+let AGRI_ARCHIVE = [
+ {t:{en:"Cotton arrivals cross 8m bales, ginners report",ur:"کپاس کی آمد 80 لاکھ گانٹھوں سے تجاوز کر گئی"}, s:{en:"Arrivals ran ahead of last year on better sowing in south Punjab.",ur:"جنوبی پنجاب میں بہتر کاشت کے باعث آمد گزشتہ سال سے زیادہ رہی۔"}, cat:{en:"Crops",ur:"فصلیں"}, src:"Business Recorder", url:"https://www.brecorder.com", date:"2026-12-15T09:00:00Z"},
+ {t:{en:"Kissan package mark-up subsidy extended for small growers",ur:"چھوٹے کاشتکاروں کے لیے کسان پیکج کی مارک اپ سبسڈی میں توسیع"}, s:{en:"Loans up to Rs 500,000 covered for holdings under 12.5 acres.",ur:"ساڑھے بارہ ایکڑ تک کے مالکان کے لیے 5 لاکھ روپے تک کے قرضے شامل۔"}, cat:{en:"Policy",ur:"پالیسی"}, src:"Dawn", url:"https://www.dawn.com", date:"2026-12-05T09:00:00Z"},
+ {t:{en:"Canal closures for annual desilting announced",ur:"سالانہ بھل صفائی کے لیے نہروں کی بندش کا اعلان"}, s:{en:"Rotational closures from late December; growers advised to plan irrigation.",ur:"دسمبر کے آخر سے باری باری بندش؛ کاشتکاروں کو آبپاشی کی منصوبہ بندی کی ہدایت۔"}, cat:{en:"Water",ur:"پانی"}, src:"The News", url:"https://www.thenews.com.pk", date:"2026-11-28T09:00:00Z"},
+ {t:{en:"Pesticide quality crackdown: 40 dealers fined in Multan division",ur:"زرعی ادویات کے معیار پر کارروائی: ملتان ڈویژن میں 40 ڈیلروں پر جرمانہ"}, s:{en:"Samples failed lab tests; licences of repeat offenders suspended.",ur:"نمونے لیبارٹری ٹیسٹ میں ناکام؛ بار بار خلاف ورزی پر لائسنس معطل۔"}, cat:{en:"Pesticides",ur:"زرعی ادویات"}, src:"APP", url:"https://www.app.com.pk", date:"2026-11-14T09:00:00Z"}
+];
+
+/* Kids' World: owner-maintained events (exams, admissions, competitions) */
+let KIDS_EVENTS = {
+ exams:[
+  {t:{en:"Matric (Class 9–10) annual exam forms — Punjab boards",ur:"میٹرک (نہم و دہم) سالانہ امتحانی فارم — پنجاب بورڈز"}, dates:{en:"Forms: Jan 5 – Feb 10 · Exams expected from March",ur:"فارم: 5 جنوری تا 10 فروری · امتحانات متوقع: مارچ سے"}},
+  {t:{en:"Intermediate (Class 11–12) admissions — late fee phase",ur:"انٹرمیڈیٹ (گیارہویں و بارہویں) داخلے — تاخیری فیس مرحلہ"}, dates:{en:"Till Jan 20 with late fee",ur:"تاخیری فیس کے ساتھ 20 جنوری تک"}},
+  {t:{en:"ICAP CA spring attempt",ur:"آئی سی اے پی — سی اے بہار کا امتحان"}, dates:{en:"Forms open next month · Exams: March",ur:"فارم اگلے ماہ سے · امتحانات: مارچ"}},
+  {t:{en:"ICMAP admissions (spring session)",ur:"آئی سی ایم اے پی داخلے (بہار سیشن)"}, dates:{en:"Applications till Feb 15",ur:"درخواستیں 15 فروری تک"}}
+ ],
+ competitions:[
+  {t:{en:"National STEM Olympiad",ur:"قومی اسٹیم اولمپیاڈ"}, dates:{en:"Register by Jan 31 · School rounds: Feb",ur:"رجسٹریشن 31 جنوری تک · اسکول مرحلہ: فروری"}, how:{en:"Schools register teams online; individual entries through your science teacher.",ur:"اسکول آن لائن ٹیمیں رجسٹر کرائیں؛ انفرادی شرکت اپنے سائنس ٹیچر کے ذریعے۔"}},
+  {t:{en:"International Kangaroo Mathematics Contest (Pakistan)",ur:"بین الاقوامی کینگرو ریاضی مقابلہ (پاکستان)"}, dates:{en:"Register by Feb 20 · Contest: March",ur:"رجسٹریشن 20 فروری تک · مقابلہ: مارچ"}, how:{en:"Entries go through participating schools; ask your school to enrol.",ur:"شرکت رجسٹرڈ اسکولوں کے ذریعے؛ اپنے اسکول سے اندراج کی درخواست کریں۔"}}
+ ]
+};
+
+/* Kids: learn & explore + books corner (Aam Awam originals) */
+const KIDS_LEARN = [
+ {t:{en:"What is AI? A 10-minute explainer for curious kids",ur:"مصنوعی ذہانت کیا ہے؟ متجسس بچوں کے لیے 10 منٹ کی آسان وضاحت"}, s:{en:"How computers learn from examples — with experiments you can try on paper.",ur:"کمپیوٹر مثالوں سے کیسے سیکھتے ہیں — کاغذ پر آزمانے کے تجربوں کے ساتھ۔"}, cat:{en:"New tech",ur:"نئی ٹیکنالوجی"}},
+ {t:{en:"Cyber safety: 7 rules every student should know",ur:"سائبر حفاظت: 7 اصول جو ہر طالب علم کو معلوم ہوں"}, s:{en:"Passwords, strangers online, game chats and what to tell an adult about.",ur:"پاس ورڈ، آن لائن اجنبی، گیم چیٹ اور کون سی بات بڑوں کو بتانی چاہیے۔"}, cat:{en:"Cyber safety",ur:"سائبر حفاظت"}},
+ {t:{en:"Build your first line-following robot",ur:"اپنا پہلا لائن فالوئنگ روبوٹ بنائیے"}, s:{en:"A weekend robotics project with parts available in local markets.",ur:"مقامی بازار سے ملنے والے پرزوں سے ویک اینڈ کا روبوٹکس منصوبہ۔"}, cat:{en:"Robotics",ur:"روبوٹکس"}}
+];
+const KIDS_BOOKS = [
+ {t:{en:"Books corner: new Urdu science storybooks for ages 8–12",ur:"کتابوں کا گوشہ: 8 تا 12 سال کے لیے نئی اردو سائنسی کہانیاں"}, s:{en:"This month's picks from Pakistani publishers, with reading levels.",ur:"پاکستانی ناشرین سے اس مہینے کا انتخاب، مع مطالعاتی درجہ۔"}, cat:{en:"Books",ur:"کتابیں"}},
+ {t:{en:"Review: a beginner's atlas of space in Urdu and English",ur:"تبصرہ: اردو اور انگریزی میں خلا کا ابتدائی اٹلس"}, s:{en:"Clear maps of the solar system and easy activities — ★★★★☆",ur:"نظامِ شمسی کے واضح نقشے اور آسان سرگرمیاں — ★★★★☆"}, cat:{en:"Review",ur:"تبصرہ"}}
+];
+
+/* Tourism destinations (visa and season info is indicative — verify with the embassy/consulate) */
+const TOURISM = [
+ {name:{en:"Hunza Valley",ur:"وادیٔ ہنزہ"}, where:{en:"Gilgit-Baltistan, Pakistan",ur:"گلگت بلتستان، پاکستان"}, local:true, ico:"🏔️",
+  s:{en:"Karimabad bazaars, Baltit and Altit forts, Attabad Lake and Eagle's Nest viewpoints.",ur:"کریم آباد کے بازار، قلعہ بلتت و التت، عطا آباد جھیل اور ایگلز نیسٹ کے مناظر۔"},
+  best:{en:"April–June & Sept–Oct (autumn colours)",ur:"اپریل تا جون اور ستمبر تا اکتوبر (خزاں کے رنگ)"},
+  weather:{en:"Summer days 15–27°C; winters below freezing",ur:"گرمیوں میں دن 15 تا 27°C؛ سردیوں میں نقطۂ انجماد سے نیچے"},
+  visa:{en:"No visa for Pakistanis; foreign tourists: Pakistan e-visa",ur:"پاکستانیوں کے لیے ویزا درکار نہیں؛ غیر ملکی سیاحوں کے لیے پاکستان ای ویزا"}},
+ {name:{en:"Skardu",ur:"سکردو"}, where:{en:"Gilgit-Baltistan, Pakistan",ur:"گلگت بلتستان، پاکستان"}, local:true, ico:"🗻",
+  s:{en:"Shangrila (Lower Kachura) Lake, Deosai plains, Sarfaranga cold desert and K2 base-camp treks.",ur:"شنگریلا جھیل، دیوسائی کے میدان، سرفرنگا سرد صحرا اور کے ٹو بیس کیمپ ٹریک۔"},
+  best:{en:"May–September (Deosai opens in summer)",ur:"مئی تا ستمبر (دیوسائی گرمیوں میں کھلتا ہے)"},
+  weather:{en:"Summer 10–25°C; roads can close in winter",ur:"گرمیوں میں 10 تا 25°C؛ سردیوں میں راستے بند ہو سکتے ہیں"},
+  visa:{en:"No visa for Pakistanis; flights or KKH by road",ur:"پاکستانیوں کے لیے ویزا درکار نہیں؛ پرواز یا شاہراہ قراقرم سے رسائی"}},
+ {name:{en:"Swat Valley",ur:"وادیٔ سوات"}, where:{en:"Khyber Pakhtunkhwa, Pakistan",ur:"خیبر پختونخوا، پاکستان"}, local:true, ico:"🌲",
+  s:{en:"Malam Jabba ski resort, Kalam and Mahodand Lake, Buddhist heritage at Butkara.",ur:"مالم جبہ سکی ریزورٹ، کالام اور مہوڈنڈ جھیل، بت کڑہ کے بدھ آثار۔"},
+  best:{en:"March–May for blossoms; Dec–Feb for snow sports",ur:"مارچ تا مئی شگوفوں کے لیے؛ دسمبر تا فروری برفانی کھیلوں کے لیے"},
+  weather:{en:"Mild summers 14–30°C; snowy winters in upper Swat",ur:"معتدل گرمیاں 14 تا 30°C؛ بالائی سوات میں برفانی سردیاں"},
+  visa:{en:"No visa for Pakistanis; good road access from Islamabad",ur:"پاکستانیوں کے لیے ویزا درکار نہیں؛ اسلام آباد سے بہترین سڑک رابطہ"}},
+ {name:{en:"Istanbul",ur:"استنبول"}, where:{en:"Türkiye",ur:"ترکیہ"}, local:false, ico:"🕌",
+  s:{en:"Hagia Sophia and the Blue Mosque, Bosphorus cruises, Grand Bazaar and Topkapı Palace.",ur:"آیا صوفیہ اور نیلی مسجد، آبنائے باسفورس کی سیر، گرینڈ بازار اور توپ کاپی محل۔"},
+  best:{en:"April–May & Sept–Oct (mild, fewer crowds)",ur:"اپریل تا مئی اور ستمبر تا اکتوبر (معتدل موسم، کم رش)"},
+  weather:{en:"Spring/autumn 10–22°C; humid summers, chilly winters",ur:"بہار و خزاں 10 تا 22°C؛ مرطوب گرمیاں، سرد سردیاں"},
+  visa:{en:"Pakistanis: visa required (e-visa for some categories) — verify with the embassy",ur:"پاکستانیوں کے لیے ویزا درکار (بعض کیٹیگریز کے لیے ای ویزا) — سفارت خانے سے تصدیق کریں"}},
+ {name:{en:"Baku",ur:"باکو"}, where:{en:"Azerbaijan",ur:"آذربائیجان"}, local:false, ico:"🏙️",
+  s:{en:"Walled Old City, Flame Towers, Caspian boulevard and day trips to mud volcanoes.",ur:"فصیل بند پرانا شہر، فلیم ٹاورز، بحیرہ کیسپین کا ساحل اور مٹی کے آتش فشاں۔"},
+  best:{en:"April–June & Sept–Oct",ur:"اپریل تا جون اور ستمبر تا اکتوبر"},
+  weather:{en:"Spring 12–22°C; windy city year-round",ur:"بہار میں 12 تا 22°C؛ سارا سال ہوا چلتی ہے"},
+  visa:{en:"Pakistanis: e-visa (ASAN), typically ~3 working days — verify current rules",ur:"پاکستانیوں کے لیے ای ویزا (آسان)، عموماً تین کاروباری دن — موجودہ قواعد کی تصدیق کریں"}},
+ {name:{en:"Kuala Lumpur",ur:"کوالالمپور"}, where:{en:"Malaysia",ur:"ملائیشیا"}, local:false, ico:"🌆",
+  s:{en:"Petronas Towers, Batu Caves, street food in Bukit Bintang and nearby Genting Highlands.",ur:"پیٹروناس ٹاورز، باتو غار، بکت بنتانگ کے کھابے اور قریبی گینٹنگ ہائی لینڈز۔"},
+  best:{en:"May–July & Dec–Feb (drier spells)",ur:"مئی تا جولائی اور دسمبر تا فروری (نسبتاً خشک موسم)"},
+  weather:{en:"Tropical 24–33°C all year; brief daily showers",ur:"سارا سال گرم مرطوب 24 تا 33°C؛ مختصر روزانہ بارش"},
+  visa:{en:"Pakistanis: check current e-visa / entry rules with the embassy before booking",ur:"پاکستانیوں کے لیے: بکنگ سے قبل ای ویزا / داخلے کے موجودہ قواعد سفارت خانے سے معلوم کریں"}}
+];
+
+/* Editorial & letters — published only after the owner's review (data/manual/editorials.json on the live site) */
+let EDITORIALS = [
+ {kind:{en:"Editorial",ur:"اداریہ"}, name:{en:"Aam Awam Editorial Desk",ur:"عام عوام اداریہ ڈیسک"}, city:{en:"",ur:""}, date:"2026-12-24",
+  t:{en:"Fix water pricing before the next drought, not after it",ur:"پانی کی قیمتوں کا نظام اگلی خشک سالی سے پہلے ٹھیک کیجیے، بعد میں نہیں"},
+  s:{en:"Every drought year produces the same emergency meetings and the same tanker economy. A transparent, metered price for bulk water — with protection for small farmers and households — would do more than a dozen crisis committees. (Sample editorial for preview.)",ur:"ہر خشک سالی وہی ہنگامی اجلاس اور وہی ٹینکر معیشت لاتی ہے۔ تھوک پانی کی شفاف، میٹر شدہ قیمت — چھوٹے کاشتکاروں اور گھریلو صارفین کے تحفظ کے ساتھ — درجن بھر بحران کمیٹیوں سے زیادہ مؤثر ہوگی۔ (نمونہ اداریہ برائے پیش منظر)"}},
+ {kind:{en:"Letter",ur:"مراسلہ"}, name:{en:"Ahmad Raza",ur:"احمد رضا"}, city:{en:"Multan",ur:"ملتان"}, date:"2026-12-22",
+  t:{en:"Our mohalla fixed its own streetlights — here is how",ur:"ہمارے محلے نے اپنی اسٹریٹ لائٹس خود ٹھیک کیں — طریقہ حاضر ہے"},
+  s:{en:"Twenty households, one WhatsApp group and a retired electrician: we documented every dark pole, split the cost of LED bulbs, and handed the list to the union council. Sharing so other mohallas can copy it. (Sample letter for preview.)",ur:"بیس گھرانے، ایک واٹس ایپ گروپ اور ایک ریٹائرڈ الیکٹریشن: ہم نے ہر بجھے کھمبے کی فہرست بنائی، ایل ای ڈی بلبوں کا خرچ بانٹا اور فہرست یونین کونسل کو دی۔ شیئر اس لیے کر رہے ہیں کہ دوسرے محلے بھی یہ طریقہ اپنا سکیں۔ (نمونہ مراسلہ برائے پیش منظر)"}}
+];
+
+const REVIEWS = [
+ {label:{en:"Book review",ur:"کتاب پر تبصرہ"},
+  t:{en:"Review: “The Coming Wave” by Mustafa Suleyman",ur:"تبصرہ: مصطفیٰ سلیمان کی کتاب «دی کمنگ ویو»"},
+  s:{en:"A clear-eyed tour of AI and biotech risk. Strong on containment policy, lighter on economics — worth reading for policymakers and students alike. ★★★★☆",
+     ur:"اے آئی اور بایوٹیک کے خطرات کا واضح جائزہ۔ پالیسی پر مضبوط، معاشیات پر نسبتاً ہلکی — پالیسی سازوں اور طلبہ دونوں کے لیے قابلِ مطالعہ۔ ★★★★☆"}},
+ {label:{en:"Journal roundup",ur:"جرائد کا جائزہ"},
+  t:{en:"This month in the journals: what's worth your time",ur:"اس ماہ کے علمی جرائد: کیا پڑھنا مفید ہے"},
+  s:{en:"Our desk's pick of notable papers across physics, health and AI — and why they matter for researchers in Pakistan.",
+     ur:"طبیعیات، صحت اور اے آئی کے نمایاں تحقیقی مقالوں کا انتخاب — اور پاکستانی محققین کے لیے ان کی اہمیت۔"}}
+];
+
+const WEATHER = {
+ advisory:{en:"⚠️ Sample advisory: dense fog expected overnight on M-1, M-2 and GT Road — use fog lights and keep distance.",
+           ur:"⚠️ نمونہ انتباہ: رات گئے ایم ون، ایم ٹو اور جی ٹی روڈ پر شدید دھند متوقع — فوگ لائٹس استعمال کریں اور فاصلہ رکھیں۔"},
+ note:{en:"Sample figures for preview. The live site will pull hourly forecasts from a free weather service (Open-Meteo) for these and more cities.",
+       ur:"یہ اعداد صرف نمونے کے لیے ہیں۔ اصل سائٹ ان اور مزید شہروں کے لیے ہر گھنٹے کی پیش گوئی مفت موسمیاتی سروس (Open-Meteo) سے حاصل کرے گی۔"},
+ cities:[
+  {en:"Karachi",ur:"کراچی",t:26,hi:27,lo:14,ico:"☀️",c:{en:"Sunny",ur:"دھوپ"}},
+  {en:"Lahore",ur:"لاہور",t:12,hi:18,lo:7,ico:"🌫️",c:{en:"Fog",ur:"دھند"}},
+  {en:"Islamabad",ur:"اسلام آباد",t:9,hi:16,lo:3,ico:"⛅",c:{en:"Partly cloudy",ur:"جزوی ابر آلود"}},
+  {en:"Peshawar",ur:"پشاور",t:11,hi:17,lo:4,ico:"☀️",c:{en:"Clear",ur:"صاف"}},
+  {en:"Quetta",ur:"کوئٹہ",t:2,hi:10,lo:-4,ico:"🥶",c:{en:"Cold & dry",ur:"سرد و خشک"}},
+  {en:"Multan",ur:"ملتان",t:14,hi:19,lo:8,ico:"🌫️",c:{en:"Haze",ur:"گرد آلود"}},
+  {en:"Gilgit",ur:"گلگت",t:-3,hi:4,lo:-8,ico:"🌨️",c:{en:"Snow",ur:"برف باری"}},
+  {en:"Dubai",ur:"دبئی",t:24,hi:26,lo:18,ico:"☀️",c:{en:"Sunny",ur:"دھوپ"}},
+  {en:"London",ur:"لندن",t:6,hi:8,lo:2,ico:"🌧️",c:{en:"Rain",ur:"بارش"}}
+ ]
+};
+
+/* ---------- State ---------- */
+let lang;
+try{ lang = localStorage.getItem('aw-lang'); }catch(e){}
+if(lang!=='en' && lang!=='ur'){
+  const nl=(navigator.languages||[navigator.language||'en']).join(',');
+  lang = /(^|[^a-z])ur(-|,|$)/i.test(nl) ? 'ur' : 'en';
+}
+const validTabs = TABS.map(t=>t.id);
+let tab = validTabs.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'world';
+let topic = 'all';
+
+const $ = id=>document.getElementById(id);
+const esc = s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* Live data (written hourly by the agent); null until data files exist */
+const LIVE = {news:null, rates:null, weather:null};
+
+/* Telegram bot for feedback, ad quotations, editorials and letters.
+   After creating your bot in @BotFather, put its username here. */
+const TG_BOT = "aam_awam_bot";
+const TG_URL = "https://t.me/" + TG_BOT;
+
+function relTime(iso){
+  const mins = Math.max(1, Math.round((Date.now()-new Date(iso).getTime())/60000));
+  const h = Math.round(mins/60), d = Math.round(h/24);
+  if(lang==='ur') return mins<60?`${mins} منٹ قبل`: h<24?`${h} گھنٹے قبل`:`${d} دن قبل`;
+  return mins<60?`${mins} min ago`: h<24?`${h} ${h===1?'hour':'hours'} ago`:`${d} ${d===1?'day':'days'} ago`;
+}
+/* A story is bilingual ({en,ur} fields, embedded samples) or mono-language (live feed items) */
+const F = st => ({
+  cat: typeof st.cat==='object' ? st.cat[lang] : (st.cat||''),
+  time: st.date ? relTime(st.date) : (st.time ? st.time[lang] : ''),
+  title: typeof st.t==='object' ? st.t[lang] : st.t,
+  sum: typeof st.s==='object' ? st.s[lang] : (st.s||''),
+  srcLine: (!st.url || st.url==="#")
+    ? `<b>${esc(st.src)}</b>`
+    : `${UI[lang].source}: <b>${esc(st.src)}</b> — ${UI[lang].asPub} · <a href="${esc(st.url)}" target="_blank" rel="noopener">${UI[lang].read}</a>`
+});
+
+function sectionItems(id){
+  const ln = LIVE.news;
+  if(ln && ln.sections && ln.sections[id]){
+    const sec = ln.sections[id];
+    const list = (sec[lang]&&sec[lang].length) ? sec[lang] : (sec[lang==='en'?'ur':'en']||[]);
+    if(list.length) return list;
+  }
+  return NEWS[id];
+}
+
+function storyCard(st){
+  const f = F(st);
+  return `<article class="card">
+    <div class="meta"><span class="chip">${esc(f.cat)}</span><span>${esc(f.time)}</span></div>
+    <h3>${esc(f.title)}</h3>
+    <p class="sum">${esc(f.sum)}</p>
+    <div class="src">${f.srcLine}</div>
+  </article>`;
+}
+
+function ratesBoard(){
+  const row = r=>{
+    const cls = r.d>0?'up':r.d<0?'down':'flat';
+    const arrow = r.d>0?'▲':r.d<0?'▼':'●';
+    const chg = typeof r.chg==='object' ? r.chg[lang] : (r.chg??'');
+    return `<div class="rate"><span class="rname">${r[lang]}</span><span class="rval">${r.v}</span><span class="rchg ${cls}">${arrow} ${chg}</span></div>`;
+  };
+  return `<section class="rates">
+    <div class="rgroup"><h3>${lang==='ur'?'سونا · چاندی · ڈالر':'Gold · Silver · Dollar'} <span class="rtag">${lang==='ur'?'ہر گھنٹے تازہ':'updated hourly'}</span></h3>${RATES.metals.map(row).join('')}</div>
+    <div class="rgroup"><h3>${lang==='ur'?'روزمرہ اشیا کے نرخ':'Everyday essentials'} <span class="rtag">${lang==='ur'?'روزانہ تازہ':'updated daily'}</span></h3>${RATES.staples.map(row).join('')}</div>
+    <p class="note">${LIVE.rates
+      ? (lang==='ur'
+          ? `آخری تازہ کاری: ${relTime(LIVE.rates.updated)} — ماخذ: عالمی منڈی کے نرخ (Stooq) اور اوپن مارکیٹ سروے۔`
+          : `Last updated ${relTime(LIVE.rates.updated)} — sources: world market quotes (Stooq) and open-market surveys.`)
+      : (lang==='ur'
+          ?'نمونہ نرخ برائے پیش منظر — اصل سائٹ پر ایجنٹ سونا، چاندی اور ڈالر کے نرخ ہر گھنٹے اور اشیائے خوردونوش کے نرخ روزانہ، بمع ماخذ، تازہ کرے گا۔'
+          :'Sample rates for preview — on the live site the agent updates gold, silver and dollar hourly, and grocery rates daily, each with its source.')}</p>
+  </section>`;
+}
+
+function adsBox(){
+  const a = ADS[0];
+  if(!a) return '';
+  const title = (a.url && a.url!=="#")
+    ? `<a href="${esc(a.url)}" target="_blank" rel="noopener sponsored">${esc(a.t[lang])}</a>`
+    : esc(a.t[lang]);
+  return `<aside class="adbox">
+    <span class="adtag">${lang==='ur'?'اشتہار':'Advertisement'}</span>
+    <h4>${title}</h4><p>${esc(a.s[lang])}</p>
+    <p style="margin:6px 0 0"><a href="${TG_URL}" target="_blank" rel="noopener">${lang==='ur'
+      ? `اشتہار کے نرخ معلوم کرنے کے لیے ٹیلی گرام پر پیغام بھیجیے: @${TG_BOT} ←`
+      : `Request an ad quotation on Telegram: @${TG_BOT} →`}</a></p>
+  </aside>`;
+}
+
+function tourismView(){
+  const card = d=>`<div class="dest"><div class="dhead"><div><strong>${d.name[lang]}</strong><div style="font-size:12px;opacity:.92">${d.where[lang]}</div></div><span class="ico">${d.ico}</span></div>
+    <div class="dbody"><p>${d.s[lang]}</p>
+    <div class="drow"><b>${lang==='ur'?'بہترین وقت:':'Best time:'}</b> ${d.best[lang]}</div>
+    <div class="drow"><b>${lang==='ur'?'موسم:':'Weather:'}</b> ${d.weather[lang]}</div>
+    <div class="drow"><b>${lang==='ur'?'ویزا:':'Visa:'}</b> ${d.visa[lang]}</div></div></div>`;
+  return `<h3 class="subhead">${lang==='ur'?'پاکستان کے مقامات':'In Pakistan'}</h3><div class="destgrid">${TOURISM.filter(d=>d.local).map(card).join('')}</div>
+    <h3 class="subhead">${lang==='ur'?'بین الاقوامی مقامات':'International'}</h3><div class="destgrid">${TOURISM.filter(d=>!d.local).map(card).join('')}</div>
+    <p class="note">${lang==='ur'
+      ?'ویزا اور موسم کی معلومات صرف رہنمائی کے لیے ہیں — سفر سے پہلے متعلقہ سفارت خانے یا قونصل خانے سے تصدیق ضرور کریں۔ تصاویر صرف کاپی رائٹ سے آزاد، کھلے لائسنس والے ذرائع (مثلاً Wikimedia Commons) سے شامل کی جائیں گی۔'
+      :'Visa and weather notes are indicative only — always verify with the embassy or consulate before travelling. Photos will be added only from openly licensed, copyright-free sources (e.g., Wikimedia Commons).'}</p>`;
+}
+
+function kidsView(){
+  const mini = x=>`<article class="card"><div class="meta"><span class="chip">${x.cat[lang]}</span></div><h3>${x.t[lang]}</h3><p class="sum">${x.s[lang]}</p><div class="src"><b>${lang==='ur'?'عام عوام — اصل تحریر':'Aam Awam — original'}</b></div></article>`;
+  const evRows = KIDS_EVENTS.exams.map(e=>`<tr><td>${e.t[lang]}</td><td>${e.dates[lang]}</td></tr>`).join('');
+  const comp = KIDS_EVENTS.competitions.map(c=>`<article class="card"><div class="meta"><span class="chip">${lang==='ur'?'مقابلہ':'Competition'}</span><span>${c.dates[lang]}</span></div><h3>${c.t[lang]}</h3><p class="sum">${c.how[lang]}</p></article>`).join('');
+  const news = sectionItems('kids').map(s=>storyCard(s)).join('');
+  return `<h3 class="subhead" style="margin-top:4px">${lang==='ur'?'سیکھیے اور دریافت کیجیے':'Learn & explore'}</h3><div class="grid">${KIDS_LEARN.map(mini).join('')}</div>
+   <h3 class="subhead">${lang==='ur'?'کتابوں کا گوشہ':'Books corner'}</h3><div class="grid">${KIDS_BOOKS.map(mini).join('')}</div>
+   <h3 class="subhead">${lang==='ur'?'امتحانات اور داخلے':'Exams & admissions'}</h3>
+   <table class="evtable"><tr><th>${lang==='ur'?'کیا':'What'}</th><th>${lang==='ur'?'اہم تاریخیں':'Key dates'}</th></tr>${evRows}</table>
+   <p class="note">${lang==='ur'?'تاریخیں نمونہ ہیں — اصل سائٹ پر یہ بورڈز، ایچ ای سی، آئی سی اے پی اور آئی سی ایم اے پی کے اعلانات سے تازہ رکھی جائیں گی۔':'Dates are samples — on the live site these are kept current from board, HEC, ICAP and ICMAP announcements.'}</p>
+   <h3 class="subhead">${lang==='ur'?'قومی و بین الاقوامی مقابلے':'National & international competitions'}</h3><div class="grid">${comp}</div>
+   <h3 class="subhead">${lang==='ur'?'طلبہ کے لیے خبریں':'Student news'}</h3><div class="grid">${news}</div>`;
+}
+
+function editorialView(){
+  const sep = lang==='ur'?'، ':', ';
+  const letters = EDITORIALS.map(x=>`<article class="letter">
+    <div class="meta"><span class="chip">${x.kind[lang]}</span><span><b>${esc(x.name[lang])}</b>${x.city[lang]?sep+esc(x.city[lang]):''} · ${x.date}</span></div>
+    <h3>${esc(x.t[lang])}</h3><p class="sum">${esc(x.s[lang])}</p></article>`).join('');
+  const sub = `<div class="submitbox"><h3 style="margin:0 0 8px">${lang==='ur'?'اپنی تحریر بھیجیے':'Send us your writing'}</h3>
+   <p style="margin:0 0 8px">${lang==='ur'
+     ?'اداریہ یا مراسلہ (150 تا 700 الفاظ، اردو یا انگریزی) اپنے مکمل نام اور شہر کے ساتھ بھیجیے۔ ہر تحریر کا جائزہ عام عوام ڈیسک لیتی ہے؛ منظوری کے بعد وہ آپ کے نام اور تاریخ کے ساتھ شائع ہوتی ہے۔ ویب سائٹ پر براہِ راست کچھ شائع نہیں ہو سکتا — اشاعت صرف ادارتی منظوری سے ہوتی ہے۔'
+     :'Send an editorial or a letter (150–700 words, Urdu or English) with your full name and city. Every submission is reviewed by the Aam Awam desk; once approved, it is published with your name and date. Nothing posts directly to the site — publication is by editorial approval only.'}</p>
+   <p style="margin:0 0 6px">${lang==='ur'
+     ?`ٹیلی گرام پر بھیجیے: پیغام کے شروع میں لفظ «اداریہ» یا «مراسلہ» لکھیے، پھر اپنا نام اور شہر، اور نیچے اپنی تحریر۔ رائے یا تجویز کے لیے «فیڈبیک» لکھیے۔`
+     :`Send it on Telegram: begin your message with the word “Editorial” or “Letter”, then your name and city, then your writing. For general feedback, begin with “Feedback”.`}</p>
+   <p style="margin:0"><b>${lang==='ur'?'ٹیلی گرام:':'Telegram:'}</b> <a href="${TG_URL}" target="_blank" rel="noopener">@${TG_BOT}</a> · t.me/${TG_BOT}</p></div>`;
+  return letters + sub;
+}
+
+function agriExtras(){
+  const circ = CIRCULARS.map(c=>`<div class="circ"><span class="cauth">${c.auth[lang]}</span><span style="flex:1">${c.t[lang]}</span><span class="cdate">${c.date}</span></div>`).join('');
+  return `<h3 class="subhead">${lang==='ur'?'سرکاری مراسلات و سرکلرز':'Government circulars & notifications'}</h3>${circ}
+   <p class="note">${lang==='ur'?'نمونہ اندراجات — اصل سائٹ پر وفاقی اور صوبائی محکموں کے جاری کردہ مراسلات یہاں تاریخ وار محفوظ رہیں گے۔':'Sample entries — on the live site, circulars issued by federal and provincial departments are archived here by date.'}</p>
+   <h3 class="subhead">${lang==='ur'?'آرکائیو میں تلاش':'Search the archive'}</h3>
+   <div class="searchbar"><input type="text" id="agri-q" placeholder="${lang==='ur'?'موضوع، مثلاً گندم، پانی، ٹڈی دل…':'Topic, e.g. wheat, water, locust…'}">
+    <input type="date" id="agri-from" aria-label="${lang==='ur'?'از تاریخ':'From date'}"><input type="date" id="agri-to" aria-label="${lang==='ur'?'تا تاریخ':'To date'}">
+    <button id="agri-search">${lang==='ur'?'تلاش کریں':'Search'}</button></div>
+   <p class="note" style="margin-top:0">${lang==='ur'?'کوئی خبر حذف نہیں ہوتی — آرکائیو ہر گھنٹے بڑھتا ہے اور تاریخ و موضوع سے تلاش کیا جا سکتا ہے۔':'Nothing is deleted — the archive grows hourly and is searchable by date and topic.'}</p>
+   <div class="grid" id="agri-results">${AGRI_ARCHIVE.map(a=>storyCard(a)).join('')}</div>`;
+}
+
+function runAgriSearch(){
+  const q = ($('agri-q').value||'').trim().toLowerCase();
+  const from = $('agri-from').value, to = $('agri-to').value;
+  const pool = [...sectionItems('agri'), ...AGRI_ARCHIVE];
+  const txt = st=>{ const parts=[]; for(const k of ['t','s','cat']){ const v=st[k]; if(v&&typeof v==='object'){parts.push(v.en||'',v.ur||'');} else parts.push(v||''); } return parts.join(' ').toLowerCase(); };
+  const res = pool.filter(st=>{
+    if(q && !txt(st).includes(q)) return false;
+    if(from||to){ if(!st.date) return false; const d=st.date.slice(0,10); if(from && d<from) return false; if(to && d>to) return false; }
+    return true;
+  });
+  $('agri-results').innerHTML = res.length ? res.map(storyCard).join('') : `<p class="note">${lang==='ur'?'کوئی نتیجہ نہیں ملا۔':'No results found.'}</p>`;
+}
+
+function render(){
+  const u = UI[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = u.dir;
+  $('langbtn').textContent = u.langBtn;
+  $('brandname').innerHTML = lang==='ur' ? '<span class="b1">عام</span> <span class="b2">عوام</span>' : '<span class="b1">Aam</span> <span class="b2">Awam</span>';
+  $('tagline').textContent = u.tagline;
+  $('notice').textContent = LIVE.news
+    ? (lang==='ur' ? `خودکار تازہ کاری ہر گھنٹے · آخری تازہ کاری: ${relTime(LIVE.news.updated)} · ہر خبر اپنے ماخذ کے حوالے اور لنک کے ساتھ`
+                   : `Auto-updated hourly · last update: ${relTime(LIVE.news.updated)} · every story credited and linked to its source`)
+    : u.notice;
+  const now = new Date();
+  $('dateline').textContent = now.toLocaleDateString(lang==='ur'?'ur-PK':'en-GB',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+
+  $('tabs').innerHTML = TABS.map(t=>
+    `<button role="tab" aria-selected="${t.id===tab}" data-tab="${t.id}">${t[lang]}</button>`).join('');
+
+  const title = TABS.find(t=>t.id===tab)[lang];
+  let html = `<div class="sechead"><h2>${title}</h2><p>${SECDESC[tab][lang]}</p></div>`;
+
+  if(tab==='weather'){
+    html += `${WEATHER.advisory?`<div class="advisory">${WEATHER.advisory[lang]}</div>`:''}
+      <div class="wgrid">${WEATHER.cities.map(c=>`
+        <div class="wcard"><div class="ico">${c.ico}</div>
+          <div class="city">${c[lang]}</div>
+          <div class="t">${c.t}°C</div>
+          <div class="cond">${c.c[lang]}</div>
+          <div class="hl">▲ ${c.hi}° ▼ ${c.lo}°</div>
+        </div>`).join('')}</div>
+      <p class="note">${LIVE.weather
+        ? (lang==='ur' ? `آخری تازہ کاری: ${relTime(LIVE.weather.updated)} — ماخذ: Open-Meteo` : `Last updated ${relTime(LIVE.weather.updated)} — source: Open-Meteo`)
+        : WEATHER.note[lang]}</p>`;
+  } else if(tab==='kids'){
+    html += kidsView();
+  } else if(tab==='tourism'){
+    html += tourismView();
+  } else if(tab==='editorial'){
+    html += editorialView();
+  } else {
+    if(tab==='pakistan' || tab==='business') html += ratesBoard();
+    let items = sectionItems(tab);
+    if(tab==='pakistan'){
+      html += `<div class="topics" role="group" aria-label="Hot topics">${TOPICS.map(t=>
+        `<button data-topic="${t.id}" aria-pressed="${t.id===topic}">${t[lang]}</button>`).join('')}</div>`;
+      if(topic!=='all') items = items.filter(s=>s.top===topic);
+    }
+    if(items.length===0){
+      html += `<p class="note">${lang==='ur'?'اس موضوع پر ابھی کوئی خبر نہیں۔':'No stories under this topic yet.'}</p>`;
+    } else if(tab==='pakistan' && topic!=='all'){
+      html += `<div class="grid">${items.map(s=>storyCard(s)).join('')}</div>`;
+    } else {
+    const lead = items[0], rest = items.slice(1), lf = F(lead);
+    html += `<div class="lead">
+        <div class="meta"><span class="chip">${esc(lf.cat)}</span><span>${u.lead} · ${esc(lf.time)}</span></div>
+        <h3>${esc(lf.title)}</h3>
+        <p class="sum">${esc(lf.sum)}</p>
+        <div class="src">${lf.srcLine}</div>
+      </div>
+      <div class="grid">${rest.map(s=>storyCard(s)).join('')}</div>`;
+    }
+    if(tab==='science'){
+      html += `<h3 class="subhead">${lang==='ur'?'عام عوام ڈیسک کے تبصرے':'Reviews from the Aam Awam desk'}</h3>
+        <div class="grid">${REVIEWS.map(r=>`
+          <article class="card rev">
+            <div class="meta"><span class="chip">${r.label[lang]}</span></div>
+            <h3>${r.t[lang]}</h3>
+            <p class="sum">${r.s[lang]}</p>
+            <div class="src"><b>${lang==='ur'?'عام عوام — اصل تحریر':'Aam Awam — original writing'}</b></div>
+          </article>`).join('')}</div>`;
+    }
+    if(tab==='diy'){
+      html += `<p class="note">${lang==='ur'
+        ?'«خود کیجیے» کے تمام رہنما عام عوام کی اپنی تحریریں ہیں؛ جہاں کسی اور ماخذ سے مدد لی جائے، اس کا حوالہ دیا جائے گا۔'
+        :'All DIY guides are Aam Awam originals; where an outside source is used, it will be credited.'}</p>`;
+    }
+    if(tab==='agri'){
+      html += agriExtras();
+    }
+  }
+  html += adsBox();
+  $('main').innerHTML = html;
+
+  $('footcols').innerHTML = u.footer.map(([h,p])=>`<div><h4>${h}</h4><p>${p}</p></div>`).join('');
+  $('copyright').textContent = u.copyright;
+}
+
+document.addEventListener('click',e=>{
+  const b = e.target.closest('button[data-tab]');
+  if(b){ tab = b.dataset.tab; topic='all'; try{history.replaceState(null,'','#'+tab);}catch(e){} render(); window.scrollTo({top:0}); return; }
+  const tp = e.target.closest('button[data-topic]');
+  if(tp){ topic = tp.dataset.topic; render(); return; }
+  if(e.target.id==='agri-search'){ runAgriSearch(); }
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Enter' && e.target.id==='agri-q') runAgriSearch();
+});
+$('langbtn').addEventListener('click',()=>{
+  lang = UI[lang].other;
+  try{ localStorage.setItem('aw-lang',lang); }catch(e){}
+  render();
+});
+addEventListener('hashchange',()=>{
+  const h = location.hash.slice(1);
+  if(validTabs.includes(h) && h!==tab){ tab=h; render(); }
+});
+render();
+
+/* Load the agent's data files; the embedded samples remain the fallback */
+(async function loadData(){
+  const get = async p=>{ try{ const r = await fetch(p,{cache:'no-store'}); if(r.ok) return await r.json(); }catch(e){} return null; };
+  const [n,rt,w,ads,eds,kev,circ,arch] = await Promise.all([
+    get('data/news.json'),get('data/rates.json'),get('data/weather.json'),get('data/manual/ads.json'),
+    get('data/manual/editorials.json'),get('data/manual/kids-events.json'),get('data/manual/circulars.json'),get('data/archive/agri.json')]);
+  let changed = false;
+  if(n && n.sections && n.updated){ LIVE.news = n; changed = true; }
+  if(rt && rt.metals && rt.metals.length){
+    RATES.metals = rt.metals; if(rt.staples && rt.staples.length) RATES.staples = rt.staples;
+    LIVE.rates = rt; changed = true;
+  }
+  if(w && w.cities && w.cities.length){
+    WEATHER.cities = w.cities; WEATHER.advisory = w.advisory || null;
+    LIVE.weather = w; changed = true;
+  }
+  if(ads && Array.isArray(ads.slots) && ads.slots.length){ ADS.length = 0; ads.slots.forEach(s=>ADS.push(s)); changed = true; }
+  if(eds && Array.isArray(eds.items) && eds.items.length){ EDITORIALS = eds.items; changed = true; }
+  if(kev && Array.isArray(kev.exams) && kev.exams.length){ KIDS_EVENTS = kev; changed = true; }
+  if(circ && Array.isArray(circ.items) && circ.items.length){ CIRCULARS.length = 0; circ.items.forEach(c=>CIRCULARS.push(c)); changed = true; }
+  if(arch && Array.isArray(arch.items) && arch.items.length){ AGRI_ARCHIVE = arch.items; changed = true; }
+  if(changed) render();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

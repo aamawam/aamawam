@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""Aam Awam news agent: pulls credited RSS feeds, routes stories into sections,
+tags hot topics, and writes data/news.json for the site.
+
+Every story keeps its source name and link; summaries are the source's own
+(as published). If GEMINI_API_KEY is set, top stories are also translated so
+both language editions carry the same news; without it, each language edition
+shows stories from feeds in that language.
+
+Run from the repository root: python agent/update_news.py
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+from datetime import datetime, timezone
+
+import feedparser
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = os.path.join(ROOT, "agent", "feeds.json")
+OUT = os.path.join(ROOT, "data", "news.json")
+
+SECTIONS = ["world", "pakistan", "business", "science", "agri", "kids"]
+ARCHIVE = os.path.join(ROOT, "data", "archive", "agri.json")
+PER_FEED = 15          # entries read per feed
+PER_SECTION = 12       # stories kept per section per language
+SUMMARY_CHARS = 240
+UA = {"User-Agent": "AamAwamAgent/1.0 (+https://www.aamawam.com; news digest with source attribution)"}
+
+
+def log(msg):
+    print(f"[news] {msg}", flush=True)
+
+
+def strip_html(text):
+    text = re.sub(r"<[^>]+>", " ", text or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def truncate(text, limit):
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0]
+    return cut + "…"
+
+
+def contains_any(text, words):
+    low = text.lower()
+    return any(w in low for w in words)
+
+
+def classify_section(text, keywords):
+    for sec in ("agri", "business", "science", "kids", "pakistan"):   # most specific first
+        if contains_any(text, keywords.get(sec, [])):
+            return sec
+    return "world"
+
+
+def classify_topic(text, topic_keywords):
+    for topic, words in topic_keywords.items():
+        if contains_any(text, words):
+            return topic
+    return None
+
+
+def entry_date(entry):
+    for key in ("published_parsed", "updated_parsed"):
+        parsed = entry.get(key)
+        if parsed:
+            try:
+                return datetime.fromtimestamp(time.mktime(parsed), tz=timezone.utc)
+            except Exception:
+                pass
+    return datetime.now(timezone.utc)
+
+
+def fetch_feed(url):
+    resp = requests.get(url, headers=UA, timeout=25)
+    resp.raise_for_status()
+    parsed = feedparser.parse(resp.content)
+    if parsed.bozo and not parsed.entries:
+        raise ValueError(f"unparseable feed ({parsed.bozo_exception})")
+    return parsed.entries
+
+
+def norm_title(title):
+    return re.sub(r"\W+", "", title.lower())[:80]
+
+
+def collect(cfg):
+    sections = {s: {"en": [], "ur": []} for s in SECTIONS}
+    seen = set()
+    now = datetime.now(timezone.utc)
+    for feed in cfg["feeds"]:
+        try:
+            entries = fetch_feed(feed["url"])
+        except Exception as exc:
+            log(f"SKIP {feed['src']} ({feed['url']}): {exc}")
+            continue
+        kept = 0
+        for entry in entries[:PER_FEED]:
+            title = strip_html(entry.get("title", ""))
+            link = entry.get("link", "")
+            if not title or not link:
+                continue
+            key = norm_title(title)
+            if key in seen:
+                continue
+            summary = truncate(strip_html(entry.get("summary", entry.get("description", ""))), SUMMARY_CHARS)
+            date = entry_date(entry)
+            if (now - date).days > 3:      # stale items out
+                continue
+            text = f"{title} {summary}"
+            topic = classify_topic(text, cfg["topic_keywords"])
+            section = feed["section"] if feed["section"] != "auto" else classify_section(text, cfg["section_keywords"])
+            if feed["section"] == "auto" and section == "world" and topic:
+                section = "pakistan"      # a hot-topic hit (bijli, pani, fuel…) is a domestic story
+            if section != "pakistan":
+                topic = None
+            lang = feed["lang"]
+            cat = (cfg["topic_labels"].get(topic, {}) or cfg["section_labels"][section])[lang] \
+                if topic else cfg["section_labels"][section][lang]
+            story = {"cat": cat, "t": title, "s": summary, "src": feed["src"],
+                     "url": link, "date": date.isoformat()}
+            if topic:
+                story["top"] = topic
+            sections[section][lang].append(story)
+            seen.add(key)
+            kept += 1
+        log(f"OK   {feed['src']} [{feed['lang']}/{feed['section']}]: kept {kept}")
+    for sec in sections.values():
+        for lang in ("en", "ur"):
+            sec[lang].sort(key=lambda s: s["date"], reverse=True)
+            # keep variety: at most 4 stories per source in a section
+            per_src, pruned = {}, []
+            for s in sec[lang]:
+                per_src[s["src"]] = per_src.get(s["src"], 0) + 1
+                if per_src[s["src"]] <= 4:
+                    pruned.append(s)
+            sec[lang] = pruned[:PER_SECTION]
+    return sections
+
+
+def translate_with_gemini(sections):
+    """Optional: mirror top stories into the other language edition."""
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        log("GEMINI_API_KEY not set — each language edition uses its own feeds (no translation).")
+        return sections
+    model = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash")
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+    for sec_id, sec in sections.items():
+        for src_lang, dst_lang, instruction in (("en", "ur", "Urdu"), ("ur", "en", "English")):
+            for story in sec[src_lang][:5]:
+                try:
+                    prompt = (f"Translate this news headline and summary into natural journalistic {instruction}. "
+                              f"Reply ONLY with JSON {{\"t\": \"...\", \"s\": \"...\"}}.\n"
+                              f"Headline: {story['t']}\nSummary: {story['s']}")
+                    r = requests.post(url, json={"contents": [{"parts": [{"text": prompt}]}]},
+                                      timeout=30)
+                    r.raise_for_status()
+                    text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+                    text = re.sub(r"^```(json)?|```$", "", text.strip(), flags=re.M).strip()
+                    tr = json.loads(text)
+                    mirrored = dict(story)
+                    mirrored["t"], mirrored["s"] = tr["t"].strip(), tr["s"].strip()
+                    mirrored["src"] = story["src"]          # credit stays with the original source
+                    sec[dst_lang].append(mirrored)
+                except Exception as exc:
+                    log(f"translate skip ({sec_id}/{src_lang}): {exc}")
+        for lang in ("en", "ur"):
+            dedup, seen = [], set()
+            for s in sorted(sec[lang], key=lambda s: s["date"], reverse=True):
+                k = norm_title(s["t"]) or s["url"]
+                if k not in seen:
+                    seen.add(k)
+                    dedup.append(s)
+            sec[lang] = dedup[:PER_SECTION]
+    return sections
+
+
+def append_archive(sections):
+    """Agriculture archive: every story is kept forever, never deleted."""
+    try:
+        with open(ARCHIVE, encoding="utf-8") as fh:
+            items = json.load(fh).get("items", [])
+    except Exception:
+        items = []
+    known = {i.get("url") for i in items}
+    added = 0
+    for lang in ("en", "ur"):
+        for story in sections.get("agri", {}).get(lang, []):
+            if story["url"] not in known:
+                items.append({**story, "lang": lang})
+                known.add(story["url"])
+                added += 1
+    items.sort(key=lambda i: i.get("date", ""), reverse=True)
+    os.makedirs(os.path.dirname(ARCHIVE), exist_ok=True)
+    with open(ARCHIVE, "w", encoding="utf-8") as fh:
+        json.dump({"updated": datetime.now(timezone.utc).isoformat(), "items": items}, fh,
+                  ensure_ascii=False, indent=1)
+    log(f"Archive: +{added} new, {len(items)} total (nothing deleted).")
+
+
+def main():
+    with open(CONFIG, encoding="utf-8") as fh:
+        cfg = json.load(fh)
+    sections = collect(cfg)
+    total = sum(len(sec[lang]) for sec in sections.values() for lang in ("en", "ur"))
+    if total == 0:
+        log("No stories fetched — keeping the previous data/news.json untouched.")
+        sys.exit(0)
+    sections = translate_with_gemini(sections)
+    append_archive(sections)
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    payload = {"updated": datetime.now(timezone.utc).isoformat(), "sections": sections}
+    with open(OUT, "w", encoding="utf-8") as fh:
+        json.dump(payload, fh, ensure_ascii=False, indent=1)
+    log(f"Wrote {OUT} with {total} stories.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,11 @@
+{
+  "_note": "OWNER-ONLY FILE. Sponsored slots and third-party links on Aam Awam come only from this file, which only the repository owner can edit. The agent never writes here. Each slot: bilingual title t, bilingual text s, and an optional url (a real url makes the title a link).",
+  "slots": [
+    {
+      "t": {"en": "Space to let — advertise your business here", "ur": "جگہ خالی ہے — یہاں اپنے کاروبار کا اشتہار دیجیے"},
+      "s": {"en": "Reach Aam Awam readers in Urdu and English.",
+            "ur": "اردو اور انگریزی میں عام عوام کے قارئین تک پہنچیے۔"},
+      "url": "#"
+    }
+  ]
+}

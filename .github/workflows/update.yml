@@ -1,0 +1,56 @@
+name: Hourly site update
+
+on:
+  schedule:
+    - cron: "7 * * * *"      # every hour at :07
+  workflow_dispatch: {}       # run it manually from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hourly-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install agent dependencies
+        run: pip install -r agent/requirements.txt
+
+      - name: Update news (sources credited, as published)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}   # optional: enables cross-language translation
+        run: python agent/update_news.py || echo "::warning::news update failed; previous data kept"
+
+      - name: Update gold, silver, dollar rates
+        run: python agent/update_rates.py || echo "::warning::rates update failed; previous data kept"
+
+      - name: Update weather
+        run: python agent/update_weather.py || echo "::warning::weather update failed; previous data kept"
+
+      - name: Telegram inbox (feedback, ad quotations, editorials, letters)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+        run: python agent/telegram_inbox.py || echo "::warning::telegram inbox failed; will retry next hour"
+
+      - name: Commit and push new data
+        run: |
+          git config user.name  "aam-awam-agent"
+          git config user.email "agent@aamawam.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes this hour."
+          else
+            git commit -m "Hourly data update ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push
+          fi

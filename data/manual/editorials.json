@@ -1,0 +1,25 @@
+{
+  "_note": "OWNER-ONLY FILE. The Editorial & Letters tab publishes only what is in this file. Submissions arrive by email (editorials@aamawam.com); after you approve one, add it here with the writer's name, city and date — that is the approval step. The agent never writes here. kind: Editorial|Letter (bilingual labels).",
+  "items": [
+    {
+      "kind": {"en": "Editorial", "ur": "اداریہ"},
+      "name": {"en": "Aam Awam Editorial Desk", "ur": "عام عوام اداریہ ڈیسک"},
+      "city": {"en": "", "ur": ""},
+      "date": "2026-12-24",
+      "t": {"en": "Fix water pricing before the next drought, not after it",
+            "ur": "پانی کی قیمتوں کا نظام اگلی خشک سالی سے پہلے ٹھیک کیجیے، بعد میں نہیں"},
+      "s": {"en": "Every drought year produces the same emergency meetings and the same tanker economy. A transparent, metered price for bulk water — with protection for small farmers and households — would do more than a dozen crisis committees. (Sample editorial for preview.)",
+            "ur": "ہر خشک سالی وہی ہنگامی اجلاس اور وہی ٹینکر معیشت لاتی ہے۔ تھوک پانی کی شفاف، میٹر شدہ قیمت — چھوٹے کاشتکاروں اور گھریلو صارفین کے تحفظ کے ساتھ — درجن بھر بحران کمیٹیوں سے زیادہ مؤثر ہوگی۔ (نمونہ اداریہ برائے پیش منظر)"}
+    },
+    {
+      "kind": {"en": "Letter", "ur": "مراسلہ"},
+      "name": {"en": "Ahmad Raza", "ur": "احمد رضا"},
+      "city": {"en": "Multan", "ur": "ملتان"},
+      "date": "2026-12-22",
+      "t": {"en": "Our mohalla fixed its own streetlights — here is how",
+            "ur": "ہمارے محلے نے اپنی اسٹریٹ لائٹس خود ٹھیک کیں — طریقہ حاضر ہے"},
+      "s": {"en": "Twenty households, one WhatsApp group and a retired electrician: we documented every dark pole, split the cost of LED bulbs, and handed the list to the union council. Sharing so other mohallas can copy it. (Sample letter for preview.)",
+            "ur": "بیس گھرانے، ایک واٹس ایپ گروپ اور ایک ریٹائرڈ الیکٹریشن: ہم نے ہر بجھے کھمبے کی فہرست بنائی، ایل ای ڈی بلبوں کا خرچ بانٹا اور فہرست یونین کونسل کو دی۔ شیئر اس لیے کر رہے ہیں کہ دوسرے محلے بھی یہ طریقہ اپنا سکیں۔ (نمونہ مراسلہ برائے پیش منظر)"}
+    }
+  ]
+}
