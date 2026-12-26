@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-26T22:37:19.767193+00:00",
+ "updated": "2026-12-26T23:34:40.787272+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Thai Airways appoints company veteran as first female CEO",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/transportation/thai-airways-appoints-company-veteran-as-first-female-ceo",
-     "date": "2026-12-26T22:36:43.893677+00:00"
-    },
     {
      "cat": "World",
      "t": "Japan automakers log record China investment deficit as sales drop",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-log-record-china-investment-deficit-as-sales-drop",
-     "date": "2026-12-26T22:36:43.893203+00:00"
+     "date": "2026-12-26T23:34:07.781573+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
-     "date": "2026-12-26T22:36:43.892649+00:00"
+     "date": "2026-12-26T23:34:07.781149+00:00"
     },
     {
      "cat": "World",
@@ -33,47 +25,47 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
-     "date": "2026-12-26T22:36:43.892178+00:00"
+     "date": "2026-12-26T23:34:07.780805+00:00"
     },
     {
      "cat": "World",
-     "t": "Türkiye 'strongly condemns' Houthi attack targeting Saudi capital",
-     "s": "Ankara says attacks targeting civilian residential areas are 'unacceptable,' reiterates full solidarity with Riyadh",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/turkiye/turkiye-strongly-condemns-houthi-attack-targeting-saudi-capital/4172124",
-     "date": "2026-12-26T22:34:02+00:00"
+     "t": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters",
+     "date": "2026-12-26T23:34:07.780434+00:00"
     },
     {
      "cat": "World",
-     "t": "Israel says it targeted Hezbollah's chief of staff in strike",
-     "s": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-     "date": "2026-12-26T22:32:03+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "China's export-driven economy struggles to boost household consumption",
-     "s": "Rising youth unemployment in urban areas, fierce competition among factories that erodes profit margins and wages in industrial regions, and a property market still in crisis are all fueling anxiety among Chinese citizens.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/economy/article/2026/12/26/china-s-export-driven-economy-struggles-to-boost-household-consumption_6813655_19.html",
-     "date": "2026-12-26T22:30:33+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
-     "s": "The Ukrainian president said Kyiv’s intelligence was reporting on Russian preparations for a ‘massive attack’",
+     "t": "US warship spotted off Cuba coast sparks military strike fears",
+     "s": "Tensions have escalated for months since Washington cut off fuel supplies to Cuba",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
-     "date": "2026-12-26T22:26:32+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-us-hersel-warship-trump-b3108673.html",
+     "date": "2026-12-26T23:31:05+00:00"
     },
     {
      "cat": "World",
-     "t": "A temporary Secretary-General to lead the U.N. at the start of 2027",
-     "s": "The UN names its first female Secretary-General — but only for two months.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
-     "date": "2026-12-26T22:21:34+00:00"
+     "t": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+     "s": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-26T23:19:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games",
+     "s": "Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652",
+     "date": "2026-12-26T23:19:30+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Vance issues cryptic message using Trump’s 2013 post about ‘wars of life’ as Cuba tensions rise",
+     "s": "Tensions between the Trump administration and Cuba continue to escalate, fueling concerns about possible U.S. military action against the country",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/vance-trump-wars-post-cuba-b3108712.html",
+     "date": "2026-12-26T23:17:03+00:00"
     },
     {
      "cat": "World",
@@ -81,23 +73,31 @@
      "s": "The telecoms and media group has opened an investigation into the unauthorized access",
      "src": "The Independent",
      "url": "https://www.independent.co.uk/news/world/americas/rogers-cyberattack-customer-data-hack-b3108729.html",
-     "date": "2026-12-26T22:19:00+00:00"
+     "date": "2026-12-26T23:16:23+00:00"
     },
     {
      "cat": "World",
-     "t": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
-     "s": "Music has been a constant in his life, but the way Townsend understands his place within it has changed. Now, he wants to help people of all abilities find belonging.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
-     "date": "2026-12-26T22:13:59+00:00"
+     "t": "Ending Houthi siege of Taiz is Yemen’s top priority: Presidential council chief",
+     "s": "- Rashad al-Alimi’s remarks follow calls by 8 Yemeni political parties for urgent action to lift Houthi siege of southwestern city",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/ending-houthi-siege-of-taiz-is-yemen-s-top-priority-presidential-council-chief/4172125",
+     "date": "2026-12-26T23:14:16+00:00"
     },
     {
      "cat": "World",
-     "t": "Sports power couple Mary Fowler and Nathan Cleary announce engagement",
-     "s": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\"",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
-     "date": "2026-12-26T22:08:50+00:00"
+     "t": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+     "s": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
+     "date": "2026-12-26T23:05:54+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "How Europe’s security organisation narrowly avoided a breakdown",
+     "s": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+     "date": "2026-12-26T23:05:52+00:00"
     }
    ],
    "ur": [
@@ -205,48 +205,6 @@
      "top": "politics"
     },
     {
-     "cat": "Security",
-     "t": "KP governor Kundi says Sohail Afridi remains in safe custody, trial underway in May 9 case",
-     "s": "KP Governor Faisal Karim Kundi speaks alongside dysfunctional KP chief minister Sohail Afridi during a joint press conference in Peshawar on May 18, 2026. — Screengrab via Facebook/Muhammad Sohail AfridiKundi claims terrorism has declined…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696649-kp-governor-kundi-says-former-cm-sohail-afridi-in-safe-custody-trial-underway-in-may-9-case",
-     "date": "2026-12-26T20:00:25+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded",
-     "s": "GILGIT: Unprecedented heavy snowfall brought life to a standstill in Gilgit-Baltistan on Saturday as local authorities closed roads, leaving people in the upper areas stranded. The GB government decided to take emergency steps to deal with…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded",
-     "date": "2026-12-26T19:44:36+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-     "s": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
-     "date": "2026-12-26T16:02:58+00:00"
-    },
-    {
-     "cat": "Security",
-     "t": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
-     "s": "PTI Chairman Barrister Gohar Ali Khan on Saturday accused India of fomenting terrorism in Pakistan and called on the federal government to bring all proscribed terrorist groups to justice. The remarks came during Gohar’s visit to Bara…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice",
-     "date": "2026-12-26T15:19:23+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Karachi did not record freezing temperature, PMD clarifies after 'technical glitch'",
-     "s": "The Pakistan Meteorological Department (PMD) on Saturday clarified that the minimum temperature recorded in Karachi last night was 11 degrees Celsius, not 0°C. In a post on X at 4pm, the PMD said that due to a technical glitch, its website…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
-     "date": "2026-12-26T15:07:29+00:00"
-    },
-    {
      "cat": "Pakistan",
      "t": "20 rescued after iron bridge collapses in AJK's Neelum Valley",
      "s": "Bridge at Sharda resort suddenly gave way while people were working on it, causing them to plunge into icy river",
@@ -270,6 +228,15 @@
      "url": "https://tribune.com.pk/story/2647512/pti-demands-restoration-of-elected-k-p-government-release-of-detained-leaders-workers",
      "date": "2026-12-26T07:32:08+00:00",
      "top": "terror"
+    },
+    {
+     "cat": "Politics",
+     "t": "President Zardari gives nod to four bills, amendments to Federal Shariat Court service rules",
+     "s": "Amendments ensure representation of all provinces, Islamabad, minorities in NCRC",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647504/president-zardari-gives-nod-to-four-bills-amendments-to-federal-shariat-court-service-rules",
+     "date": "2026-12-26T04:52:51+00:00",
+     "top": "politics"
     }
    ],
    "ur": [
@@ -279,7 +246,7 @@
      "s": "پاکستان نے سعودی عرب کے دارالحکومت ریاض پر حوثیوں کے میزائل حملے کی مذمت کرتے ہوئے کہا ہے کہ ایسی کارروائیاں علاقائی امن و سلامتی کے لیے سنگین خطرہ ہیں۔ اس سے قبل سعودی حکام نے تصدیق کی تھی کہ دارالحکومت میں فضا میں تباہ کیے گئے ایک کروز…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T22:37:19.102780+00:00",
+     "date": "2026-12-26T23:34:40.517724+00:00",
      "top": "terror"
     },
     {
@@ -350,40 +317,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455428/punjab-plans-interest-free-loans-to-boost-small-businesses",
      "date": "2026-12-26T21:08:36+00:00"
-    },
-    {
-     "cat": "Energy",
-     "t": "Costly electricity, flour reverse weekly inflation's declining trend",
-     "s": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
-     "date": "2026-12-26T16:44:09+00:00",
-     "top": "utility"
-    },
-    {
-     "cat": "Business",
-     "t": "Pakistan sees decline in non-performing loans: ADB report",
-     "s": "ISLAMABAD: Pakistan’s non-performing loan (NPL) stock declined from 5.36 per cent in 2025 to 4.85pc in 2026, according to the Asian Development Bank (ADB). According to the ADB’s Nonperforming Loans Watch in Asia 2026 , published in early…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report",
-     "date": "2026-12-26T13:18:07+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
-     "date": "2026-12-26T02:41:10+00:00"
-    },
-    {
-     "cat": "Prices",
-     "t": "Flour millers shock consumers with fresh hikes",
-     "s": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
-     "date": "2026-12-26T02:40:09+00:00",
-     "top": "prices"
     },
     {
      "cat": "Business",
@@ -457,14 +390,6 @@
     },
     {
      "cat": "Science",
-     "t": "Harvard researcher questions Anthropic's $100m biology project",
-     "s": "Harvard researcher questions Anthropic’s $100m biology project Researchers at Harvard and Stanford say they have found flaws in one of the AI-generated hypotheses in Anthropic’s new biology catalogue, which the company has pledged up to…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696631-harvard-researcher-questions-anthropics-100m-biology-project",
-     "date": "2026-12-26T17:24:00+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "German voice actors who fear being dubbed out of existence by AI",
      "s": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
      "src": "BBC Technology",
@@ -518,6 +443,14 @@
      "src": "BBC Technology",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-24T16:40:54+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+     "s": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "src": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T12:52:12+00:00"
     }
    ],
    "ur": [
