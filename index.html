@@ -786,13 +786,18 @@ function render(){
 
   if(tab==='weather'){
     const loc = lang==='ur'?'ur-PK':'en-GB';
+    const PMD_REGION = {Karachi:'Sindh',Lahore:'Punjab',Multan:'Punjab',Peshawar:'Khyber%20Pakhtunkhwa',Quetta:'Balochistan',Gilgit:'Gilgit%20Baltistan',Islamabad:''};
     const wdet = c=>{
       const rows=[];
       if(c.feels!=null) rows.push(`<div class="wx"><span>${lang==='ur'?'محسوس ہوتا ہے':'Feels like'}</span><b>${c.feels}°C</b></div>`);
       if(c.hum!=null) rows.push(`<div class="wx"><span>${lang==='ur'?'نمی':'Humidity'}</span><b>${c.hum}%</b></div>`);
       if(c.wind!=null) rows.push(`<div class="wx"><span>${lang==='ur'?'ہوا':'Wind'}</span><b>${c.wind} km/h</b></div>`);
       if(c.days&&c.days.length) rows.push(c.days.map(d=>`<div class="wrow"><span>${new Date(d.d+'T12:00:00').toLocaleDateString(loc,{weekday:'short'})}</span><span>${d.ico}</span><span>${d.lo}°–${d.hi}°</span><span>${d.rain!=null?'☔ '+d.rain+'%':''}</span></div>`).join(''));
-      if(!rows.length) return `<div class="wdet"><p class="note" style="margin:0">${lang==='ur'?'تفصیلی پیش گوئی اگلی گھنٹہ وار تازہ کاری کے ساتھ دستیاب ہوگی۔':'Detailed forecast arrives with the next hourly update.'}</p></div>`;
+      if(!rows.length) rows.push(`<p class="note" style="margin:0 0 6px">${lang==='ur'?'تفصیلی پیش گوئی اگلی گھنٹہ وار تازہ کاری کے ساتھ دستیاب ہوگی۔':'Detailed forecast arrives with the next hourly update.'}</p>`);
+      if(c.en in PMD_REGION){
+        const pu = PMD_REGION[c.en] ? `https://weather.gov.pk/regional/${PMD_REGION[c.en]}` : 'https://weather.gov.pk/';
+        rows.push(`<div class="wx" style="justify-content:center;padding-top:5px"><a class="dl" href="${pu}" target="_blank" rel="noopener">${lang==='ur'?'پی ایم ڈی کی سرکاری پیش گوئی ←':'Official PMD forecast →'}</a></div>`);
+      }
       return `<div class="wdet">${rows.join('')}</div>`;
     };
     html += `${WEATHER.advisory?`<div class="advisory">${WEATHER.advisory[lang]}</div>`:''}
@@ -804,6 +809,12 @@ function render(){
           <div class="hl">▲ ${c.hi}° ▼ ${c.lo}°</div>
           ${wdet(c)}<div><span class="more">${lang==='ur'?'تفصیل ▾':'Details ▾'}</span></div>
         </div>`).join('')}</div>
+      <div class="advisory" style="margin-top:16px"><b>${lang==='ur'?'سرکاری پیش گوئیاں اور انتباہات — محکمہ موسمیات پاکستان (PMD):':'Official forecasts & warnings \u2014 Pakistan Meteorological Department (PMD):'}</b>
+        <a class="dl" href="https://weather.gov.pk/" target="_blank" rel="noopener">${lang==='ur'?'مرکزی ویب سائٹ':'Main website'}</a> ·
+        <a class="dl" href="https://weather.gov.pk/nwfc/daily-forecast" target="_blank" rel="noopener">${lang==='ur'?'روزانہ پیش گوئی':'Daily forecast'}</a> ·
+        <a class="dl" href="https://weather.gov.pk/nwfc/5-days-forecast" target="_blank" rel="noopener">${lang==='ur'?'پانچ روزہ پیش گوئی':'5-day forecast'}</a> ·
+        <a class="dl" href="https://weather.gov.pk/home/cap-alerts" target="_blank" rel="noopener">${lang==='ur'?'تازہ انتباہات':'Alerts'}</a> ·
+        <a class="dl" href="https://weather.gov.pk/nwfc/motorway-fog-update" target="_blank" rel="noopener">${lang==='ur'?'موٹروے دھند اپڈیٹ':'Motorway fog update'}</a></div>
       <p class="note">${LIVE.weather
         ? (lang==='ur' ? `آخری تازہ کاری: ${relTime(LIVE.weather.updated)} — ماخذ: Open-Meteo` : `Last updated ${relTime(LIVE.weather.updated)} — source: Open-Meteo`)
         : WEATHER.note[lang]}</p>`;
