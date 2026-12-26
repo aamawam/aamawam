@@ -830,6 +830,9 @@ function render(){
     if(tab==='pakistan' || tab==='business') html += ratesBoard();
     let items = sectionItems(tab);
     if(tab==='pakistan'){
+      html += `<div class="advisory">${lang==='ur'
+        ?'عسکری و دفاعی خبریں صرف سرکاری ذریعے سے شائع ہوتی ہیں — آئی ایس پی آر: '
+        :'Military and defence news is carried only from the official source \u2014 ISPR: '}<a class="dl" href="https://www.ispr.gov.pk/" target="_blank" rel="noopener">ispr.gov.pk</a></div>`;
       html += `<div class="topics" role="group" aria-label="Hot topics">${TOPICS.map(t=>
         `<button data-topic="${t.id}" aria-pressed="${t.id===topic}">${t[lang]}</button>`).join('')}</div>`;
       if(topic!=='all') items = items.filter(s=>s.top===topic);

@@ -81,6 +81,34 @@ def classify_topic(text, topic_keywords):
     return None
 
 
+ISPR_SRC = "ISPR (official)"
+ISPR_HOME = "https://www.ispr.gov.pk/"
+
+
+def fetch_ispr():
+    """Official Pakistan Armed Forces press releases scraped from ispr.gov.pk
+    (the site offers no RSS). Army-related news is carried ONLY from this
+    official source; when the site cannot be reached, army items are simply
+    not auto-published."""
+    resp = requests.get(ISPR_HOME, headers=UA, timeout=30)
+    resp.raise_for_status()
+    page = resp.text
+    items, seen = [], set()
+    now = datetime.now(timezone.utc)
+    for m in re.finditer(r'<a[^>]+href="([^"]*press-release[^"]*)"[^>]*>(.*?)</a>', page, re.I | re.S):
+        url, title = m.group(1), strip_html(m.group(2))
+        if not title or len(title) < 25 or url in seen:
+            continue
+        if url.startswith("/"):
+            url = "https://www.ispr.gov.pk" + url
+        seen.add(url)
+        items.append({"cat": "", "t": title, "s": "", "src": ISPR_SRC,
+                      "url": url, "date": now.isoformat()})
+        if len(items) >= 6:
+            break
+    return items
+
+
 def load_editorial():
     try:
         with open(EDITORIAL, encoding="utf-8") as fh:
@@ -156,6 +184,7 @@ def collect(cfg, pol):
     sections = {s: {"en": [], "ur": []} for s in SECTIONS}
     seen = set()
     dropped = 0
+    army_dropped = 0
     now = datetime.now(timezone.utc)
     for feed in cfg["feeds"]:
         try:
@@ -180,6 +209,11 @@ def collect(cfg, pol):
             verdict = editorial_verdict(text, pol)
             if verdict == "drop" or (verdict == "flag" and not gemini_policy_screen(text, pol)):
                 dropped += 1
+                continue
+            # Army/defence news only from the official source (ISPR)
+            if feed["src"] != ISPR_SRC and "ispr.gov.pk" not in link and \
+               contains_any(text, pol.get("army_subjects", [])):
+                army_dropped += 1
                 continue
             topic = classify_topic(text, cfg["topic_keywords"])
             section = feed["section"] if feed["section"] != "auto" else classify_section(text, cfg["section_keywords"])
@@ -208,8 +242,19 @@ def collect(cfg, pol):
                 if per_src[s["src"]] <= 4:
                     pruned.append(s)
             sec[lang] = pruned[:PER_SECTION]
+    try:
+        ispr = fetch_ispr()
+        for st in ispr:
+            st["cat"] = "Defence"
+            sections["pakistan"]["en"].insert(0, st)
+            sections["pakistan"]["ur"].insert(0, {**st, "cat": "دفاع"})
+        log(f"OK   ISPR (official) [en/pakistan]: kept {len(ispr)}")
+    except Exception as exc:
+        log(f"SKIP ISPR ({ISPR_HOME}): {exc} — army-related items are not auto-published this run")
     if dropped:
         log(f"Editorial policy: {dropped} stories left out (agent/editorial.json).")
+    if army_dropped:
+        log(f"ISPR-only rule: {army_dropped} army-related stories from other outlets left out.")
     return sections
 
 
