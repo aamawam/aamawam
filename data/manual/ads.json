@@ -1,12 +1,30 @@
 {
-  "_note": "OWNER-ONLY FILE. Sponsored slots and third-party links on Aam Awam come only from this file, which only the repository owner can edit. The agent never writes here. Each slot: bilingual title t, bilingual text s, optional url (a real url makes the title a link), optional images (paths under data/manual/ads/, shown as a carousel: 5 seconds per picture, prev/next and pause buttons).",
-  "slots": [
-    {
-      "t": {"en": "WAY Paints — every colour with us", "ur": "وے پینٹس — ہر رنگ ہمارے سنگ"},
-      "s": {"en": "Smooth wall putty, Weather Shield, Super Emulsion and water-base primer — now with expert labour services at fair rates, quality guaranteed. Contact: 0300-6069091 · 0316-6069091",
-            "ur": "اسموتھ وال پٹی، ویدر شیلڈ، سوپر ایملشن اور واٹر بیس پرائمر — اب ماہر لیبر سروسز بھی مناسب داموں پر، معیار کی ضمانت کے ساتھ۔ رابطہ: 0300-6069091 · 0316-6069091"},
-      "images": ["data/manual/ads/way-5.jpg", "data/manual/ads/way-1.jpg", "data/manual/ads/way-2.jpg", "data/manual/ads/way-3.jpg", "data/manual/ads/way-4.jpg"],
-      "url": "#"
-    }
-  ]
+ "_note": "OWNER-ONLY FILE, also managed from Telegram by the owner (/ad commands from the owner chat id only). Each slot: slug, bilingual t/s, images (data/manual/ads/..., .jpg or .mp4, standard 900x500 banner), seconds per slide, schedule {from,to,hours} in Pakistan time. The site displays a slot only inside its schedule and falls back to the 'space to let' placeholder outside it. The agent writes here only on the owner's /ad commands.",
+ "slots": [
+  {
+   "t": {
+    "en": "WAY Paints — every colour with us",
+    "ur": "وے پینٹس — ہر رنگ ہمارے سنگ"
+   },
+   "s": {
+    "en": "Smooth wall putty, Weather Shield, Super Emulsion and water-base primer — now with expert labour services at fair rates, quality guaranteed. Contact: 0300-6069091 · 0316-6069091",
+    "ur": "اسموتھ وال پٹی، ویدر شیلڈ، سوپر ایملشن اور واٹر بیس پرائمر — اب ماہر لیبر سروسز بھی مناسب داموں پر، معیار کی ضمانت کے ساتھ۔ رابطہ: 0300-6069091 · 0316-6069091"
+   },
+   "images": [
+    "data/manual/ads/way-5.jpg",
+    "data/manual/ads/way-1.jpg",
+    "data/manual/ads/way-2.jpg",
+    "data/manual/ads/way-3.jpg",
+    "data/manual/ads/way-4.jpg"
+   ],
+   "url": "#",
+   "slug": "way-paints",
+   "seconds": 5,
+   "schedule": {
+    "from": "2026-12-26",
+    "to": "2027-01-26",
+    "hours": "0-24"
+   }
+  }
+ ]
 }

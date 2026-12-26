@@ -121,7 +121,7 @@ html[lang="ur"] .topics button{padding-top:1px;padding-bottom:0;}
 .searchbar button:hover{filter:brightness(1.08);}
 .adbox{margin-top:24px;border:1px dashed var(--line);border-radius:12px;padding:12px 16px;background:var(--card);}
 .adslides{position:relative;margin-top:10px;max-width:520px;}
-.adslides img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#fff;}
+.adslides img,.adslides video{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#fff;}
 .adnav{position:absolute;top:50%;transform:translateY(-50%);inset-inline-start:8px;background:rgba(0,0,0,.45);color:#fff;border:0;border-radius:999px;width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer;font-family:var(--disp);}
 .adnav.next{inset-inline-start:auto;inset-inline-end:8px;}
 .adnav:hover,.adpause:hover{background:rgba(0,0,0,.65);}
@@ -235,13 +235,34 @@ const RATES = {
  ]
 };
 
-/* Sponsored slots — edited ONLY by the site owner; readers cannot post ads or links */
-const ADS = [
- {t:{en:"Space to let — advertise your business here",ur:"جگہ خالی ہے — یہاں اپنے کاروبار کا اشتہار دیجیے"},
-  s:{en:"Reach Aam Awam readers in Urdu and English.",
-     ur:"اردو اور انگریزی میں عام عوام کے قارئین تک پہنچیے۔"},
-  url:"#"}
-];
+/* Sponsored slots — edited ONLY by the site owner (via data/manual/ads.json or the Telegram bot).
+   A slot may carry seconds (per slide) and schedule {from,to,hours} in Pakistan time;
+   the page shows a slot only inside its window and falls back to the placeholder outside it. */
+const DEFAULT_AD = {
+ t:{en:"Space to let — advertise your business here",ur:"جگہ خالی ہے — یہاں اپنے کاروبار کا اشتہار دیجیے"},
+ s:{en:"Reach Aam Awam readers in Urdu and English.",
+    ur:"اردو اور انگریزی میں عام عوام کے قارئین تک پہنچیے۔"},
+ url:"#"};
+let ADS = [];
+function pkNow(){
+  try{ return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Karachi'})); }
+  catch(e){ return new Date(); }
+}
+function slotActive(s){
+  if(!s || !s.t) return false;
+  const sc = s.schedule;
+  if(!sc) return true;
+  const n = pkNow();
+  const ymd = n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');
+  if(sc.from && ymd < sc.from) return false;
+  if(sc.to && ymd > sc.to) return false;
+  if(sc.hours){
+    const m = String(sc.hours).match(/(\d{1,2})\s*-\s*(\d{1,2})/);
+    if(m){ const h = n.getHours(), a = +m[1], b = +m[2]; if(!(h >= a && h < b)) return false; }
+  }
+  return true;
+}
+function adCurrent(){ return ADS.find(slotActive) || DEFAULT_AD; }
 const NEWS = {
  world:[
   S("Climate","ماحولیات","Climate summit ends with new global emissions accord","Delegates from 190 countries agreed on a framework to cut emissions by 2035, with new financing pledges for developing nations.","ماحولیاتی سربراہی اجلاس عالمی معاہدے پر اختتام پذیر","190 ممالک کے مندوبین نے 2035 تک اخراج میں کمی کے فریم ورک پر اتفاق کیا؛ ترقی پذیر ممالک کے لیے نئے مالی وعدے بھی شامل ہیں۔","Reuters","https://www.reuters.com","2 hours ago","2 گھنٹے قبل"),
@@ -496,29 +517,41 @@ function ratesBoard(){
   </section>`;
 }
 
-let adIdx = 0, adPaused = false, adTimer = null;
-function adImages(){ const a = ADS[0]; return (a && Array.isArray(a.images) && a.images.length) ? a.images : null; }
+let adIdx = 0, adPaused = false, adTimer = null, adCurKey = null;
+function adImages(){ const a = adCurrent(); return (a && Array.isArray(a.images) && a.images.length) ? a.images : null; }
+function adMediaTag(src, alt){
+  return /\.(mp4|webm)$/i.test(src)
+    ? `<video src="${esc(src)}" autoplay muted loop playsinline></video>`
+    : `<img src="${esc(src)}" alt="${esc(alt)}">`;
+}
 function adShow(i){
-  const imgs = adImages(), el = $('ad-img');
+  const a = adCurrent(), imgs = adImages(), el = $('ad-media');
   if(!imgs || !el) return;
   adIdx = ((i % imgs.length) + imgs.length) % imgs.length;
-  el.src = imgs[adIdx];
+  el.innerHTML = adMediaTag(imgs[adIdx], a.t[lang]);
   const dots = $('ad-dots');
   if(dots) [...dots.children].forEach((d,k)=>d.className = k===adIdx ? 'on' : '');
 }
 function startAdTimer(){
   if(adTimer) clearInterval(adTimer);
-  if(adImages()) adTimer = setInterval(()=>{ if(!adPaused) adShow(adIdx+1); }, 5000);
+  const a = adCurrent(), secs = (a && +a.seconds > 0) ? +a.seconds : 5;
+  if(adImages()) adTimer = setInterval(()=>{ if(!adPaused) adShow(adIdx+1); }, secs*1000);
 }
+setInterval(()=>{  /* start/stop ads exactly on their schedule while the page is open */
+  const a = adCurrent(), key = a.slug || a.t.en;
+  if(key !== adCurKey) render();
+}, 60000);
 function adsBox(){
-  const a = ADS[0];
+  const a = adCurrent();
   if(!a) return '';
+  const key = a.slug || a.t.en;
+  if(key !== adCurKey){ adCurKey = key; adIdx = 0; }
   const title = (a.url && a.url!=="#")
     ? `<a href="${esc(a.url)}" target="_blank" rel="noopener sponsored">${esc(a.t[lang])}</a>`
     : esc(a.t[lang]);
   const imgs = adImages();
   const slides = imgs ? `<div class="adslides">
-      <img id="ad-img" src="${esc(imgs[adIdx % imgs.length])}" alt="${esc(a.t[lang])}">
+      <span id="ad-media">${adMediaTag(imgs[adIdx % imgs.length], a.t[lang])}</span>
       <button id="ad-prev" class="adnav" aria-label="${lang==='ur'?'پچھلی تصویر':'Previous picture'}">‹</button>
       <button id="ad-next" class="adnav next" aria-label="${lang==='ur'?'اگلی تصویر':'Next picture'}">›</button>
       <button id="ad-pause" class="adpause" aria-label="${lang==='ur'?'روکیں / چلائیں':'Pause / play'}">${adPaused?'▶':'⏸'}</button>
@@ -729,7 +762,7 @@ render();
     WEATHER.cities = w.cities; WEATHER.advisory = w.advisory || null;
     LIVE.weather = w; changed = true;
   }
-  if(ads && Array.isArray(ads.slots) && ads.slots.length){ ADS.length = 0; ads.slots.forEach(s=>ADS.push(s)); changed = true; }
+  if(ads && Array.isArray(ads.slots) && ads.slots.length){ ADS = ads.slots; changed = true; }
   if(eds && Array.isArray(eds.items) && eds.items.length){ EDITORIALS = eds.items; changed = true; }
   if(kev && Array.isArray(kev.exams) && kev.exams.length){ KIDS_EVENTS = kev; changed = true; }
   if(circ && Array.isArray(circ.items) && circ.items.length){ CIRCULARS.length = 0; circ.items.forEach(c=>CIRCULARS.push(c)); changed = true; }

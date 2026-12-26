@@ -1,28 +1,41 @@
 #!/usr/bin/env python3
-"""Aam Awam Telegram inbox (@aam_awam_bot).
+"""Aam Awam Telegram inbox and ad manager (@aam_awam_bot).
 
-Readers message the bot with feedback, ad quotation requests, editorials or
-letters. Each run this script:
-  1. collects new messages (getUpdates),
-  2. forwards each one to the owner's private Telegram chat, labelled by kind,
-  3. sends the writer a bilingual confirmation.
+PUBLIC readers message the bot with feedback, ad quotation requests, editorials
+or letters: each is forwarded to the owner's private chat and the writer gets a
+bilingual confirmation. Submissions are never written into the public repo.
 
-Submissions are NEVER written into the public repository — they go only to the
-owner's chat. Only the last processed update id is stored (data/tg_state.json).
+The OWNER (messages from TELEGRAM_OWNER_CHAT_ID only) also manages the site's
+ad slots from Telegram:
 
-Secrets (GitHub repo -> Settings -> Secrets -> Actions):
-  TELEGRAM_BOT_TOKEN       from @BotFather
-  TELEGRAM_OWNER_CHAT_ID   your own chat id (message the bot, then this script's
-                           first run prints it in the Actions log if unset)
+  /ad list                         -> current slots and schedules
+  /ad stop <slug>                  -> stop displaying that ad now
+  /ad <slug>                       -> create/replace an ad; attach 1+ photos or
+      from: 2026-12-27                a video (album captions count). Media is
+      to: 2027-01-10                  auto-fitted to the standard 900x500 banner
+      hours: 8-22                     (videos: max 30s, muted). Display runs
+      seconds: 5                      only inside from/to dates and the daily
+      title: WAY Paints               hour window (Pakistan time) and stops by
+      title_ur: ...                   itself when expired, until reset.
+      text: ... / text_ur: ...
+
+Commands are read on the hourly run; the schedule itself is enforced by the
+site every minute, so start/stop is exact.
 """
 import json
 import os
+import re
+import subprocess
 import sys
+from datetime import datetime, timedelta, timezone
 
 import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "data", "tg_state.json")
+ADS_JSON = os.path.join(ROOT, "data", "manual", "ads.json")
+ADS_DIR = os.path.join(ROOT, "data", "manual", "ads")
+BANNER_W, BANNER_H, VIDEO_MAX_S = 900, 500, 30
 
 KINDS = [
     ("ad",        ["ad", "ads", "advert", "quotation", "اشتہار", "نرخ"]),
@@ -33,11 +46,12 @@ KINDS = [
 LABELS = {"ad": "📢 AD QUOTATION REQUEST", "editorial": "📝 EDITORIAL SUBMISSION",
           "letter": "✉️ LETTER TO THE EDITOR", "feedback": "💬 FEEDBACK",
           "message": "📨 MESSAGE"}
-
 CONFIRM = ("شکریہ! آپ کا پیغام عام عوام ڈیسک کو موصول ہو گیا ہے۔ "
            "اداریہ یا مراسلہ منظوری کے بعد آپ کے نام اور تاریخ کے ساتھ شائع ہوگا۔\n\n"
            "Thank you! Your message has reached the Aam Awam desk. "
            "An editorial or letter, once approved, is published with your name and date.")
+WELCOME = ("عام عوام میں خوش آمدید! پیغام کے شروع میں لکھیے: «فیڈبیک»، «اشتہار»، «اداریہ» یا «مراسلہ» — پھر اپنا نام، شہر اور بات۔\n\n"
+           "Welcome to Aam Awam! Begin your message with: \"Feedback\", \"Ad\", \"Editorial\" or \"Letter\" — then your name, city and your text.")
 
 
 def log(msg):
@@ -52,6 +66,159 @@ def kind_of(text):
     return "message"
 
 
+# ---------- owner ad commands ----------
+
+def parse_ad_command(text):
+    """First line '/ad', '/ad list', '/ad stop slug' or '/ad slug'; later lines key: value."""
+    lines = [l.strip() for l in (text or "").splitlines() if l.strip()]
+    if not lines or not lines[0].lower().startswith("/ad"):
+        return None
+    head = lines[0].split()
+    cmd = {"action": "set", "slug": None, "fields": {}}
+    if len(head) > 1 and head[1].lower() == "list":
+        cmd["action"] = "list"
+        return cmd
+    if len(head) > 1 and head[1].lower() == "stop":
+        cmd["action"] = "stop"
+        cmd["slug"] = head[2].lower() if len(head) > 2 else None
+        return cmd
+    if len(head) > 1:
+        cmd["slug"] = re.sub(r"[^a-z0-9-]", "-", head[1].lower())[:40]
+    for line in lines[1:]:
+        m = re.match(r"([a-z_]+)\s*[:=]\s*(.+)", line, re.I)
+        if m:
+            cmd["fields"][m.group(1).lower()] = m.group(2).strip()
+    return cmd
+
+
+def load_ads():
+    try:
+        with open(ADS_JSON, encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return {"slots": []}
+
+
+def save_ads(data):
+    os.makedirs(os.path.dirname(ADS_JSON), exist_ok=True)
+    with open(ADS_JSON, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=1)
+
+
+def to_banner_image(src, dst):
+    from PIL import Image
+    im = Image.open(src).convert("RGB")
+    im.thumbnail((BANNER_W, BANNER_H))
+    canvas = Image.new("RGB", (BANNER_W, BANNER_H), (255, 255, 255))
+    canvas.paste(im, ((BANNER_W - im.width) // 2, (BANNER_H - im.height) // 2))
+    canvas.save(dst, quality=85)
+
+
+def to_banner_video(src, dst):
+    vf = (f"scale={BANNER_W}:{BANNER_H}:force_original_aspect_ratio=decrease,"
+          f"pad={BANNER_W}:{BANNER_H}:(ow-iw)/2:(oh-ih)/2:white")
+    subprocess.run(["ffmpeg", "-y", "-i", src, "-t", str(VIDEO_MAX_S), "-vf", vf,
+                    "-an", "-movflags", "+faststart", dst],
+                   check=True, capture_output=True, timeout=300)
+
+
+def download_tg_file(api, token, file_id, dst):
+    r = requests.get(f"{api}/getFile", params={"file_id": file_id}, timeout=30)
+    r.raise_for_status()
+    path = r.json()["result"]["file_path"]
+    with requests.get(f"https://api.telegram.org/file/bot{token}/{path}", timeout=120, stream=True) as resp:
+        resp.raise_for_status()
+        with open(dst, "wb") as fh:
+            for chunk in resp.iter_content(1 << 16):
+                fh.write(chunk)
+
+
+def describe_slot(s):
+    sc = s.get("schedule") or {}
+    return (f"• {s.get('slug','?')}: {len(s.get('images',[]))} media, "
+            f"{s.get('seconds',5)}s/slide, {sc.get('from','…')} → {sc.get('to','…')}, "
+            f"hours {sc.get('hours','0-24')} PKT")
+
+
+def handle_owner_ads(api, token, owner, owner_msgs):
+    """owner_msgs: list of this run's messages from the owner's chat that start an
+    /ad command or belong to its media album. Returns reply text or None."""
+    cmd, media = None, []
+    for msg in owner_msgs:
+        text = msg.get("text") or msg.get("caption") or ""
+        parsed = parse_ad_command(text)
+        if parsed:
+            cmd = parsed
+        if msg.get("photo"):
+            media.append(("photo", msg["photo"][-1]["file_id"]))
+        for key in ("video", "animation"):
+            if msg.get(key):
+                media.append(("video", msg[key]["file_id"]))
+    if not cmd:
+        return None
+    ads = load_ads()
+    if cmd["action"] == "list":
+        slots = ads.get("slots", [])
+        return "Ad slots:\n" + ("\n".join(describe_slot(s) for s in slots) if slots else "(none)")
+    if cmd["action"] == "stop":
+        for s in ads.get("slots", []):
+            if s.get("slug") == cmd["slug"]:
+                s.setdefault("schedule", {})["to"] = (datetime.now(timezone.utc) - timedelta(days=1)).strftime("%Y-%m-%d")
+                save_ads(ads)
+                return f"Stopped '{cmd['slug']}'. It no longer displays; send /ad {cmd['slug']} with new dates to reset."
+        return f"No slot named '{cmd['slug']}'. Send /ad list to see slots."
+    if not cmd["slug"]:
+        return "Give the ad a name: /ad <name>, e.g. /ad way-paints"
+    f = cmd["fields"]
+    os.makedirs(ADS_DIR, exist_ok=True)
+    files = []
+    for i, (mtype, file_id) in enumerate(media[:10], 1):
+        try:
+            raw = os.path.join(ADS_DIR, f"_raw_{i}")
+            download_tg_file(api, token, file_id, raw)
+            if mtype == "photo":
+                out = f"{cmd['slug']}-{i}.jpg"
+                to_banner_image(raw, os.path.join(ADS_DIR, out))
+            else:
+                out = f"{cmd['slug']}-{i}.mp4"
+                to_banner_video(raw, os.path.join(ADS_DIR, out))
+            os.remove(raw)
+            files.append(f"data/manual/ads/{out}")
+        except Exception as exc:
+            log(f"media {i} failed: {exc}")
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    slot = next((s for s in ads.get("slots", []) if s.get("slug") == cmd["slug"]), None)
+    if not slot:
+        slot = {"slug": cmd["slug"], "url": "#"}
+        ads.setdefault("slots", []).insert(0, slot)
+    title = f.get("title") or (slot.get("t") or {}).get("en") or cmd["slug"].replace("-", " ").title()
+    slot["t"] = {"en": title, "ur": f.get("title_ur") or (slot.get("t") or {}).get("ur") or title}
+    text_en = f.get("text") or (slot.get("s") or {}).get("en") or ""
+    slot["s"] = {"en": text_en, "ur": f.get("text_ur") or (slot.get("s") or {}).get("ur") or text_en}
+    if files:
+        slot["images"] = files
+    try:
+        slot["seconds"] = max(2, min(60, int(f.get("seconds", slot.get("seconds", 5)))))
+    except ValueError:
+        slot["seconds"] = 5
+    old = slot.get("schedule") or {}
+    hours = f.get("hours", old.get("hours", "0-24"))
+    if not re.match(r"^\d{1,2}\s*-\s*\d{1,2}$", hours):
+        hours = "0-24"
+    slot["schedule"] = {"from": f.get("from", old.get("from", today)),
+                        "to": f.get("to", old.get("to", today)),
+                        "hours": hours}
+    # updated slot goes first so it takes the display slot while active
+    ads["slots"] = [slot] + [s for s in ads["slots"] if s is not slot]
+    save_ads(ads)
+    return (f"Ad '{cmd['slug']}' saved ✔\n{len(files) or len(slot.get('images', []))} media (banner {BANNER_W}×{BANNER_H}), "
+            f"{slot['seconds']}s per slide\nDisplays {slot['schedule']['from']} → {slot['schedule']['to']}, "
+            f"hours {slot['schedule']['hours']} (Pakistan time), then stops by itself.\n"
+            f"It goes live when this run's data deploys (a few minutes).")
+
+
+# ---------- main ----------
+
 def main():
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     owner = os.environ.get("TELEGRAM_OWNER_CHAT_ID", "").strip()
@@ -65,7 +232,6 @@ def main():
             offset = json.load(fh).get("offset", 0)
     except Exception:
         offset = 0
-
     try:
         r = requests.get(f"{api}/getUpdates", params={"offset": offset, "timeout": 0}, timeout=30)
         r.raise_for_status()
@@ -74,7 +240,7 @@ def main():
         log(f"getUpdates failed ({exc}); will retry next hour.")
         sys.exit(0)
 
-    handled = 0
+    handled, owner_msgs = 0, []
     for upd in updates:
         offset = max(offset, upd["update_id"] + 1)
         msg = upd.get("message") or upd.get("edited_message")
@@ -82,26 +248,26 @@ def main():
             continue
         chat_id = msg["chat"]["id"]
         frm = msg.get("from", {})
-        name = " ".join(x for x in (frm.get("first_name"), frm.get("last_name")) if x) or "—"
-        uname = f"@{frm['username']}" if frm.get("username") else "no username"
         text = msg.get("text") or msg.get("caption") or ""
+        if owner and str(chat_id) == owner:
+            if text.lower().lstrip().startswith("/ad") or msg.get("photo") or msg.get("video") or msg.get("animation"):
+                owner_msgs.append(msg)
+                continue
         if text.strip() == "/start":
             try:
-                requests.post(f"{api}/sendMessage", json={"chat_id": chat_id, "text":
-                    "عام عوام میں خوش آمدید! پیغام کے شروع میں لکھیے: «فیڈبیک»، «اشتہار»، «اداریہ» یا «مراسلہ» — پھر اپنا نام، شہر اور بات۔\n\n"
-                    "Welcome to Aam Awam! Begin your message with: \"Feedback\", \"Ad\", \"Editorial\" or \"Letter\" — then your name, city and your text."},
-                    timeout=20)
+                requests.post(f"{api}/sendMessage", json={"chat_id": chat_id, "text": WELCOME}, timeout=20)
             except Exception as exc:
                 log(f"welcome reply failed: {exc}")
             continue
         if not text.strip():
             continue
         kind = kind_of(text)
+        name = " ".join(x for x in (frm.get("first_name"), frm.get("last_name")) if x) or "—"
+        uname = f"@{frm['username']}" if frm.get("username") else "no username"
         if owner:
             try:
                 head = f"{LABELS[kind]}\nFrom: {name} ({uname}, id {frm.get('id')})\n{'—' * 20}\n"
-                requests.post(f"{api}/sendMessage",
-                              json={"chat_id": owner, "text": (head + text)[:4000]}, timeout=20)
+                requests.post(f"{api}/sendMessage", json={"chat_id": owner, "text": (head + text)[:4000]}, timeout=20)
             except Exception as exc:
                 log(f"forward to owner failed: {exc}")
         else:
@@ -113,10 +279,22 @@ def main():
             log(f"confirmation failed: {exc}")
         handled += 1
 
+    if owner_msgs:
+        try:
+            reply = handle_owner_ads(api, token, owner, owner_msgs)
+        except Exception as exc:
+            reply = f"Ad command failed: {exc}"
+            log(reply)
+        if reply:
+            try:
+                requests.post(f"{api}/sendMessage", json={"chat_id": owner, "text": reply[:4000]}, timeout=20)
+            except Exception as exc:
+                log(f"owner reply failed: {exc}")
+
     os.makedirs(os.path.dirname(STATE), exist_ok=True)
     with open(STATE, "w", encoding="utf-8") as fh:
         json.dump({"offset": offset}, fh)
-    log(f"Handled {handled} submission(s); offset now {offset}.")
+    log(f"Handled {handled} submission(s), {len(owner_msgs)} owner ad message(s); offset now {offset}.")
 
 
 if __name__ == "__main__":

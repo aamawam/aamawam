@@ -37,10 +37,28 @@ after your approval) · DIY.
 
 ## Owner-only controls (the agent never writes to `data/manual/`)
 
-- **Ads & third-party links:** only `data/manual/ads.json`. The site has no
-  posting/comment/submission feature of any kind, and only people with write
-  access to this repository (you) can change it. Add no collaborators and ads
-  stay yours alone.
+- **Ads & third-party links:** only `data/manual/ads.json` — edited by hand or
+  **from Telegram** (commands accepted from your TELEGRAM_OWNER_CHAT_ID only).
+  Send the bot pictures/a video with a caption:
+
+  ```
+  /ad way-paints
+  from: 2026-12-27
+  to: 2027-01-10
+  hours: 8-22
+  seconds: 5
+  title: WAY Paints — every colour with us
+  title_ur: وے پینٹس — ہر رنگ ہمارے سنگ
+  text: Contact: 0300-6069091
+  text_ur: رابطہ: 0300-6069091
+  ```
+
+  Media is auto-fitted to the standard 900×500 banner (videos ≤30s, muted,
+  looping). `/ad stop <name>` stops an ad; `/ad list` shows all slots. The
+  command is picked up on the hourly run; display itself starts and stops
+  exactly on the from/to dates and daily hour window (Pakistan time), and an
+  expired ad stays stored but hidden until you reset it with new dates. The
+  site has no posting/comment feature of any kind — only you can place ads.
 - **Editorials & letters:** `data/manual/editorials.json`. Readers submit via
   the Telegram bot (below); you review, then paste approved pieces here with
   the writer's name, city and date — adding the entry *is* the approval.
