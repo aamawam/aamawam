@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-26T19:39:36.199951+00:00",
+ "updated": "2026-12-26T20:38:24.935694+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Ukraine-Russia war latest: Zelensky warns of Moscow ‘stockpiling missiles’ for major attack before new year",
+   "s": "The Ukrainian president said Kyiv’s intelligence was reporting on Russian preparations for a ‘massive attack’",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-ceasefire-putin-zelensky-missiles-b3108530.html",
+   "date": "2026-12-26T20:27:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "CAIR condemns ‘myth’ of Gaza ceasefire after Israeli attacks kill 7 Palestinians",
+   "s": "Washington-based Muslim civil rights organization urges international mediators, US government to ensure immediate and permanent end to violence",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/cair-condemns-myth-of-gaza-ceasefire-after-israeli-attacks-kill-7-palestinians/4172081",
+   "date": "2026-12-26T20:14:13+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Upcycling to slow down at tree changer's South Gippsland farm",
+   "s": "Living her best, low-cost, luscious life, tree changer Natasha Wood is creating an organic flower farm, events and accommodation business almost entirely from recycled, upcycled and repurposed materials.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
+   "date": "2026-12-26T20:13:06+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Prince Harry shares emotional message as he returns to US",
+   "s": "Prince Harry shares emotional message as he returns to US Prince Harry may be back in California for Christmas, but his latest message suggests he's not slowing down when it comes to the cause closest to his heart. The Duke of Sussex has…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696654-prince-harry-shares-emotional-message-as-he-returns-to-us",
+   "date": "2026-12-26T20:12:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Bahrain’s king appoints son Nasser as first deputy prime minister",
+   "s": "Nasser bin Hamad Al Khalifa will also serve as national security adviser under royal decree",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/bahrain-s-king-appoints-son-nasser-as-first-deputy-prime-minister/4172077",
+   "date": "2026-12-26T20:10:29+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "English import takes screamer to help Stars in Boxing Day BBL upset",
+   "s": "Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
+   "date": "2026-12-26T20:09:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli army claims it targeted senior Hezbollah military member in Mount Lebanon",
+   "s": "Israeli airstrike targeted residential apartment in Doha al-Hoss, south of Beirut, Anadolu correspondent says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-army-claims-it-targeted-senior-hezbollah-military-member-in-mount-lebanon/4172076",
+   "date": "2026-12-26T20:07:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Liverpool held to 1-1 draw by Hull City in Premier League",
+   "s": "Tigers extend unbeaten home run as Reds suffer setback in title chase",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/sports/liverpool-held-to-1-1-draw-by-hull-city-in-premier-league/4172074",
+   "date": "2026-12-26T20:06:56+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Security",
+   "t": "KP governor Kundi says ex-CM Afridi remains in safe custody, trial underway in May 9 case",
+   "s": "KP Governor Faisal Karim Kundi speaks alongside former KP chief minister Sohail Afridi during a joint press conference in Peshawar on May 18, 2026. — Screengrab via Facebook/Muhammad Sohail AfridiKundi claims terrorism has declined 41% in…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696649-kp-governor-kundi-says-former-cm-sohail-afridi-in-safe-custody-trial-underway-in-may-9-case",
+   "date": "2026-12-26T20:00:25+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+   "s": "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an…",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+   "date": "2026-12-26T19:40:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
@@ -323,6 +424,16 @@
    "lang": "ur"
   },
   {
+   "cat": "عالمی",
+   "t": "ہم پھر وہیں کھڑے ہیں جہاں سے چلے تھے",
+   "s": "آج ہر جماعت سمجھتی ہے کہ محب وطن صرف وہی ہے، باقی سب غدار ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851328/we-are-back-where-we-started-2851328",
+   "date": "2026-12-26T15:21:55+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Security",
    "t": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
    "s": "PTI Chairman Barrister Gohar Ali Khan on Saturday accused India of fomenting terrorism in Pakistan and called on the federal government to bring all proscribed terrorist groups to justice. The remarks came during Gohar’s visit to Bara…",
@@ -332,6 +443,16 @@
    "top": "terror",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "بنیادی ہنر (دوسرا اور آخری حصہ)",
+   "s": "کئی مواقع آئیں گے جب آپ کو ایک دوسرے کے بارے میں جاننے کا موقع ملے گا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851327/fundamental-skills-second-and-final-part-2851327",
+   "date": "2026-12-26T15:14:46+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "عالمی",
@@ -354,6 +475,37 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "نئے صوبے، کراچی کی سیاسی قوتیں متحرک",
+   "s": "ایم کیو ایم پاکستان نئے صوبوں اور انتظامی اکائیوں کو بنیادی حل قرار دے رہی ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851325/political-forces-in-karachi-new-province-mobilized-2851325",
+   "date": "2026-12-26T15:06:50+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "سیاست",
+   "t": "بے نظیر بھٹو کی برسی، ملک میں سیاسی رواداری، تحمل و برداشت جیسی مثبت اقدار کو فروغ دیں گے، وزیراعظم",
+   "s": "وزیراعظم شہباز شریف کا بے نظیر بھٹو کی 19ویں برسی کے موقع پر پیغام، سابق وزیراعظم کی خدمات اور سیاست کو خراج تحسین",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851324/pm-shahbaz-sharif-statment-benazir-bhutto-19th-death-anniversary-2851324",
+   "date": "2026-12-26T15:02:43+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "گریویٹی ڈِیپ",
+   "s": "اصل آزادی معاشی آزادی ہوتی ہے جو بدقسمتی سے عوام کو میسر نہیں ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851322/gravity-dip-2851322",
+   "date": "2026-12-26T15:01:55+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Computer simulations challenge the idea that the womb is completely dark",
    "s": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
@@ -362,6 +514,36 @@
    "date": "2026-12-26T15:00:01+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "کراچی، گھر میں دھواں بھرنے سے خاتون جاں بحق",
+   "s": "فائر بریگیڈ کے عملے نے سخت جدوجہد کے بعد آگ پر قابو پالیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851321/karachi-woman-dies-after-house-fills-with-smoke-2851321",
+   "date": "2026-12-26T14:58:34+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "گلستان جوہر: گھر میں گیس لیکج دھماکے سے ماں اور دو بچے زخمی",
+   "s": "دھماکے کی شدت اس قدر زیادہ تھی کہ علاقہ مکین گھروں سے باہر نکل آئے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851320/gulistan-e-johar-mother-and-two-children-injured-in-gas-leak-explosion-at-home-2851320",
+   "date": "2026-12-26T14:54:38+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "صوبائی خود مختاری اور بہتر حکمرانی",
+   "s": "کراچی کی علیحدگی سے سندھ کو سیاسی اور معاشی طور پر بہت بڑا نقصان پہنچا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851319/provincial-autonomy-and-better-governance-2851319",
+   "date": "2026-12-26T14:54:14+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "Education",
@@ -411,6 +593,16 @@
    "url": "https://www.brecorder.com/news/40455400/president-assents-to-four-bills-amendment-in-federal-shariat-court-service-rules",
    "date": "2026-12-26T14:23:33+00:00",
    "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "20 rescued after iron bridge collapses in AJK's Neelum Valley",
+   "s": "Bridge at Sharda resort suddenly gave way while people were working on it, causing them to plunge into icy river",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647526/20-rescued-after-iron-bridge-collapses-in-ajks-neelum-valley",
+   "date": "2026-12-26T14:23:00+00:00",
    "sec": "pakistan",
    "lang": "en"
   },
