@@ -70,7 +70,11 @@ def _kw_re(word):
     and 'rabi' no longer matches 'Arabia'."""
     rex = _KW_RE.get(word)
     if rex is None:
-        rex = re.compile(r"(?<!\w)" + re.escape(word.lower()) + r"(?!\w)")
+        if re.search(r"[\u0600-\u06FF]", word):
+            # Urdu: left word boundary only, so کرکٹر also matches کرکٹرز / کرکٹروں
+            rex = re.compile(r"(?<!\w)" + re.escape(word))
+        else:
+            rex = re.compile(r"(?<!\w)" + re.escape(word.lower()) + r"(?!\w)")
         _KW_RE[word] = rex
     return rex
 
