@@ -1,6 +1,137 @@
 {
- "updated": "2026-12-27T19:40:35.397915+00:00",
+ "updated": "2026-12-27T20:38:37.019260+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
+   "date": "2026-12-27T20:38:01.222186+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Concert stampede kills 21 people in Cameroon",
+   "s": "The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+   "date": "2026-12-27T20:35:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "This remote public pool servicing a region bigger than Victoria could close",
+   "s": "Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522",
+   "date": "2026-12-27T20:33:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
+   "s": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+   "date": "2026-12-27T20:32:06+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+   "s": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+   "date": "2026-12-27T20:29:48+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Astronauts complete 2nd 6-hour spacewalk to repair space station cooling system",
+   "s": "NASA, Canadian Space Agency astronauts install replacement pump, with third spacewalk planned for Tuesday at earliest",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755",
+   "date": "2026-12-27T20:27:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry",
+   "s": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry Ashley Park and Lucien Laviscount might have fans rooting for Mindy Chen and Alfie in Emily in Paris, but their real-life friendship deserves some credit for making…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696730-ashley-park-reveals-real-life-secret-behind-alfie-and-mindys-chemistry",
+   "date": "2026-12-27T20:27:10+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sudan's Burhan vows to expel RSF from eastern Gedaref state amid tensions with Ethiopia",
+   "s": "Sudanese leader urges armed groups to lay down weapons, says country needs ‘reconstruction, not death and destruction’",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/africa/sudans-burhan-vows-to-expel-rsf-from-eastern-gedaref-state-amid-tensions-with-ethiopia/4172752",
+   "date": "2026-12-27T20:24:29+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Google tightens restrictions on use of Gemini to break encryption",
+   "s": "AI developer rolls out safeguards amid growing risks to cryptographic systems protecting private communications, financial services and internet infrastructure",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/science-technology/google-tightens-restrictions-on-use-of-gemini-to-break-encryption/4172749",
+   "date": "2026-12-27T20:22:57+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Sex change could protect anemonefish populations against extinction risk, study finds",
+   "s": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+   "date": "2026-12-27T20:20:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report",
+   "s": "US rules out immediate relief from sanctions, blockade, says it will no longer communicate through mediators, according to secret letter",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/us-urged-iran-to-hold-direct-talks-within-days-to-avoid-escalation-report/4172740",
+   "date": "2026-12-27T20:14:23+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Hugh Jackman reveals one of his favourite movies he's ever done",
+   "s": "Hugh Jackman reveals one of his favourite movies he's ever done Hugh Jackman’s career has been defined by wide-ranging roles, from Marvel’s Wolverine to historical figures. But one of his favourite roles was a more low-key one. The Golden…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696729-hugh-jackman-reveals-one-of-his-favourite-movies-hes-ever-done",
+   "date": "2026-12-27T20:12:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Mercury drops to -12ºC in Kalat, -5°C in Quetta as cold winds sweep through Balochistan",
+   "s": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054179/mercury-drops-to-12oc-in-kalat-5c-in-quetta-as-cold-winds-sweep-through-balochistan",
+   "date": "2026-12-27T20:04:38+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
@@ -532,6 +663,16 @@
    "date": "2026-12-27T15:26:00+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "’’جیفری ایپسٹین کے چُنگل میں‘‘",
+   "s": "بدنام زمانہ مجرم کے بے رحم پنجے میں پھنسی روسی لڑکی کی رونگٹے کھڑے کر دینے والی عبرت اثر داستان",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851445/jeffrey-epstein-ke-changul-mein-2851445",
+   "date": "2026-12-27T15:22:56+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Science",

@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-27T19:40:35.403709+00:00",
+ "updated": "2026-12-27T20:38:37.024391+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
-     "date": "2026-12-27T19:39:59.595045+00:00"
-    },
     {
      "cat": "World",
      "t": "Stronger cryptography is key to building US alliances in Asia and beyond",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
-     "date": "2026-12-27T19:39:59.594576+00:00"
+     "date": "2026-12-27T20:38:01.223483+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence",
-     "date": "2026-12-27T19:39:59.594116+00:00"
+     "date": "2026-12-27T20:38:01.223034+00:00"
     },
     {
      "cat": "World",
@@ -33,74 +25,90 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
-     "date": "2026-12-27T19:39:59.593663+00:00"
+     "date": "2026-12-27T20:38:01.222610+00:00"
     },
     {
      "cat": "World",
-     "t": "Polls close in Serbia's presidential election with student-backed candidate seen as favorite",
-     "s": "Serbia began counting votes Sunday in a presidential election in which Radomir Saicic, a chemistry professor backed by a student-led movement, is widely seen as the front-runner two months after the movement's victory over long-ruling…",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-     "date": "2026-12-27T19:33:40+00:00"
+     "t": "Foreign buyers snap up Japan companies at record pace in 2026",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
+     "date": "2026-12-27T20:38:01.222186+00:00"
     },
     {
      "cat": "World",
-     "t": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-     "s": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-     "date": "2026-12-27T19:33:03+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Boat capsizes off Ecuador, leaving 6 dead amid El Nino rains",
-     "s": "3 remain missing off Esmeraldas province as Ecuadorian police, military continue search and rescue operations",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/boat-capsizes-off-ecuador-leaving-6-dead-amid-el-nino-rains/4172707",
-     "date": "2026-12-27T19:32:14+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "'Emily in Paris' star reveals Sylvie's surprising love-life decision in finale",
-     "s": "'Emily in Paris' star reveals Sylvie's surprising love-life decision in finale Sylvie Grateau may have had two wealthy men competing for her attention in the Emily in Paris finale, but neither was going to convince her to put her own…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696727-emily-in-paris-star-reveals-sylvies-surprising-love-life-decision-in-finale",
-     "date": "2026-12-27T19:31:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Chip bill makes Chinese attack on Taiwan 'inevitable,' White House tells Republicans: Report",
-     "s": "Fresh doubts cloud US President Donald Trump's pledge to sign measure tightening AI exports after Beijing threatened retaliation",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/asia-pacific/chip-bill-makes-chinese-attack-on-taiwan-inevitable-white-house-tells-republicans-report/4172706",
-     "date": "2026-12-27T19:29:47+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Houthis launch 14 ballistic missiles, several drones toward Yemen's Taiz: Army",
-     "s": "Army says 1 missile struck market, warns of continued attacks targeting civilians, civilian infrastructure",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/houthis-launch-14-ballistic-missiles-several-drones-toward-yemens-taiz-army/4172705",
-     "date": "2026-12-27T19:28:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Communal clashes leave 120 dead in South Sudan's Warrap state",
-     "s": "Violence involved two separate incidents in Tonj North County, official says",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/africa/communal-clashes-leave-120-dead-in-south-sudans-warrap-state/4172704",
-     "date": "2026-12-27T19:27:22+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "'Second home' for Sydney youth could soon close its doors",
-     "s": "A youth hub that provides food, support and a safe space for many young people in Sydney's inner west is under threat due to insecure funding.",
+     "t": "Concert stampede kills 21 people in Cameroon",
+     "s": "The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120",
-     "date": "2026-12-27T19:24:32+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
+     "date": "2026-12-27T20:35:02+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "This remote public pool servicing a region bigger than Victoria could close",
+     "s": "Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522",
+     "date": "2026-12-27T20:33:41+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+     "s": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+     "date": "2026-12-27T20:29:48+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Astronauts complete 2nd 6-hour spacewalk to repair space station cooling system",
+     "s": "NASA, Canadian Space Agency astronauts install replacement pump, with third spacewalk planned for Tuesday at earliest",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755",
+     "date": "2026-12-27T20:27:24+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Sudan's Burhan vows to expel RSF from eastern Gedaref state amid tensions with Ethiopia",
+     "s": "Sudanese leader urges armed groups to lay down weapons, says country needs ‘reconstruction, not death and destruction’",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/africa/sudans-burhan-vows-to-expel-rsf-from-eastern-gedaref-state-amid-tensions-with-ethiopia/4172752",
+     "date": "2026-12-27T20:24:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Google tightens restrictions on use of Gemini to break encryption",
+     "s": "AI developer rolls out safeguards amid growing risks to cryptographic systems protecting private communications, financial services and internet infrastructure",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/science-technology/google-tightens-restrictions-on-use-of-gemini-to-break-encryption/4172749",
+     "date": "2026-12-27T20:22:57+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report",
+     "s": "US rules out immediate relief from sanctions, blockade, says it will no longer communicate through mediators, according to secret letter",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/us-urged-iran-to-hold-direct-talks-within-days-to-avoid-escalation-report/4172740",
+     "date": "2026-12-27T20:14:23+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Hugh Jackman reveals one of his favourite movies he's ever done",
+     "s": "Hugh Jackman reveals one of his favourite movies he's ever done Hugh Jackman’s career has been defined by wide-ranging roles, from Marvel’s Wolverine to historical figures. But one of his favourite roles was a more low-key one. The Golden…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696729-hugh-jackman-reveals-one-of-his-favourite-movies-hes-ever-done",
+     "date": "2026-12-27T20:12:00+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "’’جیفری ایپسٹین کے چُنگل میں‘‘",
+     "s": "بدنام زمانہ مجرم کے بے رحم پنجے میں پھنسی روسی لڑکی کی رونگٹے کھڑے کر دینے والی عبرت اثر داستان",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851445/jeffrey-epstein-ke-changul-mein-2851445",
+     "date": "2026-12-27T15:22:56+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "بیتے برس کے نوبیل فاتحین",
@@ -132,14 +140,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851436/poora-saal-dehakta-mashriq-e-wusta-2851436",
      "date": "2026-12-27T12:28:26+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "راولپنڈیز نے عمر گل کو پی ایس ایل 12 کیلیے بولنگ کوچ مقرر کردیا",
-     "s": "دی پنڈیز نے سوشل میڈیا پر عمر گل کو بولنگ کوچ مقرر کرنے کا اعلان کیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851435/pindiz-has-appointed-umar-gul-as-the-bowling-coach-for-psl-12-2851435",
-     "date": "2026-12-27T12:26:49+00:00"
     },
     {
      "cat": "عالمی",
@@ -202,13 +202,29 @@
   "pakistan": {
    "en": [
     {
-     "cat": "Politics",
-     "t": "Tarar takes exception to 'emotional' PPP speeches against possible Karachi province",
-     "s": "Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional speeches” after they reiterated their firm opposition to the separation of Karachi from Sindh. Tarar’s statement came shortly after President Asif Ali…",
+     "cat": "Pakistan",
+     "t": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
+     "s": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054183/tarar-takes-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
-     "date": "2026-12-27T19:26:04+00:00",
+     "url": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
+     "date": "2026-12-27T20:33:08+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
+     "s": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
+     "date": "2026-12-27T20:32:06+00:00",
      "top": "politics"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Mercury drops to -12ºC in Kalat, -5°C in Quetta as cold winds sweep through Balochistan",
+     "s": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054179/mercury-drops-to-12oc-in-kalat-5c-in-quetta-as-cold-winds-sweep-through-balochistan",
+     "date": "2026-12-27T20:04:38+00:00"
     },
     {
      "cat": "Pakistan",
@@ -219,14 +235,6 @@
      "date": "2026-12-27T18:22:08+00:00"
     },
     {
-     "cat": "Pakistan",
-     "t": "Kalat records -12ºC, Quetta -5°C as cold winds sweep through Balochistan",
-     "s": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054179/kalat-records-12oc-quetta-5c-as-cold-winds-sweep-through-balochistan",
-     "date": "2026-12-27T18:20:34+00:00"
-    },
-    {
      "cat": "Politics",
      "t": "No party should have reservations about seeking public opinion: Tarar",
      "s": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari,…",
@@ -234,14 +242,6 @@
      "url": "https://www.brecorder.com/news/40455511/no-party-should-have-reservations-about-seeking-public-opinion-tarar",
      "date": "2026-12-27T17:33:34+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Chenab in low flood at Punjab headworks after rains, release of water from India",
-     "s": "LAHORE: The Chenab river at Marala, Khanki and Qadirabad headworks was in low flood on Sunday following an increase in its water level due to rainfall in the catchment areas of Pakistan and India and the release of water from India’s Salal…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054143/chenab-in-low-flood-at-punjab-headworks-after-rains-release-of-water-from-india",
-     "date": "2026-12-27T17:15:40+00:00"
     },
     {
      "cat": "Pakistan",
@@ -291,7 +291,7 @@
      "s": "الجزیرہ سے گفتگو میں افغانستان میں طالبان کی عبوری حکومت کے وزیر خارجہ امیر متقی نے پاکستان اور افغانستان کے درمیان کشیدگی کم کرنے کے لیے قطر، ترکی اور سعودی عرب کی ثالثی کی کوششوں کا خیرمقدم کیا ہے۔ انھوں نے پاکستان کے اندر ایک چھوٹے سے…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T19:40:34.888581+00:00",
+     "date": "2026-12-27T20:38:36.316200+00:00",
      "top": "politics"
     },
     {
@@ -408,14 +408,6 @@
      "date": "2026-12-27T15:47:26+00:00"
     },
     {
-     "cat": "Business",
-     "t": "Iran says it will continue nuclear activities 'stronger than before'",
-     "s": "People walk past an anti-US billboard on a street in Tehran, Iran, February 5, 2026. — ReutersIran hasn’t disclosed damage to stock of enriched uranium.IAEA estimates Iran had 440.9kg of uranium enriched to 60%.No negotiations underway on…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696707-iran-says-it-will-continue-nuclear-activities-stronger-than-before",
-     "date": "2026-12-27T14:31:12+00:00"
-    },
-    {
      "cat": "Fuel",
      "t": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
      "s": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart…",
@@ -479,6 +471,22 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry",
+     "s": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry Ashley Park and Lucien Laviscount might have fans rooting for Mindy Chen and Alfie in Emily in Paris, but their real-life friendship deserves some credit for making…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696730-ashley-park-reveals-real-life-secret-behind-alfie-and-mindys-chemistry",
+     "date": "2026-12-27T20:27:10+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Sex change could protect anemonefish populations against extinction risk, study finds",
+     "s": "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html",
+     "date": "2026-12-27T20:20:01+00:00"
+    },
     {
      "cat": "Science",
      "t": "ISS astronauts undertake second spacewalk to replace cooling pump",
@@ -545,14 +553,6 @@
     },
     {
      "cat": "Science",
-     "t": "Astronauts to take second spacewalk to replace ISS cooling pump",
-     "s": "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html",
-     "date": "2026-12-26T20:52:03+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "German voice actors who fear being dubbed out of existence by AI",
      "s": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
      "src": "BBC Technology",
@@ -566,14 +566,6 @@
      "src": "BBC Technology",
      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-25T14:01:20+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Sale of Meta smart glasses banned in Netherlands",
-     "s": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-     "src": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-24T16:40:54+00:00"
     }
    ],
    "ur": [
