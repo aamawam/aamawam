@@ -39,9 +39,9 @@ OUT = os.path.join(ROOT, "data", "news.json")
 
 SECTIONS = ["world", "pakistan", "business", "science", "agri", "kids"]
 ARCHIVE = os.path.join(ROOT, "data", "archive", "agri.json")
-PER_FEED = 15          # entries read per feed
-PER_SECTION = 12       # stories kept per section per language
-SUMMARY_CHARS = 240
+PER_FEED = 18          # entries read per feed
+PER_SECTION = 14       # stories kept per section per language
+SUMMARY_CHARS = 620   # at least a readable paragraph; 'More' links to the source
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36 AamAwamAgent/1.0 (+https://www.aamawam.com; news digest with source attribution)"}
 
 

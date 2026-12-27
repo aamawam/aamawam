@@ -204,6 +204,54 @@
       "lang": "ur",
       "section": "auto",
       "url": "https://www.express.pk/feed/"
+    },
+    {
+      "src": "ScienceDaily",
+      "lang": "en",
+      "section": "science",
+      "url": "https://www.sciencedaily.com/rss/all.xml"
+    },
+    {
+      "src": "Ars Technica",
+      "lang": "en",
+      "section": "science",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "src": "Nature",
+      "lang": "en",
+      "section": "science",
+      "url": "https://www.nature.com/nature.rss"
+    },
+    {
+      "src": "New Scientist",
+      "lang": "en",
+      "section": "science",
+      "url": "https://www.newscientist.com/feed/home/"
+    },
+    {
+      "src": "MIT News",
+      "lang": "en",
+      "section": "science",
+      "url": "https://news.mit.edu/rss/feed"
+    },
+    {
+      "src": "Science News Explores",
+      "lang": "en",
+      "section": "kids",
+      "url": "https://www.snexplores.org/feed"
+    },
+    {
+      "src": "NASA",
+      "lang": "en",
+      "section": "kids",
+      "url": "https://www.nasa.gov/news-release/feed/"
+    },
+    {
+      "src": "Modern Farmer",
+      "lang": "en",
+      "section": "agri",
+      "url": "https://modernfarmer.com/feed/"
     }
   ],
   "section_keywords": {

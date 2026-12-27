@@ -185,7 +185,7 @@ footer p{margin:0 0 6px;}
 const UI = {
  en:{tagline:"News of the people, from the people, for the people",
      notice:"Design prototype — the headlines below are sample content for preview. On the live site, the Aam Awam agent refreshes every section hourly from credited sources.",
-     source:"Source", asPub:"as published", read:"Read at source →", lead:"Top story",
+     source:"Source", asPub:"as published", read:"More →", lead:"Top story",
      dir:"ltr", langBtn:"اردو", other:"ur",
      footer:[["About Aam Awam","Aam Awam (عام عوام) is an automated bilingual news digest. An editorial agent scans credited publications every hour and summarises what matters, in Urdu and English."],
              ["Our sources","Every item names its original publisher and links to it. Summaries reflect reports as published by the source; Aam Awam does not independently verify them. Reviews and DIY guides are Aam Awam originals."],
@@ -194,7 +194,7 @@ const UI = {
      copyright:"© 2026 Aam Awam · aamawam.com — prototype build"},
  ur:{tagline:"عوام کی خبریں، عوام سے، عوام کے لیے",
      notice:"ڈیزائن پروٹوٹائپ — نیچے دی گئی سرخیاں صرف نمونے کے طور پر ہیں۔ اصل ویب سائٹ پر عام عوام ایجنٹ ہر گھنٹے مستند ذرائع سے ہر سیکشن تازہ کرے گا۔",
-     source:"ماخذ", asPub:"بمطابق اصل اشاعت", read:"اصل ماخذ پر پڑھیے ←", lead:"اہم ترین خبر",
+     source:"ماخذ", asPub:"بمطابق اصل اشاعت", read:"مزید پڑھیے ←", lead:"اہم ترین خبر",
      dir:"rtl", langBtn:"English", other:"en",
      footer:[["عام عوام کے بارے میں","عام عوام ایک خودکار دو لسانی خبری خلاصہ ہے۔ ایک ادارتی ایجنٹ ہر گھنٹے مستند اشاعتوں کا جائزہ لے کر اہم خبروں کا خلاصہ اردو اور انگریزی میں پیش کرتا ہے۔"],
              ["ہمارے ذرائع","ہر خبر کے ساتھ اصل اشاعتی ادارے کا نام اور لنک موجود ہے۔ خلاصے اصل ماخذ کی اشاعت کے مطابق ہیں؛ عام عوام ان کی آزادانہ تصدیق نہیں کرتا۔ تبصرے اور 'خود کیجیے' رہنما عام عوام کی اصل تحریریں ہیں۔"],
@@ -347,7 +347,13 @@ const NEWS = {
   S("Home","گھر","Winter-proof your home for under Rs 5,000","Draft seals, window film and door sweeps: where each rupee goes furthest.","پانچ ہزار روپے سے کم میں گھر کو سردی سے محفوظ بنائیے","ڈرافٹ سیل، کھڑکی کی فلم اور ڈور سویپ: ہر روپیہ کہاں سب سے زیادہ کام آتا ہے۔","Aam Awam Guide — original","#","2 hours · Easy","2 گھنٹے · آسان"),
   S("Shops","دکان داری","A one-notebook bookkeeping system for small shops","Track sales, credit (udhaar) and stock with a single daily page.","چھوٹی دکانوں کے لیے ایک کاپی والا حسابی نظام","ایک روزانہ صفحے پر فروخت، ادھار اور اسٹاک کا حساب رکھیے۔","Aam Awam Guide — original","#","30 min setup","30 منٹ"),
   S("Farming","کاشت کاری","Compost kitchen waste into fertiliser in six weeks","A two-bucket method that works on a balcony — no smell, no cost.","چھ ہفتوں میں باورچی خانے کے کچرے سے کھاد بنائیے","دو بالٹیوں کا طریقہ جو بالکونی پر بھی چلتا ہے؛ نہ بدبو، نہ خرچ۔","Aam Awam Guide — original","#","6 weeks · Easy","6 ہفتے · آسان"),
-  S("Repairs","مرمت","Fix a leaking tap in 15 minutes","The washer swap that solves nine out of ten drips, with photos of each step.","ٹپکتا نل 15 منٹ میں ٹھیک کیجیے","واشر کی تبدیلی جو دس میں سے نو مسائل حل کر دیتی ہے؛ ہر مرحلے کی تصویر کے ساتھ۔","Aam Awam Guide — original","#","15 min","15 منٹ")
+  S("Repairs","مرمت","Fix a leaking tap in 15 minutes","The washer swap that solves nine out of ten drips, with photos of each step.","ٹپکتا نل 15 منٹ میں ٹھیک کیجیے","واشر کی تبدیلی جو دس میں سے نو مسائل حل کر دیتی ہے؛ ہر مرحلے کی تصویر کے ساتھ۔","Aam Awam Guide — original","#","15 min","15 منٹ"),
+  S("Energy","توانائی","Cut your electricity bill: seven free habits that actually work","Peak-hour shifting, fridge seals, iron batching and the AC trick that saves the most — measured on a real household meter.","بجلی کا بل گھٹائیے: سات مفت عادتیں جو واقعی کام کرتی ہیں","پیک اوقات سے بچاؤ، فریج کی ربڑ، استری اکٹھی کرنا اور اے سی کی وہ ترکیب جو سب سے زیادہ بچت دیتی ہے — اصل گھریلو میٹر پر آزمودہ۔","Aam Awam Guide — original","#","Free · Today","مفت · آج ہی"),
+  S("Home","گھر","Service your ceiling fan in 20 minutes for a cooler summer","Cleaning, capacitor check and blade balance — the three fixes behind a slow fan, with photos.","چھت کا پنکھا 20 منٹ میں خود ٹھیک کیجیے","صفائی، کپیسٹر کی جانچ اور پروں کا توازن — سست پنکھے کی تین وجوہات اور ان کا حل، تصاویر کے ساتھ۔","Aam Awam Guide — original","#","20 min · Easy","20 منٹ · آسان"),
+  S("Agriculture","زراعت","Winter kitchen garden: sow these vegetables now, eat by February","Spinach, radish, carrots and peas in beds or pots — sowing depth, spacing and watering for each.","سردیوں کا باغیچہ: یہ سبزیاں ابھی لگائیے، فروری میں کھائیے","پالک، مولی، گاجر اور مٹر — کیاری یا گملوں میں؛ ہر ایک کی گہرائی، فاصلہ اور پانی کی ترتیب۔","Aam Awam Guide — original","#","This week","اسی ہفتے"),
+  S("Farming","کاشت کاری","Protect livestock in cold waves: low-cost shelter that works","Windbreak walls from straw bales, dry bedding and feed timing — what actually keeps animals warm.","سرد لہر میں مویشیوں کی حفاظت: کم خرچ، آزمودہ طریقے","بھوسے کی دیوار سے ہوا کی روک، خشک بچھونا اور چارے کے اوقات — جانوروں کو واقعی گرم رکھنے والی تدبیریں۔","Aam Awam Guide — original","#","Seasonal","موسمی"),
+  S("Shops","دکان داری","Put your shop on WhatsApp in one evening","A free catalogue, order-taking and payment confirmations — step by step for a small business.","ایک شام میں اپنی دکان واٹس ایپ پر لائیے","مفت کیٹلاگ، آرڈر لینا اور ادائیگی کی تصدیق — چھوٹے کاروبار کے لیے مرحلہ وار۔","Aam Awam Guide — original","#","1 evening","ایک شام"),
+  S("Daily life","روزمرہ","A load-shedding emergency kit under Rs 3,000","Rechargeable light, fan, power bank and the wiring-free way to connect them — a full parts list with prices.","تین ہزار روپے سے کم میں لوڈشیڈنگ کٹ","ری چارج ایبل لائٹ، پنکھا، پاور بینک اور بغیر وائرنگ انہیں جوڑنے کا طریقہ — قیمتوں سمیت مکمل فہرست۔","Aam Awam Guide — original","#","Under Rs 3,000","تین ہزار سے کم")
  ],
  agri:[
   S("Crops","فصلیں","Wheat sowing hits target in Punjab as winter rains help","Agriculture department says 16.5m acres sown; late varieties recommended for remaining areas.","بارشوں کی مدد سے پنجاب میں گندم کی کاشت کا ہدف مکمل","محکمہ زراعت کے مطابق ایک کروڑ 65 لاکھ ایکڑ پر کاشت مکمل؛ بقیہ رقبے کے لیے دیر سے پکنے والی اقسام تجویز۔","Business Recorder","https://www.brecorder.com","3 hours ago","3 گھنٹے قبل"),
@@ -400,7 +406,10 @@ let KIDS_EVENTS = {
 const KIDS_LEARN = [
  {t:{en:"What is AI? A 10-minute explainer for curious kids",ur:"مصنوعی ذہانت کیا ہے؟ متجسس بچوں کے لیے 10 منٹ کی آسان وضاحت"}, s:{en:"How computers learn from examples — with experiments you can try on paper.",ur:"کمپیوٹر مثالوں سے کیسے سیکھتے ہیں — کاغذ پر آزمانے کے تجربوں کے ساتھ۔"}, cat:{en:"New tech",ur:"نئی ٹیکنالوجی"}},
  {t:{en:"Cyber safety: 7 rules every student should know",ur:"سائبر حفاظت: 7 اصول جو ہر طالب علم کو معلوم ہوں"}, s:{en:"Passwords, strangers online, game chats and what to tell an adult about.",ur:"پاس ورڈ، آن لائن اجنبی، گیم چیٹ اور کون سی بات بڑوں کو بتانی چاہیے۔"}, cat:{en:"Cyber safety",ur:"سائبر حفاظت"}},
- {t:{en:"Build your first line-following robot",ur:"اپنا پہلا لائن فالوئنگ روبوٹ بنائیے"}, s:{en:"A weekend robotics project with parts available in local markets.",ur:"مقامی بازار سے ملنے والے پرزوں سے ویک اینڈ کا روبوٹکس منصوبہ۔"}, cat:{en:"Robotics",ur:"روبوٹکس"}}
+ {t:{en:"Build your first line-following robot",ur:"اپنا پہلا لائن فالوئنگ روبوٹ بنائیے"}, s:{en:"A weekend robotics project with parts available in local markets.",ur:"مقامی بازار سے ملنے والے پرزوں سے ویک اینڈ کا روبوٹکس منصوبہ۔"}, cat:{en:"Robotics",ur:"روبوٹکس"}},
+ {t:{en:"How does the internet reach your home?",ur:"انٹرنیٹ آپ کے گھر تک کیسے پہنچتا ہے؟"}, s:{en:"From undersea cables at Karachi's coast to your wifi router — the whole journey, drawn simply.",ur:"کراچی کے ساحل پر زیرِ سمندر کیبلز سے آپ کے وائی فائی راؤٹر تک — پورا سفر آسان نقشوں میں۔"}, cat:{en:"New tech",ur:"نئی ٹیکنالوجی"}},
+ {t:{en:"Strong passwords: a game you can play with friends",ur:"مضبوط پاس ورڈ: دوستوں کے ساتھ کھیلنے والا کھیل"}, s:{en:"Make an uncrackable password from three random words — then test who guesses fastest.",ur:"تین بے ترتیب لفظوں سے ناقابلِ شکست پاس ورڈ بنائیے — پھر آزمائیے کون جلدی بوجھتا ہے۔"}, cat:{en:"Cyber safety",ur:"سائبر حفاظت"}},
+ {t:{en:"Science project: a water filter from sand and charcoal",ur:"سائنسی منصوبہ: ریت اور کوئلے سے پانی کا فلٹر"}, s:{en:"A classic experiment for school science fairs, with the chemistry explained step by step.",ur:"اسکول سائنس میلوں کا مشہور تجربہ، مع ہر مرحلے کی سائنسی وضاحت۔"}, cat:{en:"Science",ur:"سائنس"}}
 ];
 const KIDS_BOOKS = [
  {t:{en:"Books corner: new Urdu science storybooks for ages 8–12",ur:"کتابوں کا گوشہ: 8 تا 12 سال کے لیے نئی اردو سائنسی کہانیاں"}, s:{en:"This month's picks from Pakistani publishers, with reading levels.",ur:"پاکستانی ناشرین سے اس مہینے کا انتخاب، مع مطالعاتی درجہ۔"}, cat:{en:"Books",ur:"کتابیں"}},
@@ -876,6 +885,10 @@ function render(){
   } else {
     if(tab==='pakistan' || tab==='business') html += ratesBoard();
     let items = sectionItems(tab);
+    if(tab==='diy' && items.length>1){   // rotate daily so a different guide leads each day
+      const off = Math.floor(Date.now()/86400000) % items.length;
+      items = [...items.slice(off), ...items.slice(0,off)];
+    }
     if(tab==='pakistan'){
       html += `<div class="topics" role="group" aria-label="Hot topics">${TOPICS.map(t=>
         `<button data-topic="${t.id}" aria-pressed="${t.id===topic}">${t[lang]}</button>`).join('')}</div>`;
