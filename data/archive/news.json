@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-26T23:34:40.784212+00:00",
+ "updated": "2026-12-27T00:59:27.314912+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
+   "date": "2026-12-27T00:58:54.335981+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran voices solidarity with Cuba, condemns US military threats",
+   "s": "- Foreign Minister Araghchi tells Cuban counterpart that any threat of military aggression against Havana violates international law",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/iran-voices-solidarity-with-cuba-condemns-us-military-threats/4172132",
+   "date": "2026-12-27T00:50:40+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "s": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T00:38:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+   "s": "The first such strikes on Lebanon under Gadi Eisenkot's leadership targeted Hezbollah's chief of staff, according to Israel's military.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+   "date": "2026-12-27T00:38:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Houthis claim Saudi Arabia struck presidential palace, other sites in Yemen's Sanaa",
+   "s": "7 people, including 3 civil defense personnel, injured in strikes targeting presidential palace, power plant, clothing warehouse",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130",
+   "date": "2026-12-27T00:22:22+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Arab bus driver attacked by group of yeshiva Jews",
+   "s": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "date": "2026-12-27T00:12:17+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US military repositions key aircraft near Cuba",
+   "s": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+   "date": "2026-12-27T00:07:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Helicopter flights in 47C heat no stress for these new rangers",
+   "s": "Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+   "date": "2026-12-27T00:00:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
