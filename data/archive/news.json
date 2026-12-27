@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-27T20:56:55.997164+00:00",
+ "updated": "2026-12-27T21:36:35.149128+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Trump warns Iran 'treading on very dangerous territory,' 'overplaying their hand'",
+   "s": "US president cites increased Iranian military activity in Gulf, confirms advance approval of Israeli strike against Hezbollah in Beirut",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/trump-warns-iran-treading-on-very-dangerous-territory-overplaying-their-hand/4172787",
+   "date": "2026-12-27T21:29:21+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Powerful nor’easter to hit East Coast with flood warnings and travel chaos",
+   "s": "Winds gusting up to 40 mph (64 kph), along with high tides, were likely to cause coastal flooding, beach erosion, power outages and damage to trees",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-storm-noreaster-east-coast-weather-b3108904.html",
+   "date": "2026-12-27T21:25:22+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Songbird blamed for killing eucalypt trees",
+   "s": "The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986",
+   "date": "2026-12-27T21:21:46+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Landlord shocked to learn of difficult process to evict extra tenants after arrest",
+   "s": "It has sparked calls to simplify the process, especially in extreme circumstances where a crime has been alleged to have occurred.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/qld-landlord-learns-difficulty-of-evicting-unapproved-tenants/107471744",
+   "date": "2026-12-27T21:18:52+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump plans to ban money transfers from US to Somalia over alleged links to terrorism",
+   "s": "The US president claimed money sent home by Somali immigrants routinely reaches criminals and terrorist groups, announcing plans to block the transfers on national security grounds.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/27/trump-plans-to-ban-money-transfers-from-us-to-somalia-over-alleged-links-to-terrorism",
+   "date": "2026-12-27T21:17:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Serbia’s student-backed candidate Radomir Saicic declares victory in presidential election",
+   "s": "Saicic pledges dialogue with neighboring countries as former President Vucic questions low voter turnout",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/serbia-s-student-backed-candidate-radomir-saicic-declares-victory-in-presidential-election/4172783",
+   "date": "2026-12-27T21:16:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump avoids any mention of Cuba with AI slop video of himself playing in the NFL",
+   "s": "Witnesses spotted a U.S. warship off the coast of Cuba on Christmas Eve",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-nfl-video-cuba-b3108845.html",
+   "date": "2026-12-27T21:15:37+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "s": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+   "src": "NPR World",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "date": "2026-12-27T21:12:10+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "s": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "date": "2026-12-27T21:11:34+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Trump claims Cuba is expanding its drone, missile arsenal",
@@ -209,6 +299,17 @@
    "src": "Dawn",
    "url": "https://www.dawn.com/news/2054179/mercury-drops-to-12oc-in-kalat-5c-in-quetta-as-cold-winds-sweep-through-balochistan",
    "date": "2026-12-27T20:04:38+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Asif hits back at Bilawal over sharp rhetoric, says bloodshed cannot solve political problems",
+   "s": "Information Minister Attaullah Tarar , Defence Minister Khawaja Asif and PPP Chairman Bilawal Bhutto-Zardari .—PID//Reuters/PPP Media Cell/FileDefence czar says those sacrificing lives for Pakistan seek no power.Asif urges unity, asks politicians to safeguard national integrity.Parties...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696728-asif-hits-back-at-bilawal-warns-that-bloodshed-cannot-solve-political-problems",
+   "date": "2026-12-27T19:34:38+00:00",
+   "top": "politics",
    "sec": "pakistan",
    "lang": "en"
   },
@@ -635,6 +736,26 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "ہجرت",
+   "s": "انشا جی اٹھو اب کوچ کرو اس شہر میں جی کا لگانا کیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851452/hijrat-2851452",
+   "date": "2026-12-27T16:08:18+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "مرد کو بھی مدد کی ضرورت ہوتی ہے",
+   "s": "جب اس موضوع پر لکھنے کا سوچا تو یہ دیکھ کر بہت حیرت ہوئی کہ اس حوالے سے بہت کم مواد موجود ہے۔",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851451/mard-ko-bhi-madad-ki-zaroorat-hoti-hai-2851451",
+   "date": "2026-12-27T16:05:36+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
    "s": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
@@ -653,6 +774,26 @@
    "date": "2026-12-27T15:59:17+00:00",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "باڑہ کا خونریز سانحہ",
+   "s": "2026ختم ہونے کو ہے ، مگر وطنِ عزیز میں خونریز دہشت گردی اور خوںآشام دہشت گردوں کی وارداتیں ختم ہونے کا نام نہیں لے رہیں۔",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851450/bara-ka-khoonraiz-saniha-2851450",
+   "date": "2026-12-27T15:58:20+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "قائد اعظمؒ کا اصل کارنامہ",
+   "s": "میں نے اپنی گفتگو کا آغاز مجید امجد مرحوم کے اس شعر سے کیا ؎ کون یقین کرے گا، ایک ایسی عظمت بھی کبھی تھی حصہ دنیا کبھی تھی جزو جہاں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851449/quaid-e-azam-ka-asal-karnama-2851449",
+   "date": "2026-12-27T15:52:48+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Pakistan",
@@ -934,6 +1075,17 @@
    "date": "2026-12-27T14:13:54+00:00",
    "sec": "world",
    "lang": "ur"
+  },
+  {
+   "cat": "Politics",
+   "t": "‘New provinces do not mean dividing Pakistan,’ Asif cautions against ‘emotional rhetoric’",
+   "s": "Defence minister says provinces are Pakistan’s strength, urging leaders not to hold the country’s integrity hostage",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647689/new-provinces-do-not-mean-dividing-pakistan-asif-cautions-against-emotional-rhetoric",
+   "date": "2026-12-27T14:10:10+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
   },
   {
    "cat": "سیاست",
