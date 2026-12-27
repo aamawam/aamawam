@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-27T14:37:56.190193+00:00",
+ "updated": "2026-12-27T15:37:45.342647+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Vodafone data breach reportedly affects nearly 25,000 customers",
+   "s": "Personal and banking information may have been compromised in cyberattack, while telecommunications services remain unaffected",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/vodafone-data-breach-reportedly-affects-nearly-25-000-customers/4172576",
+   "date": "2026-12-27T15:35:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iraq deploys counterterrorism forces nationwide amid tensions with Kataib Hezbollah group",
+   "s": "Deployment focuses on Baghdad to enforce rule of law, protect citizens, state institutions, official says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/iraq-deploys-counterterrorism-forces-nationwide-amid-tensions-with-kataib-hezbollah-group/4172573",
+   "date": "2026-12-27T15:32:43+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Pakistan needs to fix its Test cricket woes amid PSL spotlight",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054167/pakistan-needs-to-fix-its-test-cricket-woes-amid-psl-spotlight",
+   "date": "2026-12-27T15:30:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Snowfall brings life to a halt in Indian-controlled Kashmir",
+   "s": "The fiercest snowfall in a decade has brought life to a standstill in Indian-controlled Kashmir",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/snowfall-brings-life-halt-indian-controlled-kashmir-139193720",
+   "date": "2026-12-27T15:27:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Caribbean nations voice concern over US threats against Cuba, offer interlocutor role",
+   "s": "Guyana reserves its position, while Trinidad and Tobago breaks ranks after announcing downgrade of diplomatic ties with Havana",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/caribbean-nations-voice-concern-over-us-threats-against-cuba-offer-interlocutor-role/4172572",
+   "date": "2026-12-27T15:27:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "El Niño-linked heat leaves 13 dead in Bolivia as Paraguay town evacuates amid floods",
+   "s": "The climate phenomenon has seemingly caused over 200 deaths in Latin America and thousands of displaced people, with uneven impacts ranging from torrential rains to droughts and record temperatures.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/27/el-nino-linked-heat-leaves-13-dead-in-bolivia-as-paraguay-town-evacuates-amid-floods",
+   "date": "2026-12-27T15:26:28+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Look Back at 2026: Photos of the year",
+   "s": "\"Sunday Morning\" looks back at some of the most memorable news images of the past year.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/video/look-back-at-2026-photos-of-the-year/",
+   "date": "2026-12-27T15:26:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+   "s": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and…",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
+   "date": "2026-12-27T15:00:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "سائنس",
+   "t": "بلوچستان کی تشہیر کے لیے 10 لاکھ کی پیشکش کا دعویٰ، ٹک ٹاکر ندیم نانی والا کے خلاف مقدمہ اور گھر پر چھاپہ",
+   "s": "ندیم مبارک نے چند روز قبل سوشل میڈیا پر ایک ویڈیو میں دعویٰ کیا تھا کہ انھیں بلوچستان جا کر تشہیری وی لاگ بنانے کے عوض 10 لاکھ روپے دینے کی پیشکش کی گئی تھی۔ ادھر بلوچستان کے حکام نے اس دعوے کی تردید کی ہے اور کہا ہے کہ 21 سے 24 دستمبر کے…",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cmg445kpy4r7o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T14:51:31+00:00",
+   "sec": "science",
+   "lang": "ur"
+  },
   {
    "cat": "World",
    "t": "Is Jennifer Lopez teasing a new project inspired by her new 'happy era'?",
@@ -9,6 +99,16 @@
    "url": "https://www.geo.tv/latest/696712-is-jennifer-lopez-teasing-a-new-project-inspired-by-her-new-happy-era",
    "date": "2026-12-27T14:35:00+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Iran says it will continue nuclear activities 'stronger than before'",
+   "s": "People walk past an anti-US billboard on a street in Tehran, Iran, February 5, 2026. — ReutersIran hasn’t disclosed damage to stock of enriched uranium.IAEA estimates Iran had 440.9kg of uranium enriched to 60%.No negotiations underway on…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696707-iran-says-it-will-continue-nuclear-activities-stronger-than-before",
+   "date": "2026-12-27T14:31:12+00:00",
+   "sec": "business",
    "lang": "en"
   },
   {
@@ -454,6 +554,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "مصر: فرعون کے بیٹے کا مقبرہ دریافت ہونے کا انکشاف!",
+   "s": "دریافت ہونے والا مقبرہ قدیم مصر کے مشہور فرعون رامسیس دوم کے بیٹے شہزادہ خعمواست سے منسوب ہے: وزیر اعظم مصر",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851423/archaeologists-in-egypt-2851423",
+   "date": "2026-12-27T10:23:48+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
    "s": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
@@ -462,6 +572,16 @@
    "date": "2026-12-27T10:20:13+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "کراچی کے عوام حقوق، اختیارات کا مطالبہ کرتے ہیں تو خون بہانے کی دھمکیاں دی جاتی ہیں، حافظ نعیم",
+   "s": "پی پی پی لسانی سیاست کررہی ہے، وڈیرہ شاہی نظام کے ذریعے شہری و دیہی سندھ کو نقصان پہنچایا گیا ہے، امیر جماعت اسلامی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851422/when-the-people-of-karachi-demand-their-rights-and-powers-they-are-threatened-with-bloodshed-says-hafiz-naeem-2851422",
+   "date": "2026-12-27T10:19:03+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -525,6 +645,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "نیشنل اسپورٹس اینڈ راک کلائمبنگ چیمپین شپ: سندھ پولیس نے میدان مار لیا",
+   "s": "سندھ پولیس نے مینز اور ویمن ٹائیٹل اپنے نام کرکے چار نمایاں پوزیشنز حاصل کرلیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851421/national-sports-and-rock-climbing-championship-sindh-police-emerges-victorious-2851421",
+   "date": "2026-12-27T10:01:39+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
    "s": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
@@ -551,6 +681,16 @@
    "src": "بی بی سی اردو",
    "url": "https://www.bbc.com/urdu/articles/cwx22lpedll2o?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-27T09:38:29+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "قلعہ عبداللہ میں پولیس اہلکار نے فائرنگ کرکے اپنی بیوی، بیٹی اور بہو کو قتل کردیا",
+   "s": "فائرنگ کی وجہ معلوم نہیں ہوسکی، ملزم اعظم کی گرفتاری کے لیے کوششیں تیز کردی گئی ہیں، پولیس",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851420/in-qila-abdullah-a-police-official-opened-fire-and-killed-his-wife-daughter-and-daughter-in-law-2851420",
+   "date": "2026-12-27T09:37:01+00:00",
    "sec": "world",
    "lang": "ur"
   },
