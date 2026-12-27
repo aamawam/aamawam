@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-27T17:34:49.718138+00:00",
+ "updated": "2026-12-27T18:44:38.185406+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat",
-     "date": "2026-12-27T17:34:13.783894+00:00"
-    },
     {
      "cat": "World",
      "t": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
-     "date": "2026-12-27T17:34:13.783560+00:00"
+     "date": "2026-12-27T18:44:00.702604+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
-     "date": "2026-12-27T17:34:13.783179+00:00"
+     "date": "2026-12-27T18:44:00.701996+00:00"
     },
     {
      "cat": "World",
@@ -33,71 +25,79 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence",
-     "date": "2026-12-27T17:34:13.782815+00:00"
+     "date": "2026-12-27T18:44:00.701411+00:00"
     },
     {
      "cat": "World",
-     "t": "Why India's ban on Dar-e-Nijaat reflects anxiety among the Hindutva",
+     "t": "NATO sounds out Japan on joint procurement pact for defense equipment",
      "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054175/why-indias-ban-on-dar-e-nijaat-reflects-anxiety-among-the-hindutva",
-     "date": "2026-12-27T17:32:29+00:00"
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
+     "date": "2026-12-27T18:44:00.700832+00:00"
     },
     {
      "cat": "World",
-     "t": "Saudi-led coalition says it destroyed ‘vital resources’ supporting Houthi military operations",
-     "s": "Coalition spokesperson does not disclose nature or locations of targeted Houthi resources",
+     "t": "Body of missing kayaker found in lake in Victoria's north",
+     "s": "Police divers found a man's body on Sunday night at Kangaroo Lake, south-east of Swan Hill.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808",
+     "date": "2026-12-27T18:37:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US lawmakers warn Trump against 'unauthorized military action' in Cuba",
+     "s": "Bipartisan pushback grows as president hints decision on potential conflict could come within weeks",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-destroyed-vital-resources-supporting-houthi-military-operations/4172653",
-     "date": "2026-12-27T17:29:11+00:00"
+     "url": "https://www.aa.com.tr/en/americas/us-lawmakers-warn-trump-against-unauthorized-military-action-in-cuba/4172676",
+     "date": "2026-12-27T18:36:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Brooklyn Beckham continues ‘grateful' life after snubbing David, Victoria",
-     "s": "Brooklyn Beckham continues ‘grateful’ life after snubbing David, Victoria Brooklyn Beckham and Nicola Peltz weren't letting family drama ruin their Christmas mood. While David and Victoria Beckham celebrated with their younger children,…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696721-brooklyn-beckham-continues-grateful-life-after-snubbing-david-victoria",
-     "date": "2026-12-27T17:29:00+00:00"
+     "t": "US lawmakers warn against launching Cuba military action",
+     "s": "For weeks, US media reports have suggested Donald Trump could order an operation to oust the communist Cuban government, amid a buildup of US military assets in the region.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/27/us-lawmakers-warn-against-launching-cuba-military-action_6814249_4.html",
+     "date": "2026-12-27T18:32:35+00:00"
     },
     {
      "cat": "World",
-     "t": "'Horrified' and resentful - how Putin's KGB past tells us what he might do next",
-     "s": "",
-     "src": "Sky News",
-     "url": "https://news.sky.com/story/from-spy-to-president-how-putins-kgb-past-may-have-shaped-his-mindset-13627899",
-     "date": "2026-12-27T17:26:00+00:00"
+     "t": "From Behemoth! to Primetime, our favourite soundtracks of 2026",
+     "s": "Including music by iconic names like John Williams and established classical composers like Max Richter, 2026 was a good year for soundtracks. Here are some of our favourites.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588",
+     "date": "2026-12-27T18:30:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Legendary figure skating coach Tatiana Tarasova dies aged 79",
-     "s": "Tarasov cut short her career as a pairs skater because of injury to become a coach at the age of 19",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/sport/general/tatiana-tarasova-death-coach-russia-soviet-union-b3108868.html",
-     "date": "2026-12-27T17:22:16+00:00"
+     "t": "Can you get 10/10 in our last history quiz for 2026?",
+     "s": "We've got questions for you on New Year's Eve, Johnny Cash. Australia's Federation and more. Give it your best shot.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632",
+     "date": "2026-12-27T18:30:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Ebola epidemic claims over 7,000 lives from nearly 14,000 cases in DR Congo",
-     "s": "The epidemic is the deadliest in the country's history, with fighting and insecurity complicating efforts to contain the virus in the east.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/27/ebola-epidemic-claims-over-7000-lives-from-nearly-14000-cases-in-dr-congo",
-     "date": "2026-12-27T17:22:03+00:00"
+     "t": "Get your finances back on track in 5 days, starting with Christmas debt",
+     "s": "Welcome to Day 1 of ABC money correspondent Jess Irvine's special 5-day 2027 financial reset series. Today, we begin by creating a plan to clear your problematic debts.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-28/how-to-tackle-your-post-christmas-debt-hangover/107531006",
+     "date": "2026-12-27T18:30:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Cuban president vows 'no surrender,' cites 'danger of aggression'",
-     "s": "Miguel Diaz-Canel says country will face 'unprecedented' energy blockade with 'intelligence and serenity'",
+     "t": "Cyberattack targets Europe's largest hacker association ahead of annual conference",
+     "s": "Unauthorized emails sent to over 5,100 addresses urge recipients not to attend event in Hamburg; organizers dismiss warnings as unfounded",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/cuban-president-vows-no-surrender-cites-danger-of-aggression/4172648",
-     "date": "2026-12-27T17:20:56+00:00"
+     "url": "https://www.aa.com.tr/en/europe/cyberattack-targets-europes-largest-hacker-association-ahead-of-annual-conference/4172674",
+     "date": "2026-12-27T18:28:12+00:00"
     },
     {
      "cat": "World",
-     "t": "Latest news bulletin | December 27th, 2026 – Evening",
-     "s": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-evening",
-     "date": "2026-12-27T17:00:26+00:00"
+     "t": "US activates military warning area amid mounting tensions with Cuba",
+     "s": "FAA issues overnight alert for third consecutive night, with no confirmed link to plans involving potential Cuba action",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/us-activates-military-warning-area-amid-mounting-tensions-with-cuba/4172673",
+     "date": "2026-12-27T18:26:48+00:00"
     }
    ],
    "ur": [
@@ -108,6 +108,22 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c6vgg70rz3k4o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-27T13:59:07+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "پورے سال دہکتا۔۔۔۔مشرق وسطیٰ",
+     "s": "غزہ میں ڈھائی جانے والی قیامت سے ایران، امریکااسرائیل جنگ تک پھیلا منظرنامہ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851436/poora-saal-dehakta-mashriq-e-wusta-2851436",
+     "date": "2026-12-27T12:28:26+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "راولپنڈیز نے عمر گل کو پی ایس ایل 12 کیلیے بولنگ کوچ مقرر کردیا",
+     "s": "دی پنڈیز نے سوشل میڈیا پر عمر گل کو بولنگ کوچ مقرر کرنے کا اعلان کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851435/pindiz-has-appointed-umar-gul-as-the-bowling-coach-for-psl-12-2851435",
+     "date": "2026-12-27T12:26:49+00:00"
     },
     {
      "cat": "عالمی",
@@ -124,22 +140,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851430/mrbeast-shared-a-screenshot-of-the-earnings-and-views-from-one-of-his-videos-2851430",
      "date": "2026-12-27T11:34:28+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "حوثیوں کا جدہ میں بجلی کے ٹرانسمیشن اسٹیشن پر حملہ",
-     "s": "سعودی عرب کی سربراہی میں قائم اتحادی افواج کے ترجمان نے بتایا کہ مغربی علاقے میں حوثیوں کے دو ڈرون تباہ کردیے گئے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851427/houthi-attack-on-power-electric-transmission-station-in-jeddah-2851427",
-     "date": "2026-12-27T11:11:15+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "بھارت: مسلمان بلے باز ایک روز بعد ہی اپنے ریکارڈ سے محروم",
-     "s": "ادے سہارن نے وجے ہزارے ٹرافی میں ایک اننگز میں سب سے زیادہ چھکے لگانے کا نیا ریکارڈ قائم کر دیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851426/most-sixes-in-an-innings-2851426",
-     "date": "2026-12-27T11:08:27+00:00"
     },
     {
      "cat": "عالمی",
@@ -202,6 +202,22 @@
   "pakistan": {
    "en": [
     {
+     "cat": "Pakistan",
+     "t": "3 killed, 6 injured in snow-related accidents across AJK",
+     "s": "MUZAFFARABAD: At least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in the mountainous areas of Azad Jammu and Kashmir (AJK) over the past 24 hours, while one person went…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
+     "date": "2026-12-27T18:22:08+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Kalat records -12ºC, Quetta -5°C as cold winds sweep through Balochistan",
+     "s": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054179/kalat-records-12oc-quetta-5c-as-cold-winds-sweep-through-balochistan",
+     "date": "2026-12-27T18:20:34+00:00"
+    },
+    {
      "cat": "Politics",
      "t": "No party should have reservations about seeking public opinion: Tarar",
      "s": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari,…",
@@ -236,19 +252,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "TikToker booked over 'disseminating misinformation' on social media, assaulting NCCIA Lahore team",
-     "s": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) on Sunday booked TikToker Nadeem Mubarak, known as Nadeem Naniwala, and an unidentified user of the X account ‘Balochistan Facts’ over allegedly disseminating misleading…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054150/tiktoker-booked-over-disseminating-misinformation-on-social-media-assaulting-nccia-lahore-team",
-     "date": "2026-12-27T12:47:08+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "'Jugular vein': President Zardari vows Karachi can't be separated from Sindh come what may",
-     "s": "PPP Chairman Bilawal Bhutto-Zardari and President Asif Ali Zardari address a public gathering in Larkana on December 27, 2026. — Facebook/BilawalhousePresident vows never to “betray” his motherland.Says he would never assent any…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696694-jugular-vein-president-zardari-vows-karachi-cant-be-separated-from-sindh-come-what-may",
-     "date": "2026-12-27T12:33:00+00:00"
+     "t": "Pakistan, five countries express concern over RSF fighters crossing from Ethiopia into Sudan",
+     "s": "Joint statement calls for border security, non-interference and respect for Sudan's sovereignty",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
+     "date": "2026-12-27T11:56:20+00:00"
     },
     {
      "cat": "Pakistan",
@@ -268,27 +276,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Rawalpindi Development Authority reshuffles officials, revises territorial jurisdictions",
-     "s": "RAWALPINDI: Commissioner Rawalpindi Division and Director General Rawalpindi Development Authority (RDA) Salman Ghani has issued orders regarding the transfers and postings of officers as well as the allocation of territorial jurisdictions…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053975/rawalpindi-development-authority-reshuffles-officials-revises-territorial-jurisdictions",
-     "date": "2026-12-27T05:04:38+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "'Karachi is Sindh’s jugular vein': President Zardari vows to oppose division of province",
      "s": "Urges people not to worry, says he would rather have his 'hand cut off' than sign anything against will of people",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647642/bilawal-calls-for-stronger-democratic-institutions-on-benazir-bhuttos-19th-death-anniversary",
      "date": "2026-12-27T04:33:59+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Army rescues 14 tourists stranded amid heavy snowfall in AJK’s Leepa Valley: state media",
-     "s": "Separately, the army rescues five people after a vehicle was caught in a glacier-related incident",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647639/pakistan-army-rescues-14-travellers-stranded-by-heavy-snowfall-in-ajks-leepa-valley-state-media",
-     "date": "2026-12-27T03:44:38+00:00"
     }
    ],
    "ur": [
@@ -298,7 +290,7 @@
      "s": "الجزیرہ سے گفتگو میں افغانستان میں طالبان کی عبوری حکومت کے وزیر خارجہ امیر متقی نے پاکستان اور افغانستان کے درمیان کشیدگی کم کرنے کے لیے قطر، ترکی اور سعودی عرب کی ثالثی کی کوششوں کا خیرمقدم کیا ہے۔ انھوں نے پاکستان کے اندر ایک چھوٹے سے…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T17:34:49.153497+00:00",
+     "date": "2026-12-27T18:44:37.403477+00:00",
      "top": "politics"
     },
     {
@@ -316,6 +308,15 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189390",
      "date": "2026-12-27T13:38:28+00:00"
+    },
+    {
+     "cat": "سیاست",
+     "t": "برطانوی وزیر اعظم کی بے حسی کے باعث بنگال کے قحط میں 38 لاکھ لوگ مارے گئے",
+     "s": "قائد اعظم محمد علی جناحؒ کی ڈیڑھ صدیکانگریس کے غرور کے باعث مسلم لیگ ہر گزرتے دن کے ساتھ مقبول ہوتی گئی،",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851439/britain-ke-wazir-e-azam-ki-be-hissi-ke-bais-bengal-ke-qahat-mein-38-lakh-log-mare-gaye-2851439",
+     "date": "2026-12-27T13:26:06+00:00",
+     "top": "politics"
     },
     {
      "cat": "پاکستان",
@@ -356,14 +357,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189388",
      "date": "2026-12-27T11:46:19+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "اعزازی ڈگریوں کی بندر بانٹ؛ جامعہ کراچی کا نیا ضابطہ کار اپنانے کا فیصلہ",
-     "s": "معاملہ منظوری کے لیے سینڈیکیٹ کے اجلاس میں شامل کردیا گیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851429/indiscriminate-distribution-of-honorary-degrees-university-of-karachi-decides-to-adopt-the-sindh-governments-new-regulations-2851429",
-     "date": "2026-12-27T11:24:07+00:00"
     },
     {
      "cat": "سیاست",
@@ -484,6 +477,22 @@
    "en": [
     {
      "cat": "Science",
+     "t": "ISS astronauts undertake second spacewalk to replace cooling pump",
+     "s": "Nasa astronaut Anil Menon and Canadian Space Agency's Joshua Kutryk are working outside the International Space Station during a spacewalk on December 27, 2026— AFP Two astronauts were undertaking a spacewalk on Sunday morning to replace a…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696720-iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump",
+     "date": "2026-12-27T18:11:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "US northeast braces for another powerful winter storm",
+     "s": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T17:48:06+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
      "s": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and…",
      "src": "Phys.org",
@@ -540,14 +549,6 @@
     },
     {
      "cat": "Science",
-     "t": "US storm continues to disrupt holiday travel",
-     "s": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T15:12:08+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "German voice actors who fear being dubbed out of existence by AI",
      "s": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
      "src": "BBC Technology",
@@ -569,14 +570,6 @@
      "src": "BBC Technology",
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-24T16:40:54+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "s": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-     "src": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-24T12:52:12+00:00"
     }
    ],
    "ur": [
@@ -595,6 +588,14 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cmg445kpy4r7o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-27T14:51:31+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "مصنوعی ذہانت نے نئی انتہائیں چھونا شروع کر دیں!",
+     "s": "2026ء میں ’مصنوعی ذہانت‘ کے ہرکاروں کی اپنی نامانوس زبان، باہمی ’’شادی‘‘ اور اپنے ’سوشل میڈیا‘ سے نئے ’ڈیجیٹل مذہب‘ کی ایجاد تک کے ناقابل یقین واقعات کی کتھا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851437/masnooi-zehanat-ne-nai-intehaein-chhoona-shuru-kar-dein-2851437",
+     "date": "2026-12-27T12:49:30+00:00"
     },
     {
      "cat": "سائنس",
@@ -621,7 +622,16 @@
   },
   "kids": {
    "en": [],
-   "ur": []
+   "ur": [
+    {
+     "cat": "تعلیم",
+     "t": "یونیورسٹی روڈ پر ریڈ لائن منصوبہ 2026 میں بھی نامکمل، شہری پانچ سال سے اذیت میں مبتلا",
+     "s": "2022 میں شروع ہونے والا منصوبہ 2024 میں مکمل ہونا تھا، تکمیل کی نئی تاریخ 2027 مقرر",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851438/university-road-2851438",
+     "date": "2026-12-27T13:11:21+00:00"
+    }
+   ]
   }
  }
 }
