@@ -9,15 +9,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700;900&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{ /* layout: masthead + sticky tab nav + flat hairline story lists; Al Jazeera-inspired look: white paper, black ink, signature orange accent; wordmark in the logo's own teal + orange */
---aj:#fa9000; --dark:#1a1a1a; --lt:#4caca9; --lo:#ea772e;
---teal:#161616; --orange:#fa9000; --ink:#161616; --muted:#6c6c6c; --paper:#ffffff; --card:#ffffff; --line:#e4e4e4;
---chip:#f4f4f4; --accent-soft:#fdf3e2;
+:root{ /* layout: masthead + sticky tab nav + flat hairline story lists; luxury identity: navy #0D1B2A + gold #F4B400, navy brand masthead, gold-recolored original wordmark */
+--aj:#D9A400; --dark:#0D1B2A; --lt:#C9A227; --lo:#D9A400;
+--teal:#13293F; --orange:#D9A400; --ink:#13202E; --muted:#5E6E7E; --paper:#ffffff; --card:#ffffff; --line:#E2E2DC;
+--chip:#F2F5F8; --accent-soft:#F8EFD4;
 --disp:'Libre Franklin',Arial,sans-serif; --body:'Libre Franklin',Arial,sans-serif; --urdu:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
---aj:#ffa31a; --dark:#262626; --lt:#5fc4c1; --lo:#f08a47; --teal:#ececec; --orange:#ffa31a; --ink:#ececec; --muted:#9c9c9c; --paper:#121212; --card:#121212; --line:#2d2d2d; --chip:#1d1d1d; --accent-soft:#271d0a; color-scheme:dark; } }
-:root[data-theme="dark"]{ --aj:#ffa31a; --dark:#262626; --lt:#5fc4c1; --lo:#f08a47; --teal:#ececec; --orange:#ffa31a; --ink:#ececec; --muted:#9c9c9c; --paper:#121212; --card:#121212; --line:#2d2d2d; --chip:#1d1d1d; --accent-soft:#271d0a; color-scheme:dark; }
+--aj:#F4B400; --dark:#13263B; --lt:#F1D27A; --lo:#F4B400; --teal:#E8ECF2; --orange:#F4B400; --ink:#E8ECF2; --muted:#9FB3C8; --paper:#0D1B2A; --card:#0D1B2A; --line:#27405C; --chip:#16293E; --accent-soft:#332A12; color-scheme:dark; } }
+:root[data-theme="dark"]{ --aj:#F4B400; --dark:#13263B; --lt:#F1D27A; --lo:#F4B400; --teal:#E8ECF2; --orange:#F4B400; --ink:#E8ECF2; --muted:#9FB3C8; --paper:#0D1B2A; --card:#0D1B2A; --line:#27405C; --chip:#16293E; --accent-soft:#332A12; color-scheme:dark; }
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;}
 html[lang="ur"] body{font-family:var(--urdu);line-height:2.1;font-size:15.5px;}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -27,19 +27,19 @@ html[lang="ur"] body{font-family:var(--urdu);line-height:2.1;font-size:15.5px;}
 
 <style>
 .stripe{height:4px;background:var(--aj);}
-header.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px 14px;border-bottom:1px solid var(--line);background:var(--card);}
+header.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 22px 14px;border-bottom:2px solid #F4B400;background:#0D1B2A;}
 .brandtxt h1{margin:0;font-size:34px;font-family:var(--disp);font-weight:900;letter-spacing:1.5px;text-transform:uppercase;}
-.brandtxt h1 .b1{color:var(--lt);} .brandtxt h1 .b2{color:var(--lo);}
+.brandtxt h1 .b1{color:#F8D568;} .brandtxt h1 .b2{color:#F4B400;}
 html[lang="ur"] .brandtxt h1{font-family:var(--urdu);font-size:26px;font-weight:700;line-height:1.7;letter-spacing:0;text-transform:none;}
 .logochip{flex:0 0 auto;background:transparent;border:0;border-radius:0;padding:0;}
 .logochip img{height:96px;display:block;animation:logofloat 5s ease-in-out infinite;}
 .logochip img:hover{animation:logowiggle .8s ease-in-out;}
 @keyframes logofloat{0%,100%{transform:translateY(0) rotate(-1.2deg);}50%{transform:translateY(-6px) rotate(1.2deg);}}
 @keyframes logowiggle{0%,100%{transform:rotate(0);}25%{transform:rotate(-5deg) scale(1.06);}75%{transform:rotate(5deg) scale(1.06);}}
-.tagline{margin:4px 0 2px;color:var(--muted);font-size:13.5px;}
-.dateline{color:var(--muted);font-size:12px;margin:0;}
-.langbtn{flex:0 0 auto;align-self:center;margin-inline-start:10px;background:var(--dark);color:#fff;border:0;border-radius:999px;padding:7px 16px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:var(--disp);}
-.langbtn:hover{background:var(--aj);color:#111;} .langbtn:focus-visible{outline:3px solid var(--aj);outline-offset:2px;}
+.tagline{margin:4px 0 2px;color:#9FB3C8;font-size:13.5px;}
+.dateline{color:#6E8499;font-size:12px;margin:0;}
+.langbtn{flex:0 0 auto;align-self:center;margin-inline-start:10px;background:#F4B400;color:#0D1B2A;border:0;border-radius:999px;padding:7px 16px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:var(--disp);}
+.langbtn:hover{background:#F8D568;color:#0D1B2A;} .langbtn:focus-visible{outline:3px solid var(--aj);outline-offset:2px;}
 nav.tabs{position:sticky;top:0;z-index:30;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:stretch;padding:0 12px;}
 .tabstrip{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;flex:1;}
 .tabstrip button{flex:0 0 auto;background:none;border:0;border-bottom:3px solid transparent;padding:13px 10px 10px;font:inherit;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer;white-space:nowrap;}
@@ -56,7 +56,7 @@ html[lang="ur"] .tabstrip button{font-weight:700;padding-top:8px;padding-bottom:
     <p class="tagline" id="tagline"></p>
     <p class="dateline" id="dateline"></p>
   </div>
-  <span class="logochip"><img src="logo.png" alt="Aam Awam — عام عوام"></span>
+  <span class="logochip"><img src="logo-gold.png" alt="Aam Awam — عام عوام"></span>
 </header>
 <nav class="tabs">
   <div class="tabstrip" id="tabs" role="tablist"></div>
