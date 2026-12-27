@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-27T21:36:35.149128+00:00",
+ "updated": "2026-12-27T22:39:29.863073+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+   "s": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T22:37:54+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Savannah Guthrie’s family still relentlessly tormented by conspiracy theorists",
+   "s": "‘Suddenly, people you do not know are speaking about you ... making false accusations in dark, mean and vicious tones,’ Annie Guthrie said",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/savannah-guthrie-family-nancy-missing-conspiracy-theories-b3108926.html",
+   "date": "2026-12-27T22:19:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Hezbollah holds funeral for top military commander killed in Israeli strike",
+   "s": "Large crowds turned out in Beirut on Sunday for the funeral of Hezbollah 's top military commander, who was killed in an Israeli air strike the previous evening.",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/tv/news/israel-lebanon-hezbollah-strike-funeral-eisenkot-netanyahu-video-b3108921.html",
+   "date": "2026-12-27T22:16:28+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Melbourne man dies after Christmas Day e-scooter crash",
+   "s": "Victoria Police said the 45-year-old man died in hospital after crashing an e-scooter at Craigieburn, in Melbourne's north.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-28/vic-fatal-escooter-crash-craigieburn/107539966",
+   "date": "2026-12-27T22:12:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Man falsely accused of heinous crime released from jail. Tragedy struck before he got home",
+   "s": "Jordy Lopez of New York was killed with his parents and one of his brothers in a car crash while they were taking him home from jail on Wednesday",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/crime/brooklyn-man-falsely-accused-jail-release-crash-dead-b3108918.html",
+   "date": "2026-12-27T22:04:14+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Indian nun who accused a bishop of rape launches a clothing brand",
+   "s": "An Indian nun who accused a bishop of rape launches a clothing brand called \"Stand By Me.\"",
+   "src": "NPR World",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6057850/indian-nun-who-accused-a-bishop-of-rape-launches-a-clothing-brand",
+   "date": "2026-12-27T22:01:16+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Kea parrots and dolphins may use play calls to express joy beyond play",
+   "s": "Research from the \"Joyful by Nature\" project compares expressions of joy in three distantly related, socially complex species. The study, published in the Proceedings of the National Academy of Sciences, is led by researchers from the University of California, Santa Barbara; the University of South Alabama; the University of Canterbury; Indiana University Bloomington; the University of St Andrews; and Universitat Autònoma de Barcelona.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-kea-parrots-dolphins-play-joy.html",
+   "date": "2026-12-27T22:00:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Gunfire at one of the biggest US malls sparks mass evacuation and major police response",
+   "s": "Police said the massive mall was cleared during a search for the suspect",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/crime/american-dream-mall-shooting-gunfire-b3108917.html",
+   "date": "2026-12-27T21:56:22+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Tanker struck by unknown projectile near Oman in Strait of Hormuz: UKMTO",
+   "s": "All crew safe and no environmental impact reported following incident northeast of Khasab",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-near-oman-in-strait-of-hormuz-ukmto/4172797",
+   "date": "2026-12-27T21:52:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Timothée Chalamet family's serious concerns over Kylie Jenner romance laid bare",
+   "s": "Timothée Chalamet family’s serious concerns over Kylie Jenner romance laid bare Timothée Chalamet may be completely smitten with Kylie Jenner, but apparently, his father needed a little more convincing before welcoming the reality TV star into the family. The Dune actor's...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696735-timothe-chalamet-familys-serious-concerns-over-kylie-jenner-romance-laid-bare",
+   "date": "2026-12-27T21:36:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Trump warns Iran 'treading on very dangerous territory,' 'overplaying their hand'",
@@ -646,6 +746,16 @@
    "lang": "en"
   },
   {
+   "cat": "تعلیم",
+   "t": "فنی تعلیم زوال پذیر، رواں سال نیو ٹیک کے تحت صرف 38 ہزار داخلے",
+   "s": "اعدادوشمار کے مطابق نیشنل ووکیشنل اینڈ ٹیکنیکل ٹریننگ کمیشن (نیوٹیک) کے تحت یہ داخلے ہوئے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851455/technical-education-in-decline-only-38000-admissions-under-new-tech-this-year-2851455",
+   "date": "2026-12-27T16:41:58+00:00",
+   "sec": "kids",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Myanmar property boom at crossroads as construction delays sap confidence",
    "s": "",
@@ -674,6 +784,16 @@
    "date": "2026-12-27T16:33:39+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "کراچی کے دو علاقوں میں آتشزدگی، گھر کی آگ پر قابو پا لیا گیا، لکڑی کا گودام لپیٹ میں آگیا",
+   "s": "دونوں واقعات میں آگ لگنے کی وجوہات سامنے نہ آ سکیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851453/fires-break-out-in-two-areas-of-karachi-blaze-at-a-house-brought-under-control-while-a-timber-warehouse-is-engulfed-2851453",
+   "date": "2026-12-27T16:32:24+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
