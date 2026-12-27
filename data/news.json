@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:51:15.416562+00:00",
+ "updated": "2026-12-27T03:51:50.657078+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
-     "date": "2026-12-27T02:51:10.403018+00:00"
+     "date": "2026-12-27T03:51:14.436218+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters",
-     "date": "2026-12-27T02:51:10.402649+00:00"
+     "date": "2026-12-27T03:51:14.435790+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
-     "date": "2026-12-27T02:51:10.402298+00:00"
+     "date": "2026-12-27T03:51:14.435379+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,55 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms",
-     "date": "2026-12-27T02:51:10.401875+00:00"
+     "date": "2026-12-27T03:51:14.434909+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "'Grave fears' for kayaker who went missing on Boxing Day",
+     "s": "It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946",
+     "date": "2026-12-27T03:37:02+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli forces shell areas in southern Syria",
+     "s": "Syrian state media reports Israeli shelling, firing of illumination flares in Quneitra province",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-shell-areas-in-southern-syria/4172137",
+     "date": "2026-12-27T03:26:20+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+     "s": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+     "date": "2026-12-27T03:21:40+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+     "s": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+     "date": "2026-12-27T03:11:59+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli strikes kill child, eight others in Gaza",
+     "s": "JERUSALEM: Israeli strikes killed nine Pal­e­s­tinians, including one child, in Gaza on Saturday, according to the Pales­t­i­nian Civil Defence in Gaza. The Israeli military said it had conducted several strikes on Saturday against…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054063/israeli-strikes-kill-child-eight-others-in-gaza",
+     "date": "2026-12-27T02:57:52+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Russia bombards Kyiv after Christmas truce expires",
+     "s": "• One killed, 13 hurt as missiles, drones hit Ukraine’s capital; power plants, substations damaged • Moscow claims Ukrainian troop bases targeted LONDON: Russia attacked Ukraine’s capital, Kyiv, with missiles and drones shortly after a…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires",
+     "date": "2026-12-27T02:54:26+00:00"
     },
     {
      "cat": "World",
@@ -50,54 +98,6 @@
      "src": "Le Monde (English)",
      "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
      "date": "2026-12-27T02:43:46+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Bunnings data breach could be larger than first thought, email suggests",
-     "s": "Hardware giant Bunnings has written to all customers who have shopped online with it, warning them that their personal information may have been illegally accessed in a data breach first identified earlier this month.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
-     "date": "2026-12-27T02:36:05+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Woman dead and man fighting for life following house fire south of Brisbane",
-     "s": "Emergency services were called to the Logan home just before 2:30am this morning. A woman in her 80s died at the scene.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/woman-dead-man-injured-mount-warren-park-fire/107539054",
-     "date": "2026-12-27T02:31:34+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Could Sudan’s eastern front trigger a wider regional conflict?",
-     "s": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-     "date": "2026-12-27T02:30:37+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
-     "s": "Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
-     "date": "2026-12-27T02:16:06+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "s": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "date": "2026-12-27T02:05:49+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
-     "s": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
-     "src": "ABC News (US)",
-     "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
-     "date": "2026-12-27T01:54:14+00:00"
     }
    ],
    "ur": [
@@ -107,7 +107,15 @@
      "s": "لبنان کے دارالحکومت بیروت میں حکام نے اتوار کو تمام پروازیں معطل کر دیں۔ یہ فیصلہ حزب اللہ کے حامیوں کی جانب سے حکومت مخالف مظاہرے دوبارہ شروع کیے جانے کے بعد کیا گیا، جن کے دوران شہر کے ایئر پورٹ کی طرف جانے والی سڑکیں ایک بار پھر بند ہو…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T02:51:15.007747+00:00"
+     "date": "2026-12-27T03:51:49.790085+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "سال 2027 بالی وڈ فلموں کے لیے کیسا ہوگا؟",
+     "s": "اگرچہ 2026 انڈین فلمز کے لیے اس قدر امید افزا نہیں رہا لیکن نئے سال کی آمد کے پیش نظر کئی انڈین فلم سازوں نے اپنی تخلیقات کو فی الحال روک رکھا ہے اور سال 2027 میں بڑے پیمانے پر تشہیر کرنے کے بعد ان کی نمائش کی جائے گی۔ اس کا اندازہ یوں…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189361",
+     "date": "2026-12-27T03:15:07+00:00"
     },
     {
      "cat": "عالمی",
@@ -156,19 +164,37 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c3kggx2l9751o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-26T07:04:16+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "مسلمان، ہندو اور سکھ امیدواروں کا انتخاب، امریکی سیاست میں تنوع بڑھ گیا",
-     "s": "کانگریس سے لے کر ریاستی اسمبلیوں، گورنر کے عہدوں اور میئر کے دفاتر تک، حال ہی میں منتخب ہونے والے ڈیموکریٹس امریکی قیادت میں مذہبی اور روحانی روایات کی بے مثال رنگا رنگی لے کر آ رہے ہیں۔ اس سال کے وسط مدتی انتخابات مذہبی تنوع کے حوالے سے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189368",
-     "date": "2026-12-26T06:06:26+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "On Benazir Bhutto's 19th death anniversary, PM Shehbaz lauds her services to promotion of democracy",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054116/on-benazir-bhuttos-19th-death-anniversary-pm-shehbaz-lauds-her-services-to-promotion-of-democracy",
+     "date": "2026-12-27T03:50:12+00:00"
+    },
+    {
+     "cat": "Prices",
+     "t": "Farmers threaten nationwide protests, hunger strikes",
+     "s": "• Govt given 20 days to address growers’ grievances • Farmers seek agricultural emergency, subsidies, sugarcane price enforcement ISLAMABAD: Farmers from across the country have warned of nationwide protests and hunger strikes if the…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054048/farmers-threaten-nationwide-protests-hunger-strikes",
+     "date": "2026-12-27T03:18:09+00:00",
+     "top": "prices"
+    },
+    {
+     "cat": "Security",
+     "t": "Shah Mahmood Qureshi's May 9 bail verdict reserved for Jan 8",
+     "s": "• Defence cites six previous acquittals; prosecution opposes relief • ATC extends Falak Javed’s judicial remand in Jinnah House case by 14 days LAHORE: An anti-terrorism court (ATC) on Saturday reserved its verdict on the post-arrest bail…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054049/shah-mahmood-qureshis-may-9-bail-verdict-reserved-for-jan-8",
+     "date": "2026-12-27T03:15:43+00:00",
+     "top": "terror"
+    },
     {
      "cat": "Health",
      "t": "Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes",
@@ -177,22 +203,6 @@
      "url": "https://www.dawn.com/news/2054080/heavy-snow-paralyses-gilgit-baltistan-as-balochistan-freezes",
      "date": "2026-12-27T02:41:25+00:00",
      "top": "health"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan facilitated US-Taliban talks over missing American in Afghanistan",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054097/pakistan-facilitated-us-taliban-talks-over-missing-american-in-afghanistan",
-     "date": "2026-12-27T02:37:31+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Judicial Commission of Pakistan considering revised rules for judicial appointments, elevation",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054096/judicial-commission-of-pakistan-considering-revised-rules-for-judicial-appointments-elevation",
-     "date": "2026-12-27T02:30:47+00:00"
     },
     {
      "cat": "Security",
@@ -257,14 +267,6 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-     "s": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
-     "date": "2026-12-26T16:02:58+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "20 rescued after iron bridge collapses in AJK's Neelum Valley",
      "s": "Bridge at Sharda resort suddenly gave way while people were working on it, causing them to plunge into icy river",
      "src": "The Express Tribune",
@@ -275,11 +277,28 @@
    "ur": [
     {
      "cat": "پاکستان",
+     "t": "پاکستان کی خارجہ پالیسی کے لیے سال 2026 کیسا رہا؟",
+     "s": "سال 2026 میں پاکستان نے اپنی خارجہ پالیسی کی اس نمایاں حیثیت کو مزید مستحکم کیا جو اس نے گذشتہ دو برسوں میں حاصل کی تھی۔ انڈیا کی قیادت پاکستان کو سفارتی تنہائی کا شکار بنانے کی اپنی پالیسی کی مکمل ناکامی پر مایوس رہی کیونکہ مئی 2025 میں…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189349",
+     "date": "2026-12-27T03:00:32+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "’کاش ہمیں واپس اسلام آباد بھیج دیتے‘: شدید دھند میں موٹروے سے اتارے گئے مسافر جو ’19 گھنٹوں‘ تک انجان راستوں پر بھٹکتے رہے",
      "s": "رواں سال بھی گذشتہ چند ہفتوں سے لاہور اور اس کے گردونواح میں شدید دھند کے باعث حدِ نگاہ متاثر ہو رہی ہے، جس سے مسافروں کو مشکلات کا سامنا ہے۔ ممکنہ حادثات سے بچنے کے لیے نیشنل ہائی ویز اینڈ موٹروے پولیس دھند کے دوران موٹرویز کے مختلف حصے…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c5j9908kmdl8o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-27T02:42:12+00:00"
+    },
+    {
+     "cat": "سلامتی",
+     "t": "’حوثی جارحیت امن کے لیے خطرہ‘: پاکستان کی ریاض پر میزائل حملے کی مذمت",
+     "s": "پاکستان نے ہفتے کی شب ریاض کی جانب داغے جانے والے کروز میزائل کی شدید الفاظ میں مذمت کی ہے جسے فضا ہی میں روک دیا گیا تھا تاہم اس کا ملبہ گرنے سے دو خواتین جان سے گئیں جبکہ 24 افراد زخمی ہوئے۔ سعودی عرب کے محکمہ شہری دفاع نے ہفتے کو ایکس…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189380",
+     "date": "2026-12-27T02:08:01+00:00",
+     "top": "terror"
     },
     {
      "cat": "پاکستان",
@@ -306,29 +325,12 @@
      "date": "2026-12-26T13:09:08+00:00"
     },
     {
-     "cat": "مہنگائی",
-     "t": "بلوچستان میں کلاسز کی اپ گریڈیشن پر چین کے شکرگزار: وزیراعلیٰ",
-     "s": "صوبہ بلوچستان کے وزیر اعلیٰ سرفراز بگٹی نے ہفتے کو صوبے کے تعلیمی شعبے کو مضبوط بنانے کے لیے چین، اس کی حکومت اور چینی سفارت خانے کی معاونت پر شکریہ ادا کیا ہے۔ بلوچستان کے وزیر اعلیٰ سرفراز بگٹی نے ہفتے کو ایک بیان جاری کیا جس میں ان کا…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189371",
-     "date": "2026-12-26T09:14:22+00:00",
-     "top": "prices"
-    },
-    {
      "cat": "پاکستان",
      "t": "این سی سی آئی اے افسر کا پاکستانی صارفین کی فون گیلریوں تک رسائی اور ٹیک کمپنیوں سے معاہدوں کا دعویٰ، کمپنیوں کی پالیسیاں کیا کہتی ہیں؟",
      "s": "کیا گوگل، میٹا اور دیگر کمپنیاں آپ کے موبائل فون کی گیلری سکین کر کے معلومات پاکستانی اداروں کو دیتی ہیں؟ این سی سی آئی اے کے افسر کے دعوے کی حقیقت کیا ہے؟",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cmqjjzdg8z04o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-26T08:07:58+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "پاکستان میں بارش، برف باری اور دھند سے اہم شاہراہیں بند",
-     "s": "پاکستان میں جڑواں شہروں سمیت ملک کے مختلف علاقوں میں وقفے وقفے سے بارش اور پہاڑی علاقوں میں برفباری جاری کا سلسلہ جاری ہے جبکہ دھند کے باعث موٹر وے مختلف مقامات پر بند کر دی گئی ہے۔ نیشنل ہائی ویز اینڈ موٹروے پولیس (این ایچ ایم پی) نے ہفتے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189370",
-     "date": "2026-12-26T08:00:26+00:00"
     },
     {
      "cat": "پاکستان",
@@ -344,27 +346,37 @@
    "en": [
     {
      "cat": "Business",
-     "t": "Private sector borrowing doubles in first five months of FY27",
+     "t": "Customs foils attempt to smuggle foreign currency worth over Rs40m at Islamabad airport",
      "s": "",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054098/private-sector-borrowing-doubles-in-first-five-months-of-fy27",
-     "date": "2026-12-27T02:45:13+00:00"
+     "url": "https://www.dawn.com/news/2054106/customs-foils-attempt-to-smuggle-foreign-currency-worth-over-rs40m-at-islamabad-airport",
+     "date": "2026-12-27T03:13:45+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "DPM Dar reviews wheat stock positions",
+     "s": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions",
+     "date": "2026-12-27T03:13:11+00:00",
+     "top": "politics"
     },
     {
      "cat": "Business",
-     "t": "Less than 2pc of salaried taxpayers foot over 45pc of income tax bill: IMF report",
+     "t": "Current Account and Savings Account ratio improves by 1pc in June 2026 from Dec 2025",
      "s": "",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054095/less-than-2pc-of-salaried-taxpayers-foot-over-45pc-of-income-tax-bill-imf-report",
-     "date": "2026-12-27T02:24:19+00:00"
+     "url": "https://www.dawn.com/news/2054101/current-account-and-savings-account-ratio-improves-by-1pc-in-june-2026-from-dec-2025",
+     "date": "2026-12-27T03:11:36+00:00"
     },
     {
-     "cat": "Business",
-     "t": "Auto parts, vehicles imports surge in July-Nov",
-     "s": "KARACHI: Imports of parts and accessories by assemblers, as well as the arrival of new and used cars, increased by 19 per cent and 44pc year on year (YoY), respectively, during July-November FY27, indicating that purchases of both locally…",
+     "cat": "Investment",
+     "t": "Asia urged to look beyond short-term fuel relief",
+     "s": "• Govts advised to phase out emergency fuel support as prices stabilise, redirect funds towards long-term resilience • Greater investment recommended in electric transport, rail, public transit ISLAMABAD: Asia-Pacific governments should…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
-     "date": "2026-12-27T00:44:03+00:00"
+     "url": "https://www.dawn.com/news/2054060/asia-urged-to-look-beyond-short-term-fuel-relief",
+     "date": "2026-12-27T03:07:40+00:00",
+     "top": "invest"
     },
     {
      "cat": "Business",
@@ -373,15 +385,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455428/punjab-plans-interest-free-loans-to-boost-small-businesses",
      "date": "2026-12-26T21:08:36+00:00"
-    },
-    {
-     "cat": "Energy",
-     "t": "Costly electricity, flour reverse weekly inflation's declining trend",
-     "s": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
-     "date": "2026-12-26T16:44:09+00:00",
-     "top": "utility"
     },
     {
      "cat": "Business",
@@ -551,7 +554,16 @@
    "ur": []
   },
   "kids": {
-   "en": [],
+   "en": [
+    {
+     "cat": "Education",
+     "t": "Houthi strike kills seven at Yemen school shelter",
+     "s": "TAIZ/RIYADH: A Houthi drone strike killed seven civilians and wounded 60 others at a school sheltering displaced people in the central Yemeni city of Taiz on Saturday, the military spokesperson for Yemen’s internationally recognised…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054061/houthi-strike-kills-seven-at-yemen-school-shelter",
+     "date": "2026-12-27T03:04:50+00:00"
+    }
+   ],
    "ur": []
   }
  }

@@ -1,6 +1,170 @@
 {
- "updated": "2026-12-27T02:51:15.413404+00:00",
+ "updated": "2026-12-27T03:51:50.653328+00:00",
  "items": [
+  {
+   "cat": "Pakistan",
+   "t": "On Benazir Bhutto's 19th death anniversary, PM Shehbaz lauds her services to promotion of democracy",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054116/on-benazir-bhuttos-19th-death-anniversary-pm-shehbaz-lauds-her-services-to-promotion-of-democracy",
+   "date": "2026-12-27T03:50:12+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "'Grave fears' for kayaker who went missing on Boxing Day",
+   "s": "It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/kangaroo-lake-closed-police-search-for-missing-kayaker-victoria/107538946",
+   "date": "2026-12-27T03:37:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli forces shell areas in southern Syria",
+   "s": "Syrian state media reports Israeli shelling, firing of illumination flares in Quneitra province",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-forces-shell-areas-in-southern-syria/4172137",
+   "date": "2026-12-27T03:26:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "s": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "date": "2026-12-27T03:21:40+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Prices",
+   "t": "Farmers threaten nationwide protests, hunger strikes",
+   "s": "• Govt given 20 days to address growers’ grievances • Farmers seek agricultural emergency, subsidies, sugarcane price enforcement ISLAMABAD: Farmers from across the country have warned of nationwide protests and hunger strikes if the…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054048/farmers-threaten-nationwide-protests-hunger-strikes",
+   "date": "2026-12-27T03:18:09+00:00",
+   "top": "prices",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Security",
+   "t": "Shah Mahmood Qureshi's May 9 bail verdict reserved for Jan 8",
+   "s": "• Defence cites six previous acquittals; prosecution opposes relief • ATC extends Falak Javed’s judicial remand in Jinnah House case by 14 days LAHORE: An anti-terrorism court (ATC) on Saturday reserved its verdict on the post-arrest bail…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054049/shah-mahmood-qureshis-may-9-bail-verdict-reserved-for-jan-8",
+   "date": "2026-12-27T03:15:43+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "سال 2027 بالی وڈ فلموں کے لیے کیسا ہوگا؟",
+   "s": "اگرچہ 2026 انڈین فلمز کے لیے اس قدر امید افزا نہیں رہا لیکن نئے سال کی آمد کے پیش نظر کئی انڈین فلم سازوں نے اپنی تخلیقات کو فی الحال روک رکھا ہے اور سال 2027 میں بڑے پیمانے پر تشہیر کرنے کے بعد ان کی نمائش کی جائے گی۔ اس کا اندازہ یوں…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189361",
+   "date": "2026-12-27T03:15:07+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "Business",
+   "t": "Customs foils attempt to smuggle foreign currency worth over Rs40m at Islamabad airport",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054106/customs-foils-attempt-to-smuggle-foreign-currency-worth-over-rs40m-at-islamabad-airport",
+   "date": "2026-12-27T03:13:45+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "DPM Dar reviews wheat stock positions",
+   "s": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions",
+   "date": "2026-12-27T03:13:11+00:00",
+   "top": "politics",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+   "s": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "date": "2026-12-27T03:11:59+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Current Account and Savings Account ratio improves by 1pc in June 2026 from Dec 2025",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054101/current-account-and-savings-account-ratio-improves-by-1pc-in-june-2026-from-dec-2025",
+   "date": "2026-12-27T03:11:36+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Investment",
+   "t": "Asia urged to look beyond short-term fuel relief",
+   "s": "• Govts advised to phase out emergency fuel support as prices stabilise, redirect funds towards long-term resilience • Greater investment recommended in electric transport, rail, public transit ISLAMABAD: Asia-Pacific governments should…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054060/asia-urged-to-look-beyond-short-term-fuel-relief",
+   "date": "2026-12-27T03:07:40+00:00",
+   "top": "invest",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Education",
+   "t": "Houthi strike kills seven at Yemen school shelter",
+   "s": "TAIZ/RIYADH: A Houthi drone strike killed seven civilians and wounded 60 others at a school sheltering displaced people in the central Yemeni city of Taiz on Saturday, the military spokesperson for Yemen’s internationally recognised…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054061/houthi-strike-kills-seven-at-yemen-school-shelter",
+   "date": "2026-12-27T03:04:50+00:00",
+   "sec": "kids",
+   "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "پاکستان کی خارجہ پالیسی کے لیے سال 2026 کیسا رہا؟",
+   "s": "سال 2026 میں پاکستان نے اپنی خارجہ پالیسی کی اس نمایاں حیثیت کو مزید مستحکم کیا جو اس نے گذشتہ دو برسوں میں حاصل کی تھی۔ انڈیا کی قیادت پاکستان کو سفارتی تنہائی کا شکار بنانے کی اپنی پالیسی کی مکمل ناکامی پر مایوس رہی کیونکہ مئی 2025 میں…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189349",
+   "date": "2026-12-27T03:00:32+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli strikes kill child, eight others in Gaza",
+   "s": "JERUSALEM: Israeli strikes killed nine Pal­e­s­tinians, including one child, in Gaza on Saturday, according to the Pales­t­i­nian Civil Defence in Gaza. The Israeli military said it had conducted several strikes on Saturday against…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054063/israeli-strikes-kill-child-eight-others-in-gaza",
+   "date": "2026-12-27T02:57:52+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia bombards Kyiv after Christmas truce expires",
+   "s": "• One killed, 13 hurt as missiles, drones hit Ukraine’s capital; power plants, substations damaged • Moscow claims Ukrainian troop bases targeted LONDON: Russia attacked Ukraine’s capital, Kyiv, with missiles and drones shortly after a…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires",
+   "date": "2026-12-27T02:54:26+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Taiwan's 'family friendly' tech industry holds back working moms",
@@ -131,6 +295,17 @@
    "date": "2026-12-27T02:16:06+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "’حوثی جارحیت امن کے لیے خطرہ‘: پاکستان کی ریاض پر میزائل حملے کی مذمت",
+   "s": "پاکستان نے ہفتے کی شب ریاض کی جانب داغے جانے والے کروز میزائل کی شدید الفاظ میں مذمت کی ہے جسے فضا ہی میں روک دیا گیا تھا تاہم اس کا ملبہ گرنے سے دو خواتین جان سے گئیں جبکہ 24 افراد زخمی ہوئے۔ سعودی عرب کے محکمہ شہری دفاع نے ہفتے کو ایکس…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189380",
+   "date": "2026-12-27T02:08:01+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
