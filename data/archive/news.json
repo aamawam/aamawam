@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-27T07:55:42.045365+00:00",
+ "updated": "2026-12-27T08:46:07.650552+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Flights resume at Beirut airport after Hezbollah suspends sit-in",
+   "s": "Lebanese aviation authorities say obstacles preventing airport staff, flight crews from reaching workplaces had been removed",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/4172286",
+   "date": "2026-12-27T08:42:23+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Türkiye extends condolences to Paraguay over deadly floods",
+   "s": "At least 28 people killed, more than 50,000 evacuated since early December as El Nino-related storms, floods hit South American country",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/turkiye/turkiye-extends-condolences-to-paraguay-over-deadly-floods/4172284",
+   "date": "2026-12-27T08:41:06+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Palestinian killed, several injured in Israeli airstrike on civilians in Gaza",
+   "s": "Israeli army also demolishes Palestinian structures in northern Gaza amid continued ceasefire violations",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/palestinian-killed-several-injured-in-israeli-airstrike-on-civilians-in-gaza/4172283",
+   "date": "2026-12-27T08:40:05+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby",
+   "s": "Saudi Pro League leaders Al-Hilal said on Saturday that ​coach Simone Inzaghi had undergone ‌emergency surgery, six days before their Riyadh derby against second-placed Al-Nassr. The ​club did not disclose ​the nature of the surgery ⁠but…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455495/al-hilal-coach-inzaghi-undergoes-emergency-surgery-ahead-of-al-nassr-derby",
+   "date": "2026-12-27T08:37:05+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Thousands have died crossing the US-Mexico border. Now, it’s even deadlier",
+   "s": "Although Donald Trump claims the US-Mexico border is ‘stone cold closed’, hundreds of people a year desperate for safety and opportunity are still crossing. Trisha Mukherjee reports",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-mexico-border-trump-deaths-b3106560.html",
+   "date": "2026-12-27T08:34:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "s": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T08:33:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "اسرائیلی فضائی کارروائی میں حزب اللہ کے چیف آف سٹاف قتل، حزب اللہ کی تصدیق",
+   "s": "ایران کی حمایت یافتہ تنظیم حزب اللہ نے اتوار کو تصدیق کی ہے کہ بیروت کے قریب اسرائیلی فضائی کارروائی میں اس کے عسکری کمانڈر محمد علی شرف (ابو عیسیٰ) کی موت ہو گئی ہے۔ یہ اسرائیل کی نئی قیادت کے اقتدار سنبھالنے کے بعد حزب اللہ کے کسی سینیئر…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189386",
+   "date": "2026-12-27T08:33:08+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "World",
+   "t": "Poland says another Russian drone breached airspace as NATO watches borders",
+   "s": "Object found 13 km (8 miles) south of Hrubieszow in southeastern Poland on Saturday",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html",
+   "date": "2026-12-27T08:31:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Tanker catches fire after projectile strike off Saudi Arabia: UK maritime agency",
+   "s": "All crew members safe, no environmental impact reported following late Saturday incident northeast of Jubail, says UKMTO",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272",
+   "date": "2026-12-27T08:29:47+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "’مردوں میں مینوپاز‘ کی علامات کو سنجیدگی سے نہیں لیا جاتا، متاثرہ مردوں کا دعویٰ",
+   "s": "مردوں میں ٹیسٹوسٹیرون ہارمون کی سطح میں کمی اور اس سے پیدا ہونے والی علامات سے متاثرہ افراد کا کہنا ہے کہ اس مسئلے جسے ’مردوں میں مینوپاز‘ بھی کہا جاتا ہے کے بارے میں زیادہ آگاہی پیدا کرنے کی ضرورت ہے۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cw622r54rj6no?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T08:18:50+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "Politics",
+   "t": "A promise paid in sacrifice",
+   "s": "Pakistan’s first woman prime minister Benazir Bhutto was assassinated on December, 27 2007. — AFP At about one o’clock on the morning of December 27, 2007, Benazir Bhutto was told that someone would try to kill her before the day was out.…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696678-a-promise-paid-in-sacrifice",
+   "date": "2026-12-27T08:11:31+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Bilawal calls for constitutional supremacy on Benazir Bhutto's 19th death anniversary",
+   "s": "Pakistan Peoples Party Chairman Bilawal Bhutto Zardari addresses the National Assembly's budget session on June 18, 2026. — Facebook/@BilawalhouseBilawal describes Benazir as everlasting symbol of democracy.PM Shehbaz hails ex-PM's…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696673-bilawal-calls-for-constitutional-supremacy-on-benazir-bhuttos-19th-death-anniversary",
+   "date": "2026-12-27T08:05:00+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "’میرے بچے ڈر گئے تھے‘: کوہلی کا فینز سے پرائیوسی دینے کی درخواست",
+   "s": "انڈیا کے سٹار بلے باز وراٹ کوہلی نے ایک مرتبہ پھر اپنے فینز سے ان کو اور ان کی فیملی کو پرائیوسی دینے کا مطالبہ کیا ہے۔ وراٹ کوہلی نے اتوار کو ایکس پر جہاں ان کے 73 ملین سے زیادہ فالوورز ہیں ویڈیو اور تصویر کے ساتھ ایک تحریر لکھی۔ اس تحریر…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189383",
+   "date": "2026-12-27T08:02:54+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
   {
    "cat": "World",
    "t": "Molly Mae Hague bids farewell to Christmas 2026 with adorable family snaps",
