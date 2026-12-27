@@ -1,103 +1,119 @@
 {
- "updated": "2026-12-27T20:38:37.024391+00:00",
+ "updated": "2026-12-27T20:56:56.002254+00:00",
  "sections": {
   "world": {
    "en": [
+    {
+     "cat": "World",
+     "t": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym",
+     "date": "2026-12-27T20:56:17.714931+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat",
+     "date": "2026-12-27T20:56:17.714628+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
+     "date": "2026-12-27T20:56:17.714245+00:00"
+    },
     {
      "cat": "World",
      "t": "Stronger cryptography is key to building US alliances in Asia and beyond",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/comment/stronger-cryptography-is-key-to-building-us-alliances-in-asia-and-beyond",
-     "date": "2026-12-27T20:38:01.223483+00:00"
+     "date": "2026-12-27T20:56:17.713793+00:00"
     },
     {
      "cat": "World",
-     "t": "Myanmar property boom at crossroads as construction delays sap confidence",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/markets/property/myanmar-property-boom-at-crossroads-as-construction-delays-sap-confidence",
-     "date": "2026-12-27T20:38:01.223034+00:00"
+     "t": "Trump claims Cuba is expanding its drone, missile arsenal",
+     "s": "US president says Washington has ‘a chance to free Cuba,’ declines to discuss possible military action",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/trump-claims-cuba-is-expanding-its-drone-missile-arsenal/4172776",
+     "date": "2026-12-27T20:55:25+00:00"
     },
     {
      "cat": "World",
-     "t": "NATO sounds out Japan on joint procurement pact for defense equipment",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/defense/nato-sounds-out-japan-on-joint-procurement-pact-for-defense-equipment",
-     "date": "2026-12-27T20:38:01.222610+00:00"
+     "t": "The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’",
+     "s": "Traditional ideas of aid as charity are collapsing amid cuts and a rejection by the people who most need it, reports world affairs editor Sam Kiley from South Sudan",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/africa/refugees-africa-aid-uk-trump-us-b3048124.html",
+     "date": "2026-12-27T20:54:31+00:00"
     },
     {
      "cat": "World",
-     "t": "Foreign buyers snap up Japan companies at record pace in 2026",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
-     "date": "2026-12-27T20:38:01.222186+00:00"
+     "t": "8 Lebanese security personnel injured in grenade attack during Hezbollah protests in Beirut",
+     "s": "Protesters target riot police with fireworks, grenade amid ongoing tensions between Hezbollah and government",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/8-lebanese-security-personnel-injured-in-grenade-attack-during-hezbollah-protests-in-beirut/4172775",
+     "date": "2026-12-27T20:53:57+00:00"
     },
     {
      "cat": "World",
-     "t": "Concert stampede kills 21 people in Cameroon",
-     "s": "The stampede happened late on Saturday evening in the capital Yaoundé as thousands of fans headed for the concert, part of French rapper Tiakola's African tour to promote his latest album.",
+     "t": "Houthis claim 4 attacks on vital facilities, military sites in Saudi Arabia",
+     "s": "Yemeni group claims attacks targeted sites in Riyadh, Jeddah, Jazan; vows to continue attacks",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-4-attacks-on-vital-facilities-military-sites-in-saudi-arabia/4172774",
+     "date": "2026-12-27T20:52:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Serbia's student-led movement declares victory in presidential election",
+     "s": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T20:52:19+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Finland confirms missile that violated its airspace was Russian Kh-101 cruise missile",
+     "s": "Authorities begin detailed examination of missile components to establish its original intended destination",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/finland-confirms-missile-that-violated-its-airspace-was-russian-kh-101-cruise-missile/4172767",
+     "date": "2026-12-27T20:43:30+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "At least 21 dead in stampede ahead of French rapper's concert",
+     "s": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+     "date": "2026-12-27T20:43:18+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Heavy rain and strong winds expected from Tropical Low 04U",
+     "s": "While the chance of the system developing into a cyclone is reduced, the weather bureau says rain and wind conditions can still be damaging.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/people-killed-injured-in-concert-stampede-cameroon/107539866",
-     "date": "2026-12-27T20:35:02+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-28/cape-york-tropical-low-04u/107539260",
+     "date": "2026-12-27T20:42:11+00:00"
     },
     {
      "cat": "World",
-     "t": "This remote public pool servicing a region bigger than Victoria could close",
-     "s": "Without an urgent funding injection, the Barkly Regional Council fears the area's only public pool will close, leaving young people with nowhere to learn to swim and little to do over the long, hot summer.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/barkly-tennant-creek-pool-funding-shortfall-closure-fears/107529522",
-     "date": "2026-12-27T20:33:41+00:00"
+     "t": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
+     "s": "",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
+     "date": "2026-12-27T20:41:01+00:00"
     },
     {
      "cat": "World",
-     "t": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
-     "s": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
-     "date": "2026-12-27T20:29:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Astronauts complete 2nd 6-hour spacewalk to repair space station cooling system",
-     "s": "NASA, Canadian Space Agency astronauts install replacement pump, with third spacewalk planned for Tuesday at earliest",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755",
-     "date": "2026-12-27T20:27:24+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Sudan's Burhan vows to expel RSF from eastern Gedaref state amid tensions with Ethiopia",
-     "s": "Sudanese leader urges armed groups to lay down weapons, says country needs ‘reconstruction, not death and destruction’",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/africa/sudans-burhan-vows-to-expel-rsf-from-eastern-gedaref-state-amid-tensions-with-ethiopia/4172752",
-     "date": "2026-12-27T20:24:29+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Google tightens restrictions on use of Gemini to break encryption",
-     "s": "AI developer rolls out safeguards amid growing risks to cryptographic systems protecting private communications, financial services and internet infrastructure",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/science-technology/google-tightens-restrictions-on-use-of-gemini-to-break-encryption/4172749",
-     "date": "2026-12-27T20:22:57+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US urged Iran to hold direct talks 'within days' to avoid escalation: Report",
-     "s": "US rules out immediate relief from sanctions, blockade, says it will no longer communicate through mediators, according to secret letter",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/us-urged-iran-to-hold-direct-talks-within-days-to-avoid-escalation-report/4172740",
-     "date": "2026-12-27T20:14:23+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Hugh Jackman reveals one of his favourite movies he's ever done",
-     "s": "Hugh Jackman reveals one of his favourite movies he's ever done Hugh Jackman’s career has been defined by wide-ranging roles, from Marvel’s Wolverine to historical figures. But one of his favourite roles was a more low-key one. The Golden…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696729-hugh-jackman-reveals-one-of-his-favourite-movies-hes-ever-done",
-     "date": "2026-12-27T20:12:00+00:00"
+     "t": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+     "s": "The accusation follows clashes near the Ethiopian border, raising fears that Sudan's nearly four-year civil war could spill further into the wider region.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+     "date": "2026-12-27T20:38:54+00:00"
     }
    ],
    "ur": [
@@ -159,14 +175,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "اسرائیلی کارروائی میں حزب اللہ کے چیف آف سٹاف قتل",
-     "s": "لبنان میں حزب اللہ نے اتوار کو تصدیق کی ہے کہ بیروت کے قریب اسرائیلی فضائی کارروائی میں اس کے عسکری کمانڈر محمد علی شرف (ابو عیسیٰ) کی موت ہو گئی ہے۔ یہ اسرائیل کی نئی قیادت کے اقتدار سنبھالنے کے بعد حزب اللہ کے کسی سینیئر کمانڈر پر پہلا…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189386",
-     "date": "2026-12-27T08:33:08+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "’مردوں میں مینوپاز‘ کی علامات کو سنجیدگی سے نہیں لیا جاتا، متاثرہ مردوں کا دعویٰ",
      "s": "مردوں میں ٹیسٹوسٹیرون ہارمون کی سطح میں کمی اور اس سے پیدا ہونے والی علامات سے متاثرہ افراد کا کہنا ہے کہ اس مسئلے جسے ’مردوں میں مینوپاز‘ بھی کہا جاتا ہے کے بارے میں زیادہ آگاہی پیدا کرنے کی ضرورت ہے۔",
      "src": "بی بی سی اردو",
@@ -175,16 +183,8 @@
     },
     {
      "cat": "عالمی",
-     "t": "شیخ حسینہ واپس آئیں تو فوری گرفتار کریں گے: بنگلہ دیش",
-     "s": "ڈھاکہ کے چیف پراسیکیوٹر امین الاسلام نے بنگلہ دیش کی معزول وزیر اعظم شیخ حسینہ کی اعلانیہ وطن واپسی سے ایک دن پہلے اتوار کو خبردار کیا ہے کہ اگر وہ انڈیا میں جلاوطنی سے واپس آئیں تو انہیں فوری گرفتاری کا سامنا کرنا پڑے گا۔ خبر رساں ایجنسی…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189385",
-     "date": "2026-12-27T08:09:13+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "’میرے بچے ڈر گئے:‘ کوہلی کی مداحوں سے پرائیوسی کی درخواست",
-     "s": "انڈیا کے سٹار بلے باز وراٹ کوہلی نے ایک مرتبہ پھر اپنے فینز سے ان کو اور ان کی فیملی کو پرائیوسی دینے کا مطالبہ کیا ہے۔ وراٹ کوہلی نے اتوار کو ایکس پر جہاں ان کے 73 ملین سے زیادہ فالوورز ہیں ویڈیو اور تصویر کے ساتھ ایک تحریر لکھی۔ اس تحریر…",
+     "s": "انڈیا کے سٹار بلے باز وراٹ کوہلی نے ایک مرتبہ پھر اپنے فینز سے ان کو اور ان کی فیملی کو پرائیوسی دینے کا مطالبہ کیا ہے۔ وراٹ کوہلی نے اتوار کو ایکس پر جہاں ان کے 73 ملین سے زیادہ فالوورز ہیں ویڈیو اور تصویر کے ساتھ ایک تحریر لکھی۔ اس تحریر میں وراٹ کوہلی نے اپنی فیملی کے ساتھ پیش آنے والے ایک واقعے کا ذکر کیا جس میں ان کے مطابق مداحوں نے ان کی گاڑی کو بار بار روکا اور اس کے ساتھ لٹک گئے۔ وراٹ کوہلی انڈیا کے سٹار بلے باز ہیں جو اب تک ٹیسٹ کرکٹ میں 30، ون ڈے انٹرنیشنلز میں 57 اور ٹی ٹوئنٹی میچز میں ایک سینچری سکور کر چکے ہیں۔ انہوں نے ٹیسٹ میں انڈیا کی طرف سے کھیلتے ہوئے 9230، ون ڈے میچز میں 15449 اور ٹی ٹوئنٹی…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189383",
      "date": "2026-12-27T08:02:54+00:00"
@@ -192,10 +192,26 @@
     {
      "cat": "عالمی",
      "t": "پاکستانی میوزک کلیکٹر کا افغان موسیقی آڈیو کیسٹس سے ڈجیٹیلائز کرنے کا مشن",
-     "s": "کوئٹہ کے ایک چھوٹے سے کمرے میں حسن رضا چنگیزی پرانے میوزک البمز کے ڈھیر میں سے ایک کیسٹ نکالتے ہیں، اس پر جمی گرد صاف کرتے ہیں اور پھر اسے ٹیپ ریکارڈر میں چلا دیتے ہیں۔ دیکھتے ہی دیکھتے کمرہ افغان گلوکاروں کی آوازوں سے گونج اٹھتا ہے، جن کے…",
+     "s": "کوئٹہ کے ایک چھوٹے سے کمرے میں حسن رضا چنگیزی پرانے میوزک البمز کے ڈھیر میں سے ایک کیسٹ نکالتے ہیں، اس پر جمی گرد صاف کرتے ہیں اور پھر اسے ٹیپ ریکارڈر میں چلا دیتے ہیں۔ دیکھتے ہی دیکھتے کمرہ افغان گلوکاروں کی آوازوں سے گونج اٹھتا ہے، جن کے گیتوں کی دھنیں کبھی کابل کی گلیوں، کیفے اور گھروں میں سنائی دیتی تھیں۔ چنگیزی ڈیجیٹل آڈیو سافٹ ویئر کی مدد سے کئی دہائیوں پرانی ریکارڈنگز میں موجود شور اور آواز کے نقائص دور کرتے ہیں تاکہ نئی نسل بھی انہیں سن سکے۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں 61 سالہ پاکستانی موسیقی کے شوقین حسن رضا چنگیزی نے افغان موسیقی کے ورثے کو محفوظ رکھنے کا بیڑا اٹھایا ہے۔ اس ورثے کا…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189377",
      "date": "2026-12-27T06:45:34+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "افغانستان: بارش اور برف باری سے 8 دنوں میں 16 اموات",
+     "s": "افغانستان میں قدرتی آفات سے نمٹنے کے ذمہ دار ادارے نے اتوار کو بتایا کہ ملک بھر میں گذشتہ آٹھ دنوں میں برف باری، بارش اور ان سے منسلک قدرتی آفات کے باعث 16 افراد جان سے گئے جبکہ 24 دیگر زخمی ہو گئے۔ طلوع نیوز کے مطابق افغانستان کی نیشنل ڈیزاسٹر مینیجمنٹ اتھارٹی (اے این ڈی ایم اے) کا کہنا ہے کہ یہ جانی نقصان کابل، پروان، بامیان، غزنی، قندھار، ہرات، بلخ اور بدخشان سمیت 23 صوبوں میں ہوا۔ اتھارٹی کے ترجمان یوسف حماد کے مطابق اس عرصے کے دوران 140 خاندان متاثر ہوئے۔ برای جلوگیری از لغزش موتر و تأمین ایمنی در هنگام رانندگی در مسیرهای برفی و یخ بندان، این نکات را رعایت کنید! #AfghanistanNDMA https://t.co/YOkvZVC9Ef —…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189382",
+     "date": "2026-12-27T06:37:21+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "مکہ مکرمہ: میوزیم میں قرآن کے نایاب گلابی رنگ کے صفحات کی نمائش",
+     "s": "مکہ مکرمہ کے حرا کلچرل ڈسٹرکٹ میں واقع قرآن میوزیم میں گلابی رنگ کے قرآنی نسخے کے نایاب صفحات نمائش کے لیے رکھے گئے ہیں۔ سعودی خبر رساں ادارے ایس پی اے کے مطابق یہ صفحات قدیم نسخوں میں خطاطی اور تزئین و آرائش کے شاندار فنون کی عکاسی اور یہ اجاگر کرتے ہیں کہ مختلف اسلامی ادوار میں قرآن مجید کی کتابت کا کس قدر اہتمام کیا جاتا رہا ہے۔ نمائش میں رکھے گئے دونوں صفحات ساتویں صدی ہجری (13 ویں صدی عیسوی) کے ہیں اور ان پر سورۃ الانبیا کی آیات درج ہیں۔ مکہ مکرمہ کے قرآن میوزیم میں قرآن مجید کے نایاب نسخے محفوظ ہیں (ایس پی اے) اس نسخے کا نام اس کے گلابی کاغذ کی وجہ سے پڑا، جس سے اسے ایک ایسی منفرد بصری پہچان ملتی ہے جو اس…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189381",
+     "date": "2026-12-27T04:47:41+00:00"
     }
    ]
   },
@@ -204,15 +220,15 @@
     {
      "cat": "Pakistan",
      "t": "'Karachi jugular vein of Sindh': President Zardari breaks silence on ongoing provinces debate",
-     "s": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to…",
+     "s": "Key takeaways: President Zardari vows to stand firm against Karachi’s separation from Sindh, favours dialogue Bilawal says ‘ will not allow ’ Sindh’s restructuring come what may President, PPP chairman ‘ ready ’ for devolution of powers to local bodies Bilawal backs calls for giving GB provincial status, creating South Punjab province Bhutto scion envisions ‘Benazir Pakistan’; stresses democracy, fair elections Khawaja Asif, Attaullah Tarar take exception to ‘emotional’ speeches In his first public remarks on the ongoing debate on new administrative units, President Asif Ali Zardari voiced his opposition to the…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054154/karachi-jugular-vein-of-sindh-president-zardari-breaks-silence-on-ongoing-provinces-debate",
-     "date": "2026-12-27T20:33:08+00:00"
+     "date": "2026-12-27T20:34:12+00:00"
     },
     {
      "cat": "Politics",
      "t": "Asif, Tarar take exception to 'emotional' PPP speeches against possible Karachi province",
-     "s": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’…",
+     "s": "Defence Minister Khawaja Asif and Information Minister Attaullah Tarar on Sunday took exception to PPP leaders’ “emotional” speeches after they reiterated their firm opposition to the separation of Karachi from Sindh. The PML-N leaders’ statement came shortly after President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari wrapped up their speeches at Garhi Khuda Bakhsh, where they had gathered to mark the 19th death anniversary of ex-premier Benazir Bhutto. President Zardari called Karachi the “jugular vein” of Sindh, stated he would not sign any document for its separation from Sindh and said dialogue…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054183/asif-tarar-take-exception-to-emotional-ppp-speeches-against-possible-karachi-province",
      "date": "2026-12-27T20:32:06+00:00",
@@ -221,7 +237,7 @@
     {
      "cat": "Pakistan",
      "t": "Mercury drops to -12ºC in Kalat, -5°C in Quetta as cold winds sweep through Balochistan",
-     "s": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological…",
+     "s": "Balochistan continues to experience an intense cold spell , with Kalat recording a minimum temperature of -12 degrees Celsius, according to the Provincial Disaster Management Authority (PDMA). Citing the Pakistan Meteorological Department’s (PMD) Regional Meteorological Centre in Quetta, the PDMA said Turbat registered the province’s highest maximum temperature for Sunday of 22.5°C. The PMD’s website also stated the -12°C minimum temperatures for Kalat, while mercury fell to -7°C in Chagai district’s Dalbandin, and to -5°C in Nokundi and Quetta. In other parts of the country, the minimum temperature fell to -8…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054179/mercury-drops-to-12oc-in-kalat-5c-in-quetta-as-cold-winds-sweep-through-balochistan",
      "date": "2026-12-27T20:04:38+00:00"
@@ -229,7 +245,7 @@
     {
      "cat": "Pakistan",
      "t": "3 killed, 6 injured in snow-related accidents across AJK",
-     "s": "MUZAFFARABAD: At least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in the mountainous areas of Azad Jammu and Kashmir (AJK) over the past 24 hours, while one person went…",
+     "s": "MUZAFFARABAD: At least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in the mountainous areas of Azad Jammu and Kashmir (AJK) over the past 24 hours, while one person went missing after a bridge collapsed into the Neelum River, officials said on Sunday. The director general of the State Disaster Management Authority (SDMA), Saeedur Rehman Qureshi, told reporters that two tourists were killed and another injured when a huge boulder rolled down a hillside and struck their double-cabin pickup near Upper Neelum village in Neelum Valley on Sunday morning.…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054135/3-killed-6-injured-in-snow-related-accidents-across-ajk",
      "date": "2026-12-27T18:22:08+00:00"
@@ -237,19 +253,20 @@
     {
      "cat": "Politics",
      "t": "No party should have reservations about seeking public opinion: Tarar",
-     "s": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari,…",
+     "s": "Federal Minister for Information and Broadcasting Attaullah Tarar on Sunday said no political party should have reservations about seeking public opinion on the question of new provinces. Reacting to speeches by President Asif Ali Zardari, Pakistan Peoples Party (PPP) Chairman Bilawal Bhutto Zardari and other party leaders in Garhi Khuda Bakhsh on the occasion of former prime minister Benazir Bhutto’s death anniversary, the minister said the day was meant to honour Benazir Bhutto’s services to Pakistan rather than to deliver emotional speeches on the creation of new provinces. “What is the harm in seeking the…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455511/no-party-should-have-reservations-about-seeking-public-opinion-tarar",
      "date": "2026-12-27T17:33:34+00:00",
      "top": "politics"
     },
     {
-     "cat": "Pakistan",
+     "cat": "Politics",
      "t": "Karachi is Sindh’s jugular vein, can’t be separated, says President Zardari",
-     "s": "President Asif Ali Zardari on Sunday said Karachi is the jugular vein of Sindh and cannot be separated from the province, vowing not to allow any move against the wishes of its people. Addressing a gathering in Garhi Khuda Bakhsh on the…",
+     "s": "President Asif Ali Zardari on Sunday said Karachi is the jugular vein of Sindh and cannot be separated from the province, vowing not to allow any move against the wishes of its people. Addressing a gathering in Garhi Khuda Bakhsh on the 19th death anniversary of former prime minister Benazir Bhutto, Zardari said he would not permit any decision that went against the will of the people of Sindh. “Whenever the country faced difficult times, I stood up to meet the challenge, and I will remain at the forefront if another difficult situation arises,” he said. “There is no need for anyone to worry. I am sitting in…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455500/karachi-is-sindhs-jugular-vein-cant-be-separated-says-president-zardari",
-     "date": "2026-12-27T15:50:27+00:00"
+     "date": "2026-12-27T15:50:27+00:00",
+     "top": "politics"
     },
     {
      "cat": "Pakistan",
@@ -288,19 +305,36 @@
     {
      "cat": "سیاست",
      "t": "پاکستان کے مطالبات ناقابلِ قبول اور ناقابلِ عمل، کشیدگی کے خاتمے کے لیے مذاکرات پر آمادہ ہیں: افغان وزیرِ خارجہ",
-     "s": "الجزیرہ سے گفتگو میں افغانستان میں طالبان کی عبوری حکومت کے وزیر خارجہ امیر متقی نے پاکستان اور افغانستان کے درمیان کشیدگی کم کرنے کے لیے قطر، ترکی اور سعودی عرب کی ثالثی کی کوششوں کا خیرمقدم کیا ہے۔ انھوں نے پاکستان کے اندر ایک چھوٹے سے…",
+     "s": "الجزیرہ سے گفتگو میں افغانستان میں طالبان کی عبوری حکومت کے وزیر خارجہ امیر متقی نے پاکستان اور افغانستان کے درمیان کشیدگی کم کرنے کے لیے قطر، ترکی اور سعودی عرب کی ثالثی کی کوششوں کا خیرمقدم کیا ہے۔ انھوں نے پاکستان کے اندر ایک چھوٹے سے حلقے پر ’مصنوعی بحران‘ پیدا کرنے کا الزام عائد کرتے ہوئے کہا کہ افغانستان اپنے دفاع کے لیے تیار ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T20:38:36.316200+00:00",
+     "date": "2026-12-27T20:56:53.577334+00:00",
      "top": "politics"
     },
     {
      "cat": "پاکستان",
+     "t": "یوں دی ہمیں آزادی",
+     "s": "بانی پاکستان قائد اعظم محمد علی جناح کے 150 ویں یوم ولادت کے موقع پر ملک بھر میں نجی اور سرکاری طور پر تقریبات کا انعقاد کیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851448/yun-di-humein-azadi-2851448",
+     "date": "2026-12-27T15:50:00+00:00"
+    },
+    {
+     "cat": "ایندھن",
      "t": "2026: بلوچستان میں 25 ہزار سے زائد ٹریفک حادثات، 447 اموات",
-     "s": "بلوچستان میں رواں سال 22 دسمبر تک 25 ہزار 603 ٹریفک حادثات پیش آئے جن میں 447 افراد جان سے گئے جبکہ 33 ہزار 723 افراد زخمی ہوئے ہیں۔ یہ اعدادوشمار صوبائی حکومت کے زیر انتظام میڈیکل ایمرجنسی رسپانس سینٹرز (ایم ای آر سی 1122) کی سالانہ رپورٹ…",
+     "s": "بلوچستان میں رواں سال 22 دسمبر تک 25 ہزار 603 ٹریفک حادثات پیش آئے جن میں 447 افراد جان سے گئے جبکہ 33 ہزار 723 افراد زخمی ہوئے ہیں۔ یہ اعدادوشمار صوبائی حکومت کے زیر انتظام میڈیکل ایمرجنسی رسپانس سینٹرز (ایم ای آر سی 1122) کی سالانہ رپورٹ میں جاری کیے گئے ہیں۔ میڈیکل ایمرجنسی رسپانس سینٹر بلوچستان کے ڈائریکٹر جنرل عبدالوحید کاکڑ نے حادثات کی بڑی وجوہات میں سنگل لین شاہراہوں اور ٹریفک کے بے ہنگم بہاؤ کو قرار دیا ہے۔ انہوں نے عرب نیوز کو بتایا کہ 2026 میں سب سے زیادہ ٹریفک حادثات کوئٹہ کراچی شاہراہ پر پیش آئے۔ عبدالوحید کاکڑ کے مطابق ایران سے بلوچستان کے راستے پاکستان سمگل کیے جانے والے ایندھن کی نقل و حمل موٹر…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189391",
-     "date": "2026-12-27T15:37:18+00:00"
+     "date": "2026-12-27T15:37:18+00:00",
+     "top": "fuel"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "بدلتا موسم، قدرتی وسائل اور پاکستان",
+     "s": "حالیہ برف باری نے پاکستان کو ایک اہم قدرتی موقع بھی فراہم کیا ہے اور ایک سنجیدہ انتباہ بھی دیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851446/badalta-mausam-qudrati-wasail-aur-pakistan-2851446",
+     "date": "2026-12-27T15:33:28+00:00"
     },
     {
      "cat": "صحت",
@@ -322,41 +356,16 @@
     },
     {
      "cat": "پاکستان",
-     "t": "صوبہ سندھ کی تقسیم کسی صورت نہیں ہونے دیں گے: زرداری اور بلاول کا اعلان",
-     "s": "صدر پاکستان آصف علی زرداری اور پاکستان پیپلز پارٹی (پی پی پی) کے چیئرمین نے اتوار کو گڑھی خدا بخش میں بے نظیر بھٹو کی برسی کے موقعے پر جلسے سے تقریروں میں واضع اعلان کیا ہے کہ وہ صوبہ سندھ کی تقسیم کسی صورت نہیں ہونے دیں گے۔ بلاول بھٹو…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189390",
-     "date": "2026-12-27T13:38:28+00:00"
-    },
-    {
-     "cat": "سیاست",
-     "t": "برطانوی وزیر اعظم کی بے حسی کے باعث بنگال کے قحط میں 38 لاکھ لوگ مارے گئے",
-     "s": "قائد اعظم محمد علی جناحؒ کی ڈیڑھ صدیکانگریس کے غرور کے باعث مسلم لیگ ہر گزرتے دن کے ساتھ مقبول ہوتی گئی،",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851439/britain-ke-wazir-e-azam-ki-be-hissi-ke-bais-bengal-ke-qahat-mein-38-lakh-log-mare-gaye-2851439",
-     "date": "2026-12-27T13:26:06+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "پاکستان",
      "t": "’جو بچے ہیں سنگ سمیٹ لو‘ میں دکھایا گیا گھر پاکستان میں ہے یا اٹلی میں؟",
-     "s": "پاکستان کی پہلی نیٹ فلکس اوریجنل سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ میں اٹلی کے دلکش مناظر کا تاثر دینے والا شاندار محل نما گھر دراصل اسلام آباد کے علاقے گلبرگ گرینز میں واقع ہے۔ گھر کے مینیجر داؤد علی کے مطابق 10 کنال کے وسیع رقبے پر پھیلے…",
+     "s": "پاکستان کی پہلی نیٹ فلکس اوریجنل سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ میں اٹلی کے دلکش مناظر کا تاثر دینے والا شاندار محل نما گھر دراصل اسلام آباد کے علاقے گلبرگ گرینز میں واقع ہے۔ گھر کے مینیجر داؤد علی کے مطابق 10 کنال کے وسیع رقبے پر پھیلے گھر کو مکمل طور پر اٹیلین تھیم پر ڈیزائن کیا گیا ہے، جو نیٹ فلکس کی مشہور سیریز ’میڈیچی‘ (Medici) سے متاثر ہے۔ مزید پڑھ اس سیکشن میں متعلقہ حوالہ پوائنٹس شامل ہیں (Related Nodes field) ان کا مزید کہنا تھا کہ گھر میں استعمال ہونے والی ٹائلیں، فرنیچر، دیواروں پر لگا پتھر اور خوبصورت فانوس سبھی اٹیلین طرز تعمیر کی عکاسی کرتے ہیں۔ گھر کی ایک منفرد خصوصیت یہ ہے کہ اس کے تقریباً ہر…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189389",
      "date": "2026-12-27T13:08:49+00:00"
     },
     {
      "cat": "پاکستان",
-     "t": "کراچی: آئندہ 2 روز میں پارہ 9 ڈگری تک آنے اور تیز یخ بستہ ہوائیں چلنے کا امکان",
-     "s": "دیہی سندھ کا موہنجودڑو انتہائی سرد مقام رہا جس کا کم سے کم درجہ حرارت صفر اعشاریہ پانچ ڈگری ریکارڈ ہوا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851434/karachi-weather-2851434",
-     "date": "2026-12-27T12:14:16+00:00"
-    },
-    {
-     "cat": "پاکستان",
      "t": "وادی لیپہ میں لینڈ سلائیڈنگ، دو سیاحوں سمیت تین افراد جان سے گئے",
-     "s": "پاکستان کے زیر انتظام کشمیر کی وادی لیپہ میں اتوار کو شدید برف باری، لینڈ سلائیڈنگ اور برفانی تودے گرنے کے مختلف واقعات میں دو سیاحوں سمیت تین افراد جان سے چلے گئے جبکہ پاکستان فوج نے وادیٔ لیپہ میں پھنسے 14 مسافروں سمیت 19 افراد کو ریسکیو…",
+     "s": "پاکستان کے زیر انتظام کشمیر کی وادی لیپہ میں اتوار کو شدید برف باری، لینڈ سلائیڈنگ اور برفانی تودے گرنے کے مختلف واقعات میں دو سیاحوں سمیت تین افراد جان سے چلے گئے جبکہ پاکستان فوج نے وادیٔ لیپہ میں پھنسے 14 مسافروں سمیت 19 افراد کو ریسکیو کر لیا ہے۔ ریڈیو پاکستان کے مطابق پاکستان فوج نے وادیٔ لیپہ میں شدید برف باری کے باعث تین گاڑیوں میں پھنسے 14 مسافروں کو ریسکیو کیا۔ ایک اور کارروائی میں محکمہ شاہرات کے سب ڈویژنل آفیسر کی گاڑی برفانی تودے کی زد میں آنے کے بعد پانچ افراد کو بھی بحفاظت نکال لیا گیا۔ حادثے میں پانچوں افراد زخمی ہوئے جن میں سے دو کی حالت تشویشناک بتائی جا رہی ہے۔ دوسری جانب لوئر نیلم کے علاقے…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189388",
      "date": "2026-12-27T11:46:19+00:00"
@@ -373,7 +382,7 @@
     {
      "cat": "پاکستان",
      "t": "’کاش ہمیں واپس اسلام آباد بھیج دیتے‘: شدید دھند میں موٹروے سے اتارے گئے مسافر جو ’19 گھنٹوں‘ تک انجان راستوں پر بھٹکتے رہے",
-     "s": "رواں سال بھی گذشتہ چند ہفتوں سے لاہور اور اس کے گردونواح میں شدید دھند کے باعث حدِ نگاہ متاثر ہو رہی ہے، جس سے مسافروں کو مشکلات کا سامنا ہے۔ ممکنہ حادثات سے بچنے کے لیے نیشنل ہائی ویز اینڈ موٹروے پولیس دھند کے دوران موٹرویز کے مختلف حصے…",
+     "s": "رواں سال بھی گذشتہ چند ہفتوں سے لاہور اور اس کے گردونواح میں شدید دھند کے باعث حدِ نگاہ متاثر ہو رہی ہے، جس سے مسافروں کو مشکلات کا سامنا ہے۔ ممکنہ حادثات سے بچنے کے لیے نیشنل ہائی ویز اینڈ موٹروے پولیس دھند کے دوران موٹرویز کے مختلف حصے عارضی طور پر بند کر دیتی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c5j9908kmdl8o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-27T02:42:12+00:00"
@@ -381,7 +390,7 @@
     {
      "cat": "سلامتی",
      "t": "الزامات، سرحدی جھڑپوں اور فضائی حملوں کے بعد کیا پاکستان اور افغانستان اب بڑی محاذ آرائی کی جانب بڑھ رہے ہیں؟",
-     "s": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام…",
+     "s": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام آباد کے درمیان مذاکرات کی گنجائش اب بھی باقی ہے؟",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cq2eekykv0rlo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-24T06:07:03+00:00",
@@ -394,7 +403,7 @@
     {
      "cat": "Business",
      "t": "Commission proposes post-privatisation reforms to alleviate power distribution issues",
-     "s": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework,…",
+     "s": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework, which aims to transform the country’s ailing power distribution sector. The government is in the process of privatising three companies in Discos Batch-I: the Islamabad Electric Supply Company (Iesco), the Faisalabad Electric Supply Company (Fesco) and the Gujranwala Electric Power Company (Gepco). On Sunday, the Privatisation Commission said its proposed reforms focus on…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054165/commission-proposes-post-privatisation-reforms-to-alleviate-power-distribution-issues",
      "date": "2026-12-27T15:59:17+00:00"
@@ -402,15 +411,23 @@
     {
      "cat": "Business",
      "t": "Israel central bank chief to step down, warns of economic challenges",
-     "s": "OCCUPIED JERUSALEM: Israel’s central bank governor Amir Yaron submitted his resignation to Prime Minister Gadi Eisenkot on Sunday, warning of challenges facing the country’s economy after years of war but offering no reason for his…",
+     "s": "OCCUPIED JERUSALEM: Israel’s central bank governor Amir Yaron submitted his resignation to Prime Minister Gadi Eisenkot on Sunday, warning of challenges facing the country’s economy after years of war but offering no reason for his decision to step down. Yaron, 62, has held the post for eight years and is stepping down before the end of his second term in 2028. While Yaron announced his decision to resign on Sunday, he will remain in his post until the end of March next year if necessary, should a successor not be found sooner. In his resignation letter to Eisenkot, he said that “the Israeli economy continues to…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455509/israel-central-bank-chief-to-step-down-warns-of-economic-challenges",
      "date": "2026-12-27T15:47:26+00:00"
     },
     {
+     "cat": "Business",
+     "t": "Iran says it will continue nuclear activities 'stronger than before'",
+     "s": "People walk past an anti-US billboard on a street in Tehran, Iran, February 5, 2026. — ReutersIran hasn’t disclosed damage to stock of enriched uranium.IAEA estimates Iran had 440.9kg of uranium enriched to 60%.No negotiations underway on nuclear programme: Eslami. Iran will continue...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696707-iran-says-it-will-continue-nuclear-activities-stronger-than-before",
+     "date": "2026-12-27T14:31:12+00:00"
+    },
+    {
      "cat": "Fuel",
      "t": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
-     "s": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart…",
+     "s": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public auction of the entire quantity of LPG, anno­unce a new date and submit a comprehensive action plan at the earliest. The direction came after he cancelled a scheduled sealed-bid process, taking notice of a violation of his previous orders to sell LPG through an open and public auction, which would also be broadcast live. However, the exact…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
      "date": "2026-12-27T10:07:11+00:00",
@@ -427,7 +444,7 @@
     {
      "cat": "Politics",
      "t": "DPM Dar reviews wheat stock positions",
-     "s": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and…",
+     "s": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and nationwide supply, with particular focus on provincial requirements. To ensure adequate coverage across all provinces, as well as Azad Jammu and Kashmir and Gilgit-Baltistan, the committee decided to import sufficient stocks to meet projected demand. Reaffirming the government’s commitment to public relief, Mr Dar directed the authorities concerned to ensure timely shipments and…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions",
      "date": "2026-12-27T03:13:11+00:00",
@@ -467,14 +484,24 @@
      "date": "2026-12-26T15:28:24+00:00"
     }
    ],
-   "ur": []
+   "ur": [
+    {
+     "cat": "سلامتی",
+     "t": "صوبہ سندھ کی تقسیم کسی صورت نہیں ہونے دیں گے: زرداری اور بلاول کا اعلان",
+     "s": "صدر پاکستان آصف علی زرداری اور پاکستان پیپلز پارٹی (پی پی پی) کے چیئرمین نے اتوار کو گڑھی خدا بخش میں بے نظیر بھٹو کی برسی کے موقعے پر جلسے سے تقریروں میں واضع اعلان کیا ہے کہ وہ صوبہ سندھ کی تقسیم کسی صورت نہیں ہونے دیں گے۔ بلاول بھٹو زرداری نے اپنی تقریر میں جارحانہ انداز اپنایا اور کہا کہ ان کی جماعت ہر قسم کے حالات اور نتائج کا سامنا کرنے کے باوجود سندھ میں نئے صوبے کے قیام کی اجازت نہیں دے گی۔ انہوں نے کہا ’کچھ لوگوں کو غلط فہمی تھی کہ وہ سندھ میں نئی دراڑیں ڈال سکتے ہیں اور سندھ کے عوام کو گمراہ کر سکتے ہیں۔‘ بلاول نے پوچھا ’کیا آپ نئے صوبے بنا کر غربت، بے روزگاری، مہنگائی، دہشت گردی اور بیرونی سازشوں کے…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189390",
+     "date": "2026-12-27T13:38:28+00:00",
+     "top": "terror"
+    }
+   ]
   },
   "science": {
    "en": [
     {
      "cat": "Science",
      "t": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry",
-     "s": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry Ashley Park and Lucien Laviscount might have fans rooting for Mindy Chen and Alfie in Emily in Paris, but their real-life friendship deserves some credit for making…",
+     "s": "Ashley Park reveals real life secret behind Alfie and Mindy's chemistry Ashley Park and Lucien Laviscount might have fans rooting for Mindy Chen and Alfie in Emily in Paris, but their real-life friendship deserves some credit for making the romance work. Park, who has played Mindy...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696730-ashley-park-reveals-real-life-secret-behind-alfie-and-mindys-chemistry",
      "date": "2026-12-27T20:27:10+00:00"
@@ -490,7 +517,7 @@
     {
      "cat": "Science",
      "t": "ISS astronauts undertake second spacewalk to replace cooling pump",
-     "s": "Nasa astronaut Anil Menon and Canadian Space Agency's Joshua Kutryk are working outside the International Space Station during a spacewalk on December 27, 2026— AFP Two astronauts were undertaking a spacewalk on Sunday morning to replace a…",
+     "s": "Nasa astronaut Anil Menon and Canadian Space Agency's Joshua Kutryk are working outside the International Space Station during a spacewalk on December 27, 2026— AFP Two astronauts were undertaking a spacewalk on Sunday morning to replace a failed cooling pump aboard the...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696720-iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump",
      "date": "2026-12-27T18:11:00+00:00"
@@ -505,11 +532,35 @@
     },
     {
      "cat": "Science",
+     "t": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+     "s": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+     "date": "2026-12-27T16:03:59+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
-     "s": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and…",
+     "s": "Around 4,200 years ago, a climate event known as the 4.2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html",
      "date": "2026-12-27T15:00:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Human skin inspires an ingenious new coating that fights fire and repels water",
+     "s": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+     "date": "2026-12-27T11:04:16+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says",
+     "s": "ZURICH: Swiss textile machinery maker Rieter will close its plant in Heinsberg, western ​Germany, top shareholder and Swiss industrialist ‌Peter Spuhler was quoted as saying on Sunday. Spuhler told the NZZ am Sonntag newspaper that Winterthur-based ​Rieter faced structural challenges and had ​gone through an exceptionally prolonged downturn, with ⁠hardly any textile machinery orders worldwide ​over the past four years. Speaking after Rieter this ​week announced a multi-year restructuring plan to restore its competitiveness, Spuhler said the firm would keep research ​and development in Winterthur and maintain…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455497/switzerlands-rieter-to-close-plant-in-heinsberg-germany-top-shareholder-says",
+     "date": "2026-12-27T09:22:23+00:00"
     },
     {
      "cat": "Science",
@@ -529,11 +580,27 @@
     },
     {
      "cat": "Science",
-     "t": "Can putting away digital screens make for a happier life?",
-     "s": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+     "t": "Rise in rare bird sightings part of climate change",
+     "s": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
      "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T06:38:24+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T07:08:19+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Blocking just one protein supercharges the immune system against cancer",
+     "s": "Scientists have found that blocking a single protein can reprogram immune cells, dramatically enhancing their ability to recognize and destroy cancer. The discovery could lead to powerful new treatments that supercharge the body’s natural defenses against tumors.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+     "date": "2026-12-27T01:41:20+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Autism’s many genetic causes may share a surprising biological connection",
+     "s": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+     "date": "2026-12-27T00:46:06+00:00"
     },
     {
      "cat": "Science",
@@ -542,30 +609,6 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html",
      "date": "2026-12-26T21:10:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "El Niño–linked flooding, landslides kill 17 in Ecuador",
-     "s": "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html",
-     "date": "2026-12-26T20:52:43+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "German voice actors who fear being dubbed out of existence by AI",
-     "s": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-     "src": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T00:15:05+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "China warns of global economic chaos over US chip law",
-     "s": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-     "src": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-25T14:01:20+00:00"
     }
    ],
    "ur": [
@@ -580,7 +623,7 @@
     {
      "cat": "سائنس",
      "t": "بلوچستان کی تشہیر کے لیے 10 لاکھ کی پیشکش کا دعویٰ، ٹک ٹاکر ندیم نانی والا کے خلاف مقدمہ اور گھر پر چھاپہ",
-     "s": "ندیم مبارک نے چند روز قبل سوشل میڈیا پر ایک ویڈیو میں دعویٰ کیا تھا کہ انھیں بلوچستان جا کر تشہیری وی لاگ بنانے کے عوض 10 لاکھ روپے دینے کی پیشکش کی گئی تھی۔ ادھر بلوچستان کے حکام نے اس دعوے کی تردید کی ہے اور کہا ہے کہ 21 سے 24 دستمبر کے…",
+     "s": "ندیم مبارک نے چند روز قبل سوشل میڈیا پر ایک ویڈیو میں دعویٰ کیا تھا کہ انھیں بلوچستان جا کر تشہیری وی لاگ بنانے کے عوض 10 لاکھ روپے دینے کی پیشکش کی گئی تھی۔ ادھر بلوچستان کے حکام نے اس دعوے کی تردید کی ہے اور کہا ہے کہ 21 سے 24 دستمبر کے دوران ہونے والے ’ڈیجیٹل بلوچستان ایکسپو 2026‘ میں شرکت کے لیے کسی انفلوئنسر کو پیسوں کی پیشکش نہیں کی گئی تھی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cmg445kpy4r7o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-27T14:51:31+00:00"
@@ -595,8 +638,16 @@
     },
     {
      "cat": "سائنس",
+     "t": "شیخ حسینہ واپس آئیں تو فوری گرفتار کریں گے: بنگلہ دیش",
+     "s": "ڈھاکہ کے چیف پراسیکیوٹر امین الاسلام نے بنگلہ دیش کی معزول وزیر اعظم شیخ حسینہ کی اعلانیہ وطن واپسی سے ایک دن پہلے اتوار کو خبردار کیا ہے کہ اگر وہ انڈیا میں جلاوطنی سے واپس آئیں تو انہیں فوری گرفتاری کا سامنا کرنا پڑے گا۔ خبر رساں ایجنسی روئٹرز کے مطابق شیخ حسینہ کی جماعت عوامی لیگ نے کہا ہے کہ انسانیت کے خلاف جرائم پر سزائے موت کا سامنا کرنے والی ان کی رہنما پیر کو انڈیا کی سرحد پر بیناپول کراسنگ کے ذریعے بنگلہ دیش میں داخل ہونے کی کوشش کریں گی۔ امین الاسلام نے سرحدی ضلع جیسور میں صحافیوں کو بتایا ’اگر سرحد پر کوئی بھی مجرم نظر آیا تو اسے انسانیت کے خلاف جرائم سے متعلق قانون کے تحت گرفتار کر لیا جائے گا۔‘ ان…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189385",
+     "date": "2026-12-27T08:09:13+00:00"
+    },
+    {
+     "cat": "سائنس",
      "t": "’آپریشن سندور‘ کے دوران ’سر درد کا بہانہ‘: انڈین فضائیہ کے سکواڈرن لیڈر کا کورٹ مارشل، ایک سال قید کے خلاف اپیل بھی مسترد",
-     "s": "انڈیا کے آرمڈ فورسز ٹربیونل نے گذشتہ برس آپریشن سندور کے دوران اپنے کمناڈنگ افسر کے احکامات پر عمل نہ کرنے، بیماری کا بہانہ بنانے اور نافرمانی سمیت چار الزامات میں جنرل کورٹ مارشل سے سزا پانے والے انڈین فضائیہ کے ایک سکواڈرن لیڈر کی ضمانت…",
+     "s": "انڈیا کے آرمڈ فورسز ٹربیونل نے گذشتہ برس آپریشن سندور کے دوران اپنے کمناڈنگ افسر کے احکامات پر عمل نہ کرنے، بیماری کا بہانہ بنانے اور نافرمانی سمیت چار الزامات میں جنرل کورٹ مارشل سے سزا پانے والے انڈین فضائیہ کے ایک سکواڈرن لیڈر کی ضمانت اور سزا معطلی کی درخواست مسترد کر دی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/crjee94e20jko?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-26T15:47:56+00:00"
@@ -604,8 +655,33 @@
    ]
   },
   "agri": {
-   "en": [],
+   "en": [
+    {
+     "cat": "Agriculture",
+     "t": "9 Things to Do With Your Christmas Tree After the Holidays",
+     "s": "Pity the poor evergreen, which rarely gets to see the inside of anyone's house except for a few short weeks in December. But alas, Christmas has passed, and you still have your Christmas tree in your house. Here's 9 things you can do with it once the holidays are over. The post 9 Things to Do With Your Christmas Tree After the Holidays appeared first on Modern Farmer .",
+     "src": "Modern Farmer",
+     "url": "https://modernfarmer.com/2026/12/recycle-christmas-tree/",
+     "date": "2026-12-25T22:20:09+00:00"
+    },
+    {
+     "cat": "Agriculture",
+     "t": "9 Ways to Attract Pollinators to Your Homestead This Spring",
+     "s": "We all love a plentiful harvest. But it doesn't happen without pollinators. Here are nine ways you can help attract pollinators to your homestead this season. The post 9 Ways to Attract Pollinators to Your Homestead This Spring appeared first on Modern Farmer .",
+     "src": "Modern Farmer",
+     "url": "https://modernfarmer.com/2026/12/attract-pollinators/",
+     "date": "2026-12-24T02:54:57+00:00"
+    }
+   ],
    "ur": [
+    {
+     "cat": "زراعت",
+     "t": "سوال جواب کرتا کسان",
+     "s": "کسانوں کے نمائندے اپنے جائز حق کے لیے واویلا کررہے ہیں۔ چھوٹے بڑے کاشتکار گنے کی فصل کی کم قیمت پر احتجاج کر رہے ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851447/sawal-jawab-karta-kisan-2851447",
+     "date": "2026-12-27T15:37:51+00:00"
+    },
     {
      "cat": "زراعت",
      "t": "امریکی حملے کا خدشہ: کیوبا اپنے سے کئی گنا طاقتور حریف کا مقابلہ کرنے کی کتنی صلاحیت رکھتا ہے؟",
@@ -617,7 +693,40 @@
    ]
   },
   "kids": {
-   "en": [],
+   "en": [
+    {
+     "cat": "Education",
+     "t": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+     "s": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+     "date": "2026-12-27T05:05:00+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+     "s": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+     "date": "2026-12-26T05:05:00+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+     "s": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+     "date": "2026-12-25T05:05:00+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "s": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+     "date": "2026-12-24T10:00:00+00:00"
+    }
+   ],
    "ur": [
     {
      "cat": "تعلیم",
