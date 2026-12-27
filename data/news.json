@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:59:27.317945+00:00",
+ "updated": "2026-12-27T01:58:18.068392+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/mazda-seeks-new-sea-routes-to-southeast-asia-as-china-crowds-ports",
-     "date": "2026-12-27T00:58:54.337049+00:00"
+     "date": "2026-12-27T01:57:43.202418+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/japan-greenlights-draft-budget-with-record-spending-hikes",
-     "date": "2026-12-27T00:58:54.336712+00:00"
+     "date": "2026-12-27T01:57:43.202045+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/defense/tokyo-washington-weigh-moving-u.s.-forces-japan-headquarters",
-     "date": "2026-12-27T00:58:54.336345+00:00"
+     "date": "2026-12-27T01:57:43.201668+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,31 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
-     "date": "2026-12-27T00:58:54.335981+00:00"
+     "date": "2026-12-27T01:57:43.201318+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "18,000 customers potentially impacted by Electrolux credit card-skimming code",
+     "s": "Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+     "date": "2026-12-27T01:41:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US calls for 'immediate end' to hostilities in Sudan amid tensions with Ethiopia",
+     "s": "Washington urges neighboring states to halt 'any material support' for conflict as Sudan accuses Ethiopia of involvement in cross-border attacks",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/us-calls-for-immediate-end-to-hostilities-in-sudan-amid-tensions-with-ethiopia/4172133",
+     "date": "2026-12-27T01:05:17+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "What Darwin's deeply rooted love for its banyan trees can teach us about survival",
+     "s": "Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
+     "date": "2026-12-27T01:00:35+00:00"
     },
     {
      "cat": "World",
@@ -45,7 +69,7 @@
     },
     {
      "cat": "World",
-     "t": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+     "t": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
      "s": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
      "src": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
@@ -74,33 +98,17 @@
      "src": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130",
      "date": "2026-12-27T00:22:22+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Arab bus driver attacked by group of yeshiva Jews",
-     "s": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-     "date": "2026-12-27T00:12:17+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US military repositions key aircraft near Cuba",
-     "s": "The movements came as speculation grew that the US could launch an operation to oust the communist Cuban government.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
-     "date": "2026-12-27T00:07:02+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Helicopter flights in 47C heat no stress for these new rangers",
-     "s": "Just weeks after starting operations, the Strong Nyikina Mangala Women Rangers are playing a key role fighting feral animals and infectious diseases in the Kimberley.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
-     "date": "2026-12-27T00:00:27+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "حزب اللہ کے احتجاج کے سبب بیروت ایئر پورٹ پر پروازیں معطل، اسرائیل کا تنظیم کے سینیئر رہنما کو ہلاک کرنے کا دعویٰ",
+     "s": "لبنان کے دارالحکومت بیروت میں حکام نے اتوار کو تمام پروازیں معطل کر دیں۔ یہ فیصلہ حزب اللہ کے حامیوں کی جانب سے حکومت مخالف مظاہرے دوبارہ شروع کیے جانے کے بعد کیا گیا، جن کے دوران شہر کے ایئر پورٹ کی طرف جانے والی سڑکیں ایک بار پھر بند ہو…",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T01:58:17.730655+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "ریاض میں روکے گئے حوثی میزائل کا ملبہ گرنے سے 2 خواتین کی موت، 24 زخمی",
@@ -127,7 +135,7 @@
     },
     {
      "cat": "عالمی",
-     "t": "غیر ملکی کرکٹرز کے زیادہ معاوضوں پر پاکستانی کھلاڑی برا نہ منائیں: مالک ملتان سلطانز",
+     "t": "غیر ملکی کرکٹرز کے زیادہ معاوضوں پر پاکستانی کھلاڑی برا نہ مانیں: مالک ملتان سلطانز",
      "s": "ملتان سلطانز کے مالک اور چیف ایگزیکٹیو گوہر شاہ نے کہا ہے کہ پاکستان سپر لیگ (پی ایس ایل) میں بڑے غیر ملکی کھلاڑیوں کو بھاری معاوضوں پر شامل کرنے کی وجہ مارکیٹ کے تقاضے ہیں اور پاکستانی کھلاڑیوں کو اس پر برا محسوس نہیں کرنا چاہیے۔ پی ایس…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189373",
@@ -156,19 +164,28 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189368",
      "date": "2026-12-26T06:06:26+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "’میچ فکس نہ کیا تو سنگین نتائج ہوں گے‘: دبئی سے پراسرار حالات میں لندن پہنچنے والے پاکستانی کرکٹر کی کہانی",
-     "s": "بی بی سی نیوز اردو سے گفتگو کرتے ہوئے 40 سالہ ذوالقرنین حیدر نے بین الاقوامی کرکٹ سے ریٹائرمنٹ کی تصدیق کرتے ہوئے کہا کہ وہ اپنے کریئر سے مطمئن ہیں اور سنہ 2010 میں اچانک پاکستانی ٹیم چھوڑنے کے فیصلے پر آج بھی اُنھیں کوئی پچھتاوا نہیں۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/c3y00ngp8zrjo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T03:51:41+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Security",
+     "t": "Terror takes a devastating toll on KP in 2026, claiming 549 lives in 1,740 incidents",
+     "s": "A billboard with photos of police officers who died in the line of duty is seen in the Police Lines area, Peshawar, Pakistan, February 9, 2023.— Reuters Police face 588 attacks; 504 militants killed, 974 arrested.KP records 17 suicide…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696661-terror-takes-a-devastating-toll-on-kp-in-2026-claiming-549-lives-in-1740-incidents",
+     "date": "2026-12-27T00:18:33+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
+     "s": "Smoke rises after reports of an airstrike hitting near the Sanaa International Airport, as seen from Sanaa, Yemen, July 13, 2026.— ReutersIslamabad condemns attack on Riyadh region that killed two and injured 24.Expresses condolences to…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+     "date": "2026-12-26T22:18:10+00:00"
+    },
     {
      "cat": "Pakistan",
      "t": "Sindh CM hails a 60pc success rate in embryo transfer project",
@@ -205,50 +222,57 @@
      "top": "politics"
     },
     {
+     "cat": "Security",
+     "t": "KP governor Kundi says Sohail Afridi remains in safe custody, trial underway in May 9 case",
+     "s": "KP Governor Faisal Karim Kundi speaks alongside dysfunctional KP chief minister Sohail Afridi during a joint press conference in Peshawar on May 18, 2026. — Screengrab via Facebook/Muhammad Sohail AfridiKundi claims terrorism has declined…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696649-kp-governor-kundi-says-former-cm-sohail-afridi-in-safe-custody-trial-underway-in-may-9-case",
+     "date": "2026-12-26T20:00:25+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "GB govt orders 'emergency' measures as heavy snowfall blocks roads, leaves people stranded",
+     "s": "GILGIT: Unprecedented heavy snowfall brought life to a standstill in Gilgit-Baltistan on Saturday as local authorities closed roads, leaving people in the upper areas stranded. The GB government decided to take emergency steps to deal with…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053917/gb-govt-orders-emergency-measures-as-heavy-snowfall-blocks-roads-leaves-people-stranded",
+     "date": "2026-12-26T19:44:36+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+     "s": "ISLAMABAD: The deepest-draft vessel in the history of Karachi Port successfully berthed at the South Asia Pakistan Terminal (SAPT) on Saturday. The MSC Micol — almost 400 metres long and 61.30m wide, with a draft of 15.90m — has the…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
+     "date": "2026-12-26T16:02:58+00:00"
+    },
+    {
+     "cat": "Security",
+     "t": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+     "s": "PTI Chairman Barrister Gohar Ali Khan on Saturday accused India of fomenting terrorism in Pakistan and called on the federal government to bring all proscribed terrorist groups to justice. The remarks came during Gohar’s visit to Bara…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice",
+     "date": "2026-12-26T15:19:23+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Karachi did not record freezing temperature, PMD clarifies after 'technical glitch'",
+     "s": "The Pakistan Meteorological Department (PMD) on Saturday clarified that the minimum temperature recorded in Karachi last night was 11 degrees Celsius, not 0°C. In a post on X at 4pm, the PMD said that due to a technical glitch, its website…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053939/karachi-did-not-record-freezing-temperature-pmd-clarifies-after-technical-glitch",
+     "date": "2026-12-26T15:07:29+00:00"
+    },
+    {
      "cat": "Pakistan",
      "t": "20 rescued after iron bridge collapses in AJK's Neelum Valley",
      "s": "Bridge at Sharda resort suddenly gave way while people were working on it, causing them to plunge into icy river",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647526/20-rescued-after-iron-bridge-collapses-in-ajks-neelum-valley",
      "date": "2026-12-26T14:23:00+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Rain, snowfall, fog disrupt life, travel across Pakistan",
-     "s": "Landslides feared in north until Sunday, over 70 feeders trip in Lahore, motorway sections closed to heavy vehicles",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647522/rain-snowfall-fog-disrupt-life-travel-across-pakistan",
-     "date": "2026-12-26T10:26:21+00:00"
-    },
-    {
-     "cat": "Security",
-     "t": "PTI demands restoration of elected K-P government, release of detained leaders, workers",
-     "s": "Barrister Gohar calls on the federal, provincial governments to work together to eliminate terrorism",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647512/pti-demands-restoration-of-elected-k-p-government-release-of-detained-leaders-workers",
-     "date": "2026-12-26T07:32:08+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "Politics",
-     "t": "President Zardari gives nod to four bills, amendments to Federal Shariat Court service rules",
-     "s": "Amendments ensure representation of all provinces, Islamabad, minorities in NCRC",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647504/president-zardari-gives-nod-to-four-bills-amendments-to-federal-shariat-court-service-rules",
-     "date": "2026-12-26T04:52:51+00:00",
-     "top": "politics"
     }
    ],
    "ur": [
-    {
-     "cat": "سلامتی",
-     "t": "پاکستان کی ریاض پر حوثی میزائل حملے کی مذمت: ’یہ کارروائیاں علاقائی امن و سلامتی کے لیے سنگین خطرہ ہیں‘",
-     "s": "پاکستان نے سعودی عرب کے دارالحکومت ریاض پر حوثیوں کے میزائل حملے کی مذمت کرتے ہوئے کہا ہے کہ ایسی کارروائیاں علاقائی امن و سلامتی کے لیے سنگین خطرہ ہیں۔ اس سے قبل سعودی حکام نے تصدیق کی تھی کہ دارالحکومت میں فضا میں تباہ کیے گئے ایک کروز…",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T00:59:26.946304+00:00",
-     "top": "terror"
-    },
     {
      "cat": "پاکستان",
      "t": "مردان: معروف ٹک ٹاکر ’گڑیا جانی‘ کا قتل، شوہر اور ساس گرفتار",
@@ -305,6 +329,15 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c8wyy3x5xey2o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-26T02:56:30+00:00"
+    },
+    {
+     "cat": "سلامتی",
+     "t": "باڑہ خودکش حملے میں ہلاک ہونے والے نوجوانوں کی شناخت کی دردناک کہانیاں: ’ہم صرف اس بات پر مطمئن ہیں کہ ہمیں میت مل گئی‘",
+     "s": "صوبہ خیبرپختونخوا کے علاقے برقمبر خیل میں ہونے والے خودکش حملے میں ہلاک ہونے والوں کے اہلخانہ کے لیے اپنے پیاروں کی موت کی خبر ملنا ہی تکلیف دہ نہیں تھا بلکہ بعض خاندانوں کو اپنے بچوں کی لاشیں تلاش کرنے اور شناخت کرنے کے لیے بھی کئی گھنٹے…",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cwm22e0vg811o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-25T15:11:31+00:00",
+     "top": "terror"
     }
    ]
   },
@@ -317,6 +350,40 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455428/punjab-plans-interest-free-loans-to-boost-small-businesses",
      "date": "2026-12-26T21:08:36+00:00"
+    },
+    {
+     "cat": "Energy",
+     "t": "Costly electricity, flour reverse weekly inflation's declining trend",
+     "s": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
+     "date": "2026-12-26T16:44:09+00:00",
+     "top": "utility"
+    },
+    {
+     "cat": "Business",
+     "t": "Pakistan sees decline in non-performing loans: ADB report",
+     "s": "ISLAMABAD: Pakistan’s non-performing loan (NPL) stock declined from 5.36 per cent in 2025 to 4.85pc in 2026, according to the Asian Development Bank (ADB). According to the ADB’s Nonperforming Loans Watch in Asia 2026 , published in early…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053927/pakistan-sees-decline-in-non-performing-loans-adb-report",
+     "date": "2026-12-26T13:18:07+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
+     "date": "2026-12-26T02:41:10+00:00"
+    },
+    {
+     "cat": "Prices",
+     "t": "Flour millers shock consumers with fresh hikes",
+     "s": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
+     "date": "2026-12-26T02:40:09+00:00",
+     "top": "prices"
     },
     {
      "cat": "Business",

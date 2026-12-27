@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-27T00:59:27.314912+00:00",
+ "updated": "2026-12-27T01:58:18.065362+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "18,000 customers potentially impacted by Electrolux credit card-skimming code",
+   "s": "Electrolux Group will begin contacting customers who may have had their credit card details stolen in a card-skimming code, which had affected its websites since September.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+   "date": "2026-12-27T01:41:29+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US calls for 'immediate end' to hostilities in Sudan amid tensions with Ethiopia",
+   "s": "Washington urges neighboring states to halt 'any material support' for conflict as Sudan accuses Ethiopia of involvement in cross-border attacks",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/us-calls-for-immediate-end-to-hostilities-in-sudan-amid-tensions-with-ethiopia/4172133",
+   "date": "2026-12-27T01:05:17+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "What Darwin's deeply rooted love for its banyan trees can teach us about survival",
+   "s": "Revered by First Nation's people, celebrated by monks and researched by scientists, the secrets of the sacred banyan tree could unlock a cooler future for one of the nation's warmest cities.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
+   "date": "2026-12-27T01:00:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
@@ -49,6 +79,17 @@
    "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-saudi-arabia-struck-presidential-palace-other-sites-in-yemens-sanaa/4172130",
    "date": "2026-12-27T00:22:22+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Security",
+   "t": "Terror takes a devastating toll on KP in 2026, claiming 549 lives in 1,740 incidents",
+   "s": "A billboard with photos of police officers who died in the line of duty is seen in the Police Lines area, Peshawar, Pakistan, February 9, 2023.— Reuters Police face 588 attacks; 504 militants killed, 974 arrested.KP records 17 suicide…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696661-terror-takes-a-devastating-toll-on-kp-in-2026-claiming-549-lives-in-1740-incidents",
+   "date": "2026-12-27T00:18:33+00:00",
+   "top": "terror",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
@@ -209,6 +250,16 @@
    "url": "https://www.independent.co.uk/news/world/americas/rogers-cyberattack-customer-data-hack-b3108729.html",
    "date": "2026-12-26T22:19:00+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Deadly Riyadh strike prompts Islamabad to demand halt to Houthi attacks on Saudi Arabia",
+   "s": "Smoke rises after reports of an airstrike hitting near the Sanaa International Airport, as seen from Sanaa, Yemen, July 13, 2026.— ReutersIslamabad condemns attack on Riyadh region that killed two and injured 24.Expresses condolences to…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696659-pakistan-warns-houthis-against-attacks-on-saudi-arabia-after-deadly-riyadh-strike",
+   "date": "2026-12-26T22:18:10+00:00",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
