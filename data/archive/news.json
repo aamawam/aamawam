@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-27T08:46:07.650552+00:00",
+ "updated": "2026-12-27T09:41:11.571866+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
+   "date": "2026-12-27T09:40:34.528501+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "مودی سے ملاقات کے بعد انڈین کرکٹر محمد شامی کی بی جے پی کی اتحادی جماعت میں شمولیت",
+   "s": "انڈین کرکٹر محمد شامی نے سیاسی جماعت راشٹریہ لوک دل (آر ایل ڈی) میں شمولیت اختیار کرتے ہوئے یہ امکان ظاہر کیا ہے کہ وہ ریاست اتر پردیش کے آئندہ انتخابات میں حصہ لے سکتے ہیں۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cwx22lpedll2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T09:38:29+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "World",
+   "t": "Hezbollah confirms death of chief of staff in Israeli strike",
+   "s": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area,…",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+   "date": "2026-12-27T09:31:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’",
+   "s": "Traditional ideas of aid as charity are collapsing amid cuts and a rejection by the people who most need it, reports world affairs editor Sam Kiley from South Sudan",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/africa/refugees-africa-aid-uk-trump-us-b3048124.html",
+   "date": "2026-12-27T09:31:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Prince William looks back at favourite moments of 2026 in new post",
+   "s": "Prince William looks back at favourite moments of 2026 in new post Prince William's team shared a few special moments as the year 2026 comes to an end. On December 27, The Earthshot Prize's official Instagram page let fans look back at…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696683-prince-william-looks-back-at-favourite-moments-of-2026-in-new-post",
+   "date": "2026-12-27T09:27:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran to continue nuclear activities 'stronger than before': nuclear chief",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/1976395/iran-to-continue-nuclear-activities-stronger-than-before-nuclear-chief",
+   "date": "2026-12-27T09:25:40+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says",
+   "s": "ZURICH: Swiss textile machinery maker Rieter will close its plant in Heinsberg, western ​Germany, top shareholder and Swiss industrialist ‌Peter Spuhler was quoted as saying on Sunday. Spuhler told the NZZ am Sonntag newspaper that…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455497/switzerlands-rieter-to-close-plant-in-heinsberg-germany-top-shareholder-says",
+   "date": "2026-12-27T09:22:23+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Princess Andre defends Christmas celebrations after grandmother's death",
+   "s": "Princess Andre defends Christmas celebrations after grandmother's death Princess Andre hit back at trolls on Saturday after they tried to tell her 'how she should behave' following the death of her grandmother, Amy Price. Katie's mother…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696677-m",
+   "date": "2026-12-27T09:19:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Beirut flights to resume after street protests stopped air travel",
+   "s": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-27T09:18:03+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Flights resume at Beirut airport after Hezbollah suspends sit-in",
@@ -281,6 +371,17 @@
    "url": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-27T06:38:24+00:00",
    "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Parliament to decide all matters concerning new provinces, says minister",
+   "s": "Minister of State for Interior Talal Chaudhry addresses a press conference in Islamabad. — PID/FileMinister rules out progress on matter without parties' approval.Issue of new provinces requires collective decisions, says Talal.Says PML-N…",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696682-parliament-to-decide-all-matters-concerning-new-provinces-says-minister",
+   "date": "2026-12-27T06:36:00+00:00",
+   "top": "politics",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
@@ -586,6 +687,26 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "فارمیسی کے شعبے میں بڑی تبدیلی، نیا ڈیجیٹل پورٹل 29 دسمبر کو متعارف ہوگا",
+   "s": "کونسل کے انتظامی، ریگولیٹری اور خدمات سے متعلق امور ایک ہی آن لائن پلیٹ فارم پر دستیاب ہوں گے، وزیر صحت",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851394/major-change-in-pharmacy-sector-as-new-digital-portal-set-to-launch-on-december-29-2851394",
+   "date": "2026-12-27T04:07:59+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "سارہ خان کا ڈرامے کے معاہدوں میں رومانوی مناظر سے متعلق اپنی حدود طے کرنے کا انکشاف",
+   "s": "گیارہ سالہ شوبز کیریئر میں مرد اداکاروں کے ساتھ رومانوی مناظر نہیں کیے، اداکارہ",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851393/sarah-khan-romantic-scenes-2851393",
+   "date": "2026-12-27T04:06:11+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "سیاست",
    "t": "لاہور میں تین سالہ بچے کے قتل اور ریپ کے جرم میں سوتیلے باپ کو دو بار سزائے موت",
    "s": "لاہور کی ایک عدالت نے تین سالہ بچے کے قتل، ریپ اور اس پر تشدد کے مقدمے میں مقتقل کے سوتیلے باپ خبیب الرحمان کو مجرم قرار دیتے ہوئے دو بار سزائے موت اور تین سال قید کی سزا سنائی ہے۔",
@@ -605,6 +726,16 @@
    "date": "2026-12-27T04:00:04+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "بنگلادیش کا پاکستان اور سری لنکا کے ساتھ سہ ملکی ون ڈے سیریز کیلئے رابطہ",
+   "s": "ایشیا کپ سے قبل سیریز کے انعقاد کا امکان ہے، ذرائع",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851392/bangladesh-tri-series-proposal-2851392",
+   "date": "2026-12-27T03:54:35+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "Politics",
@@ -628,6 +759,26 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "پاکستان نے ایل این جی خریداری کیلیے نیا ٹینڈر جاری کردیا، بولیاں طلب",
+   "s": "نئے ٹینڈر میں 30 دسمبر سے یکم جنوری تک ترسیل کے لیے ایک کارگو طلب کیا گیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851390/pakistan-issues-new-tender-for-lng-purchase-invites-bids-2851390",
+   "date": "2026-12-27T03:41:42+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "راولپنڈی؛ ٹریفک وارڈن کا شہری پر بدترین تشدد، لہو لہان کر دیا، ویڈیو وائرل ہوگئی",
+   "s": "چیف ٹریفک آفیسر راولپنڈی کا واقعے کا نوٹس، ابتدائی انکوائری کے بعد ٹریفک وارڈن کو معطل کر دیا گیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851389/rawalpindi-traffic-warden-brutally-assaults-citizen-leaves-him-bloodied-video-goes-viral-2851389",
+   "date": "2026-12-27T03:39:07+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "'Grave fears' for kayaker who went missing on Boxing Day",
    "s": "It is believed the 24-year-old man is unable to swim and was not wearing a life jacket.",
@@ -636,6 +787,16 @@
    "date": "2026-12-27T03:37:02+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایران: نئے مالی سال کے بجٹ کا مسودہ پارلیمان میں پیش",
+   "s": "دفاعی صلاحیتوں کو مضبوط بنانے کے لیے مجموعی سرکاری بجٹ کا 12.9 فیصد مختص کرنے کی تجویز دی گئی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851387/iranian-president-presents-draft-of-new-budget-to-parliament-iranian-media-2851387",
+   "date": "2026-12-27T03:28:57+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -655,6 +816,16 @@
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
    "date": "2026-12-27T03:21:40+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Govt proposes splitting power distribution, supply businesses after DISCO privatisation",
+   "s": "Privatisation Commission proposes competitive power suppliers, performance-based returns, to cut circular debt",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647637/govt-proposes-splitting-power-distribution-supply-businesses-after-disco-privatisation",
+   "date": "2026-12-27T03:21:02+00:00",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
@@ -782,6 +953,17 @@
    "lang": "en"
   },
   {
+   "cat": "سلامتی",
+   "t": "ریکوڈک دہشتگرد حملے پر الجزیرہ کی دہرے معیار پر مبنی رپورٹنگ شدید تنقید کی زد میں",
+   "s": "امریکا، برطانیہ اور آسٹریلیا بی ایل اے کو کالعدم قرار دے چکے ہیں، پاکستان کو الجزیرہ کی ایسی رپورٹنگ پر سخت مؤقف اپنانا چاہیے، دفاعی تجزیہ کار",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851384/al-jazeeras-reporting-on-the-reko-diq-terrorist-attack-characterized-by-double-standards-faces-severe-criticism-2851384",
+   "date": "2026-12-27T02:53:51+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Taiwan's 'family friendly' tech industry holds back working moms",
    "s": "",
@@ -800,6 +982,16 @@
    "date": "2026-12-27T02:49:46+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "پاکستان کو 2035 تک موسمیاتی اہداف حاصل کرنے کے لیے 565.7 ارب ڈالر درکار",
+   "s": "پاکستان کو گزشتہ 5 برسوں میں تین بین الاقوامی اداروں سے 19 کروڑ 13 لاکھ ڈالر کی موسمیاتی فنڈنگ موصول ہوئی، دستاویزات",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851383/pakistan-needs-5657-billion-to-achieve-climate-targets-by-2035-2851383",
+   "date": "2026-12-27T02:45:27+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "Business",
@@ -2795,6 +2987,17 @@
    "date": "2026-12-24T12:52:12+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "الزامات، سرحدی جھڑپوں اور فضائی حملوں کے بعد کیا پاکستان اور افغانستان اب بڑی محاذ آرائی کی جانب بڑھ رہے ہیں؟",
+   "s": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام…",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cq2eekykv0rlo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-24T06:07:03+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",

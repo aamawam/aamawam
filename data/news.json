@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-27T08:46:07.654676+00:00",
+ "updated": "2026-12-27T09:41:11.575068+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/transportation/japan-eyes-3.7bn-in-investment-to-revive-lng-carrier-construction",
-     "date": "2026-12-27T08:45:32.166142+00:00"
-    },
     {
      "cat": "World",
      "t": "Taiwan's 'family friendly' tech industry holds back working moms",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/big-in-asia/taiwan-s-family-friendly-tech-industry-holds-back-working-moms",
-     "date": "2026-12-27T08:45:32.165705+00:00"
+     "date": "2026-12-27T09:40:34.529506+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/sports/ex-middleweight-champ-ryota-murata-to-lead-japan-s-storied-teiken-boxing-gym",
-     "date": "2026-12-27T08:45:32.165242+00:00"
+     "date": "2026-12-27T09:40:34.529135+00:00"
     },
     {
      "cat": "World",
@@ -33,71 +25,79 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/life-arts/life/beyond-ayurveda-slowing-down-at-an-indian-wellness-retreat",
-     "date": "2026-12-27T08:45:32.164887+00:00"
+     "date": "2026-12-27T09:40:34.528873+00:00"
     },
     {
      "cat": "World",
-     "t": "Flights resume at Beirut airport after Hezbollah suspends sit-in",
-     "s": "Lebanese aviation authorities say obstacles preventing airport staff, flight crews from reaching workplaces had been removed",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/flights-resume-at-beirut-airport-after-hezbollah-suspends-sit-in/4172286",
-     "date": "2026-12-27T08:42:23+00:00"
+     "t": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/companies/kyoto-maker-of-noren-curtains-targets-wealthy-overseas-customers",
+     "date": "2026-12-27T09:40:34.528501+00:00"
     },
     {
      "cat": "World",
-     "t": "Türkiye extends condolences to Paraguay over deadly floods",
-     "s": "At least 28 people killed, more than 50,000 evacuated since early December as El Nino-related storms, floods hit South American country",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/turkiye/turkiye-extends-condolences-to-paraguay-over-deadly-floods/4172284",
-     "date": "2026-12-27T08:41:06+00:00"
+     "t": "Hezbollah confirms death of chief of staff in Israeli strike",
+     "s": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area,…",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+     "date": "2026-12-27T09:31:58+00:00"
     },
     {
      "cat": "World",
-     "t": "Palestinian killed, several injured in Israeli airstrike on civilians in Gaza",
-     "s": "Israeli army also demolishes Palestinian structures in northern Gaza amid continued ceasefire violations",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/palestinian-killed-several-injured-in-israeli-airstrike-on-civilians-in-gaza/4172283",
-     "date": "2026-12-27T08:40:05+00:00"
+     "t": "The refugees paying their own way to escape bloody conflict: ‘This is not charity, this is business’",
+     "s": "Traditional ideas of aid as charity are collapsing amid cuts and a rejection by the people who most need it, reports world affairs editor Sam Kiley from South Sudan",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/africa/refugees-africa-aid-uk-trump-us-b3048124.html",
+     "date": "2026-12-27T09:31:02+00:00"
     },
     {
      "cat": "World",
-     "t": "Al-Hilal coach Inzaghi undergoes emergency surgery ahead of Al-Nassr derby",
-     "s": "Saudi Pro League leaders Al-Hilal said on Saturday that ​coach Simone Inzaghi had undergone ‌emergency surgery, six days before their Riyadh derby against second-placed Al-Nassr. The ​club did not disclose ​the nature of the surgery ⁠but…",
+     "t": "Prince William looks back at favourite moments of 2026 in new post",
+     "s": "Prince William looks back at favourite moments of 2026 in new post Prince William's team shared a few special moments as the year 2026 comes to an end. On December 27, The Earthshot Prize's official Instagram page let fans look back at…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696683-prince-william-looks-back-at-favourite-moments-of-2026-in-new-post",
+     "date": "2026-12-27T09:27:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran to continue nuclear activities 'stronger than before': nuclear chief",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/1976395/iran-to-continue-nuclear-activities-stronger-than-before-nuclear-chief",
+     "date": "2026-12-27T09:25:40+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Switzerland's Rieter to close plant in Heinsberg, Germany, top shareholder says",
+     "s": "ZURICH: Swiss textile machinery maker Rieter will close its plant in Heinsberg, western ​Germany, top shareholder and Swiss industrialist ‌Peter Spuhler was quoted as saying on Sunday. Spuhler told the NZZ am Sonntag newspaper that…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455495/al-hilal-coach-inzaghi-undergoes-emergency-surgery-ahead-of-al-nassr-derby",
-     "date": "2026-12-27T08:37:05+00:00"
+     "url": "https://www.brecorder.com/news/40455497/switzerlands-rieter-to-close-plant-in-heinsberg-germany-top-shareholder-says",
+     "date": "2026-12-27T09:22:23+00:00"
     },
     {
      "cat": "World",
-     "t": "Thousands have died crossing the US-Mexico border. Now, it’s even deadlier",
-     "s": "Although Donald Trump claims the US-Mexico border is ‘stone cold closed’, hundreds of people a year desperate for safety and opportunity are still crossing. Trisha Mukherjee reports",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-mexico-border-trump-deaths-b3106560.html",
-     "date": "2026-12-27T08:34:24+00:00"
+     "t": "Princess Andre defends Christmas celebrations after grandmother's death",
+     "s": "Princess Andre defends Christmas celebrations after grandmother's death Princess Andre hit back at trolls on Saturday after they tried to tell her 'how she should behave' following the death of her grandmother, Amy Price. Katie's mother…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696677-m",
+     "date": "2026-12-27T09:19:00+00:00"
     },
     {
      "cat": "World",
-     "t": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-     "s": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+     "t": "Beirut flights to resume after street protests stopped air travel",
+     "s": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
      "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T08:33:11+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T09:18:03+00:00"
     },
     {
      "cat": "World",
-     "t": "Poland says another Russian drone breached airspace as NATO watches borders",
-     "s": "Object found 13 km (8 miles) south of Hrubieszow in southeastern Poland on Saturday",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/poland-drone-russian-ukraine-war-nato-finland-b3108769.html",
-     "date": "2026-12-27T08:31:02+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Tanker catches fire after projectile strike off Saudi Arabia: UK maritime agency",
-     "s": "All crew members safe, no environmental impact reported following late Saturday incident northeast of Jubail, says UKMTO",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272",
-     "date": "2026-12-27T08:29:47+00:00"
+     "t": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+     "s": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T09:13:58+00:00"
     }
    ],
    "ur": [
@@ -107,12 +107,20 @@
      "s": "حزب اللہ کے مطابق احتجاج عارضی طور پر اس لیے معطل کیا جا رہا ہے تاکہ سوگوار اسرائیلی حملے میں ہلاک ہونے والے تنظیم کے ایک اعلیٰ کمانڈر کی آخری رسومات میں شرکت کر سکیں۔ تنظیم اس سے قبل تصدیق کر چکی ہے کہ اس کے عسکری چیف آف سٹاف ابو عیسیٰ…",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqe88dey36g3t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T08:46:07.072322+00:00"
+     "date": "2026-12-27T09:41:10.714257+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "مودی سے ملاقات کے بعد انڈین کرکٹر محمد شامی کی بی جے پی کی اتحادی جماعت میں شمولیت",
+     "s": "انڈین کرکٹر محمد شامی نے سیاسی جماعت راشٹریہ لوک دل (آر ایل ڈی) میں شمولیت اختیار کرتے ہوئے یہ امکان ظاہر کیا ہے کہ وہ ریاست اتر پردیش کے آئندہ انتخابات میں حصہ لے سکتے ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cwx22lpedll2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T09:38:29+00:00"
     },
     {
      "cat": "عالمی",
      "t": "اسرائیلی فضائی کارروائی میں حزب اللہ کے چیف آف سٹاف قتل، حزب اللہ کی تصدیق",
-     "s": "ایران کی حمایت یافتہ تنظیم حزب اللہ نے اتوار کو تصدیق کی ہے کہ بیروت کے قریب اسرائیلی فضائی کارروائی میں اس کے عسکری کمانڈر محمد علی شرف (ابو عیسیٰ) کی موت ہو گئی ہے۔ یہ اسرائیل کی نئی قیادت کے اقتدار سنبھالنے کے بعد حزب اللہ کے کسی سینیئر…",
+     "s": "لبنان میں حزب اللہ نے اتوار کو تصدیق کی ہے کہ بیروت کے قریب اسرائیلی فضائی کارروائی میں اس کے عسکری کمانڈر محمد علی شرف (ابو عیسیٰ) کی موت ہو گئی ہے۔ یہ اسرائیل کی نئی قیادت کے اقتدار سنبھالنے کے بعد حزب اللہ کے کسی سینیئر کمانڈر پر پہلا…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189386",
      "date": "2026-12-27T08:33:08+00:00"
@@ -151,19 +159,43 @@
     },
     {
      "cat": "عالمی",
-     "t": "35 سال قبل سوویت یونین اچانک اور حیران کُن زوال کا شکار ہو کر کیسے ختم ہوا",
-     "s": "سوویت سوشلسٹ جمہوریاؤں کا اتحاد (یو ایس ایس آر) ایک وسیع اور طاقتور ریاست تھی، جو 15 جمہوریاؤں پر مشتمل تھی اور جس کا سیاسی، معاشی اور تکنیکی شعبوں میں بہت زیادہ اثر و رسوخ تھا۔ آخر ایسا کیا ہوا کہ یہ طاقتور ریاست اتنی تیزی سے اور غیر…",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqlyyv4p74zko?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T05:12:38+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "مکہ مکرمہ: میوزیم میں قرآن کے نایاب گلابی رنگ کے صفحات کی نمائش",
      "s": "مکہ مکرمہ کے حرا کلچرل ڈسٹرکٹ میں واقع قرآن میوزیم میں گلابی رنگ کے قرآنی نسخے کے نایاب صفحات نمائش کے لیے رکھے گئے ہیں۔ سعودی خبر رساں ادارے ایس پی اے کے مطابق یہ صفحات قدیم نسخوں میں خطاطی اور تزئین و آرائش کے شاندار فنون کی عکاسی اور یہ…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189381",
      "date": "2026-12-27T04:47:41+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "فارمیسی کے شعبے میں بڑی تبدیلی، نیا ڈیجیٹل پورٹل 29 دسمبر کو متعارف ہوگا",
+     "s": "کونسل کے انتظامی، ریگولیٹری اور خدمات سے متعلق امور ایک ہی آن لائن پلیٹ فارم پر دستیاب ہوں گے، وزیر صحت",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851394/major-change-in-pharmacy-sector-as-new-digital-portal-set-to-launch-on-december-29-2851394",
+     "date": "2026-12-27T04:07:59+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "سارہ خان کا ڈرامے کے معاہدوں میں رومانوی مناظر سے متعلق اپنی حدود طے کرنے کا انکشاف",
+     "s": "گیارہ سالہ شوبز کیریئر میں مرد اداکاروں کے ساتھ رومانوی مناظر نہیں کیے، اداکارہ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851393/sarah-khan-romantic-scenes-2851393",
+     "date": "2026-12-27T04:06:11+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "راولپنڈی؛ ٹریفک وارڈن کا شہری پر بدترین تشدد، لہو لہان کر دیا، ویڈیو وائرل ہوگئی",
+     "s": "چیف ٹریفک آفیسر راولپنڈی کا واقعے کا نوٹس، ابتدائی انکوائری کے بعد ٹریفک وارڈن کو معطل کر دیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851389/rawalpindi-traffic-warden-brutally-assaults-citizen-leaves-him-bloodied-video-goes-viral-2851389",
+     "date": "2026-12-27T03:39:07+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران: نئے مالی سال کے بجٹ کا مسودہ پارلیمان میں پیش",
+     "s": "دفاعی صلاحیتوں کو مضبوط بنانے کے لیے مجموعی سرکاری بجٹ کا 12.9 فیصد مختص کرنے کی تجویز دی گئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851387/iranian-president-presents-draft-of-new-budget-to-parliament-iranian-media-2851387",
+     "date": "2026-12-27T03:28:57+00:00"
     }
    ]
   },
@@ -185,6 +217,15 @@
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696673-bilawal-calls-for-constitutional-supremacy-on-benazir-bhuttos-19th-death-anniversary",
      "date": "2026-12-27T08:05:00+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Politics",
+     "t": "Parliament to decide all matters concerning new provinces, says minister",
+     "s": "Minister of State for Interior Talal Chaudhry addresses a press conference in Islamabad. — PID/FileMinister rules out progress on matter without parties' approval.Issue of new provinces requires collective decisions, says Talal.Says PML-N…",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696682-parliament-to-decide-all-matters-concerning-new-provinces-says-minister",
+     "date": "2026-12-27T06:36:00+00:00",
      "top": "politics"
     },
     {
@@ -239,13 +280,12 @@
      "top": "politics"
     },
     {
-     "cat": "Security",
-     "t": "Terror takes devastating toll on KP in 2026, claiming 549 lives in 1,740 incidents",
-     "s": "A billboard with photos of police officers who died in the line of duty is seen in the Police Lines area, Peshawar, Pakistan, February 9, 2023.— Reuters Police face 588 attacks; 504 militants killed, 974 arrested.KP records 17 suicide…",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696661-terror-takes-a-devastating-toll-on-kp-in-2026-claiming-549-lives-in-1740-incidents",
-     "date": "2026-12-27T00:18:33+00:00",
-     "top": "terror"
+     "cat": "Pakistan",
+     "t": "Govt proposes splitting power distribution, supply businesses after DISCO privatisation",
+     "s": "Privatisation Commission proposes competitive power suppliers, performance-based returns, to cut circular debt",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647637/govt-proposes-splitting-power-distribution-supply-businesses-after-disco-privatisation",
+     "date": "2026-12-27T03:21:02+00:00"
     },
     {
      "cat": "Pakistan",
@@ -262,14 +302,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647573/heavy-snowfall-batters-g-b-ajk",
      "date": "2026-12-26T19:39:52+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Govt plans wheat imports amid protest",
-     "s": "Dar warns against artificial shortages and hoarding",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647554/govt-plans-wheat-imports-amid-protest",
-     "date": "2026-12-26T17:33:55+00:00"
     }
    ],
    "ur": [
@@ -284,11 +316,44 @@
     },
     {
      "cat": "پاکستان",
+     "t": "بنگلادیش کا پاکستان اور سری لنکا کے ساتھ سہ ملکی ون ڈے سیریز کیلئے رابطہ",
+     "s": "ایشیا کپ سے قبل سیریز کے انعقاد کا امکان ہے، ذرائع",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851392/bangladesh-tri-series-proposal-2851392",
+     "date": "2026-12-27T03:54:35+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "پاکستان نے ایل این جی خریداری کیلیے نیا ٹینڈر جاری کردیا، بولیاں طلب",
+     "s": "نئے ٹینڈر میں 30 دسمبر سے یکم جنوری تک ترسیل کے لیے ایک کارگو طلب کیا گیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851390/pakistan-issues-new-tender-for-lng-purchase-invites-bids-2851390",
+     "date": "2026-12-27T03:41:42+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "پاکستان کی خارجہ پالیسی کے لیے سال 2026 کیسا رہا؟",
      "s": "سال 2026 میں پاکستان نے اپنی خارجہ پالیسی کی اس نمایاں حیثیت کو مزید مستحکم کیا جو اس نے گذشتہ دو برسوں میں حاصل کی تھی۔ انڈیا کی قیادت پاکستان کو سفارتی تنہائی کا شکار بنانے کی اپنی پالیسی کی مکمل ناکامی پر مایوس رہی کیونکہ مئی 2025 میں…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189349",
      "date": "2026-12-27T03:00:32+00:00"
+    },
+    {
+     "cat": "سلامتی",
+     "t": "ریکوڈک دہشتگرد حملے پر الجزیرہ کی دہرے معیار پر مبنی رپورٹنگ شدید تنقید کی زد میں",
+     "s": "امریکا، برطانیہ اور آسٹریلیا بی ایل اے کو کالعدم قرار دے چکے ہیں، پاکستان کو الجزیرہ کی ایسی رپورٹنگ پر سخت مؤقف اپنانا چاہیے، دفاعی تجزیہ کار",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851384/al-jazeeras-reporting-on-the-reko-diq-terrorist-attack-characterized-by-double-standards-faces-severe-criticism-2851384",
+     "date": "2026-12-27T02:53:51+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "پاکستان کو 2035 تک موسمیاتی اہداف حاصل کرنے کے لیے 565.7 ارب ڈالر درکار",
+     "s": "پاکستان کو گزشتہ 5 برسوں میں تین بین الاقوامی اداروں سے 19 کروڑ 13 لاکھ ڈالر کی موسمیاتی فنڈنگ موصول ہوئی، دستاویزات",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851383/pakistan-needs-5657-billion-to-achieve-climate-targets-by-2035-2851383",
+     "date": "2026-12-27T02:45:27+00:00"
     },
     {
      "cat": "پاکستان",
@@ -332,12 +397,13 @@
      "date": "2026-12-26T13:09:08+00:00"
     },
     {
-     "cat": "پاکستان",
-     "t": "این سی سی آئی اے افسر کا پاکستانی صارفین کی فون گیلریوں تک رسائی اور ٹیک کمپنیوں سے معاہدوں کا دعویٰ، کمپنیوں کی پالیسیاں کیا کہتی ہیں؟",
-     "s": "کیا گوگل، میٹا اور دیگر کمپنیاں آپ کے موبائل فون کی گیلری سکین کر کے معلومات پاکستانی اداروں کو دیتی ہیں؟ این سی سی آئی اے کے افسر کے دعوے کی حقیقت کیا ہے؟",
+     "cat": "سلامتی",
+     "t": "الزامات، سرحدی جھڑپوں اور فضائی حملوں کے بعد کیا پاکستان اور افغانستان اب بڑی محاذ آرائی کی جانب بڑھ رہے ہیں؟",
+     "s": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام…",
      "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cmqjjzdg8z04o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-26T08:07:58+00:00"
+     "url": "https://www.bbc.com/urdu/articles/cq2eekykv0rlo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-24T06:07:03+00:00",
+     "top": "terror"
     }
    ]
   },
