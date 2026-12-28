@@ -1,6 +1,208 @@
 {
- "updated": "2026-12-28T17:49:51.978740+00:00",
+ "updated": "2026-12-28T18:52:50.976106+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "US popularity among Japanese falls to record low amid Iran war",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/international-relations/us-popularity-among-japanese-falls-to-record-low-amid-iran-war",
+   "date": "2026-12-28T18:52:13.615768+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "A year since truce, Thai cluster bombs still threaten Cambodia",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/opinion/a-year-since-truce-thai-cluster-bombs-still-threaten-cambodia",
+   "date": "2026-12-28T18:52:13.615402+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/trading-asia/strong-dollar-rising-rates-ai-concerns-set-to-shape-asian-markets-in-2027",
+   "date": "2026-12-28T18:52:13.614904+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Security",
+   "t": "Committee approves designation of Islamabad CTD as investigating agency in money laundering cases",
+   "s": "ISLAMABAD: The National Executive Committee (NEC) on Anti-Money Laundering and Countering the Financing of Terrorism (AML-CFT) on Monday approved the designation of the Islamabad Counter-Terrorism Department (CTD) as an investigating and prosecuting agency under the Anti-Money Laundering Act 2010 . According to a statement , the meeting, chaired by Finance Minister Muhammad Aurangzeb, also deferred the approval of the proposed Modern Investigative Techniques Rules 2025, pending legal vetting by the Law and Justice Division. The meeting was attended by the chairman of the National AML/CFT Authority, the director…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054379/committee-approves-designation-of-islamabad-ctd-as-investigating-agency-in-money-laundering-cases",
+   "date": "2026-12-28T18:51:56+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Italy retires Tornado ECR after nearly 29 years as F-35A takes over",
+   "s": "Italy retires Tornado ECR after nearly 29 years as F-35A takes over The Italian Air Force has retired its last two Tornado ECR jets after nearly 29 years in service and handed over the task of suppressing enemy air defences to its F-35A fighters. The two jets made their final flight...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696832-italy-retires-tornado-ecr-after-nearly-29-years-as-f-35a-takes-over",
+   "date": "2026-12-28T18:50:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+   "s": "Senate Democratic Leader Chuck Schumer speaks alongside other Democratic leaders as they preview the vision of the new Democratic majority on Capitol Hill in Washington, DC, US, December 18, 2026.— Reuters US airstrikes on Cuba drew angry condemnation on Monday from...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696831-cuba-strikes-spur-democrats-to-seek-limits-on-trumps-war-powers",
+   "date": "2026-12-28T18:50:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Czech government plans tougher benefit rules for Ukrainian refugees",
+   "s": "New eligibility requirements for humanitarian assistance expected to take effect in January 2028",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/czech-government-plans-tougher-benefit-rules-for-ukrainian-refugees/4173963",
+   "date": "2026-12-28T18:43:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Over 3,500 displaced in eastern Sudan in 2 days amid worsening insecurity: UN",
+   "s": "More than 10,000 people displaced from 2 localities in Gedaref state this month as fighting intensifies near Ethiopian border",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/africa/over-3-500-displaced-in-eastern-sudan-in-2-days-amid-worsening-insecurity-un/4173962",
+   "date": "2026-12-28T18:41:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Color by numbers: A simple formula predicts how dyes absorb light",
+   "s": "From the green of leaves to the red of blood, color is everywhere in nature. Yet designing new dyes with exactly the right color still relies heavily on trial and error. Now, a researcher from Japan has developed a simple formula that predicts how a family of dyes absorbs light, which could make the search for useful new dyes much faster.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html",
+   "date": "2026-12-28T18:40:03+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Dental wear reveals new insights into the feeding behavior of Pleistocene primates in Ethiopia",
+   "s": "The Centro Nacional de Investigación sobre la Evolución Humana (CENIEH) leads an international study that provides new insights into the feeding behavior of primates during the Pleistocene through the analysis of dental wear in two fossil populations of vervet monkeys (cf. Chlorocebus) from the Middle Awash region of Ethiopia, highlighting the potential of combining different dental analytical techniques to reconstruct the ecology of fossil species.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html",
+   "date": "2026-12-28T18:40:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "What next after US strikes cross 'Rubicon' in Cuba pressure?",
+   "s": "The United States’ strikes on Cuba have opened a new front in the Trump administration’s mounting pressure campaign on its communist government, but analysts warn that destabilisation of the island could fast become a regional emergency. The strikes announced on Monday by US President Donald Trump to end Cuba’s “drone and missile programme” have drawn swift condemnation from world leaders. Secretary of State Marco Rubio, the son of Cuban emigrants, added that the process of change in the island’s leadership must begin. Now, questions loom over the next steps of Washington and Havana: Has the US achieved its…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054380/what-next-after-us-strikes-cross-rubicon-in-cuba-pressure",
+   "date": "2026-12-28T18:39:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Bangladesh violence over Hasina’s return bid leaves 11 dead, nearly 150 injured",
+   "s": "Prime Minister Tarique Rahman convenes all-party meeting; parties pledge to resist return of ‘fascist forces’",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/bangladesh-violence-over-hasina-s-return-bid-leaves-11-dead-nearly-150-injured/4173960",
+   "date": "2026-12-28T18:38:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Power cut warning as South Australia braces for catastrophic fire day",
+   "s": "SA Power Networks says it is warning around 75,000 customers about the possibility of \"last resort\" power cuts as the state braces for another day of catastrophic fire danger.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+   "date": "2026-12-28T18:38:07+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Mass travel disruptions as monster storm hammers US from coast to coast",
+   "s": "The nor’easter is threatening 60 million people in at least 14 Eastern states and the nation's capital",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/nor-easter-snow-flood-warning-weather-flight-cancelations-b3109156.html",
+   "date": "2026-12-28T18:37:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+   "s": "Key developments: Trump says US hit military facility and naval shipyard in Havana In shifting justifications , Trump cites covert weapons programme, assistance to US enemies, funding for ‘anti-American movements’ in US Cuba denies allegations of developing offensive weapons, seeks to prevent military escalation Havana severs ties with Washington, seeks emergency UNSC meeting Attack comes as Cuba already faces unprecedented economic crisis due to year-long US oil blockade US warplanes bombed military facilities in Cuba’s capital Havana in the early hours of Monday, United States President Donald Trump said,…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054345/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana",
+   "date": "2026-12-28T18:37:39+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Several countries urge citizens to stock up on food, cash amid rising cyberattacks: report",
+   "s": "Several foreign governments are increasingly viewing cyberattacks as civil emergencies, following a rise in incidents that have disrupted essential food supply chains and payment services, according to a report by The Straits Times. Canada, New Zealand and the United Kingdom have urged residents to maintain emergency food supplies and keep cash reserves on hand in preparation for potential disruptions. Authorities worldwide are encouraging citizens to remain prepared, cautioning that advances in artificial intelligence could lead to more frequent and increasingly sophisticated cyberattacks. Meanwhile, retail and…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455675/several-countries-urge-citizens-to-stock-up-on-food-cash-amid-rising-cyberattacks-report",
+   "date": "2026-12-28T18:36:53+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
+   "s": "Early official results have confirmed a sweeping victory for chemistry academic Radomir Saicic in an early presidential election in Serbia",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/early-official-tally-confirms-student-candidate-saicic-won-139205685",
+   "date": "2026-12-28T18:33:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "A complete tRNA modification atlas reveals stress responses in yeast mitochondria",
+   "s": "A team led by project researcher Xiao Yao and Professor Tsutomu Suzuki at the University of Tokyo has revealed a complete map of chemical modifications in the mitochondrial transfer RNAs (tRNAs) of budding yeast. The study, published in Nature Communications, shows that these modifications change selectively in response to limited metabolite supply and heat stress.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-trna-modification-atlas-reveals-stress.html",
+   "date": "2026-12-28T18:20:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Open global sound library captures the buzz of 53 mosquito species",
+   "s": "Mosquito-borne diseases place an extremely heavy burden on human and animal health. In recent years, several technologies have been developed to monitor mosquito vectors, including deep-learning-based technologies used to detect mosquitoes and identify their species. These technologies can use either photos (of whole mosquitoes or their wings) or, interestingly, sounds. However, AI models require large data libraries for training and validation.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html",
+   "date": "2026-12-28T18:20:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Diplomatic row erupts between climate change minister and Pakistan High Commission in London",
+   "s": "This collage shows Pakistan High Commissioner to UK Tipu Usman and in Federal Minister for Climate Change and Environmental Coordination Dr Musadik Malik. — X@Tipuusman/Ministry of Climate Change and Environmental LONDON: A diplomatic row has erupted between Federal Minister for...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696827-diplomatic-row-erupts-between-climate-change-minister-and-pakistan-high-commission-in-london",
+   "date": "2026-12-28T18:08:00+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Japan executes 2 inmates, including killer of 19 people at care facility",
@@ -748,6 +950,26 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "20 روز تک بیوی کی گمشدگی کا ڈرامہ کرنے والا شوہر گرفتار، خاتون کی لاش برآمد",
+   "s": "اٹک کے رہائشی شوکت نامی 59 سالہ شخص نے خاتون سے کورٹ میرج کررکھی تھی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851587/police-arrest-culprits-rawalpindi-2851587",
+   "date": "2026-12-28T13:07:57+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "کیوبا پر امریکی حملہ، دھماکوں کی آواز ویڈیو میں ریکارڈ!",
+   "s": "ویڈیو میں ہوانا کی بندرگاہ کے قریب واقع بحری تنصیبات کو نشانہ بناتے ہونے والے دھماکوں کی آواز کو سنا جا سکتا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851586/cuba-attack-video-captures-2851586",
+   "date": "2026-12-28T13:04:39+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "2026 was the year that AI changed security forever",
    "s": "The good, the bad, and the hype of AI's role in today's security regimens.",
@@ -816,6 +1038,16 @@
    "date": "2026-12-28T12:45:18+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "بلوچستان سے کراچی منشیات کی ترسیل ناکام، میاں بیوی 3 ملزمان گرفتار",
+   "s": "گرفتار جوڑا برآمد کی گئی منشیات پسنی بلوچستان سے لے کر مسافر بس کے ذریعے کراچی پہنچا تھا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851584/attempt-to-transport-drugs-from-balochistan-to-karachi-foiled-three-suspects-including-a-married-couple-arrested-2851584",
+   "date": "2026-12-28T12:44:47+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -992,6 +1224,16 @@
    "url": "https://phys.org/news/2026-12-fungus-zombie-ant-corpses.html",
    "date": "2026-12-28T12:00:01+00:00",
    "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Petrol, diesel prices to remain unchanged for December 29",
+   "s": "Petrol stays at Rs305 per litre, while high-speed diesel is priced at Rs314 per litre",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647851/petrol-diesel-prices-to-remain-unchanged-for-december-29",
+   "date": "2026-12-28T11:55:17+00:00",
+   "sec": "business",
    "lang": "en"
   },
   {
