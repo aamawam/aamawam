@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-28T22:45:40.819343+00:00",
+ "updated": "2026-12-28T23:43:06.950035+00:00",
  "items": [
+  {
+   "cat": "Science",
+   "t": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+   "s": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+   "date": "2026-12-28T23:40:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "s": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "date": "2026-12-28T23:39:34+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Palestinian presidency reports 110 deaths since Eisenkot assumed office",
+   "s": "Israel continues settlement expansion and escalation despite pledges by the current government to adopt a different approach from its predecessor, presidency says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
+   "date": "2026-12-28T23:22:04+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "s": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "src": "NPR World",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "date": "2026-12-28T23:12:47+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Protests sweep European cities over US strikes on Cuba",
+   "s": "Trump says strikes targeted military facility and naval shipyard in Havana over alleged weapons program",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/protests-sweep-european-cities-over-us-strikes-on-cuba/4174091",
+   "date": "2026-12-28T23:01:47+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+   "s": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+   "date": "2026-12-28T23:01:08+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+   "s": "EU26 urge restraint over Cuba strikes after Slovakia blocks joint statement",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
+   "date": "2026-12-28T23:00:52+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Breaking: Jarman Impey named as AFL player missing in Murray River boating accident",
+   "s": "Hawthorn released a statement this morning confirming their player was involved in \"a serious boating accident\" and said the club was supporting his family.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
+   "date": "2026-12-28T23:00:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Are you caught in a relationship comparison trap?",
+   "s": "It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844",
+   "date": "2026-12-28T23:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fight for memorial to honour victims of Australia's worst industrial disaster",
+   "s": "Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472",
+   "date": "2026-12-28T22:58:40+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Japan education minister resigns, second to quit Takaichi cabinet",
@@ -765,6 +865,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "کراچی پولیس کے لیے 2026 قربانیوں اور شہادتوں کا سال بن گیا",
+   "s": "متعدد پولیس اہلکار اور شہید ایس ایچ او کی اہلیہ بھی زخمی ہوگئیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851609/for-the-karachi-police-2026-became-a-year-of-sacrifices-and-martyrdoms-2851609",
+   "date": "2026-12-28T18:11:27+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Politics",
    "t": "Diplomatic row erupts between climate change minister and Pakistan High Commission in London",
    "s": "This collage shows Pakistan High Commissioner to UK Tipu Usman and in Federal Minister for Climate Change and Environmental Coordination Dr Musadik Malik. — X@Tipuusman/Ministry of Climate Change and Environmental LONDON: A diplomatic row has erupted between Federal Minister for...",
@@ -774,6 +884,16 @@
    "top": "politics",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "زراعت",
+   "t": "بغیر فرانزک وڈیو کو ثبوت نہیں بنایا جا سکتا، سپریم کورٹ",
+   "s": "گواہوں پر جرح ضروری، رشوت الزام میں محکمہ آبپاشی ملازم کی برطرفی کالعدم",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851606/video-cannot-be-used-as-evidence-without-a-forensic-analysis-supreme-court-2851606",
+   "date": "2026-12-28T17:53:37+00:00",
+   "sec": "agri",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -794,6 +914,17 @@
    "date": "2026-12-28T17:42:00+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "صحت",
+   "t": "لاہور، عوامی مقامات پر ہیلمٹ محفوظ رکھنے کی سہولیات کا فقدان",
+   "s": "پارکوں، شاپنگ مالز اور اسپتالوں میں ہیلمٹ جمع کرانے کا نظام نہ ہونے سے شہری پریشان",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851605/lack-of-facilities-to-store-helmets-in-public-places-in-lahore-2851605",
+   "date": "2026-12-28T17:41:01+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "Science",
