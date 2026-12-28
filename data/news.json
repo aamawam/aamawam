@@ -1,31 +1,15 @@
 {
- "updated": "2026-12-28T05:10:44.787087+00:00",
+ "updated": "2026-12-28T07:27:26.375243+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Foreign buyers snap up Japan companies at record pace in 2026",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/business-deals/foreign-buyers-snap-up-japan-companies-at-record-pace-in-2026",
-     "date": "2026-12-28T05:10:07.035629+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Middle East LNG shipping recovers to 50% of precrisis level",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/energy/middle-east-lng-shipping-recovers-to-50-of-precrisis-level",
-     "date": "2026-12-28T05:10:07.035130+00:00"
-    },
     {
      "cat": "World",
      "t": "Footloose in north Bali: Taking the less-traveled path",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-north-bali-taking-the-less-traveled-path",
-     "date": "2026-12-28T05:10:07.034647+00:00"
+     "date": "2026-12-28T07:26:49.689749+00:00"
     },
     {
      "cat": "World",
@@ -33,97 +17,113 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/photos/in-focus-thai-cambodian-border-a-year-after-latest-ceasefire",
-     "date": "2026-12-28T05:10:07.034122+00:00"
+     "date": "2026-12-28T07:26:49.689144+00:00"
     },
     {
      "cat": "World",
-     "t": "Once one of the finest in India, Gandhala Garden now presents an image of neglect",
+     "t": "Japan must have immigration debate, not close its doors",
      "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054335/once-one-of-the-finest-in-india-gandhala-garden-now-presents-an-image-of-neglect",
-     "date": "2026-12-28T05:06:44+00:00"
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
+     "date": "2026-12-28T07:26:49.688616+00:00"
     },
     {
      "cat": "World",
-     "t": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
-     "s": "NEW DELHI: Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, more than two years after fleeing to New Delhi following a student-led uprising that toppled her 15-year government. Here is what is known about Hasina’s planned return, the risks ​she faces and why it could fuel fresh unrest in Bangladesh. Why did Hasina flee? Hasina, 79, fled to India after a deadly uprising in 2024 ended a ‌long tenure during which she was widely accused of crushing dissent and dismantling democratic checks and balances, claims she denies. Many opposition…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455608/why-is-sheikh-hasinas-planned-return-to-bangladesh-contentious",
-     "date": "2026-12-28T05:05:20+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Live: Two supermaxis battle it out for Line Honours finish in Hobart",
-     "s": "The Sydney to Hobart yacht race leaders have rounded Tasman Island and are barrelling their way towards the finish line.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
-     "date": "2026-12-28T05:02:55+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran’s military chief calls for ‘strategic unity’ after Hezbollah commander's assassination",
+     "t": "Turkey's K-pop-style sensation Manifest faces government crackdown",
      "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown",
+     "date": "2026-12-28T07:26:49.688027+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "U.S. launches strikes against Cuba, Trump announces",
+     "s": "The strikes were launched following weeks of anticipated action from the Trump administration.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+     "date": "2026-12-28T07:26:13+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says US military launched precision strike against Cuba",
+     "s": "United States President Donald Trump said on Monday that the US military had launched a precision strike against Cuba. Trump added in his Truth Social post that the strike destroyed a military facility and naval shipyard in the capital Havana, was completely successful, and eliminated all offensive weapons. If Cuba makes any offensive moves against the US, a “much more powerful and severe attack” will be launched, he said. A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/irans-military-chief-calls-for-strategic-unity-after-hezbollah-commanders-assassination",
-     "date": "2026-12-28T04:58:54+00:00"
+     "url": "https://www.dawn.com/news/2054345/trump-says-us-military-launched-precision-strike-against-cuba",
+     "date": "2026-12-28T07:24:49+00:00"
     },
     {
      "cat": "World",
-     "t": "Man drowns at popular Perth beach over Christmas weekend",
-     "s": "A man, believed to be a Chinese international student, drowned at Trigg Beach in Perth over the Christmas weekend.",
+     "t": "Breaking: Trump launches 'precision strike' against Cuban military facility, shipyard",
+     "s": "President Donald Trump says US forces have launched a \"precision strike\" against Cuba, destroying a military facility and shipyard in Havana.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-28/man-drowns-at-perth-trigg-beach-over-christmas-weekend/107540916",
-     "date": "2026-12-28T04:56:20+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404",
+     "date": "2026-12-28T07:22:31+00:00"
     },
     {
      "cat": "World",
-     "t": "Iran says 3 more tankers struck sea mines, caught fire east of Strait of Hormuz",
-     "s": "Vessels left unable to proceed, army says, following claims of 4 tanker mine incidents",
+     "t": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+     "s": "",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+     "date": "2026-12-28T07:21:25+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Germany's approved arms exports hit record $22.1B in 2026",
+     "s": "Israel is 6th largest recipient, with $1B in approved arms exports amid its genocidal war in Gaza",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841",
-     "date": "2026-12-28T04:55:35+00:00"
+     "url": "https://www.aa.com.tr/en/europe/germanys-approved-arms-exports-hit-record-221b-in-2026/4172930",
+     "date": "2026-12-28T07:21:22+00:00"
     },
     {
      "cat": "World",
-     "t": "Malaysia's Maybank restricts web banking in Singapore after cyberattack",
-     "s": "Malayan Banking said it has restricted web banking access for its clients in Singapore after a cybersecurity incident ​led to unauthorised money transfers amounting to S$227,000 ($174,803.63). Maybank said ‌in a Sunday statement that access to its ‘Maybank2u SG’ web banking platform has been restricted since December 25 after it detected “unusual activities and transactions” on the accounts ​of some individual customers a day earlier. Approximately 1,160 ​customers were affected, the lender said, with 138 customers experiencing unauthorised ⁠fund transfers. Maybank said it would reimburse customers who incurred…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455606/malaysias-maybank-restricts-web-banking-in-singapore-after-cyberattack",
-     "date": "2026-12-28T04:53:02+00:00"
+     "t": "🔴 Trump announces US military launched 'precision' strike against Cuba",
+     "s": "",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+     "date": "2026-12-28T07:18:32+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia servers",
+     "s": "Cloud computing firm accused of conspiring to transfer 576 servers worth $161.84M to another Singapore-based company",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/asia-pacific/singapore-charges-megaspeed-over-alleged-illegal-transfer-of-nvidia-servers/4172922",
+     "date": "2026-12-28T07:17:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Live: US military launches a precision strike against Cuba, Trump announces",
+     "s": "US President Donald Trump on Monday announced that the US military and Southern Command had launched a precision strike against Cuba. Follow our live blog for all the latest.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+     "date": "2026-12-28T07:16:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Egypt vows to take measures to deter any external aggression against Sudan",
+     "s": "Cairo warns that any external attack on Sudanese territory would constitute ‘direct aggression’ against Egypt",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/egypt-vows-to-take-measures-to-deter-any-external-aggression-against-sudan/4172913",
+     "date": "2026-12-28T07:11:33+00:00"
     },
     {
      "cat": "World",
      "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "s": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+     "s": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
      "src": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T04:52:41+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-     "s": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-     "date": "2026-12-28T04:51:20+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US lawmakers oppose Cuba action amid growing signs of a possible US intervention",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054332/us-lawmakers-oppose-cuba-action-amid-growing-signs-of-a-possible-us-intervention",
-     "date": "2026-12-28T04:47:52+00:00"
+     "date": "2026-12-28T07:07:03+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "امریکہ کی ایران کو براہِ راست مذاکرات کی پیشکش، واٹس ایپ نمبر بھی فراہم کیا گیا: رپورٹس",
-     "s": "امریکہ کے نائب صدر جے ڈی وینس اور وزیر خزانہ سکاٹ بیسنٹ نے ایران کے ساتھ سفارتی تعطل ختم کرنے اور دوبارہ جنگ شروع ہونے سے بچنے کے لیے براہِ راست مذاکرات کی پیشکش کی تھی، تاہم تہران نے اب تک اس کا کوئی جواب نہیں دیا۔ پیغام میں کہا گیا کہ اگر دونوں ممالک کشیدگی میں اضافے سے بچنا اور ’نہ امن، نہ جنگ‘ کی موجودہ صورتحال سے نکلنا چاہتے ہیں تو چند دنوں کے اندر براہِ راست رابطہ ضروری ہے۔",
+     "t": "شیخ حسینہ انڈیا اور بنگلہ دیش کی سرحد پر پہنچ گئیں، حکام کا ملک میں داخل ہونے کی صورت میں سزائے موت پر عمل درآمد کا انتباہ",
+     "s": "شیخ حسینہ کا کہنا ہے کہ وہ سزائے موت سنائے جانے کے باوجود بنگلہ ردیش جا رہی ہیں اور ان کی جماعت عوامی لیگ کو سیاسی میں حصہ لینے کا حق حاصل ہے۔ دوسری جانب بنگلہ دیش کے چیف پراسیکیوٹر امین الاسلام نے کہا ہے کہ اگر سابق وزیراعظم سرحد عبور کر کے ملک واپس آتی ہیں تو ان کی سزائے موت پر عمل درآمد کیا جائے گا۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqy77gmn5vygt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T05:10:42.545763+00:00"
+     "date": "2026-12-28T07:27:24.217033+00:00"
     },
     {
      "cat": "عالمی",
@@ -135,6 +135,14 @@
     },
     {
      "cat": "عالمی",
+     "t": "شیخ حسینہ کے استقبال کے لیے جانے والے عوامی لیگ کارکنوں پر فائرنگ، 3 افراد ہلاک، متعدد زخمی",
+     "s": "فائرنگ کا واقعہ بنگلادیش کے اضلاع گوپال گنج اور نڑائل کے درمیان واقع کالنا پل کے قریب پیش آیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851508/three-killed-in-alleged-shooting-at-awami-league-convoy-heading-to-welcome-sheikh-hasina-2851508",
+     "date": "2026-12-28T02:00:56+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "انجن کی گونج: پشاور کے نوجوان پرانی گاڑیوں کو نیا روپ کیوں دے رہے ہیں؟",
      "s": "امریکی فلموں میں دکھائی جانے والی سپورٹس کاروں کے مناظر، انجن کی آواز اور پرانی گاڑیوں کو جدید انداز میں تبدیل کرنے کا شوق پشاور کے بعض نوجوانوں کو بھی اپنی طرف متوجہ کر رہا ہے۔ جدید سہولتوں سے لیس نئی گاڑیوں کی موجودگی کے باوجود جنریشن زی اور جنریشن الفا کے نوجوان دہائیوں پرانے ماڈلز کو اپنی پسند کے مطابق تیار کرانے میں دلچسپی لے رہے ہیں۔ پشاور کے 21 سالہ زین کے لیے یہ شوق ایک ایسی گاڑی سے جڑا ہے جو ان کے والد کی بھی پسندیدہ تھی۔ انہوں نے جرمنی کی تیار کردہ 1994 ماڈل کی مرسڈیز بینز ڈبلیو 124 تقریباً 45 لاکھ روپے میں خریدی۔ زین کہتے ہیں کہ ’مجھے کلاسک گاڑیوں کا بڑا شوق تھا، خاص طور پر مرسڈیز کا۔ یہ میرے والد کی…",
      "src": "انڈپینڈنٹ اردو",
@@ -143,35 +151,27 @@
     },
     {
      "cat": "عالمی",
-     "t": "شیخ حسینہ واجد کی بھارت سے بنگلادیش روانگی، سرحدی علاقوں میں سکیورٹی ہائی الرٹ",
-     "s": "عوامی لیگ کے رہنماؤں نے اپنے کارکنوں کو شیخ حسینہ واجد کے استقبال کے لیے بیناپول میں جمع ہونے کی اپیل بھی کی تھی",
+     "t": "شیخ حسینہ کی واپسی: بنگلادیشی سرحد پر دھماکے،3 ہلاکتیں، مخالفین کا لاٹھیوں اور ہتھیاروں کے ساتھ مارچ",
+     "s": "بیناپول سرحدی گزرگاہ کی جانب جانے والی سڑک پر مختلف مقامات پر مال بردار ٹرک کھڑے کرکے راستے بند کیے گئے ہیں",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851483/sheikh-hasina-heads-towards-bangladesh-border-as-security-tightens-2851483",
-     "date": "2026-12-28T00:01:44+00:00"
+     "url": "https://www.express.pk/story/2851500/tensions-rise-in-benapole-as-sheikh-hasina-heads-towards-bangladesh-border-2851500",
+     "date": "2026-12-28T01:33:38+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "روزمرہ معمولات کو بہتر بنانے کے طریقے",
-     "s": "صبح جلدی اٹھنے سے دن کا آغاز پرسکون ہوتا ہے",
+     "t": "230 لڑاکا طیاروں کی ضرورت کے باوجود پیرس نے مزید رافیل خریدنے کا فیصلہ مؤخر کردیا",
+     "s": "2025 کے اختتام پر فرانس کے پاس مجموعی طور پر 184 لڑاکا طیارے موجود تھے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851479/ways-to-improve-daily-routines-2851479",
-     "date": "2026-12-27T23:48:03+00:00"
+     "url": "https://www.express.pk/story/2851497/france-needs-230-fighter-jets-yet-paris-refuses-to-buy-more-rafales-2851497",
+     "date": "2026-12-28T01:25:40+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "آج کا دن آپ کے لیے کیسا رہے گا؟",
-     "s": "ستاروں کی چال کے لحاظ سے اپنے آج کے دن کے احوال جانیے!",
+     "t": "امریکا میں سکھوں کے گردوارے میں فائرنگ، 6 افراد اسپتال منتقل، مشتبہ شخص گرفتار",
+     "s": "زخمیوں کی حالت اور زخموں کی نوعیت سے متعلق تفصیلات جاری نہیں کی گئیں",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851478/horoscope-how-will-your-day-be-under-the-stars-monday-december-28-2026-2851478",
-     "date": "2026-12-27T23:44:04+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "پی ایس ایل نے عالمی ’اسٹیٹس کو‘ کو ہلادیا، ابھی مزید دلچسپ اعلانات باقی ہیں، سلمان نصیر",
-     "s": "ای سی بی کی جانب سے صرف آئی پی ایل کیلئے کھلاڑیوں کو این او سی دینے کی پالیسی سمجھ سے بالاتر ہے، سی ای او پی ایس ایل",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851477/psl-global-rise-and-major-changes-in-season-12-2851477",
-     "date": "2026-12-27T23:42:05+00:00"
+     "url": "https://www.express.pk/story/2851495/six-taken-to-hospital-after-shooting-at-sikh-temple-in-california-suspect-arrested-2851495",
+     "date": "2026-12-28T01:16:03+00:00"
     },
     {
      "cat": "عالمی",
@@ -194,36 +194,46 @@
   "pakistan": {
    "en": [
     {
-     "cat": "Pakistan",
-     "t": "Stranded tourists leave for home after KKH cleared of landslides in Kohistan",
-     "s": "MANSEHRA/SWAT: Tourists stranded in Lower Kohistan district left for their destinations in Gilgit-Baltistan and other parts of the country after the Karakoram Highway was cleared of landslides, as Hazara division continued to receive heavy snowfall and rain for the third consecutive day on Sunday. “Frontier Works Organisation cleared the section of the KKH blocked by landslides, allowing stranded passengers and tourists to resume their journeys to their respective destinations,” Mohammad Duraj, an official of Rescue 1122, told reporters. Passengers and tourists were stranded at Matta Banda in Lower Kohistan, he…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054204/stranded-tourists-leave-for-home-after-kkh-cleared-of-landslides-in-kohistan",
-     "date": "2026-12-28T05:07:48+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Over 11,000 out-of-school children in KP enrolled in non-formal education centres",
-     "s": "PESHAWAR: The Elementary and Secondary Education Foundation (ESEF) has enrolled 11,039 out-of-school children in non-formal education centres at the primary and middle-level classes established for students having a long break in their studies. The non-formal education centres are being run by the ESEF under the Alternative Learning Pathway (ALP) project for those students who were unable to get admission at primary level or couldn’t continue their onward education after qualifying the primary level due to unavailability of schools, officials told Dawn. Out-of-school children from 8 to 12 years of age can get…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054216/over-11000-out-of-school-children-in-kp-enrolled-in-non-formal-education-centres",
-     "date": "2026-12-28T05:06:10+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Khyber admin deports 21 undocumented Afghans",
-     "s": "KHYBER: Police in Jamrud have arrested and deported over 20 undocumented Afghan nationals during the last 24 hours. Officials said that a crackdown had been launched on the Afghan nationals who had been illegally residing in different parts of Jamrud. They said that all 21 undocumented Afghans were sent to Torkham under police escort and were deported to Afghanistan after completion of the necessary legal procedure. They said that further arrests of the undocumented Afghans will continue as per the official policy of evicting all ‘aliens’ from Pakistani soil. Khyber admin deports 21 undocumented Afghans…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054218/khyber-admin-deports-21-undocumented-afghans",
-     "date": "2026-12-28T05:04:25+00:00"
+     "cat": "Politics",
+     "t": "PM AJK Holds back-to-back launches for Nikhara Muzaffarabad and Suthra AJK under 100-day plan",
+     "s": "Prime Minister of Azad Jammu and Kashmir Iftikhar Gillani completed back-to-back project launches over the weekend under his government’s 100-day plan, inaugurating Nikhara Muzaffarabad on Saturday, December 26, followed by Suthra AJK on Sunday, December 27. Sunday’s launch marks the third major groundbreaking ceremony held under the 100-day agenda, following the rollout of the Kashmir Express Electric Bus Service in Muzaffarabad and Mirpur and the launch of Nikhara Muzaffarabad. On Saturday, Prime Minister Iftikhar Gillani initiated the 12-project Nikhara Muzaffarabad urban development and beautification…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455617/pm-ajk-holds-back-to-back-launches-for-nikhara-muzaffarabad-and-suthra-ajk-under-100-day-plan",
+     "date": "2026-12-28T07:23:24+00:00",
+     "top": "politics"
     },
     {
      "cat": "Politics",
-     "t": "Sindh has ‘stronger’ LG system than other provinces, says Sharjeel",
-     "s": "SUKKUR: Sindh Senior Minister Sharjeel Inam Memon has said compared to the other three provinces, Sindh has a stronger local government system. “If a strong local government system exists anywhere in Pakistan today, it is in Sindh,” he said while talking to the media at Sukkur airport on Sunday. Responding to a question about the 28th Constitutional Amendment, he said that he had no information in this regard. Speaking about the political situation, Mr Memon said that there were no political prisoners during the tenure of President Asif Ali Zardari. The process of political reconciliation has only been witnessed…",
+     "t": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
+     "s": "Muttahida Qaumi Movement-Pakistan (MQM-P) chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks against the possible creation of provinces in Sindh. On Sunday, in his first public remarks on the ongoing debate on new administrative units, President Zardari voiced his opposition to the possible creation of a Karachi province, saying that Karachi was the “jugular vein of Sindh”. “I say for my Sindhu mother: no one sells their mother,” the president told a huge gathering in Larkana’s Garhi Khuda Bakhsh to mark the 19th death anniversary of former prime minister Benazir…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054224/sindh-has-stronger-lg-system-than-other-provinces-says-sharjeel",
-     "date": "2026-12-28T04:59:48+00:00",
+     "url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
+     "date": "2026-12-28T07:23:04+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Pakistan, 5 other countries raise alarm at military escalation in Sudan near Ethiopian border",
+     "s": "Pakistan, along with Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye, on Sunday expressed concern at the renewed escalation in Sudan amid a civil war in the country, the Foreign Office (FO) said late on Sunday. Last week, the rival armies in the war clashed ‌near the border with Ethiopia after the Sudanese Armed Forces and residents said the paramilitary Rapid Support Forces (RSF) had launched an attack from within Ethiopian territory. Sudan’s military-led ​government had ​been warning for weeks that the ‌RSF ⁠were amassing forces inside Ethiopia in an attempt to ​bolster ​a ⁠new eastern front in a ​three-year…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border",
+     "date": "2026-12-28T06:00:52+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Ban on flying drones extended for 10th time in Punjab",
+     "s": "LAHORE: Citing risk to public safety, the Punjab home department has, for the 10th consecutive time, extended the ban on outdoor drone flights for another 30 days across the province. The order issued under Section 144(6) of the Code of Criminal Procedure, 1898, will remain operational till Jan 25, 2027. As per the government, the order has been issued to ensure security of the people and installations/buildings against any potential threat or untoward activity, and maintain peace and tranquility. However, the order says the ban would not apply to “use of small drones for coverage of indoor activities, such as…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054248/ban-on-flying-drones-extended-for-10th-time-in-punjab",
+     "date": "2026-12-28T05:20:55+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Performance report: Punjab assembly passes 62 bills in 2026 amid members’ absenteeism",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054336/performance-report-punjab-assembly-passes-62-bills-in-2026-amid-members-absenteeism",
+     "date": "2026-12-28T05:18:22+00:00",
      "top": "politics"
     },
     {
@@ -244,6 +254,39 @@
      "date": "2026-12-27T23:01:57+00:00"
     },
     {
+     "cat": "Pakistan",
+     "t": "Zardari, Bilawal throw down the gauntlet over Sindh's division",
+     "s": "'Chop off my fingers, but I won't sign off on division: president Bilawal vows he won't sacrifice 'mother Sin",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647728/zardari-bilawal-throw-down-the-gauntlet-over-sindhs-division",
+     "date": "2026-12-27T19:43:23+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Ministers fire back at PPP leaders' fiery rhetoric",
+     "s": "Asif calls for political restraint; Tarar questions reservations on referendum",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647729/ministers-fire-back-at-ppp-leaders-fiery-rhetoric",
+     "date": "2026-12-27T19:43:23+00:00"
+    },
+    {
+     "cat": "Water",
+     "t": "Chenab swells after India releases dam water",
+     "s": "Punjab issues flood alert as river levels rise",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647730/chenab-swells-after-india-releases-dam-water",
+     "date": "2026-12-27T19:43:23+00:00",
+     "top": "water"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Snow spells misery across the north",
+     "s": "Six dead as avalanches, landslides and bridge collapse block highways",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647731/snow-spells-misery-across-the-north",
+     "date": "2026-12-27T19:43:23+00:00"
+    },
+    {
      "cat": "Politics",
      "t": "Asif hits back at Bilawal over sharp rhetoric, says bloodshed cannot solve political problems",
      "s": "Information Minister Attaullah Tarar , Defence Minister Khawaja Asif and PPP Chairman Bilawal Bhutto-Zardari .—PID//Reuters/PPP Media Cell/FileDefence czar says those sacrificing lives for Pakistan seek no power.Asif urges unity, asks politicians to safeguard national integrity.Parties...",
@@ -259,42 +302,18 @@
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696726-pakistan-five-countries-warn-ethiopia-border-could-become-new-flashpoint-in-sudan-war",
      "date": "2026-12-27T19:23:22+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "‘New provinces do not mean dividing Pakistan,’ Asif cautions against ‘emotional rhetoric’",
-     "s": "Defence minister says provinces are Pakistan’s strength, urging leaders not to hold the country’s integrity hostage",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647689/new-provinces-do-not-mean-dividing-pakistan-asif-cautions-against-emotional-rhetoric",
-     "date": "2026-12-27T14:10:10+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Heavy snowfall claims four lives, damages homes and roads in AJK",
-     "s": "Two tourists are among four killed in incidents; bridge collapse in Neelum Valley leaves one person missing",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647683/heavy-snowfall-claims-four-lives-damages-homes-and-roads-in-ajk",
-     "date": "2026-12-27T13:15:00+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan, five countries express concern over RSF fighters crossing from Ethiopia into Sudan",
-     "s": "Joint statement calls for border security, non-interference and respect for Sudan's sovereignty",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
-     "date": "2026-12-27T11:56:20+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Tarar takes aim at PPP leadership over 'emotional' speeches on provincial issues",
-     "s": "Says there should be no objection from any political party to seeking public opinion on provincial matters",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647674/tarar-takes-aim-at-ppp-leadership-over-emotional-speeches-on-provincial-issues",
-     "date": "2026-12-27T11:30:43+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سیاست",
+     "t": "سی سی ڈی کا پی ٹی آئی رہنما کے مبینہ قتل میں ملوث گینگ کے اراکین کی ’مقابلے میں ہلاکت‘ کا دعویٰ: عبداللہ طاہر کون تھے؟",
+     "s": "لاہور میں پاکستان تحریک انصاف کے رہنما عبداللہ طاہر کے قتل کے تقریبا پانچ ماہ بعد پنجاب پولیس کے کرائم کنٹرول ڈیپارٹمنٹ نے دعویٰ کیا ہے کہ ان کے قتل میں ملوث گینگ کے چار اراکین پولیس مقابلے میں ہلاک ہو گئے ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cmeqq9wzyl1wo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-28T06:48:48+00:00",
+     "top": "politics"
+    },
     {
      "cat": "سلامتی",
      "t": "پاکستان کے مطالبات پر عمل درآمد ممکن نہیں: افغان وزیر خارجہ",
@@ -323,45 +342,43 @@
     },
     {
      "cat": "پاکستان",
-     "t": "ریشن سے نیٹ فلکس تک: تحریم خوابوں کی ایک روشن کہانی",
-     "s": "کچھ کہانیاں ایسی ہوتی ہیں جنھیں دیکھ کر محض خوشی نہیں ہوتی، بلکہ اپنے ہونے، اپنی مٹی اور اپنے لوگوں پر فخر محسوس ہوتا ہے۔ کچھ چہرے جب کامیابی کی طرف بڑھتے ہیں تو ان کے ساتھ صرف ان کے اپنے خواب ہی سفر نہیں کرتے، بلکہ ان کے آبائی گاؤں کی گلیاں، پہاڑوں کی خاموشیاں، والدین کی دعائیں اور ایک پورے خطے کی امیدیں بھی ان کے ہم سفر بن جاتی ہیں۔ تحریم علی حمید کی کہانی بھی کچھ ایسی ہی ہے۔ اپر چترال کے ایک خوب صورت اور رومانوی گاؤں ریشن سے اٹھنے والی یہ ننھی سی آواز آج پاکستان کے ٹیلی ویژن ڈراموں، اشتہارات اور بین الاقوامی سٹریمنگ پلیٹ فارم نیٹ فلکس تک پہنچ چکی ہے۔ تحریم سے میرا رشتہ محض تعارف یا شناسائی کا نہیں، بلکہ ایک…",
+     "t": "چترال سے نیٹ فلکس تک: تحریم خوابوں کی ایک روشن کہانی",
+     "s": "کچھ کہانیاں ایسی ہوتی ہیں جنھیں دیکھ کر محض خوشی نہیں ہوتی، بلکہ اپنے ہونے، اپنی مٹی اور اپنے لوگوں پر فخر محسوس ہوتا ہے۔ کچھ چہرے جب کامیابی کی طرف بڑھتے ہیں تو ان کے ساتھ صرف ان کے اپنے خواب ہی سفر نہیں کرتے، بلکہ ان کے آبائی گاؤں کی گلیاں، پہاڑوں کی خاموشیاں، والدین کی دعائیں اور ایک پورے خطے کی امیدیں بھی ہم سفر بن جاتی ہیں۔ تحریم علی حمید کی کہانی بھی کچھ ایسی ہی ہے۔ اپر چترال کے ایک خوب صورت اور رومانوی گاؤں ریشن سے اٹھنے والی یہ ننھی سی آواز آج پاکستان کے ٹیلی ویژن ڈراموں، اشتہارات اور بین الاقوامی سٹریمنگ پلیٹ فارم نیٹ فلکس تک پہنچ چکی ہے۔ تحریم سے میرا رشتہ محض تعارف یا شناسائی کا نہیں، بلکہ ایک خوب…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189387",
      "date": "2026-12-28T03:00:43+00:00"
     },
     {
-     "cat": "پانی",
-     "t": "’پانی زندگی ہے، اسے بچائیں‘؛حکومت کی عوامی آگاہی مہم میں خصوصی پیغام",
-     "s": "پانی کے تحفظ کو اپنی روزمرہ زندگی کا حصہ بنائیں اور مل کر پاکستان کے آبی وسائل محفوظ بنائیں، پیغام",
+     "cat": "پاکستان",
+     "t": "ای او بی آئی کنٹری بیوشن وصولی سے متعلق اسلام آباد ہائی کورٹ کا بڑا فیصلہ",
+     "s": "آجر ادارے کم از کم اجرت کے قانونی معیار کے مطابق ای او بی آئی کنٹری بیوشن ادا کرنے کے پابند ہوں گے۔",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851472/water-is-life-save-it-a-special-message-in-the-governments-public-awareness-campaign-2851472",
-     "date": "2026-12-27T23:38:45+00:00",
-     "top": "water"
+     "url": "https://www.express.pk/story/2851507/major-ruling-by-the-islamabad-high-court-regarding-the-collection-of-eobi-contributions-2851507",
+     "date": "2026-12-28T01:54:51+00:00"
     },
     {
      "cat": "پاکستان",
-     "t": "قائداعظم کا وژن آج بھی قومی عزم کی بنیاد ہے، پاکستانی سفیر",
-     "s": "امریکی ریاست کیلیفورنیا میں خصوصی تقریب، پاکستانی نژاد امریکی کمیونٹی کی بڑی تعداد میں شرکت",
+     "t": "موسم کی خرابی یا کچھ، ایئر بلیو کی کراچی سےاسلام آباد کی پرواز چار گھنٹے سے زائد تاخیر کا شکار",
+     "s": "مسافروں نے لاونج میں ائیر لائن عملے سے احتجاج کیا",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851469/quaid-e-azams-vision-remains-the-foundation-of-national-resolve-says-pakistani-ambassador-2851469",
-     "date": "2026-12-27T21:51:26+00:00"
+     "url": "https://www.express.pk/story/2851506/airblues-flight-from-karachi-to-islamabad-has-been-delayed-by-more-than-four-hours-2851506",
+     "date": "2026-12-28T01:52:42+00:00"
     },
     {
      "cat": "پاکستان",
-     "t": "کراچی، سپر ہائی وے پر چاکر ہوٹل کے قریب ٹریفک حادثہ، ایک شخص جاں بحق",
-     "s": "حادثہ نامعلوم گاڑی کی راہُگیر شخص کو ٹکر کے نتیجے میں پیش آیا",
+     "t": "لاہور چڑیا گھر اور سفاری زو میں 2026 کے دوران جانوروں کی تعداد میں اضافہ",
+     "s": "لاہور سفاری زو اور لاہور چڑیاگھر میں جانوروں کی شرح اموات میں نمایاں کمی ریکارڈ",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851467/traffic-accident-near-chakar-hotel-on-the-super-highway-in-karachi-one-person-killed-2851467",
-     "date": "2026-12-27T21:40:01+00:00"
+     "url": "https://www.express.pk/story/2851503/increase-in-the-number-of-animals-at-lahore-zoo-and-safari-zoo-during-2026-2851503",
+     "date": "2026-12-28T01:47:17+00:00"
     },
     {
-     "cat": "صحت",
-     "t": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 زخمیوں سمیت 3 ملزمان گرفتار",
-     "s": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
+     "cat": "پاکستان",
+     "t": "این سی سی آئی اے کراچی نے یوٹیوبر شہزاد غیاث شیخ کونوٹس جاری کردیا",
+     "s": "شہزاد غیاث کے ہمراہ موجود دیگر افراد کو بھی کال اپ نوٹسز جاری ہونگے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851466/police-encounter-near-apwa-college-karachi-two-suspects-arrested-including-one-who-was-wounded-2851466",
-     "date": "2026-12-27T21:11:54+00:00",
-     "top": "health"
+     "url": "https://www.express.pk/story/2851502/nccia-karachi-releases-youtuber-shehzad-ghayas-sheikhs-connotations-2851502",
+     "date": "2026-12-28T01:40:13+00:00"
     },
     {
      "cat": "ایندھن",
@@ -380,15 +397,6 @@
      "url": "https://www.bbc.com/urdu/articles/c6077gydn9p3o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-27T04:00:39+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "الزامات، سرحدی جھڑپوں اور فضائی حملوں کے بعد کیا پاکستان اور افغانستان اب بڑی محاذ آرائی کی جانب بڑھ رہے ہیں؟",
-     "s": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام آباد کے درمیان مذاکرات کی گنجائش اب بھی باقی ہے؟",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cq2eekykv0rlo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-24T06:07:03+00:00",
-     "top": "terror"
     }
    ]
   },
@@ -396,35 +404,43 @@
    "en": [
     {
      "cat": "Business",
-     "t": "PSX: equities observe buying in early trade",
-     "s": "A volatile session was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Monday. At 10am, the benchmark index hovered at 167,481.59, up 254.94 points or 0.15%. Buying was observed in key sectors, including automobile assemblers, cement, commercial banks and OMCs. Index-heavy stocks, including MCB, MEBL, UBL, SSGC and PSO, traded in the green. Last week, the PSX came under selling pressure during the holiday-shortened rollover week, as Barrick Mining Corporation’s force majeure notice on the Reko Diq project following a…",
+     "t": "Japan's Nikkei falls on chip industry worries",
+     "s": "TOKYO: Japan’s Nikkei average fell on Monday as chip-related stocks dropped on uncertainty over the sector outlook, while investors assessed the Middle East situation. The Nikkei was down 0.53% at 59,926.33, as of 0148 GMT, while the broader Topix slipped 0.19% to 3,903.55. “Trading was thin, and we saw few market-moving cues, but investors sold chip-related stocks as they weighed uncertainties over the industry outlook,” said Hiroyuki Ueno, chief strategist at Sumitomo Mitsui Trust Asset Management. US President Donald Trump said he would allow a bill aimed at curbing China’s access to advanced AI chips to…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455607/psx-equities-observe-buying-in-early-trade",
-     "date": "2026-12-28T05:04:50+00:00"
+     "url": "https://www.brecorder.com/news/40455616/japans-nikkei-falls-on-chip-industry-worries",
+     "date": "2026-12-28T07:21:22+00:00"
     },
     {
      "cat": "Business",
-     "t": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
-     "s": "TOKYO: Bank of Japan policymakers debated the inflationary impact of a weak yen at the December meeting, ‌with one board member saying the currency’s moves were among the most important factors affecting domestic prices, a summary of opinions showed on Monday. Others also warned of continued price pressures from global AI demand and surging shipping costs for Middle East oil, the summary showed, strengthening the case for near-term rate hikes. But doves on the board warned of weak consumption and the potential ​hit to the fragile economy from volatile markets, in a sign of a rift in the nine-member board that…",
+     "t": "Palm slips on weaker rival oils, crude",
+     "s": "KUALA LUMPUR: Malaysian palm oil futures opened lower on Monday , after rising for two straight sessions, as weaker rival edible oils and lower crude prices weighed on the market. The benchmark palm oil contract for March deliveryon the Bursa Malaysia Derivatives Exchange slid 41 ringgit, or 0.87%, to 4,690 ringgit ($1,128.76) a metric ton in early trade.",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455605/bank-of-japan-debated-inflationary-impact-of-weak-yen-december-summary-shows",
-     "date": "2026-12-28T04:47:27+00:00"
+     "url": "https://www.brecorder.com/news/40455615/palm-slips-on-weaker-rival-oils-crude",
+     "date": "2026-12-28T07:15:42+00:00"
     },
     {
      "cat": "Business",
-     "t": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-     "s": "BEIJING: China’s industrial profit growth slowed in November to its weakest since ‌August, highlighting persistent weak demand in parts of the economy even as the AI boom lifted electronics makers. Official industrial profits data outperformed many other economic indicators this year, but the recovery remains uneven and relies heavily ​on exports and high-tech manufacturing. Profits at industrial firms rose 4.9% in November from ​a year earlier, slowing sharply from a 20.1% gain in October, data ⁠from the National Bureau of Statistics showed on Sunday. For the first 11 months, profits grew ​14.8% to 7.45…",
+     "t": "Treet Battery partners with Haball to digitise distribution network",
+     "s": "Treet Battery Limited has partnered with fintech firm Haball (Private) Limited to digitise its distribution network and facilitate financing for dealers and distributors, as the battery manufacturer seeks to improve working-capital access across its supply chain. The listed battery maker disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Monday. “Treet Battery Limited has entered into a software license, implementation and maintenance services agreement with Haball (Private) Limited, marking an important milestone in the company’s journey towards a digitally enabled distribution…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455600/chinas-industrial-profit-growth-slows-to-3-month-low-in-november-as-demand-stays-weak",
-     "date": "2026-12-28T04:24:02+00:00"
+     "url": "https://www.brecorder.com/news/40455614/treet-battery-partners-with-haball-to-digitise-distribution-network",
+     "date": "2026-12-28T07:10:36+00:00"
     },
     {
      "cat": "Business",
-     "t": "India's Yes Bank rises as Japan's SMFG aims for majority stake",
-     "s": "Shares of India’s Yes ​Bank jumped as ‌much as 4.6% in early ​trade on ​Monday after Reuters ⁠reported that ​Japan’s Sumitomo Mitsui ​Financial Group plans to more than double ​its stake ​in the private lender ‌to ⁠51%. Indian shares gain as oil slides on Strait of Hormuz reopening hopes The stock was last up 1.1% at ​19.89 ​rupees ⁠as of 9:18 a.m. ​IST after ​hitting ⁠its highest level since October.",
+     "t": "Trump will not sign China AI chip bill but will let it become law",
+     "s": "US President Donald Trump said on Sunday he would allow a bill meant to curb China’s access to advanced AI chips to become law without his signature, reversing his position from three days earlier that he would sign it, and warned that it would harm relations with Beijing. In a post on his Truth Social network, Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. “That’s the way it is, but somehow, I’ll find a way for America to get through it — I always do!” Trump wrote. “Therefore, I will allow this misguided…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054339/trump-will-not-sign-china-ai-chip-bill-but-will-let-it-become-law",
+     "date": "2026-12-28T05:51:27+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Pakistan Refinery restarts operations after fire shutdown",
+     "s": "Pakistan Refinery Limited (PRL) said on Monday it had restarted refinery operations on December 27, nine days after a fire in the furnace area of its crude distillation unit forced a shutdown of the plant. “Further to the announcement made on December 21, 2026, we are pleased to inform you that Pakistan Refinery Limited has successfully restarted its refinery operations as of yesterday, December 27, 2026,” the company said in a notice to the Pakistan Stock Exchange (PSX). Recently, on December 18, 2026, a fire incident occurred in the furnace area of PRL’s plant during spading/isolation activity of the Crude…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455597/indias-yes-bank-rises-as-japans-smfg-aims-for-majority-stake",
-     "date": "2026-12-28T04:04:17+00:00"
+     "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown",
+     "date": "2026-12-28T05:27:13+00:00"
     },
     {
      "cat": "Business",
@@ -452,21 +468,20 @@
      "date": "2026-12-28T03:18:25+00:00"
     },
     {
-     "cat": "Energy",
-     "t": "Traders urge govt to refine, renegotiate several free-trade agreements",
-     "s": "LAHORE: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to review and renegotiate various free-trade agreements (FTAs), saying several of them were not negotiated properly and needed to be improved in the national interest. Speaking to the media at the FPCCI regional office here on Sunday, the newly elected president of the FPCCI, S.M. Tanveer, called for a long-term industrial policy covering at least 10 years and demanded a reduction in electricity tariffs for industries to below nine US cents per unit to improve their competitiveness. The newly elected president,…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054290/traders-urge-govt-to-refine-renegotiate-several-free-trade-agreements",
-     "date": "2026-12-28T03:17:20+00:00",
-     "top": "utility"
-    },
-    {
      "cat": "Business",
      "t": "US seeks direct talks with Iran as Yemen market strike kills 18 amid renewed tensions",
      "s": "US Vice President JD Vance. — Reuters/FileIran sets seven conditions for resuming talks.Govt forces blame a Houthi missile for the market strike.Vance proposed direct talks with Tehran to avert renewed fighting. DUBAI: The United States has approached Iran for direct negotiations in a...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696738-us-seeks-direct-talks-with-iran-as-yemen-market-strike-kills-18-amid-renewed-regional-tensions",
      "date": "2026-12-28T02:15:42+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Economy survives shock, not slump",
+     "s": "Stability held in 2026 but poverty, incomes and jobs remain under pressure",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647718/economy-survives-shock-not-slump",
+     "date": "2026-12-27T18:39:57+00:00"
     },
     {
      "cat": "Business",
@@ -491,15 +506,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647541/revenues-swell-still-unsafe-tracks-remain-a-concern",
      "date": "2026-12-26T15:28:24+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "Deepest-draft container vessel berthed at Karachi Port",
-     "s": "Minister terms it major milestone that allows Pakistan to accommodate larger ships",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647539/deepest-draft-container-vessel-berthed-at-karachi-port",
-     "date": "2026-12-26T15:28:24+00:00",
-     "top": "politics"
     }
    ],
    "ur": [
@@ -583,14 +589,6 @@
     },
     {
      "cat": "Science",
-     "t": "ISS astronauts undertake second spacewalk to replace cooling pump",
-     "s": "Nasa astronaut Anil Menon and Canadian Space Agency's Joshua Kutryk are working outside the International Space Station during a spacewalk on December 27, 2026— AFP Two astronauts were undertaking a spacewalk on Sunday morning to replace a failed cooling pump aboard the...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696720-iss-astronauts-undertake-second-spacewalk-to-replace-cooling-pump",
-     "date": "2026-12-27T18:11:00+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
      "s": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
      "src": "ScienceDaily",
@@ -644,24 +642,24 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
      "date": "2026-12-27T01:41:20+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Autism’s many genetic causes may share a surprising biological connection",
+     "s": "Scientists have discovered that different autism-linked genetic mutations disrupt many of the same processes during early brain development in mice. Surprisingly, many of these disruptions appear to be temporary developmental delays, potentially revealing new opportunities for early intervention.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220024143.htm",
+     "date": "2026-12-27T00:46:06+00:00"
     }
    ],
    "ur": [
     {
      "cat": "سائنس",
-     "t": "حسینہ واجد کو ہاتھ بھی لگایا تو بنگلادیش پر حملہ کردینا چاہیے، سابق بھارتی وزیر",
-     "s": "بنگلادیش میں حسینہ واجد کو انسانی حقوق کی سنگین خلاف ورزیوں سے متعلق مقدمات کا سامنا ہے",
+     "t": "بھارتی فضائیہ کے افسر کا آپریشن سندور میں مشن سے انکار، پیشہ وارانہ نظم و نسق کا فقدان",
+     "s": "سرحد کے قریب اسکواڈرن کی منتقلی اور جنگی تیاری کے احکامات کی خلاف ورزی کی گئی",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851471/if-the-bangladeshi-government-even-lays-a-hand-on-hasina-wajed-an-attack-should-be-launched-on-bangladesh-former-indian-ministers-2851471",
-     "date": "2026-12-27T23:33:36+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "ٹرمپ نے چین کے خلاف چِپ پابندیوں کے بل پر دستخط سے انکار کردیا",
-     "s": "اس قانون سے دونوں ممالک کے درمیان تجارتی کشیدگی بڑھ سکتی ہے، امریکی صدر",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851465/trump-refused-to-sign-the-bill-on-chip-restrictions-against-china-2851465",
-     "date": "2026-12-27T21:01:25+00:00"
+     "url": "https://www.express.pk/story/2851498/indian-air-force-officer-refuses-mission-during-operation-sandur-reveals-lack-of-professional-discipline-2851498",
+     "date": "2026-12-28T01:32:37+00:00"
     },
     {
      "cat": "سائنس",
@@ -693,6 +691,14 @@
    "en": [
     {
      "cat": "Agriculture",
+     "t": "Block of flats collapses in Germany, 11 missing",
+     "s": "FRANKFURT: Eleven people are missing after ​a block of ‌flats collapsed from unknown causes in the German ​city of Leverkusen, ​home to drugmaker and ⁠crop protection group ​Bayer, a city spokesperson ​said on Monday. Regional broadcaster WDR cited neighbours as ​saying they were ​woken by a loud bang ‌in ⁠the early hours. Emergency services are combing debris for those ​missing in ​the ⁠residential area, where two adjacent ​buildings have been ​evacuated, ⁠WDR added. Massive blasts from Serbia factory kill 11, injure 1,600 One person has been rescued, the ⁠city ​spokesperson added.",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455611/block-of-flats-collapses-in-germany-11-missing",
+     "date": "2026-12-28T06:41:49+00:00"
+    },
+    {
+     "cat": "Agriculture",
      "t": "9 Things to Do With Your Christmas Tree After the Holidays",
      "s": "Pity the poor evergreen, which rarely gets to see the inside of anyone's house except for a few short weeks in December. But alas, Christmas has passed, and you still have your Christmas tree in your house. Here's 9 things you can do with it once the holidays are over. The post 9 Things to Do With Your Christmas Tree After the Holidays appeared first on Modern Farmer .",
      "src": "Modern Farmer",
@@ -701,14 +707,6 @@
     }
    ],
    "ur": [
-    {
-     "cat": "زراعت",
-     "t": "چین میں پاکستانی چاول کی برآمدات میں 3 گنا اضافہ ریکارڈ",
-     "s": "چین کی منڈی میں پاکستانی چاول کی بڑھتی مانگ ملکی زرعی مصنوعات پر عالمی اعتماد کا واضح ثبوت ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851474/threefold-increase-recorded-in-pakistani-rice-exports-to-china-2851474",
-     "date": "2026-12-27T23:38:55+00:00"
-    },
     {
      "cat": "زراعت",
      "t": "امریکی حملے کا خدشہ: کیوبا اپنے سے کئی گنا طاقتور حریف کا مقابلہ کرنے کی کتنی صلاحیت رکھتا ہے؟",
@@ -721,6 +719,22 @@
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "s": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "date": "2026-12-28T05:05:00+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "Counting Down to 2027: Four",
+     "s": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+     "date": "2026-12-28T05:01:00+00:00"
+    },
     {
      "cat": "Education",
      "t": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
@@ -736,32 +750,24 @@
      "src": "NASA",
      "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
      "date": "2026-12-26T05:05:00+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-     "s": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-     "src": "NASA",
-     "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-     "date": "2026-12-25T05:05:00+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-     "s": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-     "src": "NASA",
-     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-     "date": "2026-12-24T10:00:00+00:00"
     }
    ],
    "ur": [
     {
      "cat": "تعلیم",
-     "t": "شیخ حسینہ کی متوقع واپسی پر ہنگاموں کا خدشہ: بنگلہ دیش، انڈیا سرحد پر سکیورٹی سخت",
-     "s": "بنگلہ دیش کی معزول سابق وزیراعظم شیخ حسینہ پیر کو انڈیا کے شہر کولکتہ پہنچیں اور دو سال سے زائد عرصے کی جلاوطنی کے بعد وطن واپسی کی کوشش میں سرحد کی جانب روانہ ہو گئی ہیں۔ شیخ حسینہ اگست 2024 میں طلبہ کی قیادت میں ہونے والی خونریز تحریک کے نتیجے میں اپنی حکومت کا تختہ الٹنے کے بعد انڈیا فرار ہو گئی تھیں۔ اپنے ملک میں سزائے موت کا سامنا ہونے کے باوجود انہوں نے بیناپول لینڈ پورٹ کے راستے وطن واپس جانے کا منصوبہ بنایا ہے۔ شیخ حسینہ کی کالعدم جماعت عوامی لیگ کے سیکڑوں حامی، جن میں سے کئی 2024 سے جلاوطنی کی زندگی گزار رہے ہیں، علی الصبح کولکتہ میں جمع ہوئے۔ کولکتہ سرحد سے تقریباً 90 کلومیٹر دور ہے۔ اس کے بعد ایک درجن…",
+     "t": "’اپنے لوگوں کے پاس جانا چاہتی ہوں‘: شیخ حسینہ انڈیا، بنگلہ دیش سرحد پر پہنچ گئیں",
+     "s": "بنگلہ دیش کی معزول سابق وزیراعظم شیخ حسینہ پیر کو انڈیا، بنگلہ دیش کی سرحد پر گفتگو کرتے ہوئے کہا کہ وہ ’ہر صورت‘ اپنے لوگوں کے پاس واپس جانا چاہتی ہیں۔ شیخ حسینہ اگست 2024 میں طلبہ کی قیادت میں ہونے والی خونریز تحریک کے نتیجے میں اپنی حکومت کا تختہ الٹنے کے بعد انڈیا چلی گئی تھیں۔ اپنے ملک میں سزائے موت کا سامنا ہونے کے باوجود انہوں نے بیناپول لینڈ پورٹ کے راستے وطن واپس جانے کا منصوبہ بنایا۔ وہ پیر کی صبح کولکتہ سے تقریباً 90 کلومیٹر دور ایک درجن سے زائد گاڑیوں کے قافلے میں پیٹراپول-بینا پول سرحدی گزرگاہ پہنچیں جہاں انہوں نے انڈین سکیورٹی اہلکاروں اور اپنی جماعت کے رہنماؤں کے ہمراہ بنگالی زبان میں صحافیوں سے…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189397",
      "date": "2026-12-28T04:39:49+00:00"
+    },
+    {
+     "cat": "تعلیم",
+     "t": "مالی مشکلات میں پھنسی ضلع خیبر کی 100 نرسنگ طالبات کی امتحانی فیس ادا کر دی گئی",
+     "s": "امتحانی فیس ادا نہ کرنے والی 100 طالبات کو 22 لاکھ روپے کی مالی معاونت فراہم کی گئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851499/exam-fees-paid-for-100-nursing-students-facing-financial-hardship-in-khyber-district-2851499",
+     "date": "2026-12-28T01:32:40+00:00"
     }
    ]
   }
