@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-28T20:44:11.233616+00:00",
+ "updated": "2026-12-28T21:42:03.759792+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel",
+   "date": "2026-12-28T21:41:26.700182+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "China's local SOE bond yields near two-year high",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high",
+   "date": "2026-12-28T21:41:26.699921+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US to relax rules on weapons exports to Japan, South Korea",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
+   "date": "2026-12-28T21:41:26.699605+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cameroon detains concert organizers after crowd crush kills 21 at Tiakola show",
+   "s": "Cameroon detains concert organizers after crowd crush kills 21 at Tiakola show The organisers of a concert by French-Congolese rapper Tiakola have been arrested by Cameroonian authorities following a crowd crush at the event which left at least 21 dead and 31 injured, the ministry of...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696851-cameroon-detains-concert-organizers-after-crowd-crush-kills-21-at-tiakola-show",
+   "date": "2026-12-28T21:31:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Man dies from chest gunshot wound in north Queensland hospital",
+   "s": "The injured man was rushed to hospital by two women, but he later died.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-29/cairns-man-arrested-after-man-dies-from-gunshot-wound-in-ayr/107542146",
+   "date": "2026-12-28T21:29:46+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
+   "s": "Video footage circulating on social media shows three protesters in Paris burning an American flag as others cheer them on.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/28/hands-off-cuba-demonstrators-gather-across-europe-to-protest-us-strikes-on-havana",
+   "date": "2026-12-28T21:27:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
+   "s": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
+   "date": "2026-12-28T21:27:42+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "She brought her HOA to its knees without a lawyer. Colorado condo owner reveals how she did it",
+   "s": "PJ Magin was given three days by her HOA to pay nearly $20,000 for a plumbing project, according to a report",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/colorado-woman-hoa-lawsuit-victory-win-b3109315.html",
+   "date": "2026-12-28T21:26:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "s": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "date": "2026-12-28T21:20:46+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
+   "s": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
+   "date": "2026-12-28T21:20:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Why conditions are so dangerous across half of Victoria today",
+   "s": "The Mallee, Wimmera and South West districts are all facing the most dangerous fire risk today as heat, gusty winds, humidity and fuel loads create volatile conditions for fires.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258",
+   "date": "2026-12-28T21:19:04+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Jeremy Corbyn addresses London crowd gathering to protest against US attack on Cuba",
+   "s": "Crowds waved flags, held signs and chanted ‘hands off Cuba’ and ‘British Government take a stand, US troops off Cuban land’ on Whitehall",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/uk/politics/usa-trump-cuba-attacks-london-protests-corbyn-b3109313.html",
+   "date": "2026-12-28T21:18:32+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Trump's attempts to prop up coal aren't working",
+   "s": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "date": "2026-12-28T21:06:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+   "s": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+   "date": "2026-12-28T21:00:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Education",
+   "t": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+   "s": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
+   "src": "NASA",
+   "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+   "date": "2026-12-28T20:58:44+00:00",
+   "sec": "kids",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Taiwan gray-zone crisis could trigger cascading economic shocks: Nikkei panel",
@@ -797,6 +947,17 @@
    "lang": "en"
   },
   {
+   "cat": "سیاست",
+   "t": "پنجاب اسمبلی، تین سال میں قانون سازی کی ڈبل سنچری",
+   "s": "مجموعی237 بلز میں158 سرکاری، 79نجی بل شامل، 207 کی منظوری دی گئی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851602/punjab-assembly-double-century-of-legislation-in-three-years-2851602",
+   "date": "2026-12-28T16:27:48+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
    "s": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA receptor respond rapidly to GABA. The study involved Ehime University, Kindai University and Heinrich Heine University Düsseldorf and was published in Nature Communications.",
@@ -818,6 +979,36 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "مقامی حکومتوں کا سیاسی مستقبل",
+   "s": "مقامی حکومتوں کے نظام کو عمومی طور پر جمہوریت کی نرسری کے طور پر پیش کیا جاتا ہے۔",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851601/maqami-hakoomaton-ka-siyasi-mustaqbil-2851601",
+   "date": "2026-12-28T16:04:28+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایک واحد طاقت کا راز",
+   "s": "غزہ میں سترہ ہزار بچے والدین کے سائے سے محروم ہو چکے ہیں، صرف یہی نہیں بچوں اور ماؤں کو ادویات کی کمی کے باعث زندگیاں دشوار ہوگئی ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851600/aik-wahid-taqat-ka-raaz-2851600",
+   "date": "2026-12-28T16:04:22+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "گلوبل ہنگر انڈیکس، 16.1 فیصد پاکستانی غذائی قلت کا شکار",
+   "s": "122ملکوں میں پاکستان کا 106ویں نمبر، بچوں میں غذائی قلت تشویشناک قرار",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851599/global-hunger-index-161-of-pakistanis-suffer-from-undernourishment-2851599",
+   "date": "2026-12-28T16:04:05+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Researchers identify protein switch in early human embryonic development",
    "s": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few embryos could develop beyond the eight-cell stage. The study, published in Developmental Cell on Dec. 24, was led by Professor Guo Fan from the Institute of Zoology of the Chinese Academy of Sciences, in collaboration with Professors Liang Dan and Cao Yunxia from the First Affiliated Hospital of Anhui Medical University.",
@@ -828,6 +1019,26 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "غزہ کے خونی ملبے کے یورپی خریدار",
+   "s": "یورو میڈ ہیومین رائٹس مونیٹر نامی سرکردہ ویب سائٹ نے اس سانحے کی تفصیلی چھان بین کی ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851598/gaza-ke-khooni-malbe-ke-europi-kharidar-2851598",
+   "date": "2026-12-28T15:56:04+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "پنگھٹ اور می ٹو",
+   "s": "بہت کٹھن ہے ڈگر پنگھٹ کی کیسے بھرلاؤں میں مدھیرا کی مٹکی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851597/panghat-aur-me-too-2851597",
+   "date": "2026-12-28T15:56:04+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Japan's SMFG set to acquire India's Yes Bank",
    "s": "",
@@ -836,6 +1047,16 @@
    "date": "2026-12-28T15:52:06.753338+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "قائد آباد موبائل مارکیٹ پر پولیس چھاپہ، ہوائی فائرنگ سے راہگیر زخمی، دکانداروں کا احتجاج",
+   "s": "فائرنگ سے 20 سالہ راہگیر غفار زخمی ہوگیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851593/police-raid-quaidabad-mobile-market-a-passerby-is-injured-by-aerial-gunfire-leading-to-a-protest-by-shopkeepers-2851593",
+   "date": "2026-12-28T15:48:31+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -1016,6 +1237,17 @@
    "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
    "date": "2026-12-28T15:13:01+00:00",
    "sec": "kids",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "'Show some moral courage': Musadik Malik tells Pakistan HC Tipu Usman to 'talk yourself' and clear air on UK visit",
+   "s": "Minister urges Pakistan's UK high commissioner to stop spreading misleading claims and clarify the London visit row",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647868/show-some-moral-courage-musadik-malik-tells-tipu-usman-to-talk-yourself-and-clear-air-on-uk-visit",
+   "date": "2026-12-28T15:03:02+00:00",
+   "top": "politics",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
