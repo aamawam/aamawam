@@ -1,6 +1,241 @@
 {
- "updated": "2026-12-28T07:27:26.366006+00:00",
+ "updated": "2026-12-28T09:02:54.818800+00:00",
  "items": [
+  {
+   "cat": "عالمی",
+   "t": "امریکہ کا کیوبا پر حملہ: صدر ٹرمپ کا ’انتہائی درستگی‘ سے اہداف کو نشانہ بناتے ہوئے فوجی تنصیب اور نیول شپ یارڈ تباہ کرنے کا دعویٰ",
+   "s": "امریکی صدر ڈونلڈ ٹرمپ نے کہا ہے کہ کیوبا پر ’انتہائی درستگی‘ سے کیے گئے حملے کے نتیجے میں دارالحکومت ہوانا کی بندرگاہ میں واقع ایک فوجی تنصیب اور نیول شپ یارڈ کو تباہ کر دیا گیا ہے۔ امریکی وزیرِ دفاع پیٹ ہیگستھ کا کہنا ہے کہ کیوبا کی جانب سے کسی بھی جوابی کارروائی کا انتہائی طاقتور جواب دیا جائے گا۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T09:02:51.982772+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "World",
+   "t": "Japan automakers double lineup of foreign-built cars sold at home",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
+   "date": "2026-12-28T09:02:16.384434+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Energy",
+   "t": "Heavy snowfall disrupts life in northern areas; three killed, one missing",
+   "s": "Heavy snowfall across Azad Jammu and Kashmir (AJK), Gilgit-Baltistan (GB) and upper parts of Khyber Pakhtunkhwa has disrupted daily life, stranded tourists and travellers and left several areas cut off, with three people killed in separate incidents and one person still missing, Aaj News reported on Monday. The snowfall has blocked major roads and disrupted electricity and communication links, making it difficult for residents to access food, fuel, medicines and healthcare facilities. In Gilgit-Baltistan’s Ghanche district, more than 20 people from eight households, including women and children, have been…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455635/heavy-snowfall-disrupts-life-in-northern-areas-three-killed-one-missing",
+   "date": "2026-12-28T08:56:57+00:00",
+   "top": "utility",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Ukraine-Russia war latest: Zelensky hails Ukrainian strike inside Russia using homegrown missiles",
+   "s": "Russian foreign minister Sergei Lavrov rules out permanent ceasefire with Ukraine",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+   "date": "2026-12-28T08:54:32+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US-Cuba strikes latest: Trump launches missile attack on Havana after escalating tensions",
+   "s": "The Trump administration has ramped up pressure on the Cuban regime in recent months with sweeping sanctions",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-b3107528.html",
+   "date": "2026-12-28T08:53:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia urges its citizens in Cuba to take precautions amid US strikes on island",
+   "s": "Foreign Ministry advises citizens to avoid areas near military and government facilities",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/russia-urges-its-citizens-in-cuba-to-take-precautions-amid-us-strikes-on-island/4173129",
+   "date": "2026-12-28T08:50:59+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "European shares muted as energy gains offset tech losses",
+   "s": "European shares were little changed on Monday , with energy stocks leading gains in a holiday-shortened week, while technology shares slipped after US President Donald Trump warned that a China AI chip bill could strain ties with Beijing. The pan-European STOXX 600 was up 0.09% at 659.18 points by 0819 GMT. Trading resumed after a long weekend due to the Christmas holiday. On the geopolitical front, Trump said on Monday that the US had struck military facilities and destroyed weapons in Cuba’s capital Havana after long threatening its communist leadership. Energy shares were up 0.4%. Oil prices edged higher as…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses",
+   "date": "2026-12-28T08:50:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli president says Netanyahu stalled for 6 months, expects mediation in corruption cases soon",
+   "s": "Herzog attributes latest delay to Attorney General Gali Baharav-Miara despite parties agreeing to mediation a month ago",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-president-says-netanyahu-stalled-for-6-months-expects-mediation-in-corruption-cases-soon/4173123",
+   "date": "2026-12-28T08:47:17+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran says it got message from US officials 3 weeks ago, but no talks unless demands met",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/1976395/iran-says-it-got-message-from-us-officials-3-weeks-ago-but-no-talks-unless-demands-met",
+   "date": "2026-12-28T08:46:34+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Prince Harry faces biggest setback of the year from King Charles",
+   "s": "Prince Harry faces biggest setback of the year from King Charles King Charles has picked sides between Prince William and Prince Harry in order to protect the future of the monarchy. The Duke of Sussex's efforts are seemingly set to go in vain as the monarch reportedly decided to...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696762-prince-harry-faces-biggest-setback-of-the-year-from-king-charles",
+   "date": "2026-12-28T08:46:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Marzipan pigs are a New Year's tradition in Germany, bringing good luck for 2027",
+   "s": "Across Germany as New Year’s Eve approaches, marzipan pigs will be exchanged between friends and family to bring luck in 2027",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/marzipan-pigs-new-years-tradition-germany-bringing-good-139204460",
+   "date": "2026-12-28T08:44:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cuba’s ambassador to Spain condemns US strike as ‘completely criminal and illegal’",
+   "s": "Marcelino Medina rejects Washington’s allegations as ‘pretexts,’ says Cuba poses no threat to US and reserves right to self-defense",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/cuba-s-ambassador-to-spain-condemns-us-strike-as-completely-criminal-and-illegal-/4173113",
+   "date": "2026-12-28T08:44:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Japan executes 2 death row inmates including 2016 care home killer",
+   "s": "Japan has executed two death row inmates, including Satoshi Uematsu, who killed 19 disabled people in 2016",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/japan-executes-2-death-row-inmates-including-2016-139201601",
+   "date": "2026-12-28T08:42:37+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM expresses commitment to resolving business community's woes in meeting with FPCCI chief",
+   "s": "In a meeting with the newly elected president of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI), Prime Minister Shehbaz Sharif on Monday expressed his commitment to resolving the problems of the business community and stabilising the country’s economy. In a statement, the Prime Minister’s Office said that S.M. Tanveer, the new FPCCI chief, called on the premier. The premier congratulated Tanveer on assuming office and expressed his commitment to resolving the business community’s problems and stabilising the country’s economy, the statement said. وزیراعظم محمد شہباز شریف سے فیڈریشن آف…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054352/pm-expresses-commitment-to-resolving-business-communitys-woes-in-meeting-with-fpcci-chief",
+   "date": "2026-12-28T08:36:28+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Pakistan community in California marks Quaid-e-Azam’s 150th birth anniversary",
+   "s": "Ambassador Rizwan Saeed Sheikh attended a commemorative event in California as the chief guest, jointly organized by the Embassy of Pakistan and Friends of Pakistan to mark the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah. Paying rich tribute to the Father of the Nation, Ambassador Sheikh urged the Pakistani-American community to mark this historic milestone with a renewed pledge to take pride in their identity and contribute to economic strength and prosperity of motherland. The event featured insightful remarks by eminent scholars and distinguished speakers, alongside patriotic, Sufi, and…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455627/pakistan-community-in-california-marks-quaid-e-azams-150th-birth-anniversary",
+   "date": "2026-12-28T08:08:55+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Fuel",
+   "t": "Wood-fired stoves return as gas loadshedding, rising LPG rate push Karachi households back in time",
+   "s": "A shopkeeper uses a weighing scale to weigh firewood at a shop — Fahim Siddiqi/White Star KARACHI: Gas loadshedding and soaring prices of liquefied petroleum gas (LPG) have forced low-income households in many parts of Karachi to make do with traditional wood-fired stoves for everyday cooking, taking many families back to the era when firewood was the primary source of fuel for preparing meals. Karachi, like other parts of the country, has been facing a serious gas crisis. The Sui Southern Gas Company had promised to provide gas during the three meal times in winter, but in many areas, gas either does not come…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time",
+   "date": "2026-12-28T07:54:48+00:00",
+   "top": "fuel",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM Shehbaz assures AJK of Centre's support amid heavy snowfall, landslides",
+   "s": "ISLAMABAD: Prime Minister Shehbaz Sharif on Monday assured the Azad Jammu and Kashmir (AJK) government of the federal government’s assistance amid recent heavy snowfall in the region. Officials said on Sunday that at least three people were killed and six others were injured in accidents triggered by heavy snowfall and landslides in AJK’s mountainous areas, while one person went missing after a bridge collapsed into the Neelum River. In a telephone conversation with AJK Prime Minister Syed Iftikhar Ali Gillani on Monday, PM Shehbaz expressed deep grief over the loss of precious human lives. According to his…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054347/pm-shehbaz-assures-ajk-of-centres-support-amid-heavy-snowfall-landslides",
+   "date": "2026-12-28T07:52:03+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "China's yuan dips as US chip export bill weighs on sentiment",
+   "s": "HONG KONG: The yuan eased against the dollar on Monday , as investors stayed on edge after US President Donald Trump said he would let a bill aimed at curbing China’s access to advanced AI chips pass into law without his signature. Trump called the export-control legislation an unnecessary measure that would harm ties with China and reduce Chinese dependence on US technology. A bill passed by Congress can become law without a presidential signature if the president neither signs nor vetoes it within 10 days, excluding Sundays, provided Congress remains able to receive a veto. Expectations of a stronger dollar…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455625/chinas-yuan-dips-as-us-chip-export-bill-weighs-on-sentiment",
+   "date": "2026-12-28T07:45:06+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Prices",
+   "t": "Gold price declines Rs3,600 per tola in Pakistan",
+   "s": "Gold prices in Pakistan decreased on Monday in line with their loss in the international market. In the local market, gold price per tola reached Rs382,536 after a decline of Rs3,600 during the day. Similarly, 10-gram gold was sold at Rs327,962 after it fell by Rs3,087, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). On Saturday, the gold price per tola fell to Rs386,136 after a Rs1,000 loss during the day. The international rate of gold declined by $36 to reach $3,600 per ounce. Meanwhile, the price of silver also decreased by Rs100 to reach Rs4,652 per tola.",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455624/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+   "date": "2026-12-28T07:43:12+00:00",
+   "top": "prices",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "India bonds to start last week of 2026 with quest for fresh directional moves",
+   "s": "MUMBAI: Indian government bonds are likely to struggle for direction on Monday , amid thin trading volumes heading into the last week of the calendar year and with oil prices and local liquidity conditions in focus. The benchmark 6.94% 2036 bond yield is expected to move in a 7.24% to 7.29% range on Monday, after ending at 7.2706% on Thursday, according to a trader with a private bank. Indian markets were shut on Friday. Bond yields move inversely to prices. “The trading range will shrink further this week, as there is little incentive to go heavy on either side,” the trader said. Bonds came under pressure on…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455621/india-bonds-to-start-last-week-of-2026-with-quest-for-fresh-directional-moves",
+   "date": "2026-12-28T07:36:34+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "امریکہ کا کیوبا کے ڈرون اور میزائل پروگرام پر حملہ: ٹرمپ",
+   "s": "امریکی صدر ڈونلڈ ٹرمپ نے پیر کو کیوبا پر ’انتہائی درست‘ حملہ کرنے کا دعویٰ کیا ہے۔ صدر ڈونلڈ ٹرمپ نے پیر کو اپنے سوشل میڈیا پلیٹ فارم تروتھ سوشل پر کہا کہ ’میرے حکم پر امریکی فوج اور امریکی سدرن کمانڈ نے کیوبا کے جارحانہ ڈرون اور میزائل پروگرام کو ختم کرنے کے لیے ایک انتہائی درست فوجی حملہ کیا ہے۔‘ انہوں نے اس حوالے سے مزید بتایا کہ ’ہم نے ہوانا کی بندرگاہ میں واقع فوجی تنصیب اور بحری جہازوں کی مرمت گاہ کو تباہ کر دیا ہے، جہاں کیوبا کی حکومت مختلف اقسام کے حملہ آور ڈرونز تیار، اسمبل اور ان کے تجربات کر رہی تھی۔ ’ان میں سمندر اور خشکی دونوں جگہ استعمال ہونے والے ڈرونز کے علاوہ فضائی ڈرونز بھی شامل تھے، جو براہِ…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189399",
+   "date": "2026-12-28T07:36:03+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Pakistan joins five countries in rejecting interference in Sudan",
+   "s": "Pakistan and five other countries have expressed concern over the reported entry of armed elements affiliated with Sudan’s paramilitary Rapid Support Forces (RSF) into Sudanese territory from Ethiopia, warning that the development could trigger further military escalation and threaten regional stability. Sudan’s military-led government has been warning for weeks that the RSF were amassing forces inside Ethiopia in an ⁠attempt ​to bolster a new eastern front in a ​three-year-old civil war that has killed tens of thousands, displaced millions and fueled wider regional animosities. In a joint statement issued late…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455620/pakistan-joins-five-countries-in-rejecting-interference-in-sudan",
+   "date": "2026-12-28T07:34:18+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "’پاکستانی لڑکا انڈین لڑکیوں کے دل چُرا رہا ہے‘: شہریار منور کا انٹرویو، ’لو جہاد‘ کا الزام اور انڈین صحافی کو پاکستان منتقل ہونے کا مشورہ",
+   "s": "یہ انٹرویو زیادہ تر تو اس ڈرامے اور اس کے کرداروں کے بارے میں ہی تھا تاہم میزبان کی جانب سے پوچھے گئے کچھ سوالوں پر انڈین سوشل میڈیا صارفین کافی برہم ہیں۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cmkggyrdd010o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-28T07:33:04+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
   {
    "cat": "World",
    "t": "Japan must have immigration debate, not close its doors",
@@ -100,6 +335,16 @@
    "src": "Business Recorder",
    "url": "https://www.brecorder.com/news/40455616/japans-nikkei-falls-on-chip-industry-worries",
    "date": "2026-12-28T07:21:22+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Debt payments overshadow defence and development expenditure",
+   "s": "Representational image of a trader counts Pakistani rupee notes at a currency exchange booth in Peshawar, Pakistan December 3, 2018. — ReutersDomestic debt interest payments consumed Rs2.258tr in 4 months.Pension expenditure exceeded cost of running civil government.Federal net revenue...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696756-debt-payments-overshadow-defence-and-development-expenditure",
+   "date": "2026-12-28T07:18:47+00:00",
    "sec": "business",
    "lang": "en"
   },
@@ -691,6 +936,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "جانبدارانہ رپورٹنگ پر الجزیرہ کو متعدد ممالک میں پابندیوں کا سامنا",
+   "s": "اسرائیل سے تعلقات بحال کرنے والے ممالک عرب امارات اور بحرین بھی الجزیرہ پر پابندی لگا چکے ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851523/al-jazeera-faces-sanctions-in-several-countries-over-biased-reporting-2851523",
+   "date": "2026-12-28T03:27:31+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Iran says clear protocol must for bombed nuclear sites inspection",
    "s": "TEHRAN: The Iranian Atomic Energy Organisation chief affirmed on Sunday that any inspection of nuclear facilities, which were jointly bombed by US and Israel, must be based on a clear and specific protocol. “Current security and wartime conditions do not permit inspections to take place without mutually agreed-upon arrangements,” Mohammad Eslami said while speaking at the 27th Exhibition of Research and Technology Achievements. He said the regulations of the International Atomic Energy Agency (IAEA) do not include a specific protocol for handling nuclear facilities that have come under military attack and…",
@@ -699,6 +954,26 @@
    "date": "2026-12-28T03:24:55+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "صدر مملکت سے استعفے کا مطالبہ، ترجمان سندھ حکومت کا خالد مقبول کی پریس کانفرنس پر سخت ردعمل",
+   "s": "صدرِ مملکت نے آئین کی بالادستی اور پاکستان کی وحدانیت کی بات کی ہے، ترجمان صوبائی حکومت سعدیہ جاوید",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851521/sindh-government-spokesperson-reacts-strongly-to-khalid-maqbools-press-conference-calls-for-presidents-resignation-2851521",
+   "date": "2026-12-28T03:22:58+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "13 سالہ بچی کے اغوا کا الزام ثابت نہیں ہو سکا،ملزم 9 سال بعد بری",
+   "s": "پراسیکیوشن 13 سالہ بچی کے اغوا اور تاوان وصولی کے الزامات ثابت کرنے میں ناکام رہی، عدالت",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851520/accused-acquitted-after-9-years-of-kidnapping-of-13-year-old-girl-2851520",
+   "date": "2026-12-28T03:20:21+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Business",
@@ -752,6 +1027,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "بابر اعظم کا بلاً پھر سے رنز اگلنے لگا، شاندار سنچری اسکور کردی",
+   "s": "پریزیڈنٹ کپ میں او جی ڈی سی ایل کی جانب سے کھیلتے ہوئے بابر اعظم نے اکیانوے گیندوں پر سنچری مکمل کی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851518/babar-azam-century-in-presidents-cup-2851518",
+   "date": "2026-12-28T03:01:57+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "پاکستان",
    "t": "ریشن سے نیٹ فلکس تک: تحریم خوابوں کی ایک روشن کہانی",
    "s": "کچھ کہانیاں ایسی ہوتی ہیں جنھیں دیکھ کر محض خوشی نہیں ہوتی، بلکہ اپنے ہونے، اپنی مٹی اور اپنے لوگوں پر فخر محسوس ہوتا ہے۔ کچھ چہرے جب کامیابی کی طرف بڑھتے ہیں تو ان کے ساتھ صرف ان کے اپنے خواب ہی سفر نہیں کرتے، بلکہ ان کے آبائی گاؤں کی گلیاں، پہاڑوں کی خاموشیاں، والدین کی دعائیں اور ایک پورے خطے کی امیدیں بھی ان کے ہم سفر بن جاتی ہیں۔ تحریم علی حمید کی کہانی بھی کچھ ایسی ہی ہے۔ اپر چترال کے ایک خوب صورت اور رومانوی گاؤں ریشن سے اٹھنے والی یہ ننھی سی آواز آج پاکستان کے ٹیلی ویژن ڈراموں، اشتہارات اور بین الاقوامی سٹریمنگ پلیٹ فارم نیٹ فلکس تک پہنچ چکی ہے۔ تحریم سے میرا رشتہ محض تعارف یا شناسائی کا نہیں، بلکہ ایک…",
@@ -772,12 +1057,52 @@
    "lang": "ur"
   },
   {
+   "cat": "عالمی",
+   "t": "شیخ حسینہ واجد کی بنگلادیش واپسی ناکام، مشاورت کے بعد نئی تاریخ دینے کا اعلان کردیا",
+   "s": "شیخ حسینہ کے مطابق بنگلادیشی سرحدی حکام نے دروازے بند کر دیے ہیں اور انہیں وطن میں داخل ہونے کی اجازت نہیں دی جا رہی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851517/sheikh-hasina-says-bangladesh-border-officials-denied-her-entry-son-says-she-will-return-to-delhi-2851517",
+   "date": "2026-12-28T02:52:02+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "سونے اور چاندی کی عالمی و مقامی مارکیٹوں میں قیمت مزید کم",
+   "s": "عالمی مارکیٹ میں سونا 36 ڈالر فی اونس اور مقامی سطح پر 3600 روپے فی تولہ سستا ہوگیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851515/gold-and-silver-prices-fall-further-in-global-and-local-markets-2851515",
+   "date": "2026-12-28T02:34:54+00:00",
+   "sec": "business",
+   "lang": "ur"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "PM Shehbaz calls AJK premier, assures federal support after snowfall deaths",
+   "s": "Asks the AJK premier to visit affected areas on the federal government's behalf",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647808/pm-shehbaz-calls-ajk-premier-assures-federal-support-after-snowfall-deaths",
+   "date": "2026-12-28T02:19:24+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
    "cat": "Business",
    "t": "US seeks direct talks with Iran as Yemen market strike kills 18 amid renewed tensions",
    "s": "US Vice President JD Vance. — Reuters/FileIran sets seven conditions for resuming talks.Govt forces blame a Houthi missile for the market strike.Vance proposed direct talks with Tehran to avert renewed fighting. DUBAI: The United States has approached Iran for direct negotiations in a...",
    "src": "Geo News",
    "url": "https://www.geo.tv/latest/696738-us-seeks-direct-talks-with-iran-as-yemen-market-strike-kills-18-amid-renewed-regional-tensions",
    "date": "2026-12-28T02:15:42+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
+   "s": "Brent futures down 13 cents, or 0.14% at $90.67 a barrel at 10:10am PKT; US WTI up 12 cents, or 0.15%, at $81.04",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647806/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks",
+   "date": "2026-12-28T02:13:19+00:00",
    "sec": "business",
    "lang": "en"
   },
