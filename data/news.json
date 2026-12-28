@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-28T15:52:47.365246+00:00",
+ "updated": "2026-12-28T16:55:25.851335+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Turkey's K-pop-style sensation Manifest faces government crackdown",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/media-entertainment/turkey-s-k-pop-style-sensation-manifest-faces-government-crackdown",
-     "date": "2026-12-28T15:52:06.754749+00:00"
-    },
     {
      "cat": "World",
      "t": "Japan automakers double lineup of foreign-built cars sold at home",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-double-lineup-of-foreign-built-cars-sold-at-home",
-     "date": "2026-12-28T15:52:06.754231+00:00"
+     "date": "2026-12-28T16:54:49.725166+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/consumer/young-chinese-turn-back-to-handwritten-notebooks-in-age-of-ai",
-     "date": "2026-12-28T15:52:06.753729+00:00"
+     "date": "2026-12-28T16:54:49.724733+00:00"
     },
     {
      "cat": "World",
@@ -33,39 +25,15 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/business-deals/japan-s-smfg-set-to-acquire-india-s-yes-bank",
-     "date": "2026-12-28T15:52:06.753338+00:00"
+     "date": "2026-12-28T16:54:49.724453+00:00"
     },
     {
      "cat": "World",
-     "t": "Stocks fall after U.S. strikes Cuba; semiconductor names extend losses: Live updates",
-     "s": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-     "date": "2026-12-28T15:48:41+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "How Miley Cyrus and Maxx Morando celebrated 1st Christmas as married couple",
-     "s": "Miley Cyrus and Maxx Morando just celebrated their first Christmas as a married couple! The pop icon and her drummer husband, who tied the knot on November 21, spent Christmas Day with Miley’s dad, Billy Ray Cyrus, and his girlfriend, Elizabeth Hurley. Billy shared...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696818-how-miley-cyrus-and-maxx-morando-celebrated-1st-christmas-as-married-couple",
-     "date": "2026-12-28T15:45:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Photos show scenes in Havana after U.S. strikes on Cuba",
-     "s": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
-     "date": "2026-12-28T15:44:28+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Is Oscar Piastri leaving McLaren? Where the Audi rumours came from",
-     "s": "Is Oscar Piastri leaving McLaren? Where the Audi rumours came from Oscar Piastri will race for McLaren in 2027 despite fresh speculation about his Formula One future after former Haas team principal Guenther Steiner suggested the Australian should join Audi in 2028. Steiner was...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696819-is-oscar-piastri-leaving-mclaren-where-the-audi-rumours-came-from",
-     "date": "2026-12-28T15:44:00+00:00"
+     "t": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+     "date": "2026-12-28T16:54:49.723964+00:00"
     },
     {
      "cat": "World",
@@ -73,47 +41,79 @@
      "s": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-     "date": "2026-12-28T15:43:38+00:00"
+     "date": "2026-12-28T16:53:43+00:00"
     },
     {
      "cat": "World",
-     "t": "Greek hospitals face mounting pressure from rising flu, COVID-19 admissions",
-     "s": "Hospital doctors union reports 250% annual rise in flu, Covid-19 admissions, criticizing country's public healthcare system",
+     "t": "Cyberattack on Norwegian airport subcontractor exposes drone app users’ data",
+     "s": "Breach exposes personal information and flight plans, airport operator Avinor confirms",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/greek-hospitals-face-mounting-pressure-from-rising-flu-covid-19-admissions/4173818",
-     "date": "2026-12-28T15:43:25+00:00"
+     "url": "https://www.aa.com.tr/en/europe/cyberattack-on-norwegian-airport-subcontractor-exposes-drone-app-users-data/4173883",
+     "date": "2026-12-28T16:51:43+00:00"
     },
     {
      "cat": "World",
-     "t": "Trump’s ‘rushed’ paint job of Eisenhower building sharply rebuked by former president’s granddaughter",
-     "s": "Trump claims Eisenhower Building’s gray exterior is ‘a really bad color’ and ‘gray is for funerals’",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-eisenhower-building-paint-job-b3109179.html",
-     "date": "2026-12-28T15:37:48+00:00"
+     "t": "Stocks fall after U.S. strikes Cuba; semiconductor names extend losses: Live updates",
+     "s": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the top two economies.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+     "date": "2026-12-28T16:50:58+00:00"
     },
     {
      "cat": "World",
-     "t": "Trump offers stunning rationale for Cuba strikes: ‘They talked too much’",
-     "s": "Trump suggests unprovoked air strikes were in response to bellicose rhetoric from Havana",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-press-conference-cuba-strikes-b3109188.html",
-     "date": "2026-12-28T15:35:13+00:00"
+     "t": "Trump warns Cuba of ‘crippling’ attack if it responds to US strikes on Havana",
+     "s": "United States President Donald Trump on Monday warned Cuba against retaliating to Washington’s strikes on Havana, threatening a “crippling, devastating and overwhelming attack” should it do so. Earlier today, Trump announced that the US had struck military facilities in the Cuban capital after long threatening its communist leadership. The prospect of conflict in Cuba, on top of the war with Iran , has alarmed politicians across the spectrum in the US as well as around Latin America. Delivering a press briefing from his Mar-a-Lago resort in Florida, Trump, flanked by Secretary of State Marco Rubio and Pentagon…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054345/trump-warns-cuba-of-crippling-attack-if-it-responds-to-us-strikes-on-havana",
+     "date": "2026-12-28T16:48:54+00:00"
     },
     {
      "cat": "World",
-     "t": "Cyberattack on Italian payment group Nexi exposes data of 42,000 transactions",
-     "s": "Breach affects card details, including CVV codes in limited cases, while company says Polish market not affected",
+     "t": "Photos show scenes in Havana after U.S. strikes on Cuba",
+     "s": "The U.S. attacked a Cuban naval shipyard​, President Trump announced Monday, saying the airstrikes targeted the island's drone and missile program.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/us-strikes-cuba-havana-photos/",
+     "date": "2026-12-28T16:48:05+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba is forced to fight on two fronts",
+     "s": "A cruel dictatorship and a hostile superpower have devastated the lives of the Cuban people.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/28/cuba-is-forced-to-fight-on-two-fronts?traffic_source=rss",
+     "date": "2026-12-28T16:47:59+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba breaks off diplomatic ties with US: foreign minister",
+     "s": "HAVANA: Cuba announced Monday that it was breaking off diplomatic ties with Washington after US airstrikes on a naval shipyard in Havana that drew widespread condemnation. The nighttime attack follows a months-long US pressure campaign aimed at toppling Cuba’s communist leadership. “On behalf of the government of the Republic of Cuba, I declare diplomatic relations with the United States of America to be severed,” Foreign Minister Bruno Rodriguez told a press conference in Havana. He also called for an emergency UN Security Council meeting on the assault, which Cuba said injured one person. Dressed in military…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455672/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister",
+     "date": "2026-12-28T16:46:35+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
+     "s": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
+     "date": "2026-12-28T16:46:05+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Al Jazeera visits a cafe overlooking the battle for Hormuz",
+     "s": "Al Jazeera’s Malik Traina visits a cafe where tourists are flocking for a front-row seat of the Strait of Hormuz.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/al-jazeera-visits-a-cafe-overlooking-the-battle-for-hormuz?traffic_source=rss",
+     "date": "2026-12-28T16:45:53+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says Maduro to face additional charges in Miami",
+     "s": "US president alleges ousted Venezuelan leader opened prisons, sent inmates to US, says new case will be filed ‘very soon’",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/cyberattack-on-italian-payment-group-nexi-exposes-data-of-42-000-transactions/4173805",
-     "date": "2026-12-28T15:34:47+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
-     "s": "Donald Trump says the US will carry out a \"crippling, devastating and overwhelming attack\" on Cuba if it attempts to retaliate against Monday's strike on its capital, Havana.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960",
-     "date": "2026-12-28T15:30:34+00:00"
+     "url": "https://www.aa.com.tr/en/americas/trump-says-maduro-to-face-additional-charges-in-miami/4173877",
+     "date": "2026-12-28T16:45:27+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,15 @@
      "s": "فلوریڈا میں پریس کانفرنس سے خطاب کرتے ہوئے صدر ٹرمپ نے دعویٰ کیا کہ امریکی فوج نے کیوبا کے دارالحکومت ہوانا کی بندرگاہ پر موجود حملہ آور ڈرونز اور دیگر ہتھیاروں کو نشانہ بنایا اور کارروائی میں تمام اہداف تباہ کر دیے گئے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T15:52:45.294144+00:00"
+     "date": "2026-12-28T16:55:24.044822+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "شیخ حسینہ کی بنگلہ دیش واپسی کی کوشش ناکام: سرحد پر تناؤ کے بعد ڈھاکہ میں عوامی لیگ کا دفتر مسمار",
+     "s": "بنگلہ دیش کی سابق وزیر اعظم شیخ حسینہ کی وطن واپسی کی کوشش ناکام ہوئی مگر انھوں نے دوبارہ کوشش کرنے کا وعدہ کیا ہے۔ ادھر ڈھاکہ میں عوامی لیگ کے مرکزی دفتر میں توڑ پھوڑ کی گئی اور عمارت کو آگ لگا دی گئی۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cq33346edekno?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-28T16:48:25+00:00"
     },
     {
      "cat": "عالمی",
@@ -143,19 +151,19 @@
     },
     {
      "cat": "عالمی",
-     "t": "’ہوٹل کی پہلی منزل بھی برف میں ڈوب گئی‘: کشمیر میں ریکارڈ توڑ برفباری سے کئی ہلاکتیں، سینکڑوں سیاحوں کی تلاش جاری",
-     "s": "سیاحتی مقام سونمرگ میں 11 فٹ تک برف جمع ہو چکی ہے، جبکہ ٹنگمرگ اور گلمرگ جیسے علاقوں میں بھی ساڑھے تین سے پانچ فٹ تک برف کی تہیں جم گئی ہیں۔ سونمرگ میں ہوٹلوں اور گھروں کی ایک منزل برف میں ڈھک چکی ہے، اور وہاں سینکڑوں سیاح ہوٹلوں میں درماندہ ہیں۔ سیاحوں کو سونمرگ سے نکالنے کے لیے حکام نے ریسکیو آپریشن شروع کیا ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cm0ee4jgw39no?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T12:04:47+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "گوگل کی سالانہ فہرست: 2026 میں پاکستانیوں کا سرچ ٹرینڈ کیا رہا؟",
      "s": "گوگل نے پاکستان کے لیے اپنی سالانہ ’ایئر اِن سرچ 2026‘ رپورٹ جاری کر دی ہے، جس کے مطابق کرکٹ سے متعلق سرچز اس سال بھی پاکستانی صارفین کی دلچسپی کا سب سے بڑا محور رہیں۔ گوگل کے مطابق مجموعی فہرست میں ٹی ٹوئنٹی ورلڈ کپ پہلے نمبر پر ہے۔ اس کے بعد بنگلہ دیش اور پاکستان کا میچ، پاکستان اور سری لنکا، پاکستان اور انگلینڈ، بگ بیش لیگ، گوگل کا مصنوعی ذہانت کا ماڈل جیمنائی اور پاکستان سپر لیگ آتے ہیں۔ فہرست میں اگلے تین نمبروں پر 2026 کے سرمائی اولمپکس، فیفا ورلڈ کپ 2026 اور پاکستان بمقابلہ آسٹریلیا رہے۔ گوگل نے واضح کیا ہے کہ یہ فہرستیں ان موضوعات کی نشاندہی کرتی ہیں جن میں 2025 کے مقابلے میں ایک طویل مدت کے دوران دلچسپی…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189402",
      "date": "2026-12-28T11:51:24+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "کیا ٹرمپ نے تائیوان کو چین کا حصہ تسلیم کرلیا؟ متنازع بیان پر بحث چھڑ گئی",
+     "s": "صدر ٹرمپ نے یہ متنازع بیان اتوار کے روز اپنے سوشل میڈیا پلیٹ فارم ’ٹروتھ سوشل‘ پر ایک پوسٹ میں دیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851575/trump-calls-taiwan-part-of-china-2851575",
+     "date": "2026-12-28T11:00:11+00:00"
     },
     {
      "cat": "عالمی",
@@ -191,14 +199,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "ایڈن مارکرم نے اسٹیڈیم میں غصہ کرنے پر معافی مانگ لی",
-     "s": "جنوبی افریقی ٹیم منیجر وولو مسوبیلیلے اور اسپنر سائمن ہارمر نے شائق سے بات کی اور معذرت کی، جسے انہوں نے قبول کر لیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851566/aiden-markram-has-apologized-for-his-angry-outburst-at-the-stadium-2851566",
-     "date": "2026-12-28T10:18:29+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "بنگلہ دیش داخل نہیں ہونے دیا گیا، بار بار کوشش کروں گی: شیخ حسینہ",
      "s": "بنگلہ دیش کی معزول وزیراعظم شیخ حسینہ نے پیر کو بتایا کہ انہیں اپنے وطن میں داخل ہونے سے روک دیا گیا لیکن وہ بار بار واپسی کی کوشش کریں گی۔ حیسنہ واجد انڈیا میں مقیم ہیں اور وہاں سے انہوں نے سخت سکیورٹی والے سرحدی راستے سے بنگلہ دیش میں داخل ہونے کی کوشش کی۔ شیخ حسینہ نے سرحد عبور کرنے میں ناکامی کے بعد کہا کہ ’بنگلہ دیش میرا ملک ہے، لیکن وہاں کی غیر قانونی حکومت نے مجھے جانے کی اجازت نہیں دی۔ انہوں نے دروازہ بند کر دیا اور مجھے نہیں معلوم کہ ایسا کیوں کیا گیا۔‘ جب ان سے پوچھا گیا کہ ان کا آئندہ کا لائح عمل کیا ہو گا تو شیخ حسینہ واجد نے کہا کہ ’میں بار بار کوشش کروں گی۔‘ وہ گالف کارٹ میں سوار ہو کر سرحد کی زیرو…",
      "src": "انڈپینڈنٹ اردو",
@@ -209,6 +209,14 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "NCCIA summons comedian over 'offensive, derogatory' remark on deceased women",
+     "s": "KARACHI: The National Cyber Crime Investigation Agency (NCCIA) on Monday issued a notice to comedian Shehzad Ghias, summoning him on Dec 31, following “a large number” of complaints from the public against his allegedly offensive and derogatory remark. Ghias made the remark while appearing as a guest on a podcast hosted by other comedians, titled ‘Triple Trouble Podcast’, a clip from which surfaced on social media last week. In the clip, Ghias acknowledged he got “confused” after fellow comedians reacted to his comment, which indirectly pertained to necrophilia. He later publicly apologised for his remarks.…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054372/nccia-summons-comedian-over-offensive-derogatory-remark-on-deceased-women",
+     "date": "2026-12-28T16:50:04+00:00"
+    },
     {
      "cat": "Politics",
      "t": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
@@ -262,21 +270,13 @@
      "top": "fuel"
     },
     {
-     "cat": "Pakistan",
-     "t": "Nadra blames other institutions for citizens' woes in biometric verification",
-     "s": "ISLAMABAD: Difficulties faced by citizens in accessing services due to issues with fingerprint matching were not caused by technical limitations but because of other institutions having delayed their adoption of alternative methods of biometric verification, according to the National Database and Registration Authority (Nadra). In a statement on social media late on Sunday, Nadra said it had been continuously urging institutions since March 2024 to move from a purely fingerprint-based verification system to a multi-biometric system, particularly face and iris verification, to ensure that no citizen was deprived…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054365/nadra-blames-other-institutions-for-citizens-woes-in-biometric-verification",
-     "date": "2026-12-28T13:56:51+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "PM's aide Sanaullah cautions against extremes as new provinces debate heats up",
-     "s": "A collage shows Defence Minister Khawaja Asif , PPP Vice President Senator Sherry Rehman and Prime Minister's Adviser on Political and Public Affairs Rana Sanaullah. — X/@NAofPakistan/ Facebook/@khawajaAsifofficial/APP/FileSanaullah calls for consensus to resolve national issue.PM's...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696783-pms-aide-sanaullah-cautions-against-extremes-as-new-provinces-debate-heats-up",
-     "date": "2026-12-28T13:33:00+00:00",
-     "top": "politics"
+     "cat": "Security",
+     "t": "Pakistan committed to dialogue but will not compromise on security, FO says in response to Afghan FM",
+     "s": "Foreign Office says Afghan assurances must translate into sustained action against the TTP and other terrorist groups",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647843/pakistan-committed-to-dialogue-but-will-not-compromise-on-security-fo-says-in-response-to-afghan-fm",
+     "date": "2026-12-28T09:52:20+00:00",
+     "top": "terror"
     },
     {
      "cat": "Health",
@@ -302,14 +302,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647827/asif-warns-against-repeat-of-1971-political-scenario-after-zardaris-remarks-on-sindhs-division",
      "date": "2026-12-28T06:20:11+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "MQM-P criticises President Zardari's remarks, calls them 'threat and direct attack' on Pakistan",
-     "s": "Khalid Maqbool asks Zardari to resign if opposed to creation of new province, says 'we can no longer live with you'",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647804/mqm-p-criticises-president-zardaris-remarks-calls-them-threat-and-direct-attack-on-pakistan",
-     "date": "2026-12-28T01:53:30+00:00"
     }
    ],
    "ur": [
@@ -359,12 +351,30 @@
      "top": "terror"
     },
     {
+     "cat": "سیاست",
+     "t": "پیپلز پارٹی خودمختاری کی دعوے دار ہے تو کراچی کو بااختیار بنانے میں کیا مسئلہ ہے؟ حافظ نعیم",
+     "s": "کراچی کے عوام کا کیا قصور ہے کہ یہاں سے وزیراعلیٰ نہیں بن سکتا؟",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851573/if-the-peoples-party-champions-autonomy-then-what-is-the-problem-with-empowering-karachi-hafiz-naeem-2851573",
+     "date": "2026-12-28T10:48:35+00:00",
+     "top": "politics"
+    },
+    {
      "cat": "پاکستان",
      "t": "پی ایس ایل 12: اسلام آباد یونائیٹڈ کا شاداب خان کو کپتان برقرار رکھنے کا اعلان",
      "s": "فرنچائز نے 7 کروڑ روپے میں شاداب خان کے ساتھ رواں سیزن کیلیے معاہدہ کرلیا",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851571/isb-united-announce-shadab-khan-as-captain-2851571",
      "date": "2026-12-28T10:40:31+00:00"
+    },
+    {
+     "cat": "سیاست",
+     "t": "سندھ کی تقسیم : صدر کو پارلیمنٹ نے منتخب کیا، ہٹانے کا طریقہ آئین میں موجود ہے، گورنر خیبرپختونخوا",
+     "s": "خواجہ آصف اپنی پارٹی کے لیے مسائل پیدا کرنا چاہتے ہیں تو ہم کچھ نہیں کر سکتے، کنڈی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851568/the-president-was-elected-by-parliament-and-the-procedure-for-his-removal-is-provided-for-in-the-constitution-g-kp-2851568",
+     "date": "2026-12-28T10:25:38+00:00",
+     "top": "politics"
     },
     {
      "cat": "پانی",
@@ -374,14 +384,6 @@
      "url": "https://www.express.pk/story/2851559/only-infant-child-dies-after-drowning-in-an-underground-water-tank-in-bin-qasim-2851559",
      "date": "2026-12-28T08:50:56+00:00",
      "top": "water"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "کراچی پورٹ پر ٹریفک مینجمنٹ کا نیا نظام، 500 ٹرکوں کے لیے ہولڈنگ ایریا قائم کرنے کا فیصلہ",
-     "s": "ایسٹ اور ویسٹ وہارف کو ملانے والا کنیکٹیویٹی پل مئی 2027 تک فعال کرنے کا بھی فیصلہ",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851558/new-traffic-management-system-at-karachi-port-decision-taken-to-establish-a-holding-area-for-500-trucks-2851558",
-     "date": "2026-12-28T08:50:24+00:00"
     },
     {
      "cat": "پاکستان",
@@ -513,15 +515,6 @@
    ],
    "ur": [
     {
-     "cat": "ایندھن",
-     "t": "وفاق نے صوبوں کے حق پر ڈاکا ڈالہ اور غیر آئینی ٹیکسز متعارف کرائے، بلاول بھٹو زرداری",
-     "s": "صوبوں کو پورے پیسے نہیں ملتے پھر بھی شیئر مانگا جارہا ہے، پیٹرولیم لیوی کا پچاس فیصد ریونیو صوبوں کو دیا جائے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851552/fifty-percent-of-the-revenue-from-the-petroleum-levy-should-be-given-to-the-provinces-says-bilawal-bhutto-zardari-2851552",
-     "date": "2026-12-28T07:41:22+00:00",
-     "top": "fuel"
-    },
-    {
      "cat": "سرمایہ کاری",
      "t": "بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی اور اپنی کروڑوں کی جائیداد کس کے نام کی؟",
      "s": "'سنہ 1926 میں بمبئی ڈائنگ، ٹاٹا سٹیل اور ٹرام وے کمپنی میں ان کے حصص کی مالیت 14 لاکھ روپے تھی۔' آج کی کرنسی کی قدر کے مطابق یہ رقم کروڑوں میں بنتی ہے۔",
@@ -536,6 +529,39 @@
    "en": [
     {
      "cat": "Science",
+     "t": "Three-dimensional electron diffraction reveals gas adsorption evolution of flexible zeolites",
+     "s": "A research team led by Associate Professor Yan Nana and Professors Guo Peng and Liu Zhongmin from the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS) has developed a gas adsorption crystallography method through three-dimensional electron diffraction (3D ED). The method enables the atomic-scale structural evolution of zeolites to be resolved at different gas pressures. By revealing the host–guest interactions underlying zeolite adsorption, this study provides a new strategy for understanding adsorption mechanisms and structure-performance relationships. This study was…",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html",
+     "date": "2026-12-28T16:40:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "A lipid in the cell membrane speeds up a receptor that helps quiet nerve cells",
+     "s": "The brain needs brakes as well as accelerators. GABA, a major inhibitory chemical messenger, helps keep nerve cell activity in check. Researchers from the University of Osaka and their collaborators have discovered that a membrane lipid helps a type of GABAA receptor respond rapidly to GABA. The study involved Ehime University, Kindai University and Heinrich Heine University Düsseldorf and was published in Nature Communications.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-lipid-cell-membrane-receptor-quiet.html",
+     "date": "2026-12-28T16:20:04+00:00"
+    },
+    {
+     "cat": "Prices",
+     "t": "Gold, dollars, and Pakistan's external resilience",
+     "s": "As 2026 draws to a close, the behaviour of gold presents an interesting economic contradiction. Despite an unresolved conflict in the Middle East, elevated energy prices and persistent inflationary pressures, the precious metal remains approximately 35% below its January peak of nearly $5,600 an ounce. Gold was trading around $3,650 on Dec 24, while Brent crude remained above $90 a barrel. Even the recent recovery in technology stocks has failed to restore gold’s earlier valuations. What explains the considerable decline of an asset traditionally regarded as a safe haven, and what does its behaviour reveal about…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455669/gold-dollars-and-pakistans-external-resilience",
+     "date": "2026-12-28T16:13:36+00:00",
+     "top": "prices"
+    },
+    {
+     "cat": "Science",
+     "t": "Researchers identify protein switch in early human embryonic development",
+     "s": "A protein called KLF17 helps human embryos activate a network of genes essential for early development, a new study has found. When researchers reduced KLF17 levels, the first cell divisions proceeded normally, but few embryos could develop beyond the eight-cell stage. The study, published in Developmental Cell on Dec. 24, was led by Professor Guo Fan from the Institute of Zoology of the Chinese Academy of Sciences, in collaboration with Professors Liang Dan and Cao Yunxia from the First Affiliated Hospital of Anhui Medical University.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-protein-early-human-embryonic.html",
+     "date": "2026-12-28T16:00:01+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "A guessing game hints at when children's pattern predictions become more adultlike",
      "s": "In a guessing game, a smiling star on a screen hops three steps to the right, three down and three to the left. Where will it go next?",
      "src": "Phys.org",
@@ -544,35 +570,11 @@
     },
     {
      "cat": "Science",
-     "t": "Researchers propose a new method for detecting quantum coherence",
-     "s": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation, but in practice, the process can be extremely resource-intensive.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
-     "date": "2026-12-28T15:40:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "More than 70% of the rare earth elements in aluminum refinery waste may be recoverable",
-     "s": "Rare earth elements (REEs) are a group of valuable chemical elements used in modern electronics, magnets, clean-energy equipment and defense systems. Imports meet much of the United States' demand for REEs. Yet the waste material from U.S. aluminum refineries is brimming with REEs. Researchers simply hadn't found a cost-effective way to extract them. But now, a new study published in Science reports that a group of researchers may have found a better way to extract these valuable materials, potentially reducing U.S. reliance on imports in the future and reducing environmental hazards.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html",
-     "date": "2026-12-28T15:20:02+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Big scientific publisher down for five days due to cybersecurity incident",
      "s": "So far, no details on what's gone wrong, or schedule for restoring access.",
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
      "date": "2026-12-28T15:13:05+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Scientists predict magnetic structure of materials for spintronics",
-     "s": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space groups,\" the team proposed a two-step method to efficiently predict spins for electrons on complex crystalline lattices. Across a wide range of materials, their method predicted the magnetic structure found experimentally around 80% of the time. Their work, published in Physical Review X, promises big leaps forward in the search for new materials for antiferromagnetic spintronics.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
-     "date": "2026-12-28T15:00:01+00:00"
     },
     {
      "cat": "Science",
@@ -637,25 +639,9 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
      "date": "2026-12-27T16:03:59+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Human skin inspires an ingenious new coating that fights fire and repels water",
-     "s": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-     "date": "2026-12-27T11:04:16+00:00"
     }
    ],
    "ur": [
-    {
-     "cat": "سائنس",
-     "t": "بنگلہ دیش میں احتجاج: عوامی لیگ کا مرکزی دفتر توڑ پھوڑ کے بعد نذر آتش، شیخ حسینہ کا پُتلا بھی لٹکا دیا گیا",
-     "s": "بنگلہ دیش میں سابق وزیرِ اعظم شیخ حسینہ کی وطن واپسی کی کوششوں کے خلاف احتجاج کے دوران عوامی لیگ کے مرکزی دفتر میں توڑ پھوڑ کے بعد عمارت کو آگ لگا دی گئی۔ اس احتجاج میں شریک بعض افراد نے خود کو نیشنل سٹیزن پارٹی کے کارکن بتایا، تاہم پارٹی رہنماؤں نے بی بی سی بنگلہ سے گفتگو میں اس کارروائی سے لاتعلقی ظاہر کی۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.co.uk/urdu/live/cqy77gmn5vygt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T15:52:45.303729+00:00"
-    },
     {
      "cat": "سائنس",
      "t": "پاکستان: پہلی مرتبہ بیرون ملک جانے والوں کے لیے روانگی سے قبل امیگریشن کی سہولت",
@@ -727,14 +713,6 @@
    "en": [
     {
      "cat": "Agriculture",
-     "t": "Russia denounces US strike on Cuba as 'unprovoked act of aggression'",
-     "s": "MOSCOW: The Kremlin denounced the US strike on Moscow’s traditional ally Cuba on Monday. “It’s an act of unprovoked aggression,” Kremlin foreign policy aide Yuri Ushakov told reporters. “We condemn it and we condemn it in the most definitive manner.” President Donald Trump said US forces had struck military facilities in Havana. Russia has furnished Cuba with oil, wheat and military assistance over the years, while Cuba has been a flashpoint in relations between Moscow and Washington dating to the Cold War. Ushakov told state TV that the strike could affect US-Russia relations “to some degree”, though Russia was…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455653/russia-denounces-us-strike-on-cuba-as-unprovoked-act-of-aggression",
-     "date": "2026-12-28T12:04:02+00:00"
-    },
-    {
-     "cat": "Agriculture",
      "t": "9 Things to Do With Your Christmas Tree After the Holidays",
      "s": "Pity the poor evergreen, which rarely gets to see the inside of anyone's house except for a few short weeks in December. But alas, Christmas has passed, and you still have your Christmas tree in your house. Here's 9 things you can do with it once the holidays are over. The post 9 Things to Do With Your Christmas Tree After the Holidays appeared first on Modern Farmer .",
      "src": "Modern Farmer",
@@ -742,10 +720,52 @@
      "date": "2026-12-25T22:20:09+00:00"
     }
    ],
-   "ur": []
+   "ur": [
+    {
+     "cat": "زراعت",
+     "t": "کیوبا اپنے سے کئی گنا طاقتور حریف کا مقابلہ کرنے کی کتنی صلاحیت رکھتا ہے؟",
+     "s": "کیوبا کے صدر میگوئل دیاز کانیل نے حال ہی میں کہا تھا کہ ’کیوبا امریکہ کے ساتھ محاذ آرائی نہیں چاہتا‘، تاہم ان کے مطابق ملک نے ممکنہ فوجی کارروائیوں کے لیے ایسی تیاری کر رکھی ہے کہ ’کسی بھی حملہ آور کے لیے یہ سرزمین جہنم بن جائے گی۔‘",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cwkggrnkgyevo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-27T11:52:59+00:00"
+    }
+   ]
   },
   "kids": {
-   "en": [],
+   "en": [
+    {
+     "cat": "Education",
+     "t": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+     "s": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+     "date": "2026-12-28T15:25:51+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "Webb Telescope Brings Hidden Stars to Light",
+     "s": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+     "src": "NASA",
+     "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+     "date": "2026-12-28T15:13:01+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+     "s": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+     "date": "2026-12-28T05:05:00+00:00"
+    },
+    {
+     "cat": "Education",
+     "t": "Counting Down to 2027: Four",
+     "s": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+     "src": "NASA",
+     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+     "date": "2026-12-28T05:01:00+00:00"
+    }
+   ],
    "ur": []
   }
  }
