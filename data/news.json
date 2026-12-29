@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-29T09:54:32.293778+00:00",
+ "updated": "2026-12-29T10:54:10.461305+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "China's rare-earth exports to Japan drop 45% nearly 1 year after new curbs",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-rare-earth-exports-to-japan-drop-45-nearly-1-year-after-new-curbs",
-     "date": "2026-12-29T09:53:53.514690+00:00"
-    },
     {
      "cat": "World",
      "t": "Japan's positive views of South Korea top negative for 1st time: poll",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-positive-views-of-south-korea-top-negative-for-1st-time-poll",
-     "date": "2026-12-29T09:53:53.514290+00:00"
+     "date": "2026-12-29T10:53:33.237348+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
-     "date": "2026-12-29T09:53:53.514009+00:00"
+     "date": "2026-12-29T10:53:33.236998+00:00"
     },
     {
      "cat": "World",
@@ -33,98 +25,98 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/australia-must-quickly-resolve-its-gas-paradox",
-     "date": "2026-12-29T09:53:53.513733+00:00"
+     "date": "2026-12-29T10:53:33.236670+00:00"
     },
     {
      "cat": "World",
-     "t": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+     "t": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker",
+     "date": "2026-12-29T10:53:33.236210+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
+     "s": "Analyst Rogelio Núñez explains Trump’s strategy to bypass Congress, pressure Cuba’s leadership without sparking a migrant crisis and the impact on Russia, China and wider Latin America.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
+     "date": "2026-12-29T10:50:09+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran says it seized 2 foreign vessels carrying 60,000 liters of smuggled fuel in Gulf of Oman",
+     "s": "Border guard commander says 39 suspects arrested",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-it-seized-2-foreign-vessels-carrying-60-000-liters-of-smuggled-fuel-in-gulf-of-oman/4174494",
+     "date": "2026-12-29T10:46:53+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
      "s": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "date": "2026-12-29T09:53:09+00:00"
+     "date": "2026-12-29T10:46:11+00:00"
     },
     {
      "cat": "World",
-     "t": "Gaza war death toll reaches 75,000: health ministry",
-     "s": "AZA CITY: Gaza’s health ministry has announced that 75,000 people have been killed in the Palestinian territory since the start of Israel’s war with Hamas, triggered by the group’s October 7, 2023 attack. The ministry, which operates under Hamas authority, is responsible for counting deaths in the Gaza Strip, and its figures are considered reliable by the United Nations. Gazans hold mass funeral for those killed during Israeli aggression With the death of health worker Anwar Abu Riyala, the overall toll from the war “now stands at 75,000”, the ministry said in a statement on Monday. Al-Shifa Hospital later…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455825/gaza-war-death-toll-reaches-75000-health-ministry",
-     "date": "2026-12-29T09:52:39+00:00"
+     "t": "Mongolia appoints 11yo boy as new spiritual leader",
+     "s": "In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070",
+     "date": "2026-12-29T10:44:55+00:00"
     },
     {
      "cat": "World",
-     "t": "Prince William, Harry's 'explosive confrontation': Warning issued",
-     "s": "Prince William, Harry's 'explosive confrontation': Warning issued Prince William and Prince Harry's unstoppable rift could rock the Palace in the near future after the latest reveal. The future British monarch is said to be preparing for an explosive confrontation with his estranged...",
+     "t": "Ukraine-Russia war latest: Over 400,000 Russian soldiers killed or wounded in drone strikes this year, Kyiv says",
+     "s": "Casualties peaked in November with over 51,000 Russian soldiers killed or wounded, according to Ukraine’s military",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
+     "date": "2026-12-29T10:44:14+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Prince Harry's ex breaks silence on 'heartbreak': 'Hardest year'",
+     "s": "Prince Harry's ex breaks silence on 'heartbreak': 'Hardest year' Prince Harry's ex-girlfriend Chelsy Davy has broken her silence as she revealed the bitter truth about her life and heartbreak. The Duke of Sussex's ex also spoke of the hardest year of her life in a blog post...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696878-prince-william-harrys-explosive-confrontation-warning-issued",
-     "date": "2026-12-29T09:52:00+00:00"
+     "url": "https://www.geo.tv/latest/696882-prince-harrys-ex-breaks-silence-on-heartbreak-hardest-year",
+     "date": "2026-12-29T10:44:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Morning news brief",
-     "s": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
-     "date": "2026-12-29T09:44:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Microsoft CEO questions whether AI boom is leaving people better off",
-     "s": "Nadella says technological breakthroughs alone cannot define a 'golden age,' urging focus on tangible improvements in people's lives",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/science-technology/microsoft-ceo-questions-whether-ai-boom-is-leaving-people-better-off/4174427",
-     "date": "2026-12-29T09:44:53+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "U.S. strike on Cuba draws global criticism",
-     "s": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-     "date": "2026-12-29T09:44:45+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Cuba vows defiance after U.S. military strikes on Havana",
-     "s": "Cuban President Miguel Díaz-Canel condemned the U.S. attack on Havana, calling it \"completely unjustified.\" He added the U.S.'s explanation for the operation was \"utterly slanderous and false.\"",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6094479/cuba-vows-defiance-after-u-s-military-strikes-on-havana",
-     "date": "2026-12-29T09:44:15+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-     "s": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+     "t": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+     "s": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
      "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-     "date": "2026-12-29T09:43:25+00:00"
+     "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+     "date": "2026-12-29T10:41:31+00:00"
     },
     {
      "cat": "World",
-     "t": "Iran and Iraq have had misunderstandings amid armed group disarmament push: Araghchi",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/iran-and-iraq-have-had-misunderstandings-amid-armed-group-disarmament-push-araghchi",
-     "date": "2026-12-29T09:42:00+00:00"
+     "t": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
+     "s": "MAPUTO: At least 34 people were killed after gunmen stormed a church in Mozambique’s northern Niassa province on December 20, Catholic charity Aid to the Church in Need said in a statement. Citing local church leaders, the statement issued on Monday said gunmen entered the church in Manlia village during prayers, killed two people and abducted about 50 men before releasing the women. Mozambique’s deputy police chief, Aquilasse Manda, confirmed the attack to local media but did not provide a death toll. Manda also confirmed a separate attack on Christmas Day, again without giving a toll. Local media had reported…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455831/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says",
+     "date": "2026-12-29T10:40:44+00:00"
     },
     {
      "cat": "World",
-     "t": "BigHit reacts as BTS members face ‘serious' legal violations",
-     "s": "BigHit reacts as BTS members face ‘serious’ legal violations BTS members, who just wrapped the Asian leg of their Arirang World Tour, have previously expressed their concerns about privacy violations. Moreover, there have also been allegations and false claims of various kinds...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696880-bighit-reacts-as-bts-members-face-serious-legal-violations",
-     "date": "2026-12-29T09:42:00+00:00"
+     "t": "US-Cuba strikes latest: UK can’t support Trump’s attack as we ‘haven’t seen evidence’ to justify it, says Miliband",
+     "s": "UK foreign secretary Ed Miliband says the problems of Cuba ‘aren’t going to be solved militarily’",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
+     "date": "2026-12-29T10:39:53+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Lisbon proposes 3-year tenancy to avoid eviction of 90-year-old cancer patient",
+     "s": "Lisbon council acted to stop the eviction of Ilarina Querub ordered by the court, offering a three-year lease and paying the higher rent. Her family has not yet replied.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/29/lisbon-proposes-3-year-tenancy-to-avoid-eviction-of-90-year-old-cancer-patient",
+     "date": "2026-12-29T10:35:02+00:00"
     }
    ],
    "ur": [
-    {
-     "cat": "عالمی",
-     "t": "دہلی نے یقین دہانی کرائی ہے کہ شیخ حسینہ کو دوبارہ سرحد پر آنے کی اجازت نہیں دی جائے گی: بنگلہ دیش",
-     "s": "بنگلہ دیش کے وزیر مملکت برائے خارجہ امور ہمایوں کبیر نے کہا ہے کہ ان کی حکومت نے معزول وزیراعظم شیخ حسینہ کو انڈین سکیورٹی میں سرحدی علاقے پیٹراپول تک پہنچانے پر انڈیا سے احتجاج کیا ہے اور دہلی نے انھیں یقین دہانی کرائی ہے کہ شیخ حسینہ کو دوبارہ سرحد پر آنے کی اجازت نہیں دی جائے گی۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T09:54:29.957516+00:00"
-    },
     {
      "cat": "عالمی",
      "t": "جب ایک مزدور نے مونا لیزا چُرا کر اپنے کچن میں چھپا دی، پھر دو سال بعد خود اسے واپس کرنے پہنچ گئے",
@@ -148,6 +140,38 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189412",
      "date": "2026-12-29T05:55:25+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "دریائے چناب میں لاپتہ ہونے والے 9 افراد کی تلاش کیلئے آپریشن جاری",
+     "s": "ڈی جی پی ڈی ایم اے کا کہنا ہے کہ لاپتہ افراد کے ملنے تک ریسکیو آپریشن جاری رہے گا۔",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851675/operation-underway-to-search-for-9-individuals-who-went-missing-in-the-chenab-river-2851675",
+     "date": "2026-12-29T05:45:02+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "حج درخواست منسوخ کروانے اور واجبات کی واپسی کیلئے طریقہ کار جاری",
+     "s": "مقررہ تاریخ کے بعد منسوخی کی صورت میں واجبات کی واپسی پر کم از کم 60 فیصد کٹوتی ہوگی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851673/procedure-issued-for-cancelling-hajj-applications-and-obtaining-refunds-of-dues-2851673",
+     "date": "2026-12-29T05:39:59+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "محنت کش لڑکی سے سڑک کنارے ویرانے میں زیادتی، چند افراد پہرہ بھی دیتے رہے",
+     "s": "ایک نامعلوم شخص مجھے بالوں سے پکڑ کر کھینچتا ہوا سڑک کنارے ویرانے میں لے گیا، متاثرہ لڑکی کا پولیس کو بیان",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851671/working-woman-sexually-assaulted-in-isolated-area-along-roadside-as-accomplices-kept-watch-2851671",
+     "date": "2026-12-29T05:30:02+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ٹرمپ کی جنگوں کے لیے فنڈنگ بند کی جائے، امریکی سینیٹر برنی سینڈرز کا مطالبہ",
+     "s": "سینڈرز کے مطابق متحدہ عرب امارات سوڈان میں جاری جنگ کو ممکن بنانے میں اپنا کردار ادا کر رہا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851669/bernie-sanders-calls-for-cuts-to-us-military-spending-and-an-end-to-foreign-wars-2851669",
+     "date": "2026-12-29T05:19:10+00:00"
     },
     {
      "cat": "عالمی",
@@ -175,35 +199,11 @@
     },
     {
      "cat": "عالمی",
-     "t": "دودھ جل جائے تو ناگوار بو دور کرنے کیلئے یہ آسان گھریلو ٹوٹکے آزمائیں",
-     "s": "اگر دودھ معمولی سا جلا ہو تو چند آسان گھریلو تدابیر سے اس کی بو کم کی جا سکتی ہے۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851659/if-milk-gets-burnt-try-these-simple-home-remedies-to-get-rid-of-the-unpleasant-smell-2851659",
-     "date": "2026-12-29T03:47:50+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "حناء جاوید قتل کیس کی تفتیش تبدیلی پراسس کے معاملے پر اہم پیشرفت",
-     "s": "تفتیش تبدیل کرکے ڈسٹرکٹ انوسٹیگیشن بورڈ میں بھجوائے جائے گی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851657/major-development-in-hina-javed-murder-case-investigation-transfer-process-2851657",
-     "date": "2026-12-29T03:26:08+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "190 ملین پاؤنڈ کیس کا فیصلہ سنانے والے جج کو کام سے روکنے کی درخواست مسترد",
-     "s": "وکیل ریاض حنیف راہی نے اسلام آباد کے سیشن جج ناصر جاوید رانا کی تعیناتی کو چیلنج کر رکھا تھا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851655/ihc-rejects-plea-against-judge-2851655",
-     "date": "2026-12-29T03:10:32+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ادھار راشن نہ دینے پر دکاندار قتل، خاتون سمیت 2 ملزمان گرفتار",
-     "s": "ادھار کی رقم زیادہ ہونے پر مقتول نے مزید راشن دینے سے انکار کیا تھا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851651/shopkeeper-killed-for-refusing-to-give-groceries-on-credit-2-suspects-including-woman-arrested-2851651",
-     "date": "2026-12-29T02:33:55+00:00"
+     "t": "ہوانا میں امریکی حملے کے دوران کیا ہوا اور کیوبا کا ڈرون پروگرام کتنا خطرناک ہے؟",
+     "s": "ہوانا کے متعدد رہائشی پیر کی صبح دھماکوں کی آوازوں سے بیدار ہوئے جبکہ شہر کے مختلف علاقوں سے آسمان پر دھوئیں کے گہرے بادل اٹھتے دکھائی دیے۔ کیوبا کے ڈرون پروگرام سے کیا واقعی امریکہ کو خطرے کا سامنا تھا؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T02:58:44+00:00"
     },
     {
      "cat": "عالمی",
@@ -223,8 +223,25 @@
      "s": "PPP Chairman Bilawal Bhutto-Zardari on Tuesday vowed he would never participate in “any conspiracy” against Prime Minister Shehbaz Sharif. He made the comments while addressing the convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana. Addressing the graduating class, Bilawal spoke of the economic difficulties arising from the conflict in the Middle East and stressed that the prime minister “must be given space” to work towards easing the economic burden on the public. “I have told PM Shehbaz, one on one too, that I believe in the Charter of Democracy. I want that he should…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
-     "date": "2026-12-29T09:38:05+00:00",
+     "date": "2026-12-29T10:29:37+00:00",
      "top": "politics"
+    },
+    {
+     "cat": "Health",
+     "t": "Shaukat Khanum hospital inaugurated in Karachi",
+     "s": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. The hospital was inaugurated by a young cancer survivor at a ceremony held in Karachi’s DHA City, where the facility is located. An empty chair, presumably for Imran, who is currently in jail, was present on the stage. “The dream — shared by Imran Khan and all of us who played a part in it — is to rid this country and the world of cancer,” said actor and television host Tauseeq…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+     "date": "2026-12-29T10:26:38+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Motorways reopen as fog clears; NHMP issues travel timings for major routes",
+     "s": "Most motorway routes were reopened to traffic on Tuesday after visibility improved, following closures due to dense fog earlier in the morning, the National Highways and Motorway Police (NHMP) said. In its travel advisory issued at 7am on December 29, the NHMP announced recommended travel timings for five major motorway routes, based on fog patterns observed over the preceding 48 hours. According to the advisory, the recommended travel window for the Islamabad-Lahore section of the M-2 is from 12:30pm to 8:10pm. For the Lahore-Abdul Hakeem section of the M-3 and the Pindi Bhattian-Multan section of the M-4, the…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455827/motorways-reopen-as-fog-clears-nhmp-issues-travel-timings-for-major-routes",
+     "date": "2026-12-29T10:01:23+00:00"
     },
     {
      "cat": "Politics",
@@ -278,14 +295,6 @@
      "url": "https://www.geo.tv/latest/696869-no-threatening-remarks-ppp-backs-zardari-bilawals-larkana-speeches-amid-backlash",
      "date": "2026-12-29T07:06:00+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan monitors developments in Cuba as Havana remains defiant despite threats of further US attacks",
-     "s": "Pakistan was closely following the developments in Cuba after the United States bombed military facilities in Havana, Foreign Office (FO) spokesperson Sajjad Haider Khan said on Tuesday. “We are closely following the developments,” said Khan in a brief response to a query by Dawn . Meanwhile, Cuban President Miguel Díaz-Canel vowed no surrender despite the prospect of more US attacks after President Donald Trump threatened to “go all the way” after his initial strike to topple the Havana government. The UN Security Council was to hold an emergency meeting at the request of Russia and China as they and much of…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks",
-     "date": "2026-12-29T06:57:42+00:00"
     },
     {
      "cat": "Politics",
@@ -342,11 +351,37 @@
     },
     {
      "cat": "پاکستان",
-     "t": "لاہور ہائیکورٹ: پیکا ترمیمی ایکٹ 2025 کالعدم قرار دینے کی استدعا مسترد",
-     "s": "آرٹیکل 199 کے تحت محض خدشات پر آئینی دائرہ اختیار استعمال نہیں ہو سکتا، فیصلہ",
+     "t": "لاہور: کرپٹو کرنسی کے ذریعے حوالہ ہنڈی کا بڑا نیٹ ورک پکڑا گیا",
+     "s": "ایف آئی اے حکام کے مطابق دونوں کارروائیوں میں اہم ڈیجیٹل اور دستاویزی شواہد حاصل کر لیے گئے ہیں۔",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851660/lahore-high-court-rejects-petition-against-peca-ordinance-2851660",
-     "date": "2026-12-29T04:31:03+00:00"
+     "url": "https://www.express.pk/story/2851672/lahore-a-major-hawala-hundi-network-operating-via-cryptocurrency-has-been-uncovered-2851672",
+     "date": "2026-12-29T05:32:07+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سابق ڈی جی پاسپورٹ مصطفیٰ جمال قاضی چیئرمین نیب کے مشیر مقرر",
+     "s": "مصطفیٰ جمال قاضی سندھ سے متعلق معاملات پر چیئرمین نیب کے مشیر کی حیثیت سے فرائض انجام دیں گے۔",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851670/former-dg-passport-mustafa-jamal-qazi-appointed-as-advisor-to-the-nab-chairman-2851670",
+     "date": "2026-12-29T05:25:46+00:00"
+    },
+    {
+     "cat": "صحت",
+     "t": "پاکستان کی دل کے جدید علاج میں بڑی کامیابی، بھارت کا سابقہ ریکارڈ توڑ دیا",
+     "s": "ڈاکٹر علی رضا نے اس کامیابی کو پاکستان میں دل کے جدید علاج کے فروغ کی جانب اہم پیش رفت قرار دیا۔",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851668/pakistan-achieves-major-breakthrough-in-modern-heart-treatment-breaks-indias-previous-record-2851668",
+     "date": "2026-12-29T05:15:29+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "سیاست",
+     "t": "اسلام آباد ہائیکورٹ: بانی پی ٹی آئی اور بشریٰ بی بی کے 13 وکالت نامے جیل سے دستخط کرانے کا حکم",
+     "s": "عدالت نے 190 ملین پاؤنڈ کیس کی سماعت کا تحریری حکم نامہ جاری کردیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851664/islamabad-high-court-190-million-pound-case-2851664",
+     "date": "2026-12-29T04:46:24+00:00",
+     "top": "politics"
     },
     {
      "cat": "پاکستان",
@@ -355,32 +390,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c8vggk3465k1o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T03:43:15+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "لاہور ایئرپورٹ پر 3 ماہ کے لیے طیاروں کی پارکنگ پر پابندیاں عائد",
-     "s": "تعمیراتی کام کے دوران لاہور ایئرپورٹ پر طیاروں کی طویل دورانیے کی پارکنگ کی بھی اجازت نہیں ہوگی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851658/restrictions-imposed-on-aircraft-parking-at-lahore-airport-for-three-months-2851658",
-     "date": "2026-12-29T03:35:47+00:00"
-    },
-    {
-     "cat": "سیاست",
-     "t": "پی ٹی آئی رہنما عبداللہ طاہر قتل کیس کے 4 مبینہ ملزمان مبینہ پولیس مقابلے میں ہلاک",
-     "s": "سی سی ڈی نے ہلاکتوں کی رپورٹ لاہور ہائیکورٹ میں پیش کردی، عدالت نے بازیابی کی درخواست نمٹادی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851656/four-suspects-in-pti-leader-abdullah-tahirs-murder-case-killed-in-alleged-police-encounter-2851656",
-     "date": "2026-12-29T03:17:36+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "پشاور میں پولیس چوکی سپین ویلا پر دہشت گردوں کا حملہ ناکام، 2 اہلکار زخمی",
-     "s": "اہلکاروں نے فوری جوابی کارروائی کی۔ پولیس کی مزاحمت کے بعد حملہ آور فرار ہوگئے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851652/terrorist-attack-on-police-checkpost-foiled-in-peshawar-two-officers-injured-2851652",
-     "date": "2026-12-29T02:58:54+00:00",
-     "top": "terror"
     },
     {
      "cat": "سیاست",
@@ -412,6 +421,14 @@
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Pakistan’s Citi Pharma to venture into AI, IT services",
+     "s": "Citi Pharma Limited, a Pakistani pharmaceutical company, has obtained shareholders’ approval to expand its business scope to include information technology, AI and digital technology-related activities, allowing the pharmaceutical company to offer technology-based products and services to other businesses. The Lahore-based pharma company disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Tuesday, adding that the approval was granted through a special resolution at the company’s Extraordinary General Meeting (EGM). The company’s management informed the members that the company was…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455829/pakistans-citi-pharma-to-venture-into-ai-it-services",
+     "date": "2026-12-29T10:27:58+00:00"
+    },
     {
      "cat": "Business",
      "t": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
@@ -522,22 +539,6 @@
      "date": "2026-12-29T04:33:30+00:00"
     },
     {
-     "cat": "کاروبار",
-     "t": "صنعتی شعبے کے لیے بڑی خوشخبری، وزیراعظم آج بجلی سستی کرنے کا اعلان کریں گے",
-     "s": "بجلی سستی کرنے کا مقصد صنعتی پیداواری لاگت کم اور برآمدات میں اضافہ کرنا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851654/good-news-for-industrial-sector-as-pm-to-announce-electricity-price-cut-today-2851654",
-     "date": "2026-12-29T03:09:55+00:00"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "نیشنل بینک اسٹیڈیم کراچی کی تعمیر نو اور اپ گریڈیشن کا عمل تیزی سے جاری",
-     "s": "پانچ ارب 60 کروڑ روپے کی لاگت سے اسٹیڈیم کا تعمیراتی کام 23 مارچ 2027 سے قبل مکمل ہونے کا امکان",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851653/national-bank-stadium-karachi-upgradation-2851653",
-     "date": "2026-12-29T03:01:11+00:00"
-    },
-    {
      "cat": "سلامتی",
      "t": "2026 میں پاکستان نے امریکہ اور ایران میں جنگ بندی کیسے ممکن بنائی؟",
      "s": "28 فروری 2026 کو امریکہ اور اسرائیل کے ایران پر حملوں کے بعد مشرق وسطیٰ ایک نئی جنگ کی لپیٹ میں آ گیا۔ تہران نے جوابی کارروائی کرتے ہوئے اسرائیل اور خلیجی خطے میں امریکی فوجی اڈوں کو نشانہ بنایا، جبکہ آبنائے ہرمز میں جہازرانی متاثر ہونے سے عالمی تیل کی ترسیل اور معیشت پر بھی دباؤ بڑھنے لگا۔ تقریباً 40 روز تک جاری رہنے والی اس لڑائی کو روکنے کے لیے کئی سفارتی کوششیں ہوئیں، جن میں پاکستان نے اہم کردار ادا کیا۔ اسلام آباد نے نہ صرف دونوں ملکوں کو مذاکرات کی میز پر لانے کی کوشش کی بلکہ اپریل میں دو ہفتوں کی جنگ بندی ممکن بنانے اور بعد ازاں جون میں 14 نکاتی مفاہمتی یادداشت طے کروانے میں بھی ثالثی کی۔ تاہم، سال 2026…",
@@ -559,6 +560,39 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Health",
+     "t": "Shaukat Khanum cancer hospital inaugurated in Karachi",
+     "s": "The Shaukat Khanum Memorial Cancer Hospital and Research Centre was inaugurated at DHA City Karachi on Tuesday, with patient diagnosis and treatment services scheduled to begin on December 30. Cancer survivor Wajiha Masood Khan, who belongs to Hyderabad and received treatment at the hospital’s Lahore facility, inaugurated the Karachi centre by cutting the ribbon alongside Chief Executive Officer Dr Faisal Sultan and Chief Medical Officer Dr Aasim Yusuf. Another cancer survivor, Abdul Wali from Mirpurkhas, unveiled the hospital’s Founding Donors Wall at the ceremony, which was attended by donors, hospital…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455830/shaukat-khanum-cancer-hospital-inaugurated-in-karachi",
+     "date": "2026-12-29T10:49:06+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "Science",
+     "t": "New cell-level mapping links mitochondrial shape changes to gene expression",
+     "s": "Mitochondria—the well-known powerhouses of the cell—can show variations in their size and shape under disease-induced stress. Researchers at Nagoya University in Japan have developed a new method that links mitochondrial shape with gene expression in the same individual human neural cells, paving the way for enhanced identification of disease-associated cellular changes.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-cell-links-mitochondrial-gene.html",
+     "date": "2026-12-29T10:00:03+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Exposure to climate extremes could soar in fast-growing cities as climate change and urban growth collide",
+     "s": "Climate change and fast-growing urban populations could combine to expose city dwellers to far more extreme heat and extreme rainfall by 2100, with cities in Asia and Africa facing the heaviest burdens, according to a new article published in Frontiers in Science.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html",
+     "date": "2026-12-29T10:00:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "2026 revisited: The year AI showed its potential — to do harm",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054558/2026-revisited-the-year-ai-showed-its-potential-to-do-harm",
+     "date": "2026-12-29T09:51:30+00:00"
+    },
     {
      "cat": "Science",
      "t": "Trump calls Taiwan part of China in social media post",
@@ -591,14 +625,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054546/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
      "date": "2026-12-29T08:32:05+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Japan's Nikkei rises as tech shares follow US chip stocks higher",
-     "s": "TOKYO: Japan’s Nikkei share average rose on Tuesday , led by a rally in AI-linked stocks following gains for US peers overnight, with investors largely looking past US military strikes on Cuba. The Nikkei climbed 0.7% to 60,373.76 by 0123 GMT. The broader Topix added 0.5% to 3,934.58. All of the Nikkei’s top five performers were tech shares, and tech was by far the best performing sector with a 0.9% advance. Data centre equipment makers Minebea Mitsumi and Furukawa Electric were the index’s biggest percentage risers, up 4.6% and 4.3%, respectively. Among heavyweights, chip-sector equipment makers Advantest and…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455808/japans-nikkei-rises-as-tech-shares-follow-us-chip-stocks-higher",
-     "date": "2026-12-29T08:23:06+00:00"
     },
     {
      "cat": "Science",
@@ -642,38 +668,30 @@
     },
     {
      "cat": "Science",
-     "t": "The Double Cluster in Perseus isn't a true binary after all",
-     "s": "For decades before the Gaia era, the Double Cluster in Perseus—h and χ Persei (NGC 869 and NGC 884)—was the only known example of a binary open cluster. If you look up between Perseus and Cassiopeia on a clear, dark night, you can see them side by side. For a long time, they looked like cosmic twins: similar ages, shared sky positions and comparable motions, making them a magnet for observers and astronomers.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-cluster-perseus-isnt-true-binary.html",
-     "date": "2026-12-28T22:40:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Blending storm motion and deep learning to improve short-term rain forecasts for flood-prone basins",
-     "s": "When intense rain falls on steep mountain terrain, the water reaches the river fast, and a rain forecast that misplaces or mistimes a storm can soon become a wrong flood forecast. South Korea knows this problem well. The 2020 summer monsoon lasted a record 54 days, and severe flooding during the 2023 monsoon season caused 47 deaths.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-blending-storm-motion-deep-short.html",
-     "date": "2026-12-28T21:20:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Trump's attempts to prop up coal aren't working",
      "s": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
      "date": "2026-12-28T21:06:04+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Scientists turned fish cells into lasers",
-     "s": "No word on whether the fish were ill-tempered, before or after the lasers.",
-     "src": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-     "date": "2026-12-28T19:35:02+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "برطانیہ کا کیوبا پر امریکی حملے کی حمایت کرنے سے انکار: ’ایسے کوئی شواہد نہیں دیکھے جو اسے جائز ثابت کریں‘",
+     "s": "برطانیہ کے وزیرِ خارجہ ایڈ ملی بینڈ نے کہا ہے کہ برطانوی حکومت کیوبا کے خلاف امریکہ کی فوجی کارروائی کی حمایت نہیں کر سکتی کیونکہ برطانیہ نے اب تک ایسے کوئی شواہد نہیں دیکھے جو اس بات کا جواز فراہم کرتے ہوں کہ یہ فوجی کارروائی بین الاقوامی قانون کے تحت جائز تھی۔ ادھر چین کی وزارت خارجہ نے امریکہ سے مطالبہ کیا ہے کہ وہ کیوبا کے خلاف فوجی کارروائی ’فوری طور پر بند کرے‘ اور ’ہر قسم کے جبر اور دباؤ‘ کا سلسلہ روک دے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T10:54:08.929563+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "شیخ حسینہ کی بنگلہ دیش واپسی کی ’منصوبہ بندی‘ میں انڈین کردار پر ڈھاکہ کو تشویش",
+     "s": "بنگلہ دیش نے منگل کو کہا ہے کہ ملک کی معزول وزیراعظم شیخ حسینہ واجد کی سرحد پر ’سوچی سمجھی منصوبہ بندی‘ کے تحت آمد میں ممکنہ طور پر ان کے میزبان ملک انڈیا نے سہولت فراہم کی۔ ساتھ ہی ڈھاکہ نے خبردار کیا ہے کہ اس واقعے سے دونوں ملکوں کے پہلے سے کشیدہ تعلقات مزید متاثر ہو سکتے ہیں۔ شیخ حسینہ واجد، جن کی حکومت 2024 میں طلبہ کی قیادت میں ہونے والی بغاوت کے بعد ختم کر دی گئی تھی اور جس کے بعد وہ انڈیا فرار ہو گئی تھیں، نے مظاہرین کے خلاف مہلک کریک ڈاؤن کے مقدمے میں سزائے موت سنائے جانے کے باوجود اعلان کیا تھا کہ وہ رواں ماہ بنگلہ دیش واپس آئیں گی۔ وہ پیر کو بیناپول-پیٹراپول سرحد کے انڈین حصے پر پہنچیں، جہاں دو سال میں…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189416",
+     "date": "2026-12-29T08:25:55+00:00"
+    },
     {
      "cat": "سائنس",
      "t": "کیوبا پر امریکی حملے کے خلاف سلامتی کونسل کا ہنگامی اجلاس آج",
@@ -681,14 +699,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189409",
      "date": "2026-12-29T03:47:06+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "پاکستان: بیرون ملک سفر پر روانگی سے قبل امیگریشن کی سہولت",
-     "s": "پاکستان نے پہلی مرتبہ بیرون ملک سفر کرنے والے مسافروں کے لیے روانگی سے قبل امیگریشن کا نظام متعارف کرانے کا فیصلہ کیا ہے۔ وزارت داخلہ نے پیر کو بتایا کہ اس پروگرام کا نفاذ یکم جنوری، 2027 سے ہو گا۔ وفاقی تحقیقاتی ادارے (ایف آئی اے) کے مطابق گذشتہ سال ملک بھر کے ہوائی اڈوں سے 66 ہزار سے زائد مسافروں کو بیرون ملک جانے سے روک دیا گیا تھا۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں 2024 میں بھی پاکستان کے 35 ہزار مسافروں کو آف لوڈ کیا گیا۔ ایف آئی اے حکام کا کہنا تھا کہ آف لوڈنگ میں اضافے کا مقصد جعلی طریقوں سے بیرون ملک بھیجنے والے گروہوں کے خلاف کارروائی کرنا ہے۔ تاہم، گذشتہ سال متعدد پاکستانی شہریوں نے شکایت…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189407",
-     "date": "2026-12-28T13:48:12+00:00"
     },
     {
      "cat": "سائنس",
