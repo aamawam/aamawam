@@ -1,31 +1,15 @@
 {
- "updated": "2026-12-28T23:43:06.963273+00:00",
+ "updated": "2026-12-29T01:49:41.899512+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Taiwan crisis could force rare-earth rationing in Japan: Nikkei panel",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/taiwan-tensions/taiwan-crisis-could-force-rare-earth-rationing-in-japan-nikkei-panel",
-     "date": "2026-12-28T23:42:29.296400+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "China's local SOE bond yields near two-year high",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-s-local-soe-bond-yields-near-two-year-high",
-     "date": "2026-12-28T23:42:29.295986+00:00"
-    },
     {
      "cat": "World",
      "t": "US to relax rules on weapons exports to Japan, South Korea",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
-     "date": "2026-12-28T23:42:29.295494+00:00"
+     "date": "2026-12-29T01:49:02.119918+00:00"
     },
     {
      "cat": "World",
@@ -33,71 +17,63 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet",
-     "date": "2026-12-28T23:42:29.294987+00:00"
+     "date": "2026-12-29T01:49:02.119353+00:00"
     },
     {
      "cat": "World",
-     "t": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+     "t": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country",
+     "date": "2026-12-29T01:49:02.118796+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US goods trade deficit hits record on AI-led imports surge",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
+     "date": "2026-12-29T01:49:02.118233+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
      "s": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "date": "2026-12-28T23:39:34+00:00"
+     "date": "2026-12-29T01:46:31+00:00"
     },
     {
      "cat": "World",
-     "t": "Palestinian presidency reports 110 deaths since Eisenkot assumed office",
-     "s": "Israel continues settlement expansion and escalation despite pledges by the current government to adopt a different approach from its predecessor, presidency says",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/palestinian-presidency-reports-110-deaths-since-eisenkot-assumed-office/4174092",
-     "date": "2026-12-28T23:22:04+00:00"
+     "t": "Florida man with 12 felony convictions managed to avoid prison. Now he’s accused of killing a mother and child",
+     "s": "Antwan Edwards, whose criminal history includes aggravated assault and robbery with a weapon, is also accused of shooting two other children who managed to escape the December 9 attack",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/florida-antwan-edwards-probation-mother-son-killed-b3109339.html",
+     "date": "2026-12-29T01:30:58+00:00"
     },
     {
      "cat": "World",
-     "t": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-     "s": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-     "date": "2026-12-28T23:12:47+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Protests sweep European cities over US strikes on Cuba",
-     "s": "Trump says strikes targeted military facility and naval shipyard in Havana over alleged weapons program",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/protests-sweep-european-cities-over-us-strikes-on-cuba/4174091",
-     "date": "2026-12-28T23:01:47+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
-     "s": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
-     "date": "2026-12-28T23:01:08+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Slovakia blocks EU27 statement calling for restraint in Cuba",
-     "s": "EU26 urge restraint over Cuba strikes after Slovakia blocks joint statement",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba",
-     "date": "2026-12-28T23:00:52+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Breaking: Jarman Impey named as AFL player missing in Murray River boating accident",
-     "s": "Hawthorn released a statement this morning confirming their player was involved in \"a serious boating accident\" and said the club was supporting his family.",
+     "t": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
+     "s": "Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
-     "date": "2026-12-28T23:00:20+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524",
+     "date": "2026-12-29T01:18:55+00:00"
     },
     {
      "cat": "World",
-     "t": "Are you caught in a relationship comparison trap?",
-     "s": "It's human nature to compare ourselves to others across many parts of our lives, but experts warn it can create relationship problems that weren't there to begin with.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844",
-     "date": "2026-12-28T23:00:00+00:00"
+     "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+     "s": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+     "date": "2026-12-29T01:13:25+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump lambasted by C-SPAN callers who connect dogging Epstein developments to Cuba strikes",
+     "s": "The Monday calls came 11 days after Congress overrode President Trump’s veto to pass the Epstein Files Transparency Act II, forcing the Justice Department to release millions of remaining records",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-epstein-files-strikes-cspan-b3109302.html",
+     "date": "2026-12-29T01:07:05+00:00"
     },
     {
      "cat": "World",
@@ -105,15 +81,39 @@
      "s": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-     "date": "2026-12-28T22:59:24+00:00"
+     "date": "2026-12-29T00:57:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Fight for memorial to honour victims of Australia's worst industrial disaster",
-     "s": "Sixty years after the closure of the deadly Wittenoom asbestos mine, families are fighting for recognition with a dedicated memorial.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472",
-     "date": "2026-12-28T22:58:40+00:00"
+     "t": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+     "s": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+     "date": "2026-12-29T00:56:13+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Death toll in Gaza Strip reaches 75,000, health ministry says",
+     "s": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
+     "date": "2026-12-29T00:47:40+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US strikes on Cuba further disrupt global air traffic",
+     "s": "The world's leading aviation authorities barred commercial flights from Cuban airspace on Monday morning due to the risk of missile fire and anti-aircraft defenses. This disrupted air routes across the Caribbean and deepened the crisis facing Cuba's civil aviation sector.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/economy/article/2026/12/29/us-strikes-on-cuba-further-disrupt-global-air-traffic_6815074_19.html",
+     "date": "2026-12-29T00:46:56+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+     "s": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
+     "src": "NPR World",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+     "date": "2026-12-29T00:44:56+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,7 @@
      "s": "فلوریڈا میں پریس کانفرنس سے خطاب کرتے ہوئے صدر ٹرمپ نے دعویٰ کیا کہ امریکی فوج نے کیوبا کے دارالحکومت ہوانا کی بندرگاہ پر موجود حملہ آور ڈرونز اور دیگر ہتھیاروں کو نشانہ بنایا اور کارروائی میں تمام اہداف تباہ کر دیے گئے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T23:43:04.868108+00:00"
+     "date": "2026-12-29T01:49:38.837663+00:00"
     },
     {
      "cat": "عالمی",
@@ -196,19 +196,45 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189401",
      "date": "2026-12-28T10:45:09+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "بنگلہ دیش داخل نہیں ہونے دیا گیا، بار بار کوشش کروں گی: شیخ حسینہ",
-     "s": "بنگلہ دیش کی معزول وزیراعظم شیخ حسینہ نے پیر کو بتایا کہ انہیں اپنے وطن میں داخل ہونے سے روک دیا گیا لیکن وہ بار بار واپسی کی کوشش کریں گی۔ حیسنہ واجد انڈیا میں مقیم ہیں اور وہاں سے انہوں نے سخت سکیورٹی والے سرحدی راستے سے بنگلہ دیش میں داخل ہونے کی کوشش کی۔ شیخ حسینہ نے سرحد عبور کرنے میں ناکامی کے بعد کہا کہ ’بنگلہ دیش میرا ملک ہے، لیکن وہاں کی غیر قانونی حکومت نے مجھے جانے کی اجازت نہیں دی۔ انہوں نے دروازہ بند کر دیا اور مجھے نہیں معلوم کہ ایسا کیوں کیا گیا۔‘ جب ان سے پوچھا گیا کہ ان کا آئندہ کا لائح عمل کیا ہو گا تو شیخ حسینہ واجد نے کہا کہ ’میں بار بار کوشش کروں گی۔‘ وہ گالف کارٹ میں سوار ہو کر سرحد کی زیرو…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189397",
-     "date": "2026-12-28T04:39:49+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Over 67pc work on Islamabad Expressway Road completed",
+     "s": "ISLAMABAD: More than 67 percent of construction work on the Islamabad Expressway Service Road (East), stretching approximately 8.5 kilometres from Faizabad to Gulberg, has been completed, according to the Capital Development Authority (CDA). The project comprises a three-lane dual carriageway, with construction continuing at multiple sections around the clock. Asphalt laying has begun on some sections, while earthworks, subgrade, base and sub-base works remain underway on both carriageways. The authority said piling, slab and retaining wall works of the underpass had been completed, with its top slab already…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455715/over-67pc-work-on-islamabad-expressway-road-completed",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Sindh governor congratulates newly-elected KPC team",
+     "s": "KARACHI: Sindh Governor Syed Muhammad Nehal Hashmi has congratulated the newly-elected office-bearers of the Karachi Press Club on their success in the club’s annual elections for the year 2027. In a statement, the governor congratulated Mazhar Abbas on his election as president, Saeed Sarbazi as vice president, Muhammad Munsif as treasurer, Muhammad Aslam Khan as secretary and Farooq Sami as joint secretary. He also felicitated the newly-elected governing body members Shazia Hasan, Shima Siddiqui, Khalil Ahmed, Salahuddin Abbasi, Riaz Sohail, Liaquat Mughal and Rashid Ali Khan. The governor acknowledged the…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455733/sindh-governor-congratulates-newly-elected-kpc-team",
+     "date": "2026-12-29T00:12:13+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Creation of new provinces: MQM-P claims urban areas of Sindh want ‘separate province’",
+     "s": "KARACHI: Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui has criticised President Asif Ali Zardari over his opposition to the creation of new provinces in Sindh, insisting that people in urban areas want a separate province. Dr Khalid Maqbool Siddiqui while calling for separate referendums in urban and rural Sindh on the creation of new provinces, claimed that the people in urban cities 100 percent want a separate province. Addressing a news conference alongside senior party leader Farooq Sattar in Karachi on Monday, Siddiqui strongly criticised President Asif Ali Zardari’s recent…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455734/creation-of-new-provinces-mqm-p-claims-urban-areas-of-sindh-want-separate-province",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
+    {
+     "cat": "Water",
+     "t": "KWSC upgrades nine pumping stations, installs 75,000 manhole covers",
+     "s": "KARACHI: The Karachi Water and Sewerage Corporation completed many infrastructure development projects in 2026, focusing on improving the city’s water supply and sewerage systems, upgrading pumping facilities and strengthening public safety. The projects included the rehabilitation and modernisation of nine pumping stations, replacement of major water transmission pipelines at Dhabeji and Pipri, installation of new water and sewerage lines and the placement of 75,000 manhole covers across the city. According to a KWSC spokesperson, nine pumping stations were upgraded in Saddar, Keamari, Metroville,…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455735/kwsc-upgrades-nine-pumping-stations-installs-75000-manhole-covers",
+     "date": "2026-12-29T00:12:13+00:00",
+     "top": "water"
+    },
     {
      "cat": "Pakistan",
      "t": "Committee to Protect Journalists urges Pakistan to allow reopening of Al Jazeera's Islamabad bureau",
@@ -235,15 +261,6 @@
      "date": "2026-12-28T17:32:51+00:00"
     },
     {
-     "cat": "Fuel",
-     "t": "Petrol, diesel prices remain unchanged",
-     "s": "Pakistan government kept the petrol and diesel prices unchanged at Rs305 per litre and Rs314 per litre, respectively, for Tuesday, December 29, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Monday, saying they were determined under the petroleum products pricing mechanism approved by the federal government. The revised prices will remain effective for Tuesday, December 29, 2026. In the previous review on Thursday, the government increased the price of petrol by Rs2 to Rs305 per litre and kept the diesel rate unchanged at Rs314 per litre. Globally, oil prices…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455674/petrol-diesel-prices-remain-unchanged",
-     "date": "2026-12-28T17:08:59+00:00",
-     "top": "fuel"
-    },
-    {
      "cat": "Security",
      "t": "Counter-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks",
      "s": "Responding to remarks by the Afghan Taliban’s acting foreign minister, the Foreign Office (FO) stressed on Monday that Kabul’s assurances of counter-terrorism efforts must translate into concrete action. The two countries have been locked in a cycle of cross-border attacks since late last year, with trade and travel also disrupted. A truce was negotiated in Qatar’s capital Doha in October 2025, but soon collapsed. In an interview published on Sunday, Taliban For­­eign Minister Amir Khan Muttaqi told Al Jazeera that Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but…",
@@ -260,15 +277,6 @@
      "url": "https://tribune.com.pk/story/2647868/show-some-moral-courage-musadik-malik-tells-tipu-usman-to-talk-yourself-and-clear-air-on-uk-visit",
      "date": "2026-12-28T15:03:02+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Fuel",
-     "t": "Bilawal demands 50% share in petroleum levy revenue for provinces",
-     "s": "Pakistan Peoples Party (PPP) Chairman Bilawal Bhutto Zardari on Monday demanded that the federal government transfer 50% of the revenue collected through the petroleum levy to provinces, criticising the Centre for introducing additional levies while withholding provincial funds. Addressing the groundbreaking ceremony of a new Sindh Institute of Urology and Transplantation (SIUT) facility in Larkana, Bilawal said the federal government was retaining the entire proceeds of the petroleum levy and was now introducing gas and climate levies. He questioned the Centre’s demand for a share in provincial resources when…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455661/bilawal-demands-50-share-in-petroleum-levy-revenue-for-provinces",
-     "date": "2026-12-28T14:04:25+00:00",
-     "top": "fuel"
     },
     {
      "cat": "Security",
@@ -299,38 +307,38 @@
    ],
    "ur": [
     {
+     "cat": "پانی",
+     "t": "بلوچستان میں خون جما دینے والی سردی، درجہ حرارت منفی 10 ڈگری تک گر گیا",
+     "s": "شدید سردی کے باعث گھروں کی پانی کی ٹنکیوں اور پائپ لائنوں میں پانی جم گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851612/bone-chilling-cold-in-balochistan-temperatures-drop-to-minus-10-degrees-2851612",
+     "date": "2026-12-28T20:15:00+00:00",
+     "top": "water"
+    },
+    {
+     "cat": "پانی",
+     "t": "کراچی، پاپوش نگر میں پانی کی لائن پھٹ گئی، ہزاروں گیلن پانی سڑکوں پر بہنے لگا",
+     "s": "تاحال پانی کی فراہمی بند نہیں کی جاسکی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851611/a-water-line-burst-in-paposh-nagar-karachi-causing-thousands-of-gallons-of-water-to-flow-onto-the-streets-2851611",
+     "date": "2026-12-28T20:08:35+00:00",
+     "top": "water"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "کراچی، دو مقامات پر آتشزدگی، کنٹینر اور لکڑی کی دکان میں لگی آگ پر قابو پالیا گیا",
+     "s": "ابتدائی طور پر کنٹینر اور دکان میں لگنے والی آگ کی وجوہات معلوم نہ ہو سکی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851610/karachi-fires-at-two-locationsin-a-container-and-a-timber-shophave-been-brought-under-control-2851610",
+     "date": "2026-12-28T19:03:15+00:00"
+    },
+    {
      "cat": "پاکستان",
      "t": "کراچی پولیس کے لیے 2026 قربانیوں اور شہادتوں کا سال بن گیا",
      "s": "متعدد پولیس اہلکار اور شہید ایس ایچ او کی اہلیہ بھی زخمی ہوگئیں",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851609/for-the-karachi-police-2026-became-a-year-of-sacrifices-and-martyrdoms-2851609",
      "date": "2026-12-28T18:11:27+00:00"
-    },
-    {
-     "cat": "صحت",
-     "t": "لاہور، عوامی مقامات پر ہیلمٹ محفوظ رکھنے کی سہولیات کا فقدان",
-     "s": "پارکوں، شاپنگ مالز اور اسپتالوں میں ہیلمٹ جمع کرانے کا نظام نہ ہونے سے شہری پریشان",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851605/lack-of-facilities-to-store-helmets-in-public-places-in-lahore-2851605",
-     "date": "2026-12-28T17:41:01+00:00",
-     "top": "health"
-    },
-    {
-     "cat": "سیاست",
-     "t": "پنجاب اسمبلی، تین سال میں قانون سازی کی ڈبل سنچری",
-     "s": "مجموعی237 بلز میں158 سرکاری، 79نجی بل شامل، 207 کی منظوری دی گئی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851602/punjab-assembly-double-century-of-legislation-in-three-years-2851602",
-     "date": "2026-12-28T16:27:48+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "گلوبل ہنگر انڈیکس، 16.1 فیصد پاکستانی غذائی قلت کا شکار",
-     "s": "122ملکوں میں پاکستان کا 106ویں نمبر، بچوں میں غذائی قلت تشویشناک قرار",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851599/global-hunger-index-161-of-pakistanis-suffer-from-undernourishment-2851599",
-     "date": "2026-12-28T16:04:05+00:00"
     },
     {
      "cat": "پانی",
@@ -407,6 +415,30 @@
   "business": {
    "en": [
     {
+     "cat": "Business",
+     "t": "SECP directs TRG to hold overdue AGMs within 45 days",
+     "s": "ISLAMABAD: In a move to enforce corporate governance requirements and protect shareholders’ rights, the Securities and Exchange Commission of Pakistan (SECP) has directed TRG Pakistan Limited and its Board of Directors to hold five overdue Annual General Meetings (AGMs) within 45 days. The direction, issued under Section 147 (1) of the Companies Act, 2017, requires the Pakistan Stock Exchange-listed company to hold its outstanding AGMs for the financial years 2022, 2023, 2024, 2025 and 2026. TRG Pakistan last held its AGM on October 28, 2021. Its subsequent AGM, scheduled for October 25, 2022, was postponed…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455716/secp-directs-trg-to-hold-overdue-agms-within-45-days",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Russian oil exports beyond China, India remain limited in 2026",
+     "s": "RUSSIA: Russian crude oil exports to markets outside its two biggest buyers, China and India, remained limited in 2026 as strong demand from Beijing and New Delhi and legal and financing hurdles constrained shipments, traders said and LSEG data showed . China and India are on track for record Russian oil imports this year, filling supply gaps caused by the Iran war, Reuters reported. The two states account for some 80 percent of Russian oil exports by sea, according to LSEG data. The concentration of Russian crude flows among its two largest customers has limited Moscow’s ability to develop alternative export…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Pakistan Cables adopts 500 mangroves at Clifton Urban Forest",
+     "s": "KARACHI: Following the successful completion of its nationwide electrical safety campaign, Pakistan Cables has announced the adoption of 500 mature mangroves at the Clifton Urban Forest, Karachi. The step offsets the 3.9 tonnes (3,922 kg) of carbon emissions generated by the campaign’s market activation across Pakistan’s top 10 cities. The Company’s public service campaign, “Safety Par Why Compromise?”, was led by Safety Express, the industry’s first mobile learning unit for electrical and fire safety. Travelling by road from Karachi to Peshawar, it trained more than 1,600 electricians and dealers in electrical…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455739/pakistan-cables-adopts-500-mangroves-at-clifton-urban-forest",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
+    {
      "cat": "Security",
      "t": "Islamabad CTD to be designated investigating agency in money laundering cases",
      "s": "ISLAMABAD: The National Executive Committee (NEC) on Anti-Money Laundering and Countering the Financing of Terrorism (AML-CFT) on Monday approved the designation of the Islamabad Counter-Terrorism Department (CTD) as an investigating and prosecuting agency under the Anti-Money Laundering Act 2010 . According to a statement , the meeting, chaired by Finance Minister Muhammad Aurangzeb, also deferred the approval of the proposed Modern Investigative Techniques Rules 2025, pending legal vetting by the Law and Justice Division. The meeting was attended by the chairman of the National AML/CFT Authority, the director…",
@@ -417,27 +449,11 @@
     },
     {
      "cat": "Business",
-     "t": "Several countries urge citizens to stock up on food, cash amid rising cyberattacks: report",
-     "s": "Several foreign governments are increasingly viewing cyberattacks as civil emergencies, following a rise in incidents that have disrupted essential food supply chains and payment services, according to a report by The Straits Times. Canada, New Zealand and the United Kingdom have urged residents to maintain emergency food supplies and keep cash reserves on hand in preparation for potential disruptions. Authorities worldwide are encouraging citizens to remain prepared, cautioning that advances in artificial intelligence could lead to more frequent and increasingly sophisticated cyberattacks. Meanwhile, retail and…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455675/several-countries-urge-citizens-to-stock-up-on-food-cash-amid-rising-cyberattacks-report",
-     "date": "2026-12-28T18:36:53+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "Govt keeps petrol, diesel rates unchanged",
      "s": "& · ● ●",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054376/govt-keeps-petrol-diesel-rates-unchanged",
      "date": "2026-12-28T17:00:06+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "ECC approves Rs129bn to clear power sector circular debt, Rs1.5bn for digital learning",
-     "s": "The Economic Coordination Committee (ECC) of the Cabinet on Monday approved a Technical Supplementary Grant (TSG) of Rs129 billion, primarily aimed at clearing the existing stock of circular debt in the power sector. The decision was taken during a meeting of the ECC chaired by Federal Minister for Finance and Revenue Muhammad Aurangzeb, according to a statement issued by the Finance Division. The amount will be provided from the existing budgetary allocation and will help reduce financing costs arising from delayed payments. The measure will also support the government’s ongoing power sector reforms aimed at…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455665/ecc-approves-rs129bn-to-clear-power-sector-circular-debt-rs15bn-for-digital-learning",
-     "date": "2026-12-28T16:57:59+00:00"
     },
     {
      "cat": "Politics",
@@ -447,22 +463,6 @@
      "url": "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning",
      "date": "2026-12-28T14:24:44+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Business",
-     "t": "Standard Chartered hit by second online banking outage this month across Asia, Africa",
-     "s": "Standard Chartered, said on Monday it was experiencing technical difficulties that were affecting access to online and mobile banking services across markets including Singapore, Hong Kong, Malaysia and Kenya. The London-based lender in a statement said that its investigations so far had found that the issue was not cybersecurity-related. Standard Chartered said on its Singapore and Malaysia Facebook pages that it was experiencing service disruptions, with online and mobile banking unavailable in Malaysia. In Hong Kong, the bank said several affected banking services had been restored after technical issues…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455663/standard-chartered-hit-by-second-online-banking-outage-this-month-across-asia-africa",
-     "date": "2026-12-28T14:12:58+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects",
-     "s": "Gulf stocks closed mixed on Monday as investors weighed the possibility of a US-Iran diplomatic breakthrough against escalating maritime security concerns and persistent friction between Saudi Arabia and the Houthis. Dubai’s main share index advanced 1.2%, with sharia-compliant lender Dubai Islamic Bank (DIB) jumping 5.8% and top lender Emirates NBD (ENBD) rising 2.2%. ENBD is set to acquire the Investment Corporation of Dubai’s (ICD) 18.9% stake in DIB through an all-share deal that will lift its pro forma holding in DIB to about 51.4% and raise ICD’s stake in ENBD to 45.0%. In Abu Dhabi, the index gained 0.4%.…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455662/gulf-stocks-mixed-as-investors-weigh-us-iran-breakthrough-prospects",
-     "date": "2026-12-28T14:09:28+00:00"
     },
     {
      "cat": "Business",
@@ -507,6 +507,15 @@
    ],
    "ur": [
     {
+     "cat": "توانائی",
+     "t": "بلوچستان کے کان کنی والے علاقوں میں ’پلورل پولیسنگ‘",
+     "s": "بلوچستان معدنی وسائل کے اعتبار سے پاکستان کے اہم ترین خطوں میں شمار ہوتا ہے۔ تانبا، سونا، کوئلہ، قدرتی گیس اور دیگر ذخائر صوبے کی قومی معیشت کے لیے غیر معمولی اہمیت بڑھاتے ہیں۔ ریکوڈک اور سیندک اس کی نمایاں مثالیں ہیں۔ تاہم ان منصوبوں کی کامیابی صرف سرمایہ کاری اور پیداوار سے وابستہ نہیں، اس کا انحصار امن، مقامی آبادی کے اعتماد، شفاف انتظام اور مؤثر سکیورٹی گورننس پر بھی ہے۔ سیاسی محرومی، وسائل کی تقسیم، نمائندگی، لاپتہ افراد اور بنیادی سہولتوں سے متعلق شکایات نے ریاست اور بعض مقامی آبادیوں کے درمیان اعتماد کے بحران کو بظاہر گہرا کیا ہے۔ اس لیے کان کنی کے علاقوں میں سکیورٹی کو وسیع سماجی، سیاسی اور ادارہ جاتی…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189400",
+     "date": "2026-12-29T01:30:04+00:00",
+     "top": "utility"
+    },
+    {
      "cat": "کاروبار",
      "t": "قائد آباد موبائل مارکیٹ پر پولیس چھاپہ، ہوائی فائرنگ سے راہگیر زخمی، دکانداروں کا احتجاج",
      "s": "فائرنگ سے 20 سالہ راہگیر غفار زخمی ہوگیا",
@@ -527,6 +536,31 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+     "s": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+     "src": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T01:44:59+00:00"
+    },
+    {
+     "cat": "Health",
+     "t": "UHS partners with Neudym for AI-driven digital transformation",
+     "s": "LAHORE: The University of Health Sciences (UHS) has embarked on a comprehensive programme of institutional modernisation, combining artificial intelligence-driven digital transformation with a complete review and restructuring of its organisational structure. In a major step towards technological advancement, UHS has signed a Letter of Understanding (LoU) with Neudym (Private) Limited for strategic cooperation in information technology services, software development and artificial intelligence projects. The agreement was signed by UHS Vice Chancellor Maj Gen (Retd) Prof Dr Sohail Sabir and Neudym Chief Executive…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455717/uhs-partners-with-neudym-for-ai-driven-digital-transformation",
+     "date": "2026-12-29T00:12:13+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "Science",
+     "t": "UMT offers AI training to NAB officers",
+     "s": "LAHORE: University of Management and Technology (UMT) President Ibrahim Hasan Murad has offered specialised training in Artificial Intelligence (AI), data management and financial management to officers of the National Accountability Bureau (NAB), announcing that UMT has designed an eight-week training programme to enhance their professional capabilities and equip them with modern digital skills. Speaking with a NAB delegation on Monday, Murad also offered UMT’s technical and academic support to develop an AI policy for the accountability watchdog. Discussions focused on the application of emerging technologies…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455718/umt-offers-ai-training-to-nab-officers",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
     {
      "cat": "Science",
      "t": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
@@ -600,15 +634,6 @@
      "date": "2026-12-28T16:53:48+00:00"
     },
     {
-     "cat": "Prices",
-     "t": "Gold, dollars, and Pakistan's external resilience",
-     "s": "As 2026 draws to a close, the behaviour of gold presents an interesting economic contradiction. Despite an unresolved conflict in the Middle East, elevated energy prices and persistent inflationary pressures, the precious metal remains approximately 35% below its January peak of nearly $5,600 an ounce. Gold was trading around $3,650 on Dec 24, while Brent crude remained above $90 a barrel. Even the recent recovery in technology stocks has failed to restore gold’s earlier valuations. What explains the considerable decline of an asset traditionally regarded as a safe haven, and what does its behaviour reveal about…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455669/gold-dollars-and-pakistans-external-resilience",
-     "date": "2026-12-28T16:13:36+00:00",
-     "top": "prices"
-    },
-    {
      "cat": "Science",
      "t": "A common mineral may hold the key to shutting down gut inflammation",
      "s": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
@@ -623,25 +648,17 @@
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
      "date": "2026-12-28T15:13:05+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "'Fireball' meteor shower to end the year and start 2027",
-     "s": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T14:16:14+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
-     "s": "As AI makes it easier for hackers to identify vulnerabilities and carry out attacks, financial firms are facing mounting pressure to protect their customers in what industry insiders describe as a near-continuous battle. For US consumers, the stakes include sensitive personal data, access to digital financial services and, potentially, their money, although multiple layers of safeguards protect their funds. Why is there a surge in cyberattacks? The rapid development of artificial intelligence has given hackers tools to identify and exploit weaknesses in software and computer systems. Older systems, particularly…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455658/as-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers",
-     "date": "2026-12-28T13:19:57+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "اقوام متحدہ نے کیوبا پر امریکی حملے کو عالمی قوانین کی خلاف ورزی قرار دے دیا",
+     "s": "فوری طور پر کشیدگی کم کرنے کے اقدامات کریں، سیکریٹری جنرل انتونیو گوتریس",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851613/the-united-nations-has-termed-the-us-attack-on-cuba-a-violation-of-international-law-2851613",
+     "date": "2026-12-28T20:31:21+00:00"
+    },
     {
      "cat": "سائنس",
      "t": "پاکستان: پہلی مرتبہ بیرون ملک جانے والوں کے لیے روانگی سے قبل امیگریشن کی سہولت",
@@ -696,6 +713,22 @@
    "en": [
     {
      "cat": "Agriculture",
+     "t": "12 Dog Breeds That Earn Their Keep on a Homestead",
+     "s": "Every homestead is different. While many dog breeds can cross over and do different jobs, many are specifically bred for certain circumstances. Whether you need a herding dog, or a livestock guardian, here are 12 dog breeds that will earn their keep on your homestead. The post 12 Dog Breeds That Earn Their Keep on a Homestead appeared first on Modern Farmer .",
+     "src": "Modern Farmer",
+     "url": "https://modernfarmer.com/2026/12/homestead-dog-breeds/",
+     "date": "2026-12-29T00:50:31+00:00"
+    },
+    {
+     "cat": "Agriculture",
+     "t": "SAU, SWAT’s ADU sign accord to assess flood risks in Sindh",
+     "s": "HYDERABAD: Sindh Agriculture University (SAU), Tandojam, and the Agriculture Delivery Unit (ADU) of the Sindh Water and Agriculture Transformation (SWAT) Project, Government of Sindh, have signed a consultancy services agreement to conduct an impact study of the Flood Emergency Response Component (FERC), with a focus on generating scientific data and recommendations to help assess potential flood risks, rainfall patterns and drainage challenges in Sindh. The study will examine the impacts, challenges and improvement opportunities associated with FERC through technical assessments, field investigations and…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455738/sau-swats-adu-sign-accord-to-assess-flood-risks-in-sindh",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
+    {
+     "cat": "Agriculture",
      "t": "9 Things to Do With Your Christmas Tree After the Holidays",
      "s": "Pity the poor evergreen, which rarely gets to see the inside of anyone's house except for a few short weeks in December. But alas, Christmas has passed, and you still have your Christmas tree in your house. Here's 9 things you can do with it once the holidays are over. The post 9 Things to Do With Your Christmas Tree After the Holidays appeared first on Modern Farmer .",
      "src": "Modern Farmer",
@@ -724,6 +757,14 @@
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "Motorcycle driving licences: ITP ends 42-day learner period requirement",
+     "s": "ISLAMABAD: The Islamabad Traffic Police (ITP) ended the mandatory 42-day learning-period wait for motorcycle driving licences on Monday, letting residents obtain them in a single day after passing the test. Kainat Azhar Khan, Chief Traffic Officer (CTO) of Islamabad, said in a video statement that the facility had been extended to all residents of the federal capital following an encouraging response to an earlier initiative for students. “Students had previously been allowed to secure motorcycle licences by taking the driving test on the spot without waiting for 42 days after getting a learner’s permit,” she…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455714/motorcycle-driving-licences-itp-ends-42-day-learner-period-requirement",
+     "date": "2026-12-29T00:12:13+00:00"
+    },
     {
      "cat": "Education",
      "t": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
