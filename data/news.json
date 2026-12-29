@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:57:40.940969+00:00",
+ "updated": "2026-12-29T09:54:32.293778+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-rare-earth-exports-to-japan-drop-45-nearly-1-year-after-new-curbs",
-     "date": "2026-12-29T08:57:02.110175+00:00"
+     "date": "2026-12-29T09:53:53.514690+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-positive-views-of-south-korea-top-negative-for-1st-time-poll",
-     "date": "2026-12-29T08:57:02.109812+00:00"
+     "date": "2026-12-29T09:53:53.514290+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
-     "date": "2026-12-29T08:57:02.109540+00:00"
+     "date": "2026-12-29T09:53:53.514009+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/australia-must-quickly-resolve-its-gas-paradox",
-     "date": "2026-12-29T08:57:02.109299+00:00"
+     "date": "2026-12-29T09:53:53.513733+00:00"
     },
     {
      "cat": "World",
@@ -41,89 +41,97 @@
      "s": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "date": "2026-12-29T08:50:57+00:00"
+     "date": "2026-12-29T09:53:09+00:00"
     },
     {
      "cat": "World",
-     "t": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
-     "s": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
-     "date": "2026-12-29T08:46:24+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "George, Charlotte, Louis get King's approval after Archie, Lilibet setback",
-     "s": "George, Charlotte, Louis get King’s approval after Archie, Lilibet setback The Prince and Princess of Wales have been preparing their three children for what is to come next especially as King Charles continues to receive treatment for cancer. The monarch has previously expressed...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696876-george-charlotte-louis-get-kings-approval-after-archie-lilibet-setback",
-     "date": "2026-12-29T08:44:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US-Cuba strikes latest: UK says it does not support Trump’s attack as we ‘haven’t seen evidence’ to justify it",
-     "s": "Cuba’s Miguel Diaz-Canel tells crowd in Havana that US attack was based on a ‘pathetic’ lie",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
-     "date": "2026-12-29T08:43:14+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "One dead and five wounded in terrifying Sikh temple shooting as police reveal suspect has been released",
-     "s": "Police say a shooting at a Sikh temple in northern California has left six people hospitalized",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/california-sikh-temple-shooting-french-camp-b3109425.html",
-     "date": "2026-12-29T08:43:07+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Three ECB hikes later: Where in Europe do mortgages cost the most now?",
-     "s": "A new energy crisis pushed the ECB to raise rates three times in 2026. Euronews looked at what a mortgage now costs across the eurozone.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/three-ecb-hikes-later-where-in-europe-do-mortgages-cost-the-most-now",
-     "date": "2026-12-29T08:39:56+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-     "s": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-     "date": "2026-12-29T08:38:02+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Palm extends gains for third session on firmer rival oils, crude",
-     "s": "KUALA LUMPUR: Malaysian palm oil futures rose on Tuesday , extending gains for a third straight session, supported by firmer rival edible oils and crude oil prices. The benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained 32 ringgit, or 0.67%, to 4,786 ringgit ($1,149.10) a metric ton in early trade.",
+     "t": "Gaza war death toll reaches 75,000: health ministry",
+     "s": "AZA CITY: Gaza’s health ministry has announced that 75,000 people have been killed in the Palestinian territory since the start of Israel’s war with Hamas, triggered by the group’s October 7, 2023 attack. The ministry, which operates under Hamas authority, is responsible for counting deaths in the Gaza Strip, and its figures are considered reliable by the United Nations. Gazans hold mass funeral for those killed during Israeli aggression With the death of health worker Anwar Abu Riyala, the overall toll from the war “now stands at 75,000”, the ministry said in a statement on Monday. Al-Shifa Hospital later…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455813/palm-extends-gains-for-third-session-on-firmer-rival-oils-crude",
-     "date": "2026-12-29T08:35:50+00:00"
+     "url": "https://www.brecorder.com/news/40455825/gaza-war-death-toll-reaches-75000-health-ministry",
+     "date": "2026-12-29T09:52:39+00:00"
     },
     {
      "cat": "World",
-     "t": "Yemeni army says at least 260 Houthi fighters killed in Taiz",
-     "s": "More than 400 others wounded as government forces repel Houthi attack east of city, military says",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-at-least-260-houthi-fighters-killed-in-taiz/4174323",
-     "date": "2026-12-29T08:34:50+00:00"
+     "t": "Prince William, Harry's 'explosive confrontation': Warning issued",
+     "s": "Prince William, Harry's 'explosive confrontation': Warning issued Prince William and Prince Harry's unstoppable rift could rock the Palace in the near future after the latest reveal. The future British monarch is said to be preparing for an explosive confrontation with his estranged...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696878-prince-william-harrys-explosive-confrontation-warning-issued",
+     "date": "2026-12-29T09:52:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Türkiye secures deal to export 6 ATAK helicopters to Bangladesh",
-     "s": "Bangladesh becomes 3rd export destination for Turkish-made T129 ATAK helicopters after Philippines, Nigeria, with deliveries set to begin in 2027",
+     "t": "Morning news brief",
+     "s": "President Trump's strike on Cuba raises questions about what comes next, Cuba's president condemns U.S. attack on Havana, Cuban Americans react to U.S. strikes on their home country.",
+     "src": "NPR World",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6090515/morning-news-brief",
+     "date": "2026-12-29T09:44:54+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Microsoft CEO questions whether AI boom is leaving people better off",
+     "s": "Nadella says technological breakthroughs alone cannot define a 'golden age,' urging focus on tangible improvements in people's lives",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/turkiye/turkiye-secures-deal-to-export-6-atak-helicopters-to-bangladesh/4174322",
-     "date": "2026-12-29T08:33:36+00:00"
+     "url": "https://www.aa.com.tr/en/science-technology/microsoft-ceo-questions-whether-ai-boom-is-leaving-people-better-off/4174427",
+     "date": "2026-12-29T09:44:53+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "U.S. strike on Cuba draws global criticism",
+     "s": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
+     "src": "NPR World",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+     "date": "2026-12-29T09:44:45+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba vows defiance after U.S. military strikes on Havana",
+     "s": "Cuban President Miguel Díaz-Canel condemned the U.S. attack on Havana, calling it \"completely unjustified.\" He added the U.S.'s explanation for the operation was \"utterly slanderous and false.\"",
+     "src": "NPR World",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6094479/cuba-vows-defiance-after-u-s-military-strikes-on-havana",
+     "date": "2026-12-29T09:44:15+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+     "s": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+     "date": "2026-12-29T09:43:25+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran and Iraq have had misunderstandings amid armed group disarmament push: Araghchi",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/1976395/iran-and-iraq-have-had-misunderstandings-amid-armed-group-disarmament-push-araghchi",
+     "date": "2026-12-29T09:42:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "BigHit reacts as BTS members face ‘serious' legal violations",
+     "s": "BigHit reacts as BTS members face ‘serious’ legal violations BTS members, who just wrapped the Asian leg of their Arirang World Tour, have previously expressed their concerns about privacy violations. Moreover, there have also been allegations and false claims of various kinds...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696880-bighit-reacts-as-bts-members-face-serious-legal-violations",
+     "date": "2026-12-29T09:42:00+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "شیخ حسینہ کو دوبارہ سرحد پر نہ لانے کی ’یقین دہانی‘ کرائی گئی ہے: بنگلہ دیشی وزیر خارجہ امور",
+     "t": "دہلی نے یقین دہانی کرائی ہے کہ شیخ حسینہ کو دوبارہ سرحد پر آنے کی اجازت نہیں دی جائے گی: بنگلہ دیش",
      "s": "بنگلہ دیش کے وزیر مملکت برائے خارجہ امور ہمایوں کبیر نے کہا ہے کہ ان کی حکومت نے معزول وزیراعظم شیخ حسینہ کو انڈین سکیورٹی میں سرحدی علاقے پیٹراپول تک پہنچانے پر انڈیا سے احتجاج کیا ہے اور دہلی نے انھیں یقین دہانی کرائی ہے کہ شیخ حسینہ کو دوبارہ سرحد پر آنے کی اجازت نہیں دی جائے گی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T08:57:38.450221+00:00"
+     "date": "2026-12-29T09:54:29.957516+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "جب ایک مزدور نے مونا لیزا چُرا کر اپنے کچن میں چھپا دی، پھر دو سال بعد خود اسے واپس کرنے پہنچ گئے",
+     "s": "فلورنس کے ایک عام سے ہوٹل کے کمرے میں الفریڈو گیری اور ان کے ساتھی جیوانی پوجی کے سامنے لیونارڈو ڈاونچی کی وہ پینٹنگ موجود تھی جو گذشتہ 28 ماہ سے غائب تھی۔ دلچسپ بات یہ تھی کہ یہ پینٹنگ انھیں خود اس شخص نے دکھائی تھی جس نے اسے چوری کیا تھا۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/ckd664g79n9vo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T09:41:42+00:00"
     },
     {
      "cat": "عالمی",
@@ -167,6 +175,14 @@
     },
     {
      "cat": "عالمی",
+     "t": "دودھ جل جائے تو ناگوار بو دور کرنے کیلئے یہ آسان گھریلو ٹوٹکے آزمائیں",
+     "s": "اگر دودھ معمولی سا جلا ہو تو چند آسان گھریلو تدابیر سے اس کی بو کم کی جا سکتی ہے۔",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851659/if-milk-gets-burnt-try-these-simple-home-remedies-to-get-rid-of-the-unpleasant-smell-2851659",
+     "date": "2026-12-29T03:47:50+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "حناء جاوید قتل کیس کی تفتیش تبدیلی پراسس کے معاملے پر اہم پیشرفت",
      "s": "تفتیش تبدیل کرکے ڈسٹرکٹ انوسٹیگیشن بورڈ میں بھجوائے جائے گی",
      "src": "ایکسپریس اردو",
@@ -183,27 +199,11 @@
     },
     {
      "cat": "عالمی",
-     "t": "ہوانا میں امریکی حملے کے دوران کیا ہوا اور کیوبا کا ڈرون پروگرام کتنا خطرناک ہے؟",
-     "s": "ہوانا کے متعدد رہائشی پیر کی صبح دھماکوں کی آوازوں سے بیدار ہوئے جبکہ شہر کے مختلف علاقوں سے آسمان پر دھوئیں کے گہرے بادل اٹھتے دکھائی دیے۔ کیوبا کے ڈرون پروگرام سے کیا واقعی امریکہ کو خطرے کا سامنا تھا؟",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T02:58:44+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "ادھار راشن نہ دینے پر دکاندار قتل، خاتون سمیت 2 ملزمان گرفتار",
      "s": "ادھار کی رقم زیادہ ہونے پر مقتول نے مزید راشن دینے سے انکار کیا تھا",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851651/shopkeeper-killed-for-refusing-to-give-groceries-on-credit-2-suspects-including-woman-arrested-2851651",
      "date": "2026-12-29T02:33:55+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "در نجات‘ کے ابوبکر اور امان گجر کے حلیے کن مشہور شخصیات سے متاثر ہیں؟ شہریار منور کا دلچسپ انکشاف’",
-     "s": "شہریار منور نے حالیہ گفتگو میں دونوں کرداروں کی تیاری کے پیچھے موجود شخصیات سے متعلق اشارہ دیا، تاہم انہوں نے کسی کا نام ظاہر نہیں کیا۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851648/which-famous-personalities-inspired-the-looks-of-abu-bakr-and-aman-gujjar-in-dar-e-najat-sheheryar-munawar-makes-an-interesting-revelation-2851648",
-     "date": "2026-12-29T02:11:05+00:00"
     },
     {
      "cat": "عالمی",
@@ -217,6 +217,41 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Politics",
+     "t": "Bilawal says he will never take part in 'any conspiracy' against PM Shehbaz",
+     "s": "PPP Chairman Bilawal Bhutto-Zardari on Tuesday vowed he would never participate in “any conspiracy” against Prime Minister Shehbaz Sharif. He made the comments while addressing the convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana. Addressing the graduating class, Bilawal spoke of the economic difficulties arising from the conflict in the Middle East and stressed that the prime minister “must be given space” to work towards easing the economic burden on the public. “I have told PM Shehbaz, one on one too, that I believe in the Charter of Democracy. I want that he should…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
+     "date": "2026-12-29T09:38:05+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Politics",
+     "t": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
+     "s": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province. “To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
+     "date": "2026-12-29T09:35:12+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Pakistan closely monitoring developments in Cuba after US strikes, says FO",
+     "s": "An activist holds up a sign during an anti-US rally to condemn US strikes against Cuba in front of the US Embassy in Seoul, South Korea, on December 29, 2026. — ReutersIslamabad closely following developments in Cuba: FO spox.Cuba's president vows not to surrender amid US threats.Trump...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696875-pakistan-closely-monitoring-developments-in-cuba-after-us-strikes-says-fo",
+     "date": "2026-12-29T09:20:00+00:00"
+    },
+    {
+     "cat": "Security",
+     "t": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report",
+     "s": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS). Data collected by the CRSS until Dec 28, as part of its annual security report 2026, revealed a surge in overall violence of over 11 per cent compared to 2025, recording 3,801 violence-linked fatalities and 1,697 injuries to civilians, security personnel and terrorists from 1,142 recorded incidents involving both terrorist attacks and counter-terrorism operations. This marked the deadliest year for the country…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
+     "date": "2026-12-29T08:56:22+00:00",
+     "top": "terror"
+    },
     {
      "cat": "Politics",
      "t": "Pakistan, Bangladesh eye closer cooperation on development planning",
@@ -237,15 +272,6 @@
     },
     {
      "cat": "Politics",
-     "t": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
-     "s": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province. “To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
-     "date": "2026-12-29T07:41:11+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
      "t": "'No threatening remarks': PPP backs Zardari, Bilawal's Larkana speeches amid backlash",
      "s": "Sindh Senior Minister Sharjeel Inam Memon addressing a press conference in Karachi on December 28, 2026. — Screengrab via Geo NewsMemon says Zardari, Bilawal's speeches were taken out of context.Zardari spoke about reconciliation and national unity: Sharjeel.PPP leader says political...",
      "src": "Geo News",
@@ -260,22 +286,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks",
      "date": "2026-12-29T06:57:42+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "3 killed as Gilgit-Baltistan remains paralysed due to heavy snowfall",
-     "s": "• Thousands stranded in Astore, other districts following avalanches • Unusual, record-breaking snowfall continued intermittently across Gilgit-Baltistan GILGIT: Three people were killed and one was injured when an avalanche struck Astore district. Thousands of people remain stranded without mobile phone and internet services as the region continues to receive snowfall for the fourth consecutive day. A mother and her son were killed when an avalanche struck their house in Parashing, while another man died after an avalanche hit the Gorikot area on Sunday. An official of the district administration confirmed to…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054425/3-killed-as-gilgit-baltistan-remains-paralysed-due-to-heavy-snowfall",
-     "date": "2026-12-29T05:41:14+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Fog, extreme cold wave to persist in twin cities: Met Office",
-     "s": "RAWALPINDI: Dense fog enveloped the twin cities of Rawalpindi and Islamabad on Monday morning, disrupting early morning flights, rail services and vehicular movement on motorways. Visibility at Islamabad International Airport was recorded at just 50 metres in the morning which gradually improved by 11am. “An extreme cold wave and fog will grip the country, including the Potohar region, on Tuesday also,” said an official of Pakistan Meteorological Department while talking to Dawn . She said the temperature would further drop by two degrees Celsius. Weather across the country would remain cold and dry and foggy…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054419/fog-extreme-cold-wave-to-persist-in-twin-cities-met-office",
-     "date": "2026-12-29T05:24:41+00:00"
     },
     {
      "cat": "Politics",
@@ -332,6 +342,14 @@
     },
     {
      "cat": "پاکستان",
+     "t": "لاہور ہائیکورٹ: پیکا ترمیمی ایکٹ 2025 کالعدم قرار دینے کی استدعا مسترد",
+     "s": "آرٹیکل 199 کے تحت محض خدشات پر آئینی دائرہ اختیار استعمال نہیں ہو سکتا، فیصلہ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851660/lahore-high-court-rejects-petition-against-peca-ordinance-2851660",
+     "date": "2026-12-29T04:31:03+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "پاکستان میں نئی دفاعی انڈسٹریل اتھارٹی: فیلڈ مارشل کی سربراہی میں بورڈ کو کیا اختیارات ملیں گے؟",
      "s": "یہ اتھارٹی کیوں بنائی گئی اور اس کا مقصد کیا ہے؟ فیلڈ مارشل عاصم منیر کو کیا اختیارات حاصل ہوں گے اور اتھارٹی کو سرکاری خریداری کے موجودہ قوانین سے استثنیٰ دینے پر کیوں سوال اٹھ رہا ہے؟",
      "src": "بی بی سی اردو",
@@ -365,14 +383,6 @@
      "top": "terror"
     },
     {
-     "cat": "پاکستان",
-     "t": "سال 2026: سفارتی محاذ پر پاکستان کی اہم کامیابیاں، عالمی سطح پر اثر و رسوخ میں اضافہ",
-     "s": "پاکستان، سعودی عرب اور ترکیہ کے درمیان مشترکہ دفاع اور امت مسلمہ کے تحفظ کے لیے 7 اگست کو مکہ دفاعی معاہدہ طے پایا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851650/pakistans-diplomatic-milestones-in-2026-a-year-of-global-engagement-and-major-achievementspakistans-diplomatic-milestones-in-2026-a-year-of-global-engagement-and-major-achievements-2851650",
-     "date": "2026-12-29T02:32:18+00:00"
-    },
-    {
      "cat": "سیاست",
      "t": "وزیرِ اعلیٰ پنجاب کو ’مریم نواز دی گریٹ‘ کا خطاب دینے کی سفارش کیوں کی جا رہی ہے؟",
      "s": "مسلم لیگ ن کے رہنما فیلبوس کرسٹوفر کہتے ہیں کہ یہ قرارداد پنجاب اسمبلی کے آئندہ اجلاس میں پیش کی جائے گی اور یہ آسانی سے منظور ہو جائے گی کیونکہ اسمبلی میں جماعت کو اکثریت حاصل ہے۔",
@@ -404,35 +414,36 @@
    "en": [
     {
      "cat": "Business",
+     "t": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
+     "s": "Oil prices rose around one per cent on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks. Brent crude futures were up 80 cents, or 0.9pc, at $90.95 a barrel by 0901 GMT (2:01pm PKT), while US West Texas Intermediate futures traded $1.18 higher, or 1.5pc, at $81.07. The US military said on Monday it had destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz. Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz, the United Kingdom Maritime Trade Operations…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054557/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns",
+     "date": "2026-12-29T09:44:36+00:00"
+    },
+    {
+     "cat": "Prices",
+     "t": "Gold rises Rs1,900 per tola in Pakistan",
+     "s": "Gold prices in Pakistan increased on Tuesday in line with their gain in the international market. In the local market, gold price per tola reached Rs384,436 after a gain of Rs1,900 during the day. Similarly, 10-gram gold was sold at 329,591 after it increased by Rs1,629, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). On Monday, gold price per tola reached Rs382,536 after a decline of Rs3,600 during the day. The international rate of gold was up by $19 to reach $3,619 per ounce. Meanwhile, the price of silver increased by Rs103 to reach Rs4,755 per tola.",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455819/gold-price-gains-rs500-per-tola-in-pakistan",
+     "date": "2026-12-29T09:24:21+00:00",
+     "top": "prices"
+    },
+    {
+     "cat": "Business",
+     "t": "India bonds to be rangebound amid thin volumes",
+     "s": "MUMBAI: Indian government bonds are likely to be little changed in early deals on Tuesday , in thin trading heading into the end of an eventful year. The benchmark 6.94% 2036 bond yield is expected to move in a 7.25% to 7.29% range, after ending at 7.2736% on Monday, according to a trader with a private bank. Bond yields move inversely to prices. “We are unlikely to see any major moves over the next few days, as most traders are away and books have been closed for the quarter, as well as for the year for the offshore participants,” the trader said. The benchmark yield swayed in a 6.58% to 7.50% range this year…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455817/india-bonds-to-be-rangebound-amid-thin-volumes",
+     "date": "2026-12-29T08:55:17+00:00"
+    },
+    {
+     "cat": "Business",
      "t": "Yuan firms to two-week high on strong fix",
      "s": "SHANGHAI: China’s yuan firmed to a two-week high against the US dollar on Tuesday , underpinned by a robust official guidance rate, even as the greenback held near a 21-month peak on safe-haven demand stoked by rising geopolitical tensions. The spot yuan opened at 6.68 per dollar and strengthened to 6.67, its firmest level since December 10. It was last at 6.6731 as of 0248 GMT, up 89 pips from the previous session’s late close. Before the market opened, the People’s Bank of China set the midpoint rate at 6.7002 per dollar, its strongest since July 11, 2022, but 181 pips weaker than a Reuters estimate. The spot…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455814/yuan-firms-to-two-week-high-on-strong-fix",
      "date": "2026-12-29T08:39:39+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "South African rand little changed ahead of month-end data",
-     "s": "JOHANNESBURG: The South African rand was little changed in early ​trade on Tuesday, ahead of ‌month-end economic data releases amid thin holiday trading. At 0711 GMT, the rand ​traded at 17.8224 against the ​dollar , a whisker away from its ⁠previous close. South Africa’s Treasury will ​release November budget balance figures ​on Wednesday, followed by money supply and private-sector credit data from the central bank, ​and trade balance figures from ​the revenue service on Thursday. The US dollar ‌hovered ⁠near a 21-month high against major currencies, holding firm after US President Donald Trump said he ​had…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455804/south-african-rand-little-changed-ahead-of-month-end-data",
-     "date": "2026-12-29T07:59:02+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "SECP enhances protection for 3mn women microfinance borrowers",
-     "s": "The Securities and Exchange Commission of Pakistan (SECP) has made it mandatory for Non-Bank Microfinance Companies (NBMFCs) to protect borrowers against harassment, coercive loan recovery practices, gender discrimination and irresponsible lending. The move strengthens consumer protection for over 3.7 million microfinance borrowers, 82% of whom are women, the regulator said on Tuesday. Under the Gender-Centric Consumer Protection Framework, notified through Circular No. 30 of 2026, microfinance companies are required to prohibit abusive language, physical force, sexual harassment, threats, public humiliation and…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455802/secp-enhances-protection-for-3mn-women-microfinance-borrowers",
-     "date": "2026-12-29T07:44:43+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "PSX: buying at equities, KSE-100 up nearly 1,100 points",
-     "s": "Buying interest was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining nearly 1,100 points during the trading session on Tuesday. At 11:40am, the benchmark index hovered at 167,813.34, up 1,074.06 points or 0.64%. “We expect the market to remain range-bound today, with investors likely to adopt a cautious stance amid geopolitical tensions, domestic political uncertainty and the absence of fresh market triggers,” said Ismail Iqbal Securities in a note. Buying was observed in key sectors, including automobile assemblers, cement, commercial banks, OMCs and refineries.…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455797/psx-buying-at-equities-kse-100-up-nearly-1100-points",
-     "date": "2026-12-29T06:44:31+00:00"
     },
     {
      "cat": "Business",
@@ -468,13 +479,13 @@
      "date": "2026-12-29T03:08:59+00:00"
     },
     {
-     "cat": "Politics",
-     "t": "Arab Power, NCD to set up electronics, home appliances assembly unit in Faisalabad following merger",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054526/arab-power-ncd-to-set-up-electronics-home-appliances-assembly-unit-in-faisalabad-following-merger",
-     "date": "2026-12-29T03:05:41+00:00",
-     "top": "politics"
+     "cat": "Prices",
+     "t": "PSX gains 840 points as stock buying sustains upward momentum",
+     "s": "Rising crude prices, Gulf tensions keep investors watchful",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647967/psx-gains-840-points-as-stock-buying-sustains-upward-momentum",
+     "date": "2026-12-29T02:19:09+00:00",
+     "top": "prices"
     },
     {
      "cat": "Business",
@@ -499,17 +510,17 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647872/govt-to-unveil-model-gas-sale-agreement",
      "date": "2026-12-28T16:05:12+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Mobile data costs rise, quality lags",
-     "s": "PTA reports 12-22% tariff increase, 85% broadband compliance",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647874/mobile-data-costs-rise-quality-lags",
-     "date": "2026-12-28T16:05:12+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "کاروبار",
+     "t": "سونے اور چاندی کی قیمت میں دو روزہ وقفے کے بعد اضافہ",
+     "s": "عالمی مارکیٹ میں فی اونس سونے کی قیمت 19 ڈالر کے اضافے سے 3ہزار 619 ڈالر کی سطح پر آگئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851661/gold-and-silver-prices-rise-after-two-day-pause-2851661",
+     "date": "2026-12-29T04:33:30+00:00"
+    },
     {
      "cat": "کاروبار",
      "t": "صنعتی شعبے کے لیے بڑی خوشخبری، وزیراعظم آج بجلی سستی کرنے کا اعلان کریں گے",
@@ -549,13 +560,21 @@
   "science": {
    "en": [
     {
-     "cat": "Security",
-     "t": "Pakistan records deadliest year since 2015, 6th consecutive year of rising violence: report",
-     "s": "ISLAMABAD: Pakistan saw its most violent year in over a decade and its sixth consecutive year of escalating violence in 2026, according to a report by the Centre for Research and Security Studies (CRSS). Data collected by the CRSS until Dec 28, as part of its annual security report 2026, revealed a surge in overall violence of over 11 per cent compared to 2025, recording 3,801 violence-linked fatalities and 1,697 injuries to civilians, security personnel and terrorists from 1,142 recorded incidents involving both terrorist attacks and counter-terrorism operations. This marked the deadliest year for the country…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054548/pakistan-records-deadliest-year-since-2015-6th-consecutive-year-of-rising-violence-report",
-     "date": "2026-12-29T08:56:22+00:00",
-     "top": "terror"
+     "cat": "Science",
+     "t": "Trump calls Taiwan part of China in social media post",
+     "s": "US President Donald Trump referred to Taiwan as part of China on Sunday, a statement seemingly at odds with longstanding American policy regarding the island and ​Beijing. Trump made the reference in a Truth Social post criticizing a bill aimed at keeping ‌advanced AI chips from China and announcing his intention not to sign it. “Remember, almost all Chips are made in China (Taiwan!),” Trump said in the post, arguing that the bill, which after 10 days will become law even without ​the president’s signature, will do “serious damage” to China-US relations. Axios and the Wall Street Journal ​also reported on Sunday…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455821/trump-calls-taiwan-part-of-china-in-social-media-post",
+     "date": "2026-12-29T09:37:39+00:00"
+    },
+    {
+     "cat": "Health",
+     "t": "Shaukat Khanum Memorial Hospital inaugurated in Karachi",
+     "s": "Cancer survivor Wajiha Khan inaugurates the Shaukat Khanum Memorial Cancer Hospital and Research Centre in Karachi, December 29, 2026. — Screengrab via X/@PTIofficialCancer survivor unveils hospital's Founding Donors Wall.Hospital official voices sadness over Imran Khan's...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696877-shaukat-khanum-memorial-hospital-inaugurated-in-karachi",
+     "date": "2026-12-29T09:09:00+00:00",
+     "top": "health"
     },
     {
      "cat": "Science",
@@ -652,25 +671,9 @@
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
      "date": "2026-12-28T19:35:02+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "How just 20 minutes of meditation could help you make fewer mistakes",
-     "s": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
-     "date": "2026-12-28T17:07:57+00:00"
     }
    ],
    "ur": [
-    {
-     "cat": "سائنس",
-     "t": "شیخ حسینہ کی بنگلہ دیش واپسی کی ’منصوبہ بندی‘ میں انڈین کردار پر ڈھاکہ کو تشویش",
-     "s": "بنگلہ دیش نے منگل کو کہا ہے کہ ملک کی معزول وزیراعظم شیخ حسینہ واجد کی سرحد پر ’سوچی سمجھی منصوبہ بندی‘ کے تحت آمد میں ممکنہ طور پر ان کے میزبان ملک انڈیا نے سہولت فراہم کی۔ ساتھ ہی ڈھاکہ نے خبردار کیا ہے کہ اس واقعے سے دونوں ملکوں کے پہلے سے کشیدہ تعلقات مزید متاثر ہو سکتے ہیں۔ شیخ حسینہ واجد، جن کی حکومت 2024 میں طلبہ کی قیادت میں ہونے والی بغاوت کے بعد ختم کر دی گئی تھی اور جس کے بعد وہ انڈیا فرار ہو گئی تھیں، نے مظاہرین کے خلاف مہلک کریک ڈاؤن کے مقدمے میں سزائے موت سنائے جانے کے باوجود اعلان کیا تھا کہ وہ رواں ماہ بنگلہ دیش واپس آئیں گی۔ وہ پیر کو بیناپول-پیٹراپول سرحد کے انڈین حصے پر پہنچیں، جہاں دو سال میں…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189416",
-     "date": "2026-12-29T08:25:55+00:00"
-    },
     {
      "cat": "سائنس",
      "t": "کیوبا پر امریکی حملے کے خلاف سلامتی کونسل کا ہنگامی اجلاس آج",
@@ -678,6 +681,14 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189409",
      "date": "2026-12-29T03:47:06+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "پاکستان: بیرون ملک سفر پر روانگی سے قبل امیگریشن کی سہولت",
+     "s": "پاکستان نے پہلی مرتبہ بیرون ملک سفر کرنے والے مسافروں کے لیے روانگی سے قبل امیگریشن کا نظام متعارف کرانے کا فیصلہ کیا ہے۔ وزارت داخلہ نے پیر کو بتایا کہ اس پروگرام کا نفاذ یکم جنوری، 2027 سے ہو گا۔ وفاقی تحقیقاتی ادارے (ایف آئی اے) کے مطابق گذشتہ سال ملک بھر کے ہوائی اڈوں سے 66 ہزار سے زائد مسافروں کو بیرون ملک جانے سے روک دیا گیا تھا۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں 2024 میں بھی پاکستان کے 35 ہزار مسافروں کو آف لوڈ کیا گیا۔ ایف آئی اے حکام کا کہنا تھا کہ آف لوڈنگ میں اضافے کا مقصد جعلی طریقوں سے بیرون ملک بھیجنے والے گروہوں کے خلاف کارروائی کرنا ہے۔ تاہم، گذشتہ سال متعدد پاکستانی شہریوں نے شکایت…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189407",
+     "date": "2026-12-28T13:48:12+00:00"
     },
     {
      "cat": "سائنس",
