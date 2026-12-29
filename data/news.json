@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-29T20:46:54.910668+00:00",
+ "updated": "2026-12-29T21:43:41.773803+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Thailand raises barriers to cheap imports in e-commerce shake-up",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
-     "date": "2026-12-29T20:46:17.495584+00:00"
-    },
     {
      "cat": "World",
      "t": "Where will oil prices go? Asia could determine 2027 direction",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/commodities/where-will-oil-prices-go-asia-could-determine-2027-direction",
-     "date": "2026-12-29T20:46:17.495068+00:00"
+     "date": "2026-12-29T21:43:01.775591+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/society/crime/sri-lankan-navy-confirms-island-s-rise-as-indian-ocean-drug-hub",
-     "date": "2026-12-29T20:46:17.494580+00:00"
+     "date": "2026-12-29T21:43:01.775264+00:00"
     },
     {
      "cat": "World",
@@ -33,97 +25,129 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan",
-     "date": "2026-12-29T20:46:17.493973+00:00"
+     "date": "2026-12-29T21:43:01.774875+00:00"
     },
     {
      "cat": "World",
-     "t": "UN Security Council meets over Cuba strikes as allies and rivals condemn US",
-     "s": "UN Security Council meets over Cuba strikes as allies and rivals condemn US The United Nations Security Council held an emergency meeting to discuss the US military strikes against Cuba on Tuesday, December 29. There is a major split amongst the world’s powers about the attack. US...",
+     "t": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour",
+     "date": "2026-12-29T21:43:01.774531+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Timothée Chalamet's birthday celebration with Kylie Jenner sents proposal hint",
+     "s": "Timothée Chalamet's birthday celebration with Kylie Jenner sents proposal hint Timothée Chalamet had plenty to celebrate as he turned 31 — and Kylie Jenner made sure she was right there for the big night. The Dune: Part Three actor marked his birthday on Sunday, December 27,...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696989-un-security-council-meets-over-cuba-strikes-as-allies-and-rivals-condemn-us",
-     "date": "2026-12-29T20:43:00+00:00"
+     "url": "https://www.geo.tv/latest/696994-timothe-chalamets-birthday-celebration-with-kylie-jenner-sents-proposal-hint",
+     "date": "2026-12-29T21:39:00+00:00"
     },
     {
      "cat": "World",
-     "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "s": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+     "t": "Zelensky blasts Putin’s ‘absurd’ declaration of solidarity with Cuba as strikes loom",
+     "s": "The Ukrainian president says Russia has been preparing for new strikes on Ukraine ahead of a second holiday ceasefire",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/zelensky-putin-cuba-attack-ukraine-strikes-b3109807.html",
+     "date": "2026-12-29T21:35:07+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cubans tell of anxiety and fears over what could follow US strikes",
+     "s": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
      "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T20:40:58+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T21:34:32+00:00"
     },
     {
      "cat": "World",
-     "t": "US grandmaster Hans Niemann leads World Blitz Chess Championship in Istanbul",
-     "s": "Türkiye’s Ediz Gurel, US grandmaster Jeffery Xiong trail by half a point after 13 rounds as China’s Yuxin Song leads women’s competition",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/sports/us-grandmaster-hans-niemann-leads-world-blitz-chess-championship-in-istanbul/4175091",
-     "date": "2026-12-29T20:40:05+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-     "date": "2026-12-29T20:37:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "The 10 weirdest things TSA agents discovered in 2026",
-     "s": "From Wolverine knuckles to 28 pounds of weed, TSA recovered a slew of bizarre objects hidden inside other objects this past year",
+     "t": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
+     "s": "President shared the projection two weeks after telling reporters ‘I don’t want to be Herbert Hoover’",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/tsa-weirdest-things-airport-security-2026-b3109783.html",
-     "date": "2026-12-29T20:35:32+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-stock-market-cuba-strike-b3109803.html",
+     "date": "2026-12-29T21:34:08+00:00"
     },
     {
      "cat": "World",
-     "t": "‘Three toilets and four urinals’: Trump reportedly obsessed over ballroom restrooms before Putin summit",
-     "s": "No matter where the president was or what he was doing, Trump often paused to consult with architects and staffers on the ballroom project",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-bathrooms-putin-summit-b3109766.html",
-     "date": "2026-12-29T20:34:46+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US and Cuba clash at UN as Britain says it 'can't support' strike",
-     "s": "The Trump administration is under pressure to produce evidence of the \"direct threat\" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.",
+     "t": "Sydney Hobart overall winner expected today",
+     "s": "The top contenders for handicap winner of the 2026 Sydney Hobart Yacht race are due In Hobart today.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
-     "date": "2026-12-29T20:31:36+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492",
+     "date": "2026-12-29T21:32:04+00:00"
     },
     {
      "cat": "World",
-     "t": "Quadrantid meteor shower: Peak time, forecast, how to watch first meteor shower of year",
-     "s": "Quadrantid meteor shower: Peak time, forecast, how to watch first meteor shower of year Skywatchers in the Northern Hemisphere have a treat coming up as the Quadrantid meteor shower, the first of 2027, peaks in the small hours of Monday 4th January. The shower will be visible from...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696988-quadrantid-meteor-shower-peak-time-forecast-how-to-watch-first-meteor-shower-of-year",
-     "date": "2026-12-29T20:29:00+00:00"
+     "t": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+     "s": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+     "date": "2026-12-29T21:31:47+00:00"
     },
     {
      "cat": "World",
-     "t": "US Democratic senators demand answers from Trump over military strikes on Cuba",
-     "s": "18 senators denounce attack on Havana as ‘illegal escalation,’ urge Trump to halt further military action",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/us-democratic-senators-demand-answers-from-trump-over-military-strikes-on-cuba/4175082",
-     "date": "2026-12-29T20:27:46+00:00"
+     "t": "New details emerge about Cuba military plant bombed by US forces",
+     "s": "The site at the center of the dispute is the Granma Military-Industrial Company, located in the municipality of Regla outside the capital",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/emi-granma-cuba-strike-trump-military-site-b3109273.html",
+     "date": "2026-12-29T21:28:34+00:00"
     },
     {
      "cat": "World",
-     "t": "Drug trafficker disappears after court error forces release from French prison: reports",
-     "s": "Authorities reportedly issued an arrest warrant after Mouez Kattoursi failed to report to police on 25 December and stopped answering calls.",
+     "t": "Spanish Tax Agency suffers new data breach, exposing taxpayer data",
+     "s": "It comes amid a wave of cyber incidents affecting companies and public institutions around the world in recent months.",
      "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
-     "date": "2026-12-29T20:25:13+00:00"
+     "url": "https://www.euronews.com/2026/12/29/spanish-tax-agency-suffers-new-data-breach-exposing-taxpayer-data",
+     "date": "2026-12-29T21:25:08+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Lewandowski and Noem got his-and-hers DHS badges before they got fired: report",
+     "s": "The DHS badges have not been offered to Homeland Security secretaries or staff before, according to the report",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/kristi-noem-corey-lewandowski-dhs-badges-b3109794.html",
+     "date": "2026-12-29T21:24:49+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+     "s": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+     "date": "2026-12-29T21:23:49+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "کیوبا پر حملہ، سلامتی کونسل کا ہنگامی اجلاس، برطانیہ اور فرانس کا امریکی حمایت سے انکار",
-     "s": "چین اور روس نے امریکی حملوں کی مذمت کرتے ہوئے کارروائیاں روک کر مذاکرات کا راستہ اپنانے پر زور دیا",
+     "t": "کالا پانی (آخری قسط)",
+     "s": "کالا پانی کے قیدی جعفر تھانیسری لکھتے ہیں ’’میری بیوی کی جلد موت واقع ہوگئی، اس کے بعد میں دو برس مجرد رہا",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851732/cuba-attack-security-council-emergency-meeting-britain-and-france-refuse-to-support-us-2851732",
-     "date": "2026-12-29T15:27:04+00:00"
+     "url": "https://www.express.pk/story/2851739/kala-pani-aakhri-qist-2851739",
+     "date": "2026-12-29T16:19:01+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "اولین ترجیح",
+     "s": "ہمارے سیاست دان اچھی طرح جانتے ہیں کہ ملک کے ہر شہری کو طبی سہولیات کی فراہمی عوام کا حق ہے مگر یہاں یہ حق سیاست دانوں کو ملتا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851738/awwaleen-tarjeeh-2851738",
+     "date": "2026-12-29T15:59:39+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "عورتوں کے نام",
+     "s": "میرا خیال ہے کہ انسان کو زندگی میں روٹی، خواب اور محبت کے ساتھ اعتراف کی بھی ضرورت ہوتی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851737/aurtton-ke-naam-2851737",
+     "date": "2026-12-29T15:59:38+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "تعلیم اور حکومتی ترجیحات",
+     "s": "مشہور فلاسفر ارسطو کے بقول’’تمام ان لوگوں نے جو انسانوں پر حکومت کرنے کے فن پر غور کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851735/taleem-aur-hakoomati-tarjeehat-2851735",
+     "date": "2026-12-29T15:59:37+00:00"
     },
     {
      "cat": "عالمی",
@@ -132,22 +156,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cwz00r2yk4ydo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T15:18:03+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "تیز رفتار سلائیڈ پر شہری خطرناک حادثے سے بال بال بچ گیا",
-     "s": "برازیل کی مشہور سلائیڈ کا شمار دنیا کی بلند ترین سلائیڈز میں ہوتا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851731/terrifying-moment-thrillseeker-2851731",
-     "date": "2026-12-29T14:24:04+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "استور میں برفباری سے نظام زندگی مفلوج، حکومت ہنگامی اقدامات کرے، رانا فرمان علی",
-     "s": "صورتحال کو ہنگامی بحران سمجھتے ہوئے فوری اور مؤثر اقدامات کیے جائیں، رکن اسمبلی کی وفاقی و صوبائی حکومتوں سے اپیل",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851729/astore-snowfall-life-paralyzed-government-urged-to-take-emergency-measures-says-rana-farman-ali-2851729",
-     "date": "2026-12-29T13:53:00+00:00"
     },
     {
      "cat": "عالمی",
@@ -164,14 +172,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cxzddny9y24zo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T12:59:27+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "روس اور یوکرین کے درمیان نئے سال کے آغاز کے موقع پر جنگ بندی ہوگی، ڈونلڈ ٹرمپ",
-     "s": "سفارت کاری کے ذریعے بہت کچھ حاصل کیا جا سکتا ہے اور اب آئیے، جنگ ختم کرتے ہیں، امریکی صدر",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851719/donald-trump-says-russia-and-ukraine-to-observe-ceasefire-at-start-of-new-year-2851719",
-     "date": "2026-12-29T12:01:39+00:00"
     },
     {
      "cat": "عالمی",
@@ -215,7 +215,50 @@
      "s": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will. Trump announced before dawn on Monday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island’s drone programme posed a threat to US national security. The Caribbean island’s leadership…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
-     "date": "2026-12-29T19:34:39+00:00"
+     "date": "2026-12-29T21:32:25+00:00"
+    },
+    {
+     "cat": "Health",
+     "t": "Shaukat Khanum hospital inaugurated in Karachi",
+     "s": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. #ShaukatKhanumKarachi , was formally inaugurated with a ribbon-cutting ceremony performed by 9-year-old Wajiha Masood Khan, a cancer survivor from Hyderabad, Sindh. Give an Inaugural Gift: https://t.co/CXwxpzYLgg #SKMCHKarachiInauguration pic.twitter.com/KjJ5uTP8an — Shaukat Khanum (@SKMCH) December 29, 2026 The hospital was inaugurated by a young cancer survivor at a ceremony…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
+     "date": "2026-12-29T21:28:11+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "Jobs",
+     "t": "Saeed congratulates ‘Democrats Panel’ on its success in KPC elections",
+     "s": "KARACHI: Sindh Labour Minister Saeed Ghani has congratulated the Democrats Panel on securing its 19th consecutive victory in the Karachi Press Club elections for 2027. In a statement, he congratulated newly elected President Mazhar Abbas, Secretary Aslam Khan, Vice President Saeed Sarbazi, Treasurer Muhammad Munsef and Joint Secretary Farooq Sami. He also congratulated the successful candidates for the governing body, including Shazia Hassan, Sheema Siddiqui, Rashid Khan, Khalil Ahmed, Liaquat Mughal and Salahuddin Abbasi. Saeed Ghani said the Karachi Press Club had played a significant role in the country’s…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455916/saeed-congratulates-democrats-panel-on-its-success-in-kpc-elections",
+     "date": "2026-12-29T21:16:42+00:00",
+     "top": "jobs"
+    },
+    {
+     "cat": "Jobs",
+     "t": "Protection of human rights defenders: Civil society urges Sindh Assembly to enact law",
+     "s": "KARACHI: Representatives of civil society organisations and human rights defenders on Tuesday called upon the Sindh government and the Provincial Assembly to enact comprehensive legislation for the protection of human rights defenders, expressing serious concerns over growing incidents of intimidation, harassment, arrests and misuse of laws against journalists, political activists, labour leaders, rights campaigners and women human rights defenders. The demands were made during a meeting of a civil society delegation with Deputy Speaker of the Sindh Assembly Naveed Anthony at the Deputy Speaker’s Chamber. MPA…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455917/protection-of-human-rights-defenders-civil-society-urges-sindh-assembly-to-enact-law",
+     "date": "2026-12-29T21:16:42+00:00",
+     "top": "jobs"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "PAA issues new advisory to all airlines",
+     "s": "LAHORE: The Pakistan Airports Authority (PAA) has issued a new advisory to all airlines regarding operational restrictions at Allama Iqbal International Airport in Lahore due to upcoming construction work. According to the advisory, parking bays 9, 10, and 11 will remain closed for aircraft parking from January 1 to March 31, 2027, to facilitate construction work. While the maintenance project on the three bays is set to span four months, the specific parking restriction will take effect on January 1, 2027. During this period, airlines have been directed not to designate Lahore airport as an alternate airport…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455923/paa-issues-new-advisory-to-all-airlines",
+     "date": "2026-12-29T21:16:42+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Punjab police finalize security plan for New Year’s eve",
+     "s": "LAHORE: Punjab police have finalized a comprehensive security plan for New Year’s eve, deploying more than 26,000 officers and personnel across the province to maintain law and order and protect the lives and property of citizens. Inspector General of Police Punjab Abdul Kareem has ordered a high security alert in Lahore and other districts in view of New Year celebrations and the prevailing security situation. According to a Punjab Police spokesperson, the deployment will include 445 inspectors, 1,285 sub-inspectors, 2,376 assistant sub-inspectors, 1,750 head constables, 18,058 constables and 1,755 lady…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455927/punjab-police-finalize-security-plan-for-new-years-eve",
+     "date": "2026-12-29T21:16:42+00:00"
     },
     {
      "cat": "Politics",
@@ -227,33 +270,6 @@
      "top": "politics"
     },
     {
-     "cat": "Fuel",
-     "t": "Pakistan, Jordan agree to expand cooperation in energy and minerals sectors",
-     "s": "Pakistan and Jordan have agreed to explore new avenues for cooperation in the energy and minerals sectors, including oil and gas exploration, mineral development, gas transmission, and technical collaboration. The development came as Federal Minister for Petroleum Ali Pervaiz Malik met Jordanian Ambassador Dr Maen Khreasat on Tuesday, according to a statement from the Petroleum Division on Tuesday. “Federal Minister for Petroleum Ali Pervaiz Malik held a meeting with Ambassador of the Hashemite Kingdom of Jordan to Pakistan, H.E. Dr. Maen KHREASAT, to discuss opportunities for expanding bilateral cooperation…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455873/pakistan-jordan-agree-to-expand-cooperation-in-energy-and-minerals-sectors",
-     "date": "2026-12-29T18:25:32+00:00",
-     "top": "fuel"
-    },
-    {
-     "cat": "Politics",
-     "t": "APNS congratulates Mazhar Abbas on election as Karachi Press Club president",
-     "s": "The All Pakistan Newspapers Society (APNS) has congratulated senior journalist Mazhar Abbas on his election as President of the Karachi Press Club (KPC). In a statement, APNS President Senator Sarmad Ali and Secretary General Mohammad Ather Kazi said Abbas and his panel had secured a thumping majority in the KPC annual elections, with the Democrats Panel achieving a clean sweep. They said Abbas’s election reflected the confidence reposed in him by the journalist community and recognised his longstanding contributions to press freedom, democratic values, and journalists’ welfare. The APNS leadership expressed…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455871/apns-congratulates-mazhar-abbas-on-election-as-karachi-press-club-president",
-     "date": "2026-12-29T17:59:57+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Fuel",
-     "t": "Govt hikes petrol price by Re1, cuts diesel rate by Re1 per litre",
-     "s": "Pakistan government increased the price of petrol by Re1 to Rs306 per litre and decreased the diesel rate by Re1 to Rs313 per litre, effective for Wednesday, December 30, 2026. The Oil and Gas Regulatory Authority (OGRA) announced the revised prices in a press release on Tuesday, saying they were determined under the petroleum products pricing mechanism approved by the federal government.",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455869/govt-hikes-petrol-price-by-re1-cuts-diesel-rate-by-re1-per-litre",
-     "date": "2026-12-29T17:20:02+00:00",
-     "top": "fuel"
-    },
-    {
      "cat": "Politics",
      "t": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
      "s": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province. “To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take…",
@@ -261,23 +277,6 @@
      "url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
      "date": "2026-12-29T17:15:49+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Politics",
-     "t": "IHC directs verification of Imran and Bushra's 13 powers of attorney",
-     "s": "ISLAMABAD: The Islamabad High Court (IHC) has directed the jail authorities to complete the verification of 13 powers of attorney for incarcerated PTI founder Imran Khan and his wife Bushra Bibi and hand them over to their counsel without delay. The couple is serving prison sentences in the £190 million corruption case, also known as the Al-Qadir Trust case. On Jan 17, 2025, an accountability court in Islamabad sentenced Imran to 14 years in prison and Bushra to seven years in the case. Both subsequently challenged their convictions before the IHC. A written order was issued on Tuesday for the Dec 23 hearing of…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054580/ihc-directs-verification-of-imran-and-bushras-13-powers-of-attorney",
-     "date": "2026-12-29T16:02:10+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan in 2026: political challenges, institutional change, and new diplomatic ground",
-     "s": "Pakistan’s political landscape in 2026 was shaped by a mix of confrontation, institutional transformation, and diplomatic engagement, as the government grappled with a prolonged standoff with the opposition, major changes to the country’s constitutional and military structures, and tensions within the ruling coalition. Yet, amid domestic political challenges, Islamabad also emerged on the international stage as a key intermediary in efforts to broker peace in the US-Iran conflict, making the year one of significant developments at home and abroad. The country’s political year was marked by a familiar but…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40454985/pakistan-in-2026-political-challenges-institutional-change-and-new-diplomatic-ground",
-     "date": "2026-12-29T15:25:37+00:00"
     },
     {
      "cat": "Pakistan",
@@ -317,6 +316,14 @@
    "ur": [
     {
      "cat": "پاکستان",
+     "t": "نیا بلدیاتی نظام",
+     "s": "سندھ سمیت کسی صوبائی حکومت نے صوبائی مالیاتی کمیشن قائم نہیں کیا۔ یوں بلدیاتی اداروں کو ملنے والی گرانٹ کا تعین نہ ہوسکا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851736/naya-baldiati-nizam-2851736",
+     "date": "2026-12-29T15:59:38+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "اسلام آباد میں ’جسم کے نازک حصے میں ہائی پریشر ہوا داخل کرنے سے‘ نوجوان کی ہلاکت: ’میرے بیٹے کے منھ سے خون نکل رہا تھا‘",
      "s": "مدعی کے مطابق ملزمان نے مبینہ طور پر احمد رضا کو پیچھے سے پکڑا اور اس کے مقعد میں ہائی پریشر ایئر کمپریسر کی نوزل داخل کر کے ہوا کا دباؤ کھول دیا، جس سے اس کے جسم کے اندرونی اعضا کو شدید نقصان پہنچا اور اس کی حالت غیر ہو گئی۔",
      "src": "بی بی سی اردو",
@@ -347,14 +354,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851722/2026-issuance-of-visas-to-7114-sikh-pilgrims-by-the-pakistani-high-commission-in-new-delhi-2851722",
      "date": "2026-12-29T12:33:09+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "جونیئر چیمپئن شپ: بھارتی کھلاڑی نے شکست کے بعد پاکستانی حریف سے ہاتھ ملا لیا",
-     "s": "ٹاپ سیڈ ماہ نور علی نے بھارت کی سیڈ 3 ایڈویکا نائیر کو باسانی 0-3 سے شکست دے دی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851720/pak-india-squash-players-hand-shake-2851720",
-     "date": "2026-12-29T12:14:44+00:00"
     },
     {
      "cat": "سلامتی",
@@ -404,12 +403,55 @@
   "business": {
    "en": [
     {
+     "cat": "Fuel",
+     "t": "PSO Turns 50 with nearly half of Pakistan’s white oil market and AAA rating",
+     "s": "KARACHI: Pakistan State Oil (PSO) completes 50 years of service to the nation today, entering its second half-century as a thriving, profitable state-owned enterprise (SOE). In the first quarter of FY27, PSO’s white oil market share rose to 48.6 percent from 41.9 percent a year earlier and its petroleum sales grew 17.8 percent against industry growth of 7.1 percent. The milestone follows one of the most demanding years in the company’s history. When disruption in the Strait of Hormuz affected almost 80 percent of the country’s import supplies, PSO worked with the Government of Pakistan to keep fuel moving to…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455918/pso-turns-50-with-nearly-half-of-pakistans-white-oil-market-and-aaa-rating",
+     "date": "2026-12-29T21:16:42+00:00",
+     "top": "fuel"
+    },
+    {
+     "cat": "Business",
+     "t": "MG JW Automobile exports its first consignment to Bangladesh",
+     "s": "LAHORE: MG JW Automobile Pakistan (Pvt.) Limited has dispatched its first export consignment to Bangladesh, formally initiating the process of exporting Pakistan-manufactured vehicles to the neighbouring market. The initial consignment has been sent to facilitate the vehicle homologation process in Bangladesh, an important regulatory step ahead of commercial exports. The development marks a significant milestone following the Memorandum of Understanding signed between MG JW Automobile Pakistan and Bangladesh’s RANCON Auto Industries Limited in July 2026. Witnessed by Haroon Akhtar Khan, Special Assistant to the…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455932/mg-jw-automobile-exports-its-first-consignment-to-bangladesh",
+     "date": "2026-12-29T21:16:42+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "SECP asks NBMFCs not to harass borrowers",
+     "s": "ISLAMABAD: The Securities and Exchange Commission of Pakistan (SECP) has made it mandatory for Non-Bank Microfinance Companies (NBMFCs) to protect borrowers against harassment, coercive loan recovery practices, gender discrimination and irresponsible lending . The move strengthens consumer protection for over 3.7 million microfinance borrowers, 82 percent of whom are women. Under the Gender-Centric Consumer Protection Framework, notified through Circular No. 30 of 2026 on Tuesday, microfinance companies are required to prohibit abusive language, physical force, sexual harassment, threats, public humiliation and…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455938/secp-asks-nbmfcs-not-to-harass-borrowers",
+     "date": "2026-12-29T21:16:42+00:00"
+    },
+    {
+     "cat": "Investment",
+     "t": "Govt urged to extend scope of T&T system",
+     "s": "ISLAMABAD: Sector experts have urged the government to adopt a unified national product traceability framework, extend the existing Track and Trace System (TTS) to additional industrial sectors, ensure transparent and competitive procurement, and introduce a multi-year implementation roadmap to restore investor confidence and strengthen digital tax compliance. The experts recommended extending the existing TTS to packaged tea, edible oil and ghee, beverages and other manufacturing sectors instead of introducing multiple parallel monitoring mechanisms that could increase compliance costs and create uncertainty…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455940/govt-urged-to-extend-scope-of-tampt-system",
+     "date": "2026-12-29T21:16:42+00:00",
+     "top": "invest"
+    },
+    {
      "cat": "Business",
      "t": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
      "s": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed public complaints that many digital banking services, including the digital wallets easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers. Easypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack. Asked about the reports of cyberattacks and…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
-     "date": "2026-12-29T20:36:12+00:00"
+     "date": "2026-12-29T20:58:15+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Pakistan bolsters its core cyber defences as Kiani assures bank deposits safe amid AI threats",
+     "s": "Minister of State for Finance Bilal Azhar Kiani addresses a press conference. — PID/File Kiani says banks monitoring threats as AI-led cyberattacks rise worldwide.PM constitutes cybersecurity task force to protect critical infrastructure.SOCRadar records 232 incidents involving financial...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696982-pakistan-steps-up-cyber-defences-as-kiani-assures-bank-deposits-safe-amid-ai-threats",
+     "date": "2026-12-29T19:30:43+00:00",
+     "top": "politics"
     },
     {
      "cat": "Prices",
@@ -429,31 +471,6 @@
      "date": "2026-12-29T16:59:13+00:00"
     },
     {
-     "cat": "Water",
-     "t": "Pakistan, ADB sign $165mn loan agreements",
-     "s": "Pakistan and the Asian Development Bank (ADB) on Tuesday signed two loan agreements worth USD 165 million to improve water supply, sanitation services and urban infrastructure in Sindh. The agreements include a USD 150 million concessional loan for Phase-I of the Sindh Transformational Accelerated Rural Water Supply, Sanitation and Hygiene Services Project (STAR WASH) and a USD 15 million Project Readiness Financing (PRF) loan for preparing urban and water infrastructure projects in the province, the Ministry of Economic Affairs said in a statement. The first phase of STAR WASH will cover 10 underserved…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455868/pakistan-adb-sign-165mn-loan-agreements",
-     "date": "2026-12-29T16:31:19+00:00",
-     "top": "water"
-    },
-    {
-     "cat": "Business",
-     "t": "Banks to remain closed for public dealing on January 1",
-     "s": "The State Bank of Pakistan (SBP) will remain closed for public dealing on Friday, January 1, 2027, on account of a bank holiday, the central bank announced on Tuesday. “All banks/DFIs/MFBs shall, therefore, remain closed for public dealing on the aforementioned date,” the SBP said in a statement. However, all employees of banks, development finance institutions (DFIs) and microfinance banks (MFBs) will attend office as usual, it added.",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455857/banks-to-remain-closed-for-public-dealing-on-january-1",
-     "date": "2026-12-29T14:17:19+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks",
-     "s": "Most Gulf stock markets closed higher on Tuesday, despite the US-Iran standoff, renewed attacks on key shipping routes and fresh clashes between Saudi Arabia and Houthis. Iran on Monday ruled out negotiations with the US, while the US military said it had destroyed an Iranian sea drone suspected of trying to mine the Strait of Hormuz. Two tankers transiting the Strait of Hormuz were hit off Oman on Monday, the United Kingdom Maritime Trade Operations agency reported. Dubai’s main share index added 0.2%, helped by a 2.7% increase in sharia-compliant lender Dubai Islamic Bank (DIB) . Emirates NBD Bank (ENBD) said…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455855/most-gulf-bourses-rise-despite-us-iran-tensions-shipping-attacks",
-     "date": "2026-12-29T14:07:12+00:00"
-    },
-    {
      "cat": "Investment",
      "t": "Saudi cabinet authorises signing of draft Pakistan-GCC free trade agreement",
      "s": "SIFC says this marks a significant step towards strengthening trade ties, advancing regional economic integration",
@@ -464,7 +481,7 @@
     },
     {
      "cat": "Business",
-     "t": "Kayani assures depositors of funds’ safety as banks and digital payment services face reported disruptions",
+     "t": "Kayani assures depositors of funds’ safety as banks, digital payment services face reported disruptions",
      "s": "Banking and payment apps face reported disruptions in Pakistan as cyber threats affect banks worldwide",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648021/banking-payment-apps-face-reported-disruptions-in-pakistan-as-cyber-threats-affect-banks-worldwide",
@@ -521,15 +538,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851723/heavy-taxes-in-electricity-bills-should-be-abolished-and-only-actual-cost-charged-hafiz-naeemur-rehman-2851723",
      "date": "2026-12-29T12:59:07+00:00"
-    },
-    {
-     "cat": "ایندھن",
-     "t": "پیٹرول مہنگا، ڈیزل سستا، اوگرا نے نوٹی فکیشن جاری کردیا",
-     "s": "قیمتوں کا اطلاق 30 دسمبر کیلیے ہوگا، ہائی اسپیڈ ڈیزل کی قیمت میں 1 روپے کی کمی کی گئی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851717/petrol-price-increase-diesel-decrease-notification-issued-2851717",
-     "date": "2026-12-29T11:40:28+00:00",
-     "top": "fuel"
     }
    ]
   },
@@ -537,7 +545,24 @@
    "en": [
     {
      "cat": "Science",
-     "t": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+     "t": "Climate warming reshapes soil organic carbon composition, global study finds",
+     "s": "Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published in PNAS.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+     "date": "2026-12-29T21:40:01+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "People’s Square reopens after renovation",
+     "s": "KARACHI: Mayor Karachi Barrister Murtaza Wahab on Tuesday inaugurated the renovated People’s Square in Saddar, featuring a children’s recreational area, modern lighting, fountains, a food court and other public amenities. Speaking at the ceremony, Mayor said the improvements aimed to provide families with an accessible recreational space, particularly for residents of Saddar and adjoining areas. He said the facility had been restored after remaining closed due to legal proceedings. Originally inaugurated by PPP Chairman Bilawal Bhutto Zardari, People’s Square has now been reopened following restoration work…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455928/peoples-square-reopens-after-renovation",
+     "date": "2026-12-29T21:16:42+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Science",
+     "t": "Politics overrules personal experience: partisanship and antidepressants",
      "s": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
@@ -548,7 +573,7 @@
      "t": "Tech Life",
      "s": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
      "src": "BBC Technology",
-     "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T20:30:00+00:00"
     },
     {
@@ -593,35 +618,11 @@
     },
     {
      "cat": "Science",
-     "t": "JazzCash rolls out mobile app upgrade to further strengthen security",
-     "s": "JazzCash has rolled out an upgraded version of its mobile application as part of its commitment to strengthen platform security and enhance protection for customer accounts. The upgrade builds on the company’s broader investment in modernising its technology infrastructure, including its cloud-native architecture, enhancing platform resilience and strengthening security controls in response to the evolving digital threat landscape. During the upgrade, some customers may experience intermittent delays in accessing the app or completing transactions due to increased customer activity associated with downloading…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455872/jazzcash-rolls-out-mobile-app-upgrade-to-further-strengthen-security",
-     "date": "2026-12-29T18:08:20+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Altman, Amodei, Pichai among five tech CEOs to testify before US Congress on AI",
-     "s": "Altman, Amodei, Pichai among five tech CEOs to testify before US Congress on AI Elon Musk and Mark Zuckerberg have agreed to testify before the US Congress on February 9 as Democrats prepare to introduce stricter rules for artificial intelligence. OpenAI’s Sam Altman,...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696967-altman-amodei-pichai-among-five-tech-ceos-to-testify-before-us-congress-on-ai",
-     "date": "2026-12-29T17:42:00+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
      "s": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
      "date": "2026-12-29T17:00:03+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere",
-     "s": "Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that sulfur dioxide (SO2) from aircraft emissions—a byproduct of combustion of standard jet fuel—accumulates in the northern lower stratosphere, reaching concentrations more than five times higher than typically found elsewhere in the stratosphere.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
-     "date": "2026-12-29T16:20:04+00:00"
     },
     {
      "cat": "Science",
@@ -646,6 +647,14 @@
      "src": "Ars Technica",
      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
      "date": "2026-12-29T12:00:15+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+     "s": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+     "date": "2026-12-29T09:46:34+00:00"
     }
    ],
    "ur": [
@@ -655,7 +664,7 @@
      "s": "سیکریٹری جنرل انتونیو گوتریس کا کہنا تھا کہ اقوامِ متحدہ کا منشور واضح ہے اور یہ کسی بھی ریاست کی علاقائی سالمیت یا سیاسی آزادی کے خلاف طاقت کے استعمال یا اس کی دھمکی دینے کی ممانعت کرتا ہے۔ دوسری جانب اقوامِ متحدہ میں امریکہ کے سفیر مائیک والٹز نے کیوبا پر امریکی حملوں کا دفاع کرتے ہوئے کہا ہے کہ صدر ڈونلڈ ٹرمپ نے امریکی سرزمین کو بڑھتے ہوئے فوجی خطرے سے محفوظ رکھنے کے لیے اپنی ذمہ داری پوری کی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T20:46:52.546015+00:00"
+     "date": "2026-12-29T21:43:37.923428+00:00"
     },
     {
      "cat": "سائنس",
@@ -704,6 +713,14 @@
    "en": [
     {
      "cat": "Agriculture",
+     "t": "Research institutions, farmers and private sector: Call for strengthening research linkages",
+     "s": "FAISALABAD: Agricultural experts have called for strengthening linkages between research institutions, farmers and the private sector to improve crop productivity, the development and adoption of climate-resilient technologies and ensure sustainable food security amid growing environmental and resource challenges. The call was made at a meeting of the Regional Agriculture Forum, Central Punjab, chaired by University of Agriculture Faisalabad (UAF) Vice Chancellor Prof Dr Zulfiqar Ali. The participants reviewed the prevailing challenges facing major crops, including wheat, cotton, rice, sugarcane, maize and…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455929/research-institutions-farmers-and-private-sector-call-for-strengthening-research-linkages",
+     "date": "2026-12-29T21:16:42+00:00"
+    },
+    {
+     "cat": "Agriculture",
      "t": "21 Beautiful Winter Flowers That Bloom in the Cold",
      "s": "Looking for some winter-blooming flowers to liven up the colder, snowier times of year? There are a number of different flowers that will bloom during the colder months, depending on your local climate. Below are some of our favorites. The post 21 Beautiful Winter Flowers That Bloom in the Cold appeared first on Modern Farmer .",
      "src": "Modern Farmer",
@@ -732,6 +749,23 @@
   "kids": {
    "en": [
     {
+     "cat": "Health",
+     "t": "MDCAT result manipulation: NA panel lauds UHS action, corrective measures",
+     "s": "LAHORE: The National Assembly Standing Committee on National Health Services, Regulations and Coordination discussed alleged manipulation of MDCAT 2026 scores and irregularities in MBBS admission merit lists during its meeting chaired by Dr Mahesh Kumar Malani. The chairman sought clarification on reports that candidates with lower merit had been upgraded in the admission merit list through manipulation of MDCAT scores. Vice-Chancellor University of Health Sciences (UHS), Maj Gen Prof Sohail Sabir (Retd), informed the committee that the university itself had detected the manipulation. Preliminary investigations…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455930/mdcat-result-manipulation-na-panel-lauds-uhs-action-corrective-measures",
+     "date": "2026-12-29T21:16:42+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "Education",
+     "t": "NASA Awards Program Analysis, Support Services Contract",
+     "s": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+     "src": "NASA",
+     "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+     "date": "2026-12-29T21:05:59+00:00"
+    },
+    {
      "cat": "Education",
      "t": "Dramatic, Colorful Scene in Orion A",
      "s": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
@@ -754,14 +788,6 @@
      "src": "NASA",
      "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
      "date": "2026-12-29T05:00:00+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-     "s": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords. A record 20 nations […]",
-     "src": "NASA",
-     "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-     "date": "2026-12-28T20:58:44+00:00"
     }
    ],
    "ur": []
