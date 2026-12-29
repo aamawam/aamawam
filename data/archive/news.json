@@ -1,6 +1,156 @@
 {
- "updated": "2026-12-29T19:53:17.066033+00:00",
+ "updated": "2026-12-29T20:46:54.892454+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Where will oil prices go? Asia could determine 2027 direction",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/commodities/where-will-oil-prices-go-asia-could-determine-2027-direction",
+   "date": "2026-12-29T20:46:17.495068+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/society/crime/sri-lankan-navy-confirms-island-s-rise-as-indian-ocean-drug-hub",
+   "date": "2026-12-29T20:46:17.494580+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Japan tech's corporate gender balance trails South Korea and Taiwan",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan",
+   "date": "2026-12-29T20:46:17.493973+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UN Security Council meets over Cuba strikes as allies and rivals condemn US",
+   "s": "UN Security Council meets over Cuba strikes as allies and rivals condemn US The United Nations Security Council held an emergency meeting to discuss the US military strikes against Cuba on Tuesday, December 29. There is a major split amongst the world’s powers about the attack. US...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696989-un-security-council-meets-over-cuba-strikes-as-allies-and-rivals-condemn-us",
+   "date": "2026-12-29T20:43:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "RFK Jr. may have exacerbated partisan polarization on antidepressants",
+   "s": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+   "date": "2026-12-29T20:41:40+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+   "s": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T20:40:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US grandmaster Hans Niemann leads World Blitz Chess Championship in Istanbul",
+   "s": "Türkiye’s Ediz Gurel, US grandmaster Jeffery Xiong trail by half a point after 13 rounds as China’s Yuxin Song leads women’s competition",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/sports/us-grandmaster-hans-niemann-leads-world-blitz-chess-championship-in-istanbul/4175091",
+   "date": "2026-12-29T20:40:05+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The 10 weirdest things TSA agents discovered in 2026",
+   "s": "From Wolverine knuckles to 28 pounds of weed, TSA recovered a slew of bizarre objects hidden inside other objects this past year",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/tsa-weirdest-things-airport-security-2026-b3109783.html",
+   "date": "2026-12-29T20:35:32+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "‘Three toilets and four urinals’: Trump reportedly obsessed over ballroom restrooms before Putin summit",
+   "s": "No matter where the president was or what he was doing, Trump often paused to consult with architects and staffers on the ballroom project",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-bathrooms-putin-summit-b3109766.html",
+   "date": "2026-12-29T20:34:46+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US and Cuba clash at UN as Britain says it 'can't support' strike",
+   "s": "The Trump administration is under pressure to produce evidence of the \"direct threat\" it claims Cuba posed to the US, as condemnation of Monday's bombing in Havana mounts within America and abroad.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330",
+   "date": "2026-12-29T20:31:36+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Tech Life",
+   "s": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+   "src": "BBC Technology",
+   "url": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T20:30:00+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Quadrantid meteor shower: Peak time, forecast, how to watch first meteor shower of year",
+   "s": "Quadrantid meteor shower: Peak time, forecast, how to watch first meteor shower of year Skywatchers in the Northern Hemisphere have a treat coming up as the Quadrantid meteor shower, the first of 2027, peaks in the small hours of Monday 4th January. The shower will be visible from...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696988-quadrantid-meteor-shower-peak-time-forecast-how-to-watch-first-meteor-shower-of-year",
+   "date": "2026-12-29T20:29:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US Democratic senators demand answers from Trump over military strikes on Cuba",
+   "s": "18 senators denounce attack on Havana as ‘illegal escalation,’ urge Trump to halt further military action",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/us-democratic-senators-demand-answers-from-trump-over-military-strikes-on-cuba/4175082",
+   "date": "2026-12-29T20:27:46+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Drug trafficker disappears after court error forces release from French prison: reports",
+   "s": "Authorities reportedly issued an arrest warrant after Mouez Kattoursi failed to report to police on 25 December and stopped answering calls.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/drug-trafficker-disappears-after-court-error-forced-release-from-french-prison-reports",
+   "date": "2026-12-29T20:25:13+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Why E.T. might use galactic stellar beacons to attract attention",
+   "s": "The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been around for decades now.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html",
+   "date": "2026-12-29T20:00:02+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Thailand raises barriers to cheap imports in e-commerce shake-up",
@@ -760,6 +910,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "کیوبا پر حملہ، سلامتی کونسل کا ہنگامی اجلاس، برطانیہ اور فرانس کا امریکی حمایت سے انکار",
+   "s": "چین اور روس نے امریکی حملوں کی مذمت کرتے ہوئے کارروائیاں روک کر مذاکرات کا راستہ اپنانے پر زور دیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851732/cuba-attack-security-council-emergency-meeting-britain-and-france-refuse-to-support-us-2851732",
+   "date": "2026-12-29T15:27:04+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Pakistan",
    "t": "Pakistan in 2026: political challenges, institutional change, and new diplomatic ground",
    "s": "Pakistan’s political landscape in 2026 was shaped by a mix of confrontation, institutional transformation, and diplomatic engagement, as the government grappled with a prolonged standoff with the opposition, major changes to the country’s constitutional and military structures, and tensions within the ruling coalition. Yet, amid domestic political challenges, Islamabad also emerged on the international stage as a key intermediary in efforts to broker peace in the US-Iran conflict, making the year one of significant developments at home and abroad. The country’s political year was marked by a familiar but…",
@@ -797,6 +957,16 @@
    "url": "https://phys.org/news/2026-12-dont-year-resolutions-successful.html",
    "date": "2026-12-29T15:20:03+00:00",
    "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Musadik Malik continues fire at HC Tipu Usman for alleged mishandling of UK trip",
+   "s": "Minister accuses UK high commissioner of violating rules of business, dismisses car controversy",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648033/musadik-malik-continues-fire-at-hc-tipu-usman-for-alleged-mishandling-of-uk-trip",
+   "date": "2026-12-29T15:18:27+00:00",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
