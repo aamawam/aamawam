@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:54:10.461305+00:00",
+ "updated": "2026-12-29T11:47:22.081088+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-positive-views-of-south-korea-top-negative-for-1st-time-poll",
-     "date": "2026-12-29T10:53:33.237348+00:00"
+     "date": "2026-12-29T11:46:44.985730+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
-     "date": "2026-12-29T10:53:33.236998+00:00"
+     "date": "2026-12-29T11:46:44.985470+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/australia-must-quickly-resolve-its-gas-paradox",
-     "date": "2026-12-29T10:53:33.236670+00:00"
+     "date": "2026-12-29T11:46:44.985225+00:00"
     },
     {
      "cat": "World",
@@ -33,90 +33,98 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker",
-     "date": "2026-12-29T10:53:33.236210+00:00"
+     "date": "2026-12-29T11:46:44.984848+00:00"
     },
     {
      "cat": "World",
-     "t": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
-     "s": "Analyst Rogelio Núñez explains Trump’s strategy to bypass Congress, pressure Cuba’s leadership without sparking a migrant crisis and the impact on Russia, China and wider Latin America.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/us-bombing-of-havana-seen-as-anaconda-plan-to-force-cuba-into-deal-analyst-says",
-     "date": "2026-12-29T10:50:09+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran says it seized 2 foreign vessels carrying 60,000 liters of smuggled fuel in Gulf of Oman",
-     "s": "Border guard commander says 39 suspects arrested",
+     "t": "Iraqi premier orders 2 paramilitary units to cut ties with Iran-backed armed group",
+     "s": "Order seeks to place Baghdad Belt Operations Command, 12th Brigade under direct authority of Popular Mobilization Commission",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-says-it-seized-2-foreign-vessels-carrying-60-000-liters-of-smuggled-fuel-in-gulf-of-oman/4174494",
-     "date": "2026-12-29T10:46:53+00:00"
+     "url": "https://www.aa.com.tr/en/middle-east/iraqi-premier-orders-2-paramilitary-units-to-cut-ties-with-iran-backed-armed-group/4174571",
+     "date": "2026-12-29T11:44:32+00:00"
     },
     {
      "cat": "World",
-     "t": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-     "s": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "date": "2026-12-29T10:46:11+00:00"
+     "t": "Cuban president thanks Mexico's Sheinbaum for support after US strikes",
+     "s": "Diaz-Canel expresses gratitude for solidarity as Mexico pushes for UN Security Council meeting and immediate halt to hostilities",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/cuban-president-thanks-mexicos-sheinbaum-for-support-after-us-strikes/4174570",
+     "date": "2026-12-29T11:43:26+00:00"
     },
     {
      "cat": "World",
-     "t": "Mongolia appoints 11yo boy as new spiritual leader",
-     "s": "In a ceremony at the Gandantegchenling Monastery, the child is recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu, or Bogd Gegeen.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070",
-     "date": "2026-12-29T10:44:55+00:00"
+     "t": "Turkish defense, aviation to expand its global presence with 2 newly commissioned factories",
+     "s": "Ankara-based supplier Aksa Composite plans to bring newly commissioned factories to full capacity, open Tunisian plant in early 2028 amid massive defense, civil aviation order backlog, says general manager",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/turkiye/turkish-defense-aviation-to-expand-its-global-presence-with-2-newly-commissioned-factories/4174569",
+     "date": "2026-12-29T11:41:50+00:00"
     },
     {
      "cat": "World",
-     "t": "Ukraine-Russia war latest: Over 400,000 Russian soldiers killed or wounded in drone strikes this year, Kyiv says",
-     "s": "Casualties peaked in November with over 51,000 Russian soldiers killed or wounded, according to Ukraine’s military",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html",
-     "date": "2026-12-29T10:44:14+00:00"
+     "t": "Crash in northern Nigeria leaves at least 41 people dead and 71 injured",
+     "s": "Authorities say that at least 41 people have been killed and 71 injured in a road accident in northern Nigeria",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/road-crash-northern-nigeria-leaves-41-people-dead-139229002",
+     "date": "2026-12-29T11:41:04+00:00"
     },
     {
      "cat": "World",
-     "t": "Prince Harry's ex breaks silence on 'heartbreak': 'Hardest year'",
-     "s": "Prince Harry's ex breaks silence on 'heartbreak': 'Hardest year' Prince Harry's ex-girlfriend Chelsy Davy has broken her silence as she revealed the bitter truth about her life and heartbreak. The Duke of Sussex's ex also spoke of the hardest year of her life in a blog post...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696882-prince-harrys-ex-breaks-silence-on-heartbreak-hardest-year",
-     "date": "2026-12-29T10:44:00+00:00"
+     "t": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
+     "s": "President Donald Trump said on Monday the US military ⁠attacked Cuba to ​destroy drones, missiles and torpedoes that he said threatened Americans and US shipping. Trump justified the attack by pointing to Cuba's ​history as a base of espionage activities by US adversaries and alleging Havana had been developing a \"sophisticated\" weapons program. But is the attack on Cuba legal?",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
+     "date": "2026-12-29T11:39:02+00:00"
     },
     {
      "cat": "World",
-     "t": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-     "s": "Havana cuts ties with Washington, but analysts say a deal is still possible if its sovereignty is respected.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
-     "date": "2026-12-29T10:41:31+00:00"
+     "t": "French left-wing parties urge Macron to demand ‘immediate cessation’ of US offensive against Cuba",
+     "s": "Opposition parties say France’s response ‘is not commensurate with the seriousness of the situation’",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/french-left-wing-parties-urge-macron-to-demand-immediate-cessation-of-us-offensive-against-cuba/4174565",
+     "date": "2026-12-29T11:38:48+00:00"
     },
     {
      "cat": "World",
-     "t": "Gunmen kill at least 34 people in Mozambique church attack, Catholic charity says",
-     "s": "MAPUTO: At least 34 people were killed after gunmen stormed a church in Mozambique’s northern Niassa province on December 20, Catholic charity Aid to the Church in Need said in a statement. Citing local church leaders, the statement issued on Monday said gunmen entered the church in Manlia village during prayers, killed two people and abducted about 50 men before releasing the women. Mozambique’s deputy police chief, Aquilasse Manda, confirmed the attack to local media but did not provide a death toll. Manda also confirmed a separate attack on Christmas Day, again without giving a toll. Local media had reported…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455831/gunmen-kill-at-least-34-people-in-mozambique-church-attack-catholic-charity-says",
-     "date": "2026-12-29T10:40:44+00:00"
+     "t": "Habemus canem: Vatican confirms chow chow puppy is part of Pope Leo’s household",
+     "s": "There is a new four-legged member of Pope Leo XIV’s household",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/habemus-canem-vatican-confirms-chow-chow-puppy-part-139229695",
+     "date": "2026-12-29T11:38:21+00:00"
     },
     {
      "cat": "World",
-     "t": "US-Cuba strikes latest: UK can’t support Trump’s attack as we ‘haven’t seen evidence’ to justify it, says Miliband",
-     "s": "UK foreign secretary Ed Miliband says the problems of Cuba ‘aren’t going to be solved militarily’",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
-     "date": "2026-12-29T10:39:53+00:00"
+     "t": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "s": "A Ukrainian official says that Russia and Ukraine are set to swap 700 prisoners of war this week",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/russia-ukraine-set-swap-700-pows-kyiv-braces-139229104",
+     "date": "2026-12-29T11:38:20+00:00"
     },
     {
      "cat": "World",
-     "t": "Lisbon proposes 3-year tenancy to avoid eviction of 90-year-old cancer patient",
-     "s": "Lisbon council acted to stop the eviction of Ilarina Querub ordered by the court, offering a three-year lease and paying the higher rent. Her family has not yet replied.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/29/lisbon-proposes-3-year-tenancy-to-avoid-eviction-of-90-year-old-cancer-patient",
-     "date": "2026-12-29T10:35:02+00:00"
+     "t": "Plane crashes in Nigeria, killing 4",
+     "s": "A plane crash in southeastern Nigeria has killed four people and injured one",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+     "date": "2026-12-29T11:38:12+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Is the US attack on Cuba legal? Trump faces mounting questions",
+     "s": "The White House faces renewed pressure on Tuesday to provide evidence that Cuba posed a threat to the United ​States serious enough to justify Monday's airstrikes, as Democrats challenge President Donald Trump's rationale and American allies call for restraint. The scrutiny comes as the Trump administration raises the possibility of further military action, even as it explores talks with Havana. FRANCE 24's International Affairs Editor Jamie Smith-Maillet tells us more.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions",
+     "date": "2026-12-29T11:37:49+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "’یہ ایرانی شاہد ڈرونز جیسے دکھتے ہیں‘: کیوبا کے ڈرون اور ہتھیار امریکہ کے لیے کتنے خطرناک ہیں؟",
+     "s": "ہوانا کے متعدد رہائشی پیر کی صبح دھماکوں کی آوازوں سے بیدار ہوئے جبکہ شہر کے مختلف علاقوں سے آسمان پر دھوئیں کے گہرے بادل اٹھتے دکھائی دیے۔ کیوبا کے ڈرون پروگرام سے کیا واقعی امریکہ کو خطرے کا سامنا تھا؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T10:57:42+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "جب ایک مزدور نے مونا لیزا چُرا کر اپنے کچن میں چھپا دی، پھر دو سال بعد خود اسے واپس کرنے پہنچ گئے",
@@ -135,11 +143,27 @@
     },
     {
      "cat": "عالمی",
-     "t": "لاٹری میں 30 ہزار ڈالر جیتنے کی خوشی نے امریکی شخص کو ہسپتال پہنچا دیا",
+     "t": "غصے میں بیٹ پھینکنے پر آئی سی سی کی ایڈن مارکرم کیخلاف کارروائی",
+     "s": "جنوبی افریقی بیٹر پر میچ فیس کا 20 فیصد جرمانہ اور ایک ڈی میرٹ پوائنٹ عائد کیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851679/markram-fined-for-hitting-fan-2851679",
+     "date": "2026-12-29T06:10:53+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "30 ہزار ڈالر کی لاٹری جیتنے کی خوشی میں امریکی ہسپتال پہنچ گیا",
      "s": "امریکی ریاست میری لینڈ میں لاٹری جیتنے والے ایک شخص کی خوشی اس وقت پریشانی میں بدل گئی جب بڑا انعام جیتنے کے بعد انہیں رات ہسپتال میں گزارنا پڑی۔ انتھونی ہیرنگٹن نے 17 دسمبر کو بالٹی مور میں 30 ہزار ڈالر کا انعام وصول کیا۔ دلچسپ بات یہ ہے کہ اس سے تقریباً 20 سال قبل بھی وہ ایک اور لاٹری میں ایک لاکھ ڈالر جیت چکے تھے۔ تاہم، میری لینڈ کے چھوٹے سے قصبے رائزنگ سن سے تعلق رکھنے والے ہیرنگٹن نے بتایا کہ جب وہ انعام وصول کرنے کی کوشش کر رہے تھے تو انہیں غلط فہمی کے باعث ایسا محسوس ہوا جیسے انہیں دل کا دورہ پڑ رہا ہو، جس کے بعد انہیں ہسپتال میں داخل کروانا پڑا۔ لاٹری کے مرکزی دفتر میں اپنا بڑا انعام وصول کرتے ہوئے انہوں…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189412",
      "date": "2026-12-29T05:55:25+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران اور عراق کے تعلقات میں غلط فہمیاں، عباس عراقچی نے مذاکرات اور مدد کی پیشکش کردی",
+     "s": "ایران کے دشمن دوبارہ اپنے مقاصد حاصل کرنے میں ناکام رہیں گے، وزیر خارجہ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851676/iran-acknowledges-misunderstandings-with-iraq-calls-for-dialogue-2851676",
+     "date": "2026-12-29T05:50:26+00:00"
     },
     {
      "cat": "عالمی",
@@ -156,22 +180,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851673/procedure-issued-for-cancelling-hajj-applications-and-obtaining-refunds-of-dues-2851673",
      "date": "2026-12-29T05:39:59+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "محنت کش لڑکی سے سڑک کنارے ویرانے میں زیادتی، چند افراد پہرہ بھی دیتے رہے",
-     "s": "ایک نامعلوم شخص مجھے بالوں سے پکڑ کر کھینچتا ہوا سڑک کنارے ویرانے میں لے گیا، متاثرہ لڑکی کا پولیس کو بیان",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851671/working-woman-sexually-assaulted-in-isolated-area-along-roadside-as-accomplices-kept-watch-2851671",
-     "date": "2026-12-29T05:30:02+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ٹرمپ کی جنگوں کے لیے فنڈنگ بند کی جائے، امریکی سینیٹر برنی سینڈرز کا مطالبہ",
-     "s": "سینڈرز کے مطابق متحدہ عرب امارات سوڈان میں جاری جنگ کو ممکن بنانے میں اپنا کردار ادا کر رہا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851669/bernie-sanders-calls-for-cuts-to-us-military-spending-and-an-end-to-foreign-wars-2851669",
-     "date": "2026-12-29T05:19:10+00:00"
     },
     {
      "cat": "عالمی",
@@ -196,22 +204,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cdxn9z9dqpeo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T03:51:10+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ہوانا میں امریکی حملے کے دوران کیا ہوا اور کیوبا کا ڈرون پروگرام کتنا خطرناک ہے؟",
-     "s": "ہوانا کے متعدد رہائشی پیر کی صبح دھماکوں کی آوازوں سے بیدار ہوئے جبکہ شہر کے مختلف علاقوں سے آسمان پر دھوئیں کے گہرے بادل اٹھتے دکھائی دیے۔ کیوبا کے ڈرون پروگرام سے کیا واقعی امریکہ کو خطرے کا سامنا تھا؟",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T02:58:44+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "کنار آب جو کا ایک دلکش منظر",
-     "s": "لندن میں نومبر کی صبحیں خنک ہوتی ہیں، درختوں کے پتے سرسراتے ہوئے ایک ازلی اور ابدی سکون سے فٹ پاتھوں پہ گر رہے ہوتے ہیں۔ لوگوں کو کہیں پہنچنے کی جلدی ہوتی ہے مگر مجھے کوئی جلدی نہیں تھی۔ لارڈز کرکٹ گراؤنڈ سے ذرا پرے کو ریجنٹس کینال کی طرف نکل گئی اور بس چلتی چلی گئی، جیسے خود مسافر کو راستہ بلاتا ہو۔ عمارتیں ختم ہوئیں تو اچانک ہوا بدل گئی۔ ریجنٹس کینال کا پانی ہرا نہیں تھا، نیلا بھی نہیں تھا۔ وہ ایسا تھا جیسے کسی نے آسمان کو زمین پر بہا دیا ہو اور اس میں درختوں کے سائے گھول دیے ہوں۔ پانی پر کشتیاں کھڑی تھیں۔ کچھ اتنی سجی ہوئیں کہ لگتا تھا کسی نے ان کے اندر اپنی پوری زندگی سجا رکھی ہے، گملے، پردے، ایک بلی جو دھوپ…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189384",
-     "date": "2026-12-29T02:00:56+00:00"
     }
    ]
   },
@@ -223,17 +215,34 @@
      "s": "PPP Chairman Bilawal Bhutto-Zardari on Tuesday vowed he would never participate in “any conspiracy” against Prime Minister Shehbaz Sharif. He made the comments while addressing the convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana. Addressing the graduating class, Bilawal spoke of the economic difficulties arising from the conflict in the Middle East and stressed that the prime minister “must be given space” to work towards easing the economic burden on the public. “I have told PM Shehbaz, one on one too, that I believe in the Charter of Democracy. I want that he should…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054555/bilawal-says-he-will-never-take-part-in-any-conspiracy-against-pm-shehbaz",
-     "date": "2026-12-29T10:29:37+00:00",
+     "date": "2026-12-29T11:45:33+00:00",
      "top": "politics"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "State-owned Ariana Afghan Airlines buys three cargo planes from China",
+     "s": "KABUL: State-owned Ariana Afghan Airlines has bought three Boeing 737-300F cargo aircraft from China, Hamdullah Fitrat, the deputy spokesman for the Taliban administration, said on Tuesday, as the mountainous nation moves to expand air freight capacity. Afghanistan’s reliance on air cargo has grown since tension with neighbouring Pakistan prompted the closure of major border crossings, disrupting key trade routes. The aircraft transferred to Kabul were due to enter service at a ceremony on Tuesday, Fitrat said in a statement on X. They will be used to carry commercial goods and each has a capacity of 17 metric…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455842/state-owned-ariana-afghan-airlines-buys-three-cargo-planes-from-china",
+     "date": "2026-12-29T11:44:50+00:00"
     },
     {
      "cat": "Health",
      "t": "Shaukat Khanum hospital inaugurated in Karachi",
-     "s": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. The hospital was inaugurated by a young cancer survivor at a ceremony held in Karachi’s DHA City, where the facility is located. An empty chair, presumably for Imran, who is currently in jail, was present on the stage. “The dream — shared by Imran Khan and all of us who played a part in it — is to rid this country and the world of cancer,” said actor and television host Tauseeq…",
+     "s": "The third and largest Shaukat Khanum Memorial Cancer Hospital and Research Centre (SKMCH&RC) was inaugurated in Karachi on Tuesday. The hospital, founded by former prime minister Imran Khan, already has facilities in Peshawar and Lahore. The hospital was inaugurated by a young cancer survivor at a ceremony held in Karachi’s DHA City, where the facility is located. An empty chair, presumably for Imran, who is currently in jail, was present on the stage. The inauguration was attended by Imran’s sisters Uzma Khan and Noreen Niazi. Several famous personalities, including actors Adnan Siddiqui, Bushra Ansari, Hina…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054556/shaukat-khanum-hospital-inaugurated-in-karachi",
-     "date": "2026-12-29T10:26:38+00:00",
+     "date": "2026-12-29T11:17:53+00:00",
      "top": "health"
+    },
+    {
+     "cat": "Security",
+     "t": "Bilawal vows he won't join any plot against PM despite row with PML-N over provinces",
+     "s": "Pakistan Peoples Party Chairman Bilawal Bhutto-Zardari addresses an event in Larkana, Sindh, December 29, 2026. — Screengrab via YouTube/Geo News Bilawal says ordinary citizens struggling to make ends meet.Urges govt, opposition to work together on policies to curb terrorism.PPP...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696881-bilawal-vows-he-wont-join-any-plot-against-pm-shehbaz-despite-ppp-pml-n-row-over-provinces",
+     "date": "2026-12-29T10:56:00+00:00",
+     "top": "terror"
     },
     {
      "cat": "Pakistan",
@@ -271,30 +280,20 @@
     },
     {
      "cat": "Politics",
-     "t": "Pakistan, Bangladesh eye closer cooperation on development planning",
-     "s": "Pakistan and Bangladesh should expand institutional cooperation in development planning to address shared challenges and improve living standards, Pakistan’s Planning Minister Ahsan Iqbal said on Tuesday during talks with Bangladeshi officials in Dhaka. The minister expressed these views while addressing a high-level meeting at the Bangladesh Planning Commission in Dhaka today, read a statement. Iqbal said that the two countries can effectively address their shared challenges through cooperation and collaboration. During his visit to Bangladesh, Ahsan Iqbal met Rashed Al Mahmud Titumir, Adviser to the Prime…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455815/pakistan-bangladesh-eye-closer-cooperation-on-development-planning",
-     "date": "2026-12-29T08:40:42+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
-     "t": "Sharjeel backs Zardari, Bilawal’s remarks, says PPP needs no lessons from MQM",
-     "s": "Sindh Senior Minister Sharjeel Inam Memon on Monday defended the remarks made by President Asif Ali Zardari and PPP Chairman Bilawal Bhutto-Zardari at the 19th death anniversary of former prime minister Benazir Bhutto, saying his party would not take lessons on public speaking from federal ministers or the Muttahida Qaumi Movement-Pakistan (MQM-P). Addressing a press conference in Karachi, Memon said the PPP leadership had called for national unity and a stronger federation during the December 27 gathering at Garhi Khuda Bakhsh, but some federal ministers and sections of the media had taken selected remarks out…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455812/sharjeel-backs-zardari-bilawals-remarks-says-ppp-needs-no-lessons-from-mqm",
-     "date": "2026-12-29T08:32:08+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
      "t": "'No threatening remarks': PPP backs Zardari, Bilawal's Larkana speeches amid backlash",
      "s": "Sindh Senior Minister Sharjeel Inam Memon addressing a press conference in Karachi on December 28, 2026. — Screengrab via Geo NewsMemon says Zardari, Bilawal's speeches were taken out of context.Zardari spoke about reconciliation and national unity: Sharjeel.PPP leader says political...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/696869-no-threatening-remarks-ppp-backs-zardari-bilawals-larkana-speeches-amid-backlash",
      "date": "2026-12-29T07:06:00+00:00",
      "top": "politics"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Bilawal rules out joining 'any conspiracy' against PM or Punjab, backs premier's full constitutional term",
+     "s": "Says provincial assemblies' decisions must be respected, accuses some ministers of undermining political consensus",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647984/bilawal-rules-out-joining-any-conspiracy-against-pm-or-punjab-backs-premiers-full-constitutional",
+     "date": "2026-12-29T04:51:49+00:00"
     },
     {
      "cat": "Politics",
@@ -320,25 +319,42 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647883/panel-seeks-peshawar-bypass-funding",
      "date": "2026-12-28T17:27:26+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "SC bars unverified videos as evidence",
-     "s": "Court observes that in the current era videos, films, presentations, voice-overs are increasingly produced using AI",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647888/sc-bars-unverified-videos-as-evidence",
-     "date": "2026-12-28T17:27:26+00:00"
     }
    ],
    "ur": [
     {
+     "cat": "پاکستان",
+     "t": "افغان ایئرلائن ’ آریانا‘ نے چین سے تین کارگو طیارے خرید لیے",
+     "s": "افغانستان کی سرکاری فضائی کمپنی ’آریانا افغان ایئرلائنز‘ نے چین سے تین بوئنگ 737-300 ایف کارگو طیارے خرید لیے ہیں۔ طالبان حکومت کے نائب ترجمان حمداللہ فطرت نے منگل کو اس پیش رفت کی تصدیق کی۔ افغانستان نے فضائی راستے سے تجارتی سامان کی ترسیل کی صلاحیت بڑھانے کے لیے یہ اقدام ایسے وقت میں کیا ہے جب پاکستان کے ساتھ کشیدگی کے باعث اہم سرحدی گزرگاہیں بند ہونے سے دونوں ملکوں کے درمیان تجارت متاثر ہوئی ہے اور افغانستان کا فضائی کارگو پر انحصار بڑھ گیا ہے۔ حمداللہ فطرت نے سوشل میڈیا پلیٹ فارم ایکس پر جاری بیان میں کہا کہ چین سے کابل پہنچنے والے تینوں طیاروں کو منگل کو ایک تقریب میں باقاعدہ طور پر سروس میں شامل کیا گیا۔…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189417",
+     "date": "2026-12-29T09:36:15+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "حکومت ایک بار پھر ایل این جی کارگو خریدنے میں ناکام",
+     "s": "پاکستان ایل این جی لمیٹڈ نے 24 دسمبر کو کارگو کے لیے ٹینڈر جاری کیا تھا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851683/government-once-again-fails-to-procure-lng-cargoes-2851683",
+     "date": "2026-12-29T06:38:03+00:00"
+    },
+    {
      "cat": "سیاست",
-     "t": "پاکستان اور بنگلہ دیش تعلقات کو مضبوط معاشی شراکت داری میں بدلیں: احسن اقبال",
+     "t": "پاکستان، بنگلہ دیش تعلقات کو معاشی شراکت میں بدلیں: احسن اقبال",
      "s": "وفاقی وزیر برائے منصوبہ بندی و ترقی احسن اقبال نے پاکستان اور بنگلہ دیش کے درمیان دوستانہ تعلقات کو مضبوط ترقیاتی شراکت داری میں تبدیل کرنے پر زور دیتے ہوئے کہا ہے کہ دونوں ممالک مختلف شعبوں میں تعاون بڑھا کر خطے کی معاشی ترقی میں اہم کردار ادا کر سکتے ہیں۔ بنگلہ دیش کے دارالحکومت ڈھاکہ میں پیر کو سابق وزیراعظم بیگم خالدہ ضیا کو خراج عقیدت پیش کرنے کے لیے منعقدہ تقریب سے خطاب کرتے ہوئے احسن اقبال نے کہا کہ پاکستان اور بنگلہ دیش کی مشترکہ آبادی 40 کروڑ سے زائد ہے، جو انسانی صلاحیتوں، تخلیقی استعداد اور معاشی امکانات کا ایک غیر معمولی ذخیرہ ہے۔ پاکستانی وزیر نے کہا کہ ’دونوں ممالک کو اس صلاحیت سے فائدہ اٹھانے کے…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189413",
      "date": "2026-12-29T06:18:28+00:00",
      "top": "politics"
+    },
+    {
+     "cat": "صحت",
+     "t": "سندھ کے 730 غیر حاضر ڈاکٹروں کو نوٹس، 15 روز میں جواب نہ دیا تو نوکری سے برطرف",
+     "s": "صوبے کے 12 نظرانداز شدہ اسپتالوں کو فعال بنانے اور طبی سہولیات کی فراہمی بہتر کرنے کا بھی فیصلہ کیا ہے، وزیر صحت سندھ، ایکسپریس کو خصوصی انٹرویو",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851678/notices-issued-to-730-absent-doctors-in-sindh-failure-to-respond-within-15-days-will-result-in-dismissal-from-service-2851678",
+     "date": "2026-12-29T06:02:55+00:00",
+     "top": "health"
     },
     {
      "cat": "پانی",
@@ -364,24 +380,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851670/former-dg-passport-mustafa-jamal-qazi-appointed-as-advisor-to-the-nab-chairman-2851670",
      "date": "2026-12-29T05:25:46+00:00"
-    },
-    {
-     "cat": "صحت",
-     "t": "پاکستان کی دل کے جدید علاج میں بڑی کامیابی، بھارت کا سابقہ ریکارڈ توڑ دیا",
-     "s": "ڈاکٹر علی رضا نے اس کامیابی کو پاکستان میں دل کے جدید علاج کے فروغ کی جانب اہم پیش رفت قرار دیا۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851668/pakistan-achieves-major-breakthrough-in-modern-heart-treatment-breaks-indias-previous-record-2851668",
-     "date": "2026-12-29T05:15:29+00:00",
-     "top": "health"
-    },
-    {
-     "cat": "سیاست",
-     "t": "اسلام آباد ہائیکورٹ: بانی پی ٹی آئی اور بشریٰ بی بی کے 13 وکالت نامے جیل سے دستخط کرانے کا حکم",
-     "s": "عدالت نے 190 ملین پاؤنڈ کیس کی سماعت کا تحریری حکم نامہ جاری کردیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851664/islamabad-high-court-190-million-pound-case-2851664",
-     "date": "2026-12-29T04:46:24+00:00",
-     "top": "politics"
     },
     {
      "cat": "پاکستان",
@@ -423,11 +421,35 @@
    "en": [
     {
      "cat": "Business",
-     "t": "Pakistan’s Citi Pharma to venture into AI, IT services",
-     "s": "Citi Pharma Limited, a Pakistani pharmaceutical company, has obtained shareholders’ approval to expand its business scope to include information technology, AI and digital technology-related activities, allowing the pharmaceutical company to offer technology-based products and services to other businesses. The Lahore-based pharma company disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Tuesday, adding that the approval was granted through a special resolution at the company’s Extraordinary General Meeting (EGM). The company’s management informed the members that the company was…",
+     "t": "Aluminium hits 18-month low as squeeze fades, surplus looms",
+     "s": "LONDON: Aluminium prices slumped on Tuesday to their lowest levels in 18 months after the London Metal Exchange took further action in response to a squeeze amid signs the market was moving into a surplus. Three-month aluminium on the LME gave up 1% to $2,578 a metric ton by 1115 GMT after touching its weakest since June 2025 at $2,523. On Thursday afternoon, just ahead of a four-day break for the Christmas holiday, the exchange tightened its rules for the fourth time in a month in response to a weeks-long squeeze. In response, traders and speculators liquidated long positions, sold nearby positions and…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455829/pakistans-citi-pharma-to-venture-into-ai-it-services",
-     "date": "2026-12-29T10:27:58+00:00"
+     "url": "https://www.brecorder.com/news/40455841/aluminium-hits-18-month-low-as-squeeze-fades-surplus-looms",
+     "date": "2026-12-29T11:37:10+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Sri Lankan shares fall as communication services and industrials weigh",
+     "s": "Sri Lankan shares fell for a third straight session on Tuesday, dragged by communication services and industrials stocks. The CSE All-Share index settled 0.17% lower at 20,642.84 points. John Keells Holdings PLC and Dialog Axiata PLC were among the biggest drags on the index, down 1.1% and 1.5%, respectively, on the day. Trading volume on the exchange rose to 83.9 million shares from 53.7 million shares in the previous session. The equity market’s turnover rose to 2.54 billion Sri Lankan rupees ($7.61 million) from 1.98 billion rupees in the previous session, according to exchange data. Foreign investors were…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455838/sri-lankan-shares-fall-as-communication-services-and-industrials-weigh",
+     "date": "2026-12-29T11:10:57+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Palm hits 9-week high on firmer Dalian olein, soyoil",
+     "s": "KUALA LUMPUR: Malaysian palm oil futures rose to a nine-week high on Tuesday, as stronger Dalian palm olein and soyoil prices lifted the market. The benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained 21 ringgit, or 0.44%, to 4,775ringgit ($1,148.66) a metric ton, the highest close since October 26. The market trackedhigher Dalian palm olein and soybean oil prices during Asian hours, said David Ng, a proprietary trader at trading firm Iceberg X Sdn Bhd. “We see prices supported above 4,700 ringgit and resistance at 4,850 ringgit,” he said. Dalian’s most-active soyoil…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455835/palm-hits-9-week-high-on-firmer-dalian-olein-soyoil",
+     "date": "2026-12-29T11:03:37+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "India rupee hits over one-month low, recovers to end little changed",
+     "s": "MUMBAI: The Indian rupee dipped to its weakest level in over a month on Tuesday, weighed by a spurt in corporate flows and an uptick in oil prices, while intermittent dollar sales by state-run lenders kept a lid on losses. The Indian rupee closed at 93.5725 per dollar, barely changed from its close at 93.4950 in the previous session. Dollar demand from large corporates and state-run oil refiners has been a sore spot for the rupee over the last week as firms make month-end payments and remit dividends and royalties to overseas parent units, traders said. On Tuesday, an uptick in oil prices added to pressure on…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455833/india-rupee-hits-over-one-month-low-recovers-to-end-little-changed",
+     "date": "2026-12-29T10:57:49+00:00"
     },
     {
      "cat": "Business",
@@ -436,39 +458,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054557/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns",
      "date": "2026-12-29T09:44:36+00:00"
-    },
-    {
-     "cat": "Prices",
-     "t": "Gold rises Rs1,900 per tola in Pakistan",
-     "s": "Gold prices in Pakistan increased on Tuesday in line with their gain in the international market. In the local market, gold price per tola reached Rs384,436 after a gain of Rs1,900 during the day. Similarly, 10-gram gold was sold at 329,591 after it increased by Rs1,629, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). On Monday, gold price per tola reached Rs382,536 after a decline of Rs3,600 during the day. The international rate of gold was up by $19 to reach $3,619 per ounce. Meanwhile, the price of silver increased by Rs103 to reach Rs4,755 per tola.",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455819/gold-price-gains-rs500-per-tola-in-pakistan",
-     "date": "2026-12-29T09:24:21+00:00",
-     "top": "prices"
-    },
-    {
-     "cat": "Business",
-     "t": "India bonds to be rangebound amid thin volumes",
-     "s": "MUMBAI: Indian government bonds are likely to be little changed in early deals on Tuesday , in thin trading heading into the end of an eventful year. The benchmark 6.94% 2036 bond yield is expected to move in a 7.25% to 7.29% range, after ending at 7.2736% on Monday, according to a trader with a private bank. Bond yields move inversely to prices. “We are unlikely to see any major moves over the next few days, as most traders are away and books have been closed for the quarter, as well as for the year for the offshore participants,” the trader said. The benchmark yield swayed in a 6.58% to 7.50% range this year…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455817/india-bonds-to-be-rangebound-amid-thin-volumes",
-     "date": "2026-12-29T08:55:17+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Yuan firms to two-week high on strong fix",
-     "s": "SHANGHAI: China’s yuan firmed to a two-week high against the US dollar on Tuesday , underpinned by a robust official guidance rate, even as the greenback held near a 21-month peak on safe-haven demand stoked by rising geopolitical tensions. The spot yuan opened at 6.68 per dollar and strengthened to 6.67, its firmest level since December 10. It was last at 6.6731 as of 0248 GMT, up 89 pips from the previous session’s late close. Before the market opened, the People’s Bank of China set the midpoint rate at 6.7002 per dollar, its strongest since July 11, 2022, but 181 pips weaker than a Reuters estimate. The spot…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455814/yuan-firms-to-two-week-high-on-strong-fix",
-     "date": "2026-12-29T08:39:39+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Cuba defiant as Trump threatens more US attacks",
-     "s": "Demonstrators gather for a protest at Pike Place Market in solidarity with Cuba, after US President Donald Trump said the United States had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, in Seattle, Washington, US, December 28, 2026. — Reuters<p...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696860-cuba-defiant-as-trump-threatens-more-us-attacks",
-     "date": "2026-12-29T05:01:00+00:00"
     },
     {
      "cat": "Business",
@@ -531,14 +520,6 @@
    ],
    "ur": [
     {
-     "cat": "کاروبار",
-     "t": "سونے اور چاندی کی قیمت میں دو روزہ وقفے کے بعد اضافہ",
-     "s": "عالمی مارکیٹ میں فی اونس سونے کی قیمت 19 ڈالر کے اضافے سے 3ہزار 619 ڈالر کی سطح پر آگئی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851661/gold-and-silver-prices-rise-after-two-day-pause-2851661",
-     "date": "2026-12-29T04:33:30+00:00"
-    },
-    {
      "cat": "سلامتی",
      "t": "2026 میں پاکستان نے امریکہ اور ایران میں جنگ بندی کیسے ممکن بنائی؟",
      "s": "28 فروری 2026 کو امریکہ اور اسرائیل کے ایران پر حملوں کے بعد مشرق وسطیٰ ایک نئی جنگ کی لپیٹ میں آ گیا۔ تہران نے جوابی کارروائی کرتے ہوئے اسرائیل اور خلیجی خطے میں امریکی فوجی اڈوں کو نشانہ بنایا، جبکہ آبنائے ہرمز میں جہازرانی متاثر ہونے سے عالمی تیل کی ترسیل اور معیشت پر بھی دباؤ بڑھنے لگا۔ تقریباً 40 روز تک جاری رہنے والی اس لڑائی کو روکنے کے لیے کئی سفارتی کوششیں ہوئیں، جن میں پاکستان نے اہم کردار ادا کیا۔ اسلام آباد نے نہ صرف دونوں ملکوں کو مذاکرات کی میز پر لانے کی کوشش کی بلکہ اپریل میں دو ہفتوں کی جنگ بندی ممکن بنانے اور بعد ازاں جون میں 14 نکاتی مفاہمتی یادداشت طے کروانے میں بھی ثالثی کی۔ تاہم، سال 2026…",
@@ -546,20 +527,27 @@
      "url": "https://www.independenturdu.com/node/189408",
      "date": "2026-12-29T02:19:15+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "توانائی",
-     "t": "بلوچستان کے کان کنی والے علاقوں میں ’پلورل پولیسنگ‘",
-     "s": "بلوچستان معدنی وسائل کے اعتبار سے پاکستان کے اہم ترین خطوں میں شمار ہوتا ہے۔ تانبا، سونا، کوئلہ، قدرتی گیس اور دیگر ذخائر صوبے کی قومی معیشت کے لیے غیر معمولی اہمیت بڑھاتے ہیں۔ ریکوڈک اور سیندک اس کی نمایاں مثالیں ہیں۔ تاہم ان منصوبوں کی کامیابی صرف سرمایہ کاری اور پیداوار سے وابستہ نہیں، اس کا انحصار امن، مقامی آبادی کے اعتماد، شفاف انتظام اور مؤثر سکیورٹی گورننس پر بھی ہے۔ سیاسی محرومی، وسائل کی تقسیم، نمائندگی، لاپتہ افراد اور بنیادی سہولتوں سے متعلق شکایات نے ریاست اور بعض مقامی آبادیوں کے درمیان اعتماد کے بحران کو بظاہر گہرا کیا ہے۔ اس لیے کان کنی کے علاقوں میں سکیورٹی کو وسیع سماجی، سیاسی اور ادارہ جاتی…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189400",
-     "date": "2026-12-29T01:30:04+00:00",
-     "top": "utility"
     }
    ]
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Layered superconductor withstands extreme magnetic fields",
+     "s": "Superconductors are materials that exhibit an electrical resistance of zero under suitable conditions of temperature, magnetic field and current. These materials are highly advantageous for the development of many technologies, ranging from medical devices to quantum computers, particle accelerators, fusion reactors and photonic circuits.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+     "date": "2026-12-29T11:40:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "China tells firms to boost cybersecurity after AI hacking",
+     "s": "BEIJING: China urged companies on Tuesday to step up cybersecurity measures, following a spate of hacking incidents powered by artificial intelligence that has resulted in significant financial losses. “Recently, internet hackers have been leveraging AI to attack global financial systems,” the Ministry of Public Security’s criminal investigations department said in an online statement. It also listed seven measures to “mitigate system risks”, including patches to vulnerabilities in online systems, payment limits and dual-verification requirements for online banking. The plea adds to growing concern globally…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455839/china-tells-firms-to-boost-cybersecurity-after-ai-hacking",
+     "date": "2026-12-29T11:12:15+00:00"
+    },
     {
      "cat": "Health",
      "t": "Shaukat Khanum cancer hospital inaugurated in Karachi",
@@ -594,14 +582,6 @@
      "date": "2026-12-29T09:51:30+00:00"
     },
     {
-     "cat": "Science",
-     "t": "Trump calls Taiwan part of China in social media post",
-     "s": "US President Donald Trump referred to Taiwan as part of China on Sunday, a statement seemingly at odds with longstanding American policy regarding the island and ​Beijing. Trump made the reference in a Truth Social post criticizing a bill aimed at keeping ‌advanced AI chips from China and announcing his intention not to sign it. “Remember, almost all Chips are made in China (Taiwan!),” Trump said in the post, arguing that the bill, which after 10 days will become law even without ​the president’s signature, will do “serious damage” to China-US relations. Axios and the Wall Street Journal ​also reported on Sunday…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455821/trump-calls-taiwan-part-of-china-in-social-media-post",
-     "date": "2026-12-29T09:37:39+00:00"
-    },
-    {
      "cat": "Health",
      "t": "Shaukat Khanum Memorial Hospital inaugurated in Karachi",
      "s": "Cancer survivor Wajiha Khan inaugurates the Shaukat Khanum Memorial Cancer Hospital and Research Centre in Karachi, December 29, 2026. — Screengrab via X/@PTIofficialCancer survivor unveils hospital's Founding Donors Wall.Hospital official voices sadness over Imran Khan's...",
@@ -609,14 +589,6 @@
      "url": "https://www.geo.tv/latest/696877-shaukat-khanum-memorial-hospital-inaugurated-in-karachi",
      "date": "2026-12-29T09:09:00+00:00",
      "top": "health"
-    },
-    {
-     "cat": "Science",
-     "t": "China, HK stocks rise as tech rebounds, investors shrug off US-Cuba tension",
-     "s": "SHANGHAI: China and Hong Kong stocks rose on Tuesday, as technology sentiment rebounded in line with Asian peers and investors have so far downplayed US-Cuba tensions. China’s blue-chip CSI300 Index climbed 0.4% by the lunch break, while the Shanghai Composite Index gained 0.2%. Hong Kong benchmark Hang Seng was up 1%. The 5G Communication Index rose 2.8%. The index has fallen nearly 20% this month, weighed down by concerns over global AI capital spending and US curbs on chip exports to China. Shares of Zhongji Innolight, a Chinese maker of optical transceiver modules used in AI data centres, rose 7.8% in…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455816/china-hk-stocks-rise-as-tech-rebounds-investors-shrug-off-us-cuba-tension",
-     "date": "2026-12-29T08:43:52+00:00"
     },
     {
      "cat": "Science",
@@ -660,19 +632,19 @@
     },
     {
      "cat": "Science",
-     "t": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
-     "s": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
-     "date": "2026-12-28T23:40:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Trump's attempts to prop up coal aren't working",
      "s": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
      "date": "2026-12-28T21:06:04+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Scientists turned fish cells into lasers",
+     "s": "No word on whether the fish were ill-tempered, before or after the lasers.",
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+     "date": "2026-12-28T19:35:02+00:00"
     }
    ],
    "ur": [
@@ -682,15 +654,42 @@
      "s": "برطانیہ کے وزیرِ خارجہ ایڈ ملی بینڈ نے کہا ہے کہ برطانوی حکومت کیوبا کے خلاف امریکہ کی فوجی کارروائی کی حمایت نہیں کر سکتی کیونکہ برطانیہ نے اب تک ایسے کوئی شواہد نہیں دیکھے جو اس بات کا جواز فراہم کرتے ہوں کہ یہ فوجی کارروائی بین الاقوامی قانون کے تحت جائز تھی۔ ادھر چین کی وزارت خارجہ نے امریکہ سے مطالبہ کیا ہے کہ وہ کیوبا کے خلاف فوجی کارروائی ’فوری طور پر بند کرے‘ اور ’ہر قسم کے جبر اور دباؤ‘ کا سلسلہ روک دے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T10:54:08.929563+00:00"
+     "date": "2026-12-29T11:47:20.485791+00:00"
+    },
+    {
+     "cat": "سیاست",
+     "t": "شہباز حکومت کے خلاف کسی سازش کا حصہ نہیں بنوں گا: بلاول بھٹو زرداری",
+     "s": "پاکستان پیپلز پارٹی کے چیئرمین بلاول بھٹو زرداری نے منگل کو کہا ہے کہ وہ وزیراعظم شہباز شریف کے خلاف کسی بھی سازش کا حصہ نہیں بنیں گے اور چاہتے ہیں کہ وہ اپنی حکومت کی آئینی مدت پوری کریں۔ لاڑکانہ میں ’شہید محترمہ بینظیر بھٹو میڈیکل یونیورسٹی‘ کی کانووکیشن تقریب سے خطاب کرتے ہوئے بلاول بھٹو زرداری نے کہا کہ مشرق وسطیٰ میں جاری تنازع کے باعث پیدا ہونے والی معاشی مشکلات کے پیش نظر وزیراعظم کو عوام پر معاشی بوجھ کم کرنے کے لیے کام کرنے کا موقع دیا جانا چاہیے۔ انہوں نے کہا: ’میں نے وزیراعظم شہباز شریف کو علیحدگی میں بھی بتایا ہے کہ میں میثاق جمہوریت پر یقین رکھتا ہوں۔ میں چاہتا ہوں کہ وہ اپنی حکومت کی مدت پوری کریں…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189418",
+     "date": "2026-12-29T10:34:49+00:00",
+     "top": "politics"
     },
     {
      "cat": "سائنس",
-     "t": "شیخ حسینہ کی بنگلہ دیش واپسی کی ’منصوبہ بندی‘ میں انڈین کردار پر ڈھاکہ کو تشویش",
+     "t": "شیخ حسینہ کی واپسی کی ’منصوبہ بندی‘ میں انڈین کردار پر ڈھاکہ کو تشویش",
      "s": "بنگلہ دیش نے منگل کو کہا ہے کہ ملک کی معزول وزیراعظم شیخ حسینہ واجد کی سرحد پر ’سوچی سمجھی منصوبہ بندی‘ کے تحت آمد میں ممکنہ طور پر ان کے میزبان ملک انڈیا نے سہولت فراہم کی۔ ساتھ ہی ڈھاکہ نے خبردار کیا ہے کہ اس واقعے سے دونوں ملکوں کے پہلے سے کشیدہ تعلقات مزید متاثر ہو سکتے ہیں۔ شیخ حسینہ واجد، جن کی حکومت 2024 میں طلبہ کی قیادت میں ہونے والی بغاوت کے بعد ختم کر دی گئی تھی اور جس کے بعد وہ انڈیا فرار ہو گئی تھیں، نے مظاہرین کے خلاف مہلک کریک ڈاؤن کے مقدمے میں سزائے موت سنائے جانے کے باوجود اعلان کیا تھا کہ وہ رواں ماہ بنگلہ دیش واپس آئیں گی۔ وہ پیر کو بیناپول-پیٹراپول سرحد کے انڈین حصے پر پہنچیں، جہاں دو سال میں…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189416",
      "date": "2026-12-29T08:25:55+00:00"
+    },
+    {
+     "cat": "سیاست",
+     "t": "پنجاب لوکل گورنمنٹ ایکٹ کے خلاف وفاقی آئینی عدالت میں نئی درخواست دائر",
+     "s": "پنجاب لوکل گورنمنٹ ایکٹ 2025 کو مجموعی طور پر غیر آئینی اور کالعدم قرار دیا جائے، درخواست میں استدعا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851682/fresh-petition-filed-in-federal-constitutional-court-against-punjab-local-government-act-2851682",
+     "date": "2026-12-29T06:27:15+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "پانی",
+     "t": "سندھ کی کوئی تقسیم نہیں ہو رہی، صوبوں کے خلاف بولنے والے فنا ہو جائیں گے، مصطفیٰ کمال",
+     "s": "سندھ میں 18 سالہ حکمرانی کے باوجود پانی کا مسئلہ برقرار ہے، وفاقی وزیر صحت",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851677/sindh-is-not-being-divided-those-speaking-against-provinces-will-perish-mustafa-kamal-2851677",
+     "date": "2026-12-29T05:54:12+00:00",
+     "top": "water"
     },
     {
      "cat": "سائنس",
@@ -733,6 +732,14 @@
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "Top US diplomat Rubio a central figure in Cuba strikes",
+     "s": "As US President Donald Trump addressed reporters on Monday after overnight strikes in Cuba , all eyes were also on a key architect of his policy towards the communist-ruled island: his top diplomat, Marco Rubio. For Rubio, born in Miami to Cuban parents who left their homeland, the country is a deeply personal matter and longstanding professional issue, analysts told AFP . “The perception is that he was very important, if not the main architect intellectually and so on of [Trump’s] approach,” said Eduardo Gamarra, a politics professor at Florida International University. “I think he certainly had a…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054561/top-us-diplomat-rubio-a-central-figure-in-cuba-strikes",
+     "date": "2026-12-29T11:37:21+00:00"
+    },
     {
      "cat": "Education",
      "t": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
