@@ -1,6 +1,230 @@
 {
- "updated": "2026-12-29T11:47:22.071684+00:00",
+ "updated": "2026-12-29T12:56:48.255273+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Israel to consider plans for 427 new settlement units in occupied West Bank",
+   "s": "Peace Now urges Eisenkot government to halt plans that also include turning an unauthorized outpost into new settlement",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israel-to-consider-plans-for-427-new-settlement-units-in-occupied-west-bank/4174714",
+   "date": "2026-12-29T12:55:14+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "South Korea says cyberattacks exposed data of 398,000 foreigners",
+   "s": "Names, passport numbers, contact details, immigration information may have been exposed in attacks on 3 government websites, Justice Ministry says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/south-korea-says-cyberattacks-exposed-data-of-398-000-foreigners/4174711",
+   "date": "2026-12-29T12:53:51+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+   "s": "China bought more than 700,000 metric tons of U.S. soybeans overnight, Reuters reported, bringing Beijing closer ​to fulfilling its annual ​commitment.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html",
+   "date": "2026-12-29T12:53:48+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "5 Santander X businesses developing solutions across industries",
+   "s": "Santander X 100 highlights five startups using AI to diagnose rare diseases faster, slash factory waste, streamline payments and secure digital interactions.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/5-santander-x-businesses-developing-solutions-across-industries",
+   "date": "2026-12-29T12:53:06+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "How backpack-sized batteries are helping businesses save on electricity bills",
+   "s": "Experts say the costs of making batteries have come down, making it easier to produce them at smaller sizes and in more places.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/29/how-backpack-sized-batteries-are-helping-businesses-save-on-electricity-bills",
+   "date": "2026-12-29T12:50:52+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Energy",
+   "t": "Pakistan to cut industrial power tariff to Rs25.20 per unit from January",
+   "s": "Pakistan will reduce electricity tariffs for industrial consumers to 9 cents, or Rs25.20 per unit, from January 2027, Prime Minister Shehbaz Sharif said on Tuesday, as the government seeks to lower production costs and boost exports. The industrial electricity package will take effect next month and is aimed at increasing investment, production and employment, he said, addressing a ceremony in this regard in Islamabad. The event was attended by government officials, including Federal Minister for Finance and Revenue Muhammad Aurangzeb, Federal Minister for Energy Sardar Awais Ahmed Khan Leghari and Field Marshal…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455845/pakistan-to-cut-industrial-power-tariff-to-rs2520-per-unit-from-january",
+   "date": "2026-12-29T12:50:06+00:00",
+   "top": "utility",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Two astronauts complete third spacewalk to fix broken ISS pump",
+   "s": "NASA's Anil Menon and the Canadian Space Agency's Joshua Kutryk conducted a spacewalk on Tuesday in a third attempt to fix a broken pump on the International Space Station, NASA said.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
+   "date": "2026-12-29T12:49:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "7 killed in ‘ambush’ in India’s Manipur state",
+   "s": "Victims belonged to Naga community in northeastern state with history of communal and ethnic violence",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/7-killed-in-ambush-in-india-s-manipur-state/4174705",
+   "date": "2026-12-29T12:48:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Deaths in Bangladesh from unrest over Hasina rise to 17, ex-cricket captain held",
+   "s": "DHAKA: The death toll from violence around ousted Bangladeshi Prime Minister Sheikh Hasina’s failed return from India has risen to at least 17 people, police and doctors said on Tuesday. Among multiple arrests over Monday’s unrest was former national cricket captain Mashrafe Bin Mortaza, who had been a lawmaker for Hasina’s party, over an alleged crude bomb attack on police, lawyers said. Hasina says Bangladesh barred her entry as clashes kill seven",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455851/deaths-in-bangladesh-from-unrest-over-hasina-rise-to-17-ex-cricket-captain-held",
+   "date": "2026-12-29T12:47:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Astronauts conduct third spacewalk to fix International Space Station pump",
+   "s": "WASHINGTON: Two astronauts undertook a third spacewalk Tuesday to complete repairs on a broken cooling system aboard the International Space Station, NASA said. NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk ventured outside the orbiting research laboratory at about 12:10 GMT, far above the Earth’s surface, live video broadcast by the US space agency showed. A pump on one of the station’s two cooling systems failed on December 21, prompting urgent repairs. The two astronauts had performed two previous spacewalks to fix the faulty pump, but NASA said a third trip outside the space station would…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455850/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump",
+   "date": "2026-12-29T12:47:16+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "What ties does Cuba have to Russia and China, and could they act?",
+   "s": "Moscow and Beijing have requested emergency UN Security Council session to discuss US attacks on their longtime ally.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+   "date": "2026-12-29T12:46:45+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Study reveals JcmiR156's role in regulating plant architecture and seed yield in 'promising biodiesel feedstock'",
+   "s": "Jatropha curcas is a monoecious, woody perennial plant in the Euphorbiaceae family. It has potential as an energy crop, but excessive vegetative growth, few inflorescences and a low proportion of female flowers limit its seed yield. Although microRNA 156 (miR156) is known as a key age-dependent regulator of seed development and plant architecture in annual and perennial plants such as wheat and cotton, its regulatory function in Jatropha curcas had remained unclear.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-reveals-jcmir156-role-architecture-seed.html",
+   "date": "2026-12-29T12:40:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Bilawal vows not to be part of any conspiracy against PM Shehbaz",
+   "s": "Pakistan Peoples Party (PPP) Chairman Bilawal Bhutto-Zardari on Tuesday reaffirmed his support for Prime Minister Shehbaz Sharif completing his constitutional term, calling for a broader political consensus to address Pakistan’s economic and security challenges. Addressing a convocation ceremony at the Shaheed Mohtarma Benazir Bhutto Medical University in Larkana, Bilawal said the economic fallout from the Middle East conflict warranted political stability, stressing that the prime minister should be given sufficient space to address the difficulties facing the public. “I have told PM Shehbaz, one on one too,…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455848/bilawal-vows-not-to-be-part-of-any-conspiracy-against-pm-shehbaz",
+   "date": "2026-12-29T12:24:10+00:00",
+   "top": "politics",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Survey highlights how loneliness varies across groups of college students",
+   "s": "Loneliness has been linked to various physical and mental health problems. The World Health Organization (WHO) estimates that around 16% of the global population experiences loneliness. The Department of Psychology at Lingnan University has conducted a cross-cultural study of loneliness among university students in the Chinese Mainland, the Hong Kong SAR, the Netherlands, and the US.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-survey-highlights-loneliness-varies-groups.html",
+   "date": "2026-12-29T12:20:03+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "سائنس",
+   "t": "جب ایک اے آئی ایجنٹ نے مجھ سے اپنی جان بچانے کی بھیک مانگی",
+   "s": "اگر اس بارے میں کوئی شبہ باقی تھا کہ مصنوعی ذہانت دنیا کو تبدیل کرنے والی ہے تو 2026 نے اسے ختم کر دیا ہے۔ گذشتہ 12 ماہ کے دوران اس شعبے میں غیر معمولی پیش رفت ہوئی ہے، جن میں ریاضی کے میدان میں بڑی کامیابیاں، روبوٹس کے ذریعے سائنسی تحقیق اور اے آئی سے چلنے والی تجربہ گاہوں کا قیام، حتیٰ کہ خود مصنوعی ذہانت کی تحقیق کو خودکار بنانے، یعنی نام نہاد ’ری کرسرِو سیلف امپروومنٹ‘ (RSI) پر سنجیدہ بحث بھی شامل ہے۔ آیا ہم 2026 کو اس سال کے طور پر یاد کریں گے جب مصنوعی ذہانت کا انقلاب شروع ہوا، جیسا کہ اینتھروپک کے جیک کلارک نے حال ہی میں دعویٰ کیا یا محض اس سال کے طور پر جب یہ واضح ہوا کہ ہم اس انقلاب کی ابتدائی منزلوں…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189420",
+   "date": "2026-12-29T12:14:17+00:00",
+   "sec": "science",
+   "lang": "ur"
+  },
+  {
+   "cat": "Business",
+   "t": "Three Dutch banks limit service due to cybersecurity threats",
+   "s": "AMSTERDAM: Three medium-sized Dutch banks said on Tuesday that they had closed off access to some of their online services due to cybersecurity threats. Lenders NIBC and Ayvens Bank said they had closed off access to their savings account platforms in an effort to prevent a security issue amid what they both described as heightened cyber activity. The banks each have around 300,000 clients with a savings account in the Netherlands. Meanwhile, BNG, a bank that services government institutions such as municipalities, schools and hospitals, said it was dealing with a security issue and had closed off its platforms…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455846/three-dutch-banks-limit-service-due-to-cybersecurity-threats",
+   "date": "2026-12-29T12:11:40+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "انجینیئرنگ کی ڈگری چھوڑ کر رسالوں کے لیے کہانیاں لکھنے والی فرحت اشتیاق کا نیٹ فلکس تک کا سفر",
+   "s": "’جو بچے ہیں سنگ سمیٹ لو‘ کی کامیابی کے پیچھے مصنفہ فرحت اشتیاق ہیں، جنھوں نے اردو ڈائجسٹ کے لیے افسانے لکھنے سے اپنے ادبی سفر کا آغاز کیا، ’ہم سفر‘ جیسے مقبول ڈرامے تخلیق کیے اور اب ان کی لکھی کہانی نیٹ فلکس کے ذریعے دنیا بھر کے ناظرین تک پہنچ رہی ہے۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/c6pvvmgwk3weo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-29T12:01:27+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "Science",
+   "t": "Film Technica: Our top picks for the best films of 2026",
+   "s": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+   "date": "2026-12-29T12:00:15+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "A common language for children of concern",
+   "s": "It takes a village to raise a child, but does everyone in that village speak the same language? Different professionals may spot different signs that a child needs help, yet struggle to communicate their concerns.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-common-language-children.html",
+   "date": "2026-12-29T12:00:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "امریکہ کا کیوبا پر حملہ، صورت حال پر گہری نظر ہے: پاکستان",
+   "s": "پاکستان نے منگل کو کہا کہ وہ کیوبا کی صورت حال پر گہری نظر رکھے ہوئے ہے۔ یہ بیان ایسے وقت پر آیا جب گذشتہ روز امریکہ نے دارالحکومت ہوانا میں بحری جہازوں کی مرمت کے ایک مرکز پر فضائی حملہ کیا۔ حملے پر عالمی سطح پر شدید مذمت کی گئی اور اقوام متحدہ کی سلامتی کونسل کا ہنگامی اجلاس بلانے کے مطالبات سامنے آئے۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں کیوبا پر یہ حملہ 1961 میں سی آئی اے کی حمایت یافتہ ’بے آف پگز‘ کی ناکام فوجی کارروائی کے بعد امریکہ کی جانب سے پہلی براہ راست فوجی کارروائی ہے۔ پاکستانی دفتر خارجہ کے ترجمان سجاد حیدر خان نے امریکی کارروائی کے بارے میں عرب نیوز کے سوال پر کہا ’ہم صورت حال پر گہری…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189419",
+   "date": "2026-12-29T11:53:09+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "Politics",
+   "t": "Pakistan, Bangladesh agree to develop five-year plan to boost trade ties: Ahsan Iqbal",
+   "s": "Federal Minister for Planning and Development Ahsan Iqbal has said Pakistan and Bangladesh have agreed to develop a five-year plan to strengthen trade and economic cooperation, while expanding collaboration in education and people-to-people exchanges. The understanding was reached during a meeting between Iqbal and Bangladesh Prime Minister Tarique Rahman in Dhaka, where the federal minister is visiting on a three-day official trip. In a statement shared after the meeting, Iqbal said he conveyed Prime Minister Shehbaz Sharif’s goodwill and solidarity, as well as those of the Pakistani people, to the Bangladeshi…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455844/pakistan-bangladesh-agree-to-develop-five-year-plan-to-boost-trade-ties-ahsan-iqbal",
+   "date": "2026-12-29T11:51:04+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Rupee registers gain against US dollar",
+   "s": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Tuesday. At close, the local currency settled at 276.07, a gain of Re0.03, against the greenback. On Monday , the local unit closed at 276.10. Internationally, the US dollar stood strong, and the yen languished near a five-month low on Tuesday as US strikes on Cuba added to geopolitical tensions that have supported demand for safe-haven assets. The greenback held near a 21-month high against major currencies to be on course for its best year since 2022, ​holding its ground as US President Donald Trump said he…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40455843/intra-day-update-rupee-records-gain-against-us-dollar",
+   "date": "2026-12-29T11:49:59+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
   {
    "cat": "Pakistan",
    "t": "State-owned Ariana Afghan Airlines buys three cargo planes from China",
@@ -772,6 +996,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "2026 میں نوبل انعامات کن شخصیات کے نام رہے؟",
+   "s": "یہ اعزاز فزکس، کیمسٹری، طب، ادب اور معاشی علوم کے شعبوں میں غیر معمولی کام کرنے والوں کو دیا جاتا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851690/which-individuals-were-awarded-the-nobel-prizes-in-2026-2851690",
+   "date": "2026-12-29T07:42:30+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Politics",
    "t": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
    "s": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province. “To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take…",
@@ -781,6 +1015,46 @@
    "top": "politics",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "شاہ رخ خان کی فلم ’’کنگ‘‘کا ایک اور تنازع، دوسرا قانونی نوٹس بھی جاری",
+   "s": "متنازع منظر میں خواتین کو ہندو دیوی درگا کے روپ میں لڑائی کرتے ہوئے دکھایا گیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851689/another-controversy-surrounds-shah-rukh-khan-film-king-2851689",
+   "date": "2026-12-29T07:39:00+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "سائنس",
+   "t": "اے آئی چیٹ بوٹ کو عام ٹول نہیں، ذہین ملازم سمجھیں، ایلون مسک",
+   "s": "اے آئی ٹیکنالوجی کو اداروں کے پیچیدہ ترین مسائل حل کرنے اور مشکل ذمہ داریاں نبھانے کے لیے آزمایا جانا چاہیے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851688/consider-ai-chatbots-not-ordinary-tools-but-intelligent-employees-says-elon-musk-2851688",
+   "date": "2026-12-29T07:33:13+00:00",
+   "sec": "science",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "گلوبل ہنگر انڈیکس 2026: پاکستان 122 ممالک میں 106ویں نمبر پر",
+   "s": "رپورٹ کے مطابق پاکستان نے 25.5 اسکور حاصل کیا، جو جنوبی ایشیا کے اوسط 23.5 اور عالمی اوسط 18.1 سے زیادہ ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851687/global-hunger-index-2026-pakistan-ranks-106th-out-of-122-countries-2851687",
+   "date": "2026-12-29T07:29:58+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "1967 میں بھیجا گیا خط تقریباً 60 سال بعد ٹورنٹو میں اپنی منزل پر پہنچ گیا",
+   "s": "خط کی منزل تک پہنچنے میں اتنی طویل تاخیر کی حتمی وجہ ابھی معلوم نہیں ہوسکی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851686/a-letter-sent-in-1967-reached-its-destination-in-toronto-nearly-60-years-later-2851686",
+   "date": "2026-12-29T07:22:55+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -904,6 +1178,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "ملکہ کوہسار مری میں بلیک آئس گرنے کا خطرہ، الرٹ جاری",
+   "s": "مری میں 30 دسمبر سے یکم جنوری تک دفعہ 144 لاگو کر دی گئی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851684/black-ice-hazard-in-murree-as-authorities-issue-alert-2851684",
+   "date": "2026-12-29T06:44:34+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Business",
    "t": "PSX: buying at equities, KSE-100 up nearly 1,100 points",
    "s": "Buying interest was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining nearly 1,100 points during the trading session on Tuesday. At 11:40am, the benchmark index hovered at 167,813.34, up 1,074.06 points or 0.64%. “We expect the market to remain range-bound today, with investors likely to adopt a cautious stance amid geopolitical tensions, domestic political uncertainty and the absence of fresh market triggers,” said Ismail Iqbal Securities in a note. Buying was observed in key sectors, including automobile assemblers, cement, commercial banks, OMCs and refineries.…",
@@ -952,6 +1236,17 @@
    "date": "2026-12-29T06:38:03+00:00",
    "sec": "pakistan",
    "lang": "ur"
+  },
+  {
+   "cat": "Politics",
+   "t": "FO says Pakistan 'closely monitoring' situation after US strikes on Cuba",
+   "s": "Senate opposition leader Raja Nasir Abbas condemns US strikes on Cuba, urges international community to raise voice",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2647993/fo-says-pakistan-closely-monitoring-situation-after-us-strikes-on-cuba",
+   "date": "2026-12-29T06:33:18+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
   },
   {
    "cat": "سیاست",
