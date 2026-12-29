@@ -1,31 +1,15 @@
 {
- "updated": "2026-12-29T01:49:41.899512+00:00",
+ "updated": "2026-12-29T04:04:34.530289+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "US to relax rules on weapons exports to Japan, South Korea",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/defense/us-to-relax-rules-on-weapons-exports-to-japan-south-korea",
-     "date": "2026-12-29T01:49:02.119918+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Japan education minister resigns, second to quit Takaichi cabinet",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/japan-education-minister-resigns-second-to-quit-takaichi-cabinet",
-     "date": "2026-12-29T01:49:02.119353+00:00"
-    },
     {
      "cat": "World",
      "t": "Ousted ex-Bangladesh PM Hasina thwarted in attempted return to home country",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/bangladesh-turmoil/ousted-ex-bangladesh-pm-hasina-thwarted-in-attempted-return-to-home-country",
-     "date": "2026-12-29T01:49:02.118796+00:00"
+     "date": "2026-12-29T04:03:55.827437+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +17,95 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/economy/us-goods-trade-deficit-hits-record-on-ai-led-imports-surge",
-     "date": "2026-12-29T01:49:02.118233+00:00"
+     "date": "2026-12-29T04:03:55.827024+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump calls US strike on Cuba military facilities 'complete success'",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/trump-administration/trump-calls-us-strike-on-cuba-military-facilities-complete-success",
+     "date": "2026-12-29T04:03:55.826560+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Japan's Kirin to launch immunology research hub in US",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/pharmaceuticals/japan-s-kirin-to-launch-immunology-research-hub-in-us2",
+     "date": "2026-12-29T04:03:55.826188+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "2026 will be remembered for unequal wars in which the party perceived as meek prevailed over the bully",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054532/2026-will-be-remembered-for-unequal-wars-in-which-the-party-perceived-as-meek-prevailed-over-the-bully",
+     "date": "2026-12-29T03:59:51+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+     "s": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+     "date": "2026-12-29T03:59:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Nathan Tinkler returns to coal industry, takes over mine with $315m debt",
+     "s": "Former Newcastle mining magnate Nathan Tinkler is back in the coal bushiness following his shock takeover of an insolvent Hunter Valley mine.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-29/tinkler-buys-debt-of-dartbrook-coal-mine-locals-concerned/106408356",
+     "date": "2026-12-29T03:58:43+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "ACT government makes exemption to cat containment laws",
+     "s": "Stray cats from a Richardson street cat colony can now be desexed and returned to the site, after an exemption from ACT cat containment laws.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-29/canberra-street-cat-colony-granted-exemption/107520010",
+     "date": "2026-12-29T03:57:02+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Indian shares see muted start as Hormuz attacks lift oil prices",
+     "s": "Indian shares were little changed at the open on Tuesday ​as attacks on shipping tankers near ‌Oman in the Strait of Hormuz lifted crude prices, while investors await the ​latest Federal Reserve meeting minutes for ​rate cues. The Nifty 50 fell 0.14% ⁠to 25,351.25 and the Sensex ​shed 0.03% to 82,487.62, as of 9:16 ​a.m. IST (0346 GMT). Eleven of the 16 major sectors logged losses. The broader small-caps and mid-caps ​were little changed. After two consecutive ​weeks of losses, the benchmarks have entered the ‌final ⁠week of 2026 with thin trading volumes and a lack of catalysts, as they head for their first…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455782/indian-shares-see-muted-start-as-hormuz-attacks-lift-oil-prices",
+     "date": "2026-12-29T03:56:38+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+     "s": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+     "date": "2026-12-29T03:55:19+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine-Russia war latest: Putin says Russian missile shot down in Finland ‘malfunctioned’",
+     "s": "Russian foreign minister Sergei Lavrov rules out permanent ceasefire with Ukraine",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ballistic-missile-truce-b3108967.html",
+     "date": "2026-12-29T03:50:07+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Union boss calls for Queensland Labor renewal",
+     "s": "Queensland Council of Unions secretary Jacqueline King says Victorian Labor's November wipe-out should be a wake-up call.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-29/union-boss-calls-for-labor-opposition-renewal/107542828",
+     "date": "2026-12-29T03:49:44+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+     "s": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+     "date": "2026-12-29T03:44:43+00:00"
     },
     {
      "cat": "World",
@@ -41,89 +113,73 @@
      "s": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "date": "2026-12-29T01:46:31+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Florida man with 12 felony convictions managed to avoid prison. Now he’s accused of killing a mother and child",
-     "s": "Antwan Edwards, whose criminal history includes aggravated assault and robbery with a weapon, is also accused of shooting two other children who managed to escape the December 9 attack",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/florida-antwan-edwards-probation-mother-son-killed-b3109339.html",
-     "date": "2026-12-29T01:30:58+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
-     "s": "Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524",
-     "date": "2026-12-29T01:18:55+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-     "s": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-     "date": "2026-12-29T01:13:25+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump lambasted by C-SPAN callers who connect dogging Epstein developments to Cuba strikes",
-     "s": "The Monday calls came 11 days after Congress overrode President Trump’s veto to pass the Epstein Files Transparency Act II, forcing the Justice Department to release millions of remaining records",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-epstein-files-strikes-cspan-b3109302.html",
-     "date": "2026-12-29T01:07:05+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-     "s": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-     "date": "2026-12-29T00:57:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-     "s": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-     "date": "2026-12-29T00:56:13+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-     "s": "Gaza's health ministry said Monday that the territory's death toll has reached 75,000, more than a year after a US-brokered ceasefire took effect. Thousands more people remain missing beneath the rubble, while continued Israeli strikes have killed at least 1,849 Palestinians since the truce began.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-     "date": "2026-12-29T00:47:40+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US strikes on Cuba further disrupt global air traffic",
-     "s": "The world's leading aviation authorities barred commercial flights from Cuban airspace on Monday morning due to the risk of missile fire and anti-aircraft defenses. This disrupted air routes across the Caribbean and deepened the crisis facing Cuba's civil aviation sector.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/economy/article/2026/12/29/us-strikes-on-cuba-further-disrupt-global-air-traffic_6815074_19.html",
-     "date": "2026-12-29T00:46:56+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
-     "s": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about fireworks safety.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
-     "date": "2026-12-29T00:44:56+00:00"
+     "date": "2026-12-29T03:39:54+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "امریکہ کی کیوبا پر بمباری: ہوانا نے سفارتی تعلقات منقطع کر دیے، ٹرمپ کی جوابی کارروائی پر ’تباہ کن فوجی طاقت‘ کی دھمکی",
-     "s": "فلوریڈا میں پریس کانفرنس سے خطاب کرتے ہوئے صدر ٹرمپ نے دعویٰ کیا کہ امریکی فوج نے کیوبا کے دارالحکومت ہوانا کی بندرگاہ پر موجود حملہ آور ڈرونز اور دیگر ہتھیاروں کو نشانہ بنایا اور کارروائی میں تمام اہداف تباہ کر دیے گئے۔",
+     "t": "کیوبا پر امریکی حملوں کے بعد اقوام متحدہ کی سلامتی کونسل کا ہنگامی اجلاس طلب",
+     "s": "کیوبا پر امریکی حملوں کے بعد اقوام متحدہ کی سلامتی کونسل کا ہنگامی اجلاس منگل کو نیویارک میں مقامی وقت کے مطابق صبح 10 بجے منعقد ہو گا۔ اقوام متحدہ میں روسی مشن کی جانب سے ٹیلی گرام پر جاری بیان کے مطابق اجلاس بلانے کی درخواست روس اور چین نے کی تھی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T01:49:38.837663+00:00"
+     "date": "2026-12-29T04:04:31.194121+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "دہائیوں کی شدید ترین برفباری، انڈین کشمیر میں مواصلاتی نظام متاثر",
+     "s": "انڈیا کے ہمالیائی خطے میں گذشتہ ایک ہفتے کے دوران شدید برفباری کے باعث برفانی تودے گرنے کے واقعات میں کم از کم پانچ افراد کی جان گئی۔ ہفتے کی صبح مقامی وقت کے مطابق تقریباً 3 بجے لداخ کے علاقے میں مینامرگ پولیس چوکی کے قریب کھڑی گاڑیوں پر برفانی تودہ گرنے سے دو افراد کی موت ہوئی جبکہ 63 افراد کو بحفاظت نکال لیا گیا۔ ریسکیو حکام کے مطابق مسلسل برفباری، تیز ہواؤں اور حدِ نگاہ متاثر ہونے کے باعث ہیلی کاپٹر کے ذریعے امدادی کارروائیوں میں مشکلات پیش آئیں۔ لداخ کے لیفٹیننٹ گورنر وی کے سکسینا کے دفتر نے اتوار کو بتایا کہ برف ہٹانے اور مینامرگ تک رسائی کے لیے بھاری مشینری تعینات کر دی گئی ہے۔ ہفتے کے روز کشمیر کے علاقے…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189410",
+     "date": "2026-12-29T03:51:50+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "’الٹی پھینک کھڑی ہو جائے گی‘: سچن سمیت بہترین بلے بازوں کو چکرانے والی گیند کے موجد کی کہانی",
+     "s": "ثقلین کے بھائیوں کو لگا کہ لڑکے میں ’سپارک‘ ہے اس لیے پہلے اس سے وکٹ کیپنگ کروائی اور پھر فاسٹ بولنگ، مگر دونوں میں عدم دلچسپی کے بعد انھیں آف سپنر کی حیثیت سے ٹیم میں کھلایا گیا۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cdxn9z9dqpeo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T03:51:10+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ہوانا میں امریکی حملے کے دوران کیا ہوا اور کیوبا کا ڈرون پروگرام کتنا خطرناک ہے؟",
+     "s": "ہوانا کے متعدد رہائشی پیر کی صبح دھماکوں کی آوازوں سے بیدار ہوئے جبکہ شہر کے مختلف علاقوں سے آسمان پر دھوئیں کے گہرے بادل اٹھتے دکھائی دیے۔ کیوبا کے ڈرون پروگرام سے کیا واقعی امریکہ کو خطرے کا سامنا تھا؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T02:58:44+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "کنار آب جو کا ایک دلکش منظر",
+     "s": "لندن میں نومبر کی صبحیں خنک ہوتی ہیں، درختوں کے پتے سرسراتے ہوئے ایک ازلی اور ابدی سکون سے فٹ پاتھوں پہ گر رہے ہوتے ہیں۔ لوگوں کو کہیں پہنچنے کی جلدی ہوتی ہے مگر مجھے کوئی جلدی نہیں تھی۔ لارڈز کرکٹ گراؤنڈ سے ذرا پرے کو ریجنٹس کینال کی طرف نکل گئی اور بس چلتی چلی گئی، جیسے خود مسافر کو راستہ بلاتا ہو۔ عمارتیں ختم ہوئیں تو اچانک ہوا بدل گئی۔ ریجنٹس کینال کا پانی ہرا نہیں تھا، نیلا بھی نہیں تھا۔ وہ ایسا تھا جیسے کسی نے آسمان کو زمین پر بہا دیا ہو اور اس میں درختوں کے سائے گھول دیے ہوں۔ پانی پر کشتیاں کھڑی تھیں۔ کچھ اتنی سجی ہوئیں کہ لگتا تھا کسی نے ان کے اندر اپنی پوری زندگی سجا رکھی ہے، گملے، پردے، ایک بلی جو دھوپ…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189384",
+     "date": "2026-12-29T02:00:56+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایک سال میں 3 ملک نشانہ، امریکی ڈھٹائی سے عالمی امن کو خطرہ",
+     "s": "وینرویلا، ایران اور اب کیوبا پر امریکا کے حملوں سے قواعد پر مبنی ورلڈ آرڈر متاثر ہو سکتا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851617/three-countries-targeted-in-one-year-american-brazenness-poses-a-threat-to-global-peace-2851617",
+     "date": "2026-12-28T21:34:11+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "فن لینڈ کی فضائی حدود میں روسی کروز میزائل داخل، پیوٹن نے معذرت بھی کرلی",
+     "s": "23 دسمبر کو فضائی حدود میں داخل ہونے والی مشتبہ چیز کو مار گرایا گیا تھا، فن لینڈ حکام",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851615/russian-cruise-missile-enters-finnish-airspace-putin-offers-an-apology-2851615",
+     "date": "2026-12-28T21:12:24+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "بجلی کے شعبے کا گردشی قرضہ دوبارہ 1.7 ٹریلین روپے سے تجاوز کر گیا",
+     "s": "تقسیم کار کمپنیوں کی نااہلی اور بلوں کی کم وصولی سے پہلی سہ ماہی میں 226 ارب کا نقصان",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851608/the-power-sectors-circular-debt-has-once-again-exceeded-rs-17-trillion-2851608",
+     "date": "2026-12-28T18:01:18+00:00"
     },
     {
      "cat": "عالمی",
@@ -140,67 +196,44 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851603/pervez-elahis-appeal-against-the-tribunals-decision-regarding-pp-32-rejected-2851603",
      "date": "2026-12-28T16:38:23+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "مقامی حکومتوں کا سیاسی مستقبل",
-     "s": "مقامی حکومتوں کے نظام کو عمومی طور پر جمہوریت کی نرسری کے طور پر پیش کیا جاتا ہے۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851601/maqami-hakoomaton-ka-siyasi-mustaqbil-2851601",
-     "date": "2026-12-28T16:04:28+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایک واحد طاقت کا راز",
-     "s": "غزہ میں سترہ ہزار بچے والدین کے سائے سے محروم ہو چکے ہیں، صرف یہی نہیں بچوں اور ماؤں کو ادویات کی کمی کے باعث زندگیاں دشوار ہوگئی ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851600/aik-wahid-taqat-ka-raaz-2851600",
-     "date": "2026-12-28T16:04:22+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "غزہ کے خونی ملبے کے یورپی خریدار",
-     "s": "یورو میڈ ہیومین رائٹس مونیٹر نامی سرکردہ ویب سائٹ نے اس سانحے کی تفصیلی چھان بین کی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851598/gaza-ke-khooni-malbe-ke-europi-kharidar-2851598",
-     "date": "2026-12-28T15:56:04+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "’بستر پر لیٹتے ہی صرف دو منٹ میں نیند‘: سوشل میڈیا پر مقبول ’سونے کا فوجی طریقہ‘ کیا ہے؟",
-     "s": "یہ طریقہ ٹک ٹاک پر خاصا مقبول ہوا ہے، جہاں لاکھوں مرتبہ دیکھی جانے والی ویڈیوز میں چند ایسے آسان طریقے بتائے جاتے ہیں اور دعویٰ کیا جاتا ہے کہ ان پر عمل کرنے سے بستر پر لیٹتے ہی تقریباً فوراً نیند آ سکتی ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cmgjj2gypp56o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T15:33:02+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "کاسترو کا انقلاب، سی آئی اے آپریشن اور سیاسی رہنماؤں کے قتل کی سازش: کیوبا اور امریکہ ایک دوسرے کے دشمن کیسے بنے؟",
-     "s": "یہ جدید تاریخ کی طویل ترین دشمنیوں میں سے ایک ہے۔ ایک طرف دنیا کا طاقتور ترین ملک ہے اور دوسری طرف ایک ایسا جزیرہ جس کی آبادی ایک کروڑ سے بھی کم ہے۔ امریکہ اور کیوبا کے درمیان چھ دہائیوں سے زیادہ عرصہ قبل فیدل کاسترو کے سوشلسٹ انقلاب کی کامیابی کے بعد سے دشمنی چلی آ رہی ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cm1eez5dx7qlo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T14:38:30+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "گوگل کی سالانہ فہرست: 2026 میں پاکستانیوں کا سرچ ٹرینڈ کیا رہا؟",
-     "s": "گوگل نے پاکستان کے لیے اپنی سالانہ ’ایئر اِن سرچ 2026‘ رپورٹ جاری کر دی ہے، جس کے مطابق کرکٹ سے متعلق سرچز اس سال بھی پاکستانی صارفین کی دلچسپی کا سب سے بڑا محور رہیں۔ گوگل کے مطابق مجموعی فہرست میں ٹی ٹوئنٹی ورلڈ کپ پہلے نمبر پر ہے۔ اس کے بعد بنگلہ دیش اور پاکستان کا میچ، پاکستان اور سری لنکا، پاکستان اور انگلینڈ، بگ بیش لیگ، گوگل کا مصنوعی ذہانت کا ماڈل جیمنائی اور پاکستان سپر لیگ آتے ہیں۔ فہرست میں اگلے تین نمبروں پر 2026 کے سرمائی اولمپکس، فیفا ورلڈ کپ 2026 اور پاکستان بمقابلہ آسٹریلیا رہے۔ گوگل نے واضح کیا ہے کہ یہ فہرستیں ان موضوعات کی نشاندہی کرتی ہیں جن میں 2025 کے مقابلے میں ایک طویل مدت کے دوران دلچسپی…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189402",
-     "date": "2026-12-28T11:51:24+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "امریکہ اور کیوبا: کئی دہائیوں پر محیط کشیدہ تعلقات کی تاریخ",
-     "s": "امریکی صدر ڈونلڈ ٹرمپ کی جانب سے پیر کو کیوبا کے دارالحکومت ہوانا میں فوجی تنصیبات پر امریکی حملے کے اعلان کے بعد دونوں ملکوں کے تعلقات میں کشیدگی کا ایک نیا باب شروع ہوا ہے۔ امریکہ اور کیوبا کے تعلقات 1959 میں بحیرہ کیریبین کے اس جزیرے میں کمیونسٹ انقلاب کے بعد سے کشیدہ چلے آ رہے ہیں۔ دونوں ملکوں کے تعلقات کی تاریخ کے چند اہم واقعات درج ذیل ہیں۔ بے آف پگز پر حملہ امریکہ اور کیوبا کے تعلقات 1959 میں اس وقت خراب ہونا شروع ہوئے جب فیڈل کاسترو نے باتیستا کی آمریت کا تختہ الٹ دیا۔ امریکہ 20ویں صدی کے آغاز سے ہی کیوبا پر سیاسی اور معاشی بالادستی کی خواپش رکھتا تھا۔ کیوبا امریکی ریاست فلوریڈا کے جزیرے کی ویسٹ سے محض…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189401",
-     "date": "2026-12-28T10:45:09+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "We continue to debate what Jinnah stood for because it feeds into our eternal tussle over what Pakistan should stand for",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054531/we-continue-to-debate-what-jinnah-stood-for-because-it-feeds-into-our-eternal-tussle-over-what-pakistan-should-stand-for",
+     "date": "2026-12-29T03:50:25+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Editorial: Real devolution remains PPP’s best defence against an administrative division of Sindh, and it must deliver",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054530/editorial-real-devolution-remains-ppps-best-defence-against-an-administrative-division-of-sindh-and-it-must-deliver",
+     "date": "2026-12-29T03:38:20+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "BISP enables 10m women to get digital wallet accounts, says chairman",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054528/bisp-enables-10m-women-to-get-digital-wallet-accounts-says-chairman",
+     "date": "2026-12-29T03:13:22+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Supreme Court ruling sets safeguards under silent witness doctrine",
+     "s": "ISLAMABAD: The Sup­r­eme Court has ruled that trial courts may adopt the silent witness doctrine that allows photos, videos, or digital recordings as independent and substantive evidence, while elaborating on certain safegua­rds against Artificial Inte­l­l­igence (AI) manipulation. “If the video is a direct, contemporaneous recording from a standard security system such as CCTV camera, it can act as its own ‘silent witness’, if it is proved to be unedited with unbroken chain of custody and forensically verified,” explained Jus­tice Muhammad Ali Maz­har while setting aside the order for an irrigation department…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054506/supreme-court-ruling-sets-safeguards-under-silent-witness-doctrine",
+     "date": "2026-12-29T02:56:46+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Pakistan",
      "t": "Over 67pc work on Islamabad Expressway Road completed",
@@ -211,10 +244,10 @@
     },
     {
      "cat": "Politics",
-     "t": "Sindh governor congratulates newly-elected KPC team",
-     "s": "KARACHI: Sindh Governor Syed Muhammad Nehal Hashmi has congratulated the newly-elected office-bearers of the Karachi Press Club on their success in the club’s annual elections for the year 2027. In a statement, the governor congratulated Mazhar Abbas on his election as president, Saeed Sarbazi as vice president, Muhammad Munsif as treasurer, Muhammad Aslam Khan as secretary and Farooq Sami as joint secretary. He also felicitated the newly-elected governing body members Shazia Hasan, Shima Siddiqui, Khalil Ahmed, Salahuddin Abbasi, Riaz Sohail, Liaquat Mughal and Rashid Ali Khan. The governor acknowledged the…",
+     "t": "Hafiz Naeem questions PPP’s ‘reluctance’ to empower Karachi",
+     "s": "KARACHI: Jamaat-e-Islami chief Hafiz NaeemurRehman has questioned the Pakistan Peoples Party’s (PPP) commitment to provincial autonomy, saying the party advocates provincial rights but is unwilling to give Karachi its due powers and authority. “What is the fault of the people of Karachi that a chief minister cannot be elected from here?” he asked, questioning “why Karachi continued to be denied its rightful place in the province”. Addressing the inauguration ceremony of a “Model Neighbourhood” organised by the Town Municipal Corporation (TMC) of North Nazimabad, Hafiz Naeem urged the establishment to ensure that…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455733/sindh-governor-congratulates-newly-elected-kpc-team",
+     "url": "https://www.brecorder.com/news/40455732/hafiz-naeem-questions-ppps-reluctance-to-empower-karachi",
      "date": "2026-12-29T00:12:13+00:00",
      "top": "politics"
     },
@@ -234,40 +267,6 @@
      "url": "https://www.brecorder.com/news/40455735/kwsc-upgrades-nine-pumping-stations-installs-75000-manhole-covers",
      "date": "2026-12-29T00:12:13+00:00",
      "top": "water"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Committee to Protect Journalists urges Pakistan to allow reopening of Al Jazeera's Islamabad bureau",
-     "s": "The Committee to Protect Journalists (CPJ) on Monday called on Pakistani authorities to reverse their decision to close Al Jazeera’s Islamabad bureau and restore access to its television stream and website. Last week, it emerged that the government had withdrawn permission for Al Jazeera , a Qatari media network, to operate in the country for failing to meet regulatory requirements. Subsequently, citing CCTV footage and news reports, the CPJ said roughly 15 police officers and security personnel entered Al Jazeera ’s offices in Islamabad on Dec 25 to seal the premises. CCTV footage shows 15 police officers and…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054389/committee-to-protect-journalists-urges-pakistan-to-allow-reopening-of-al-jazeeras-islamabad-bureau",
-     "date": "2026-12-28T20:02:51+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "‘We are not your slaves’: MQM-P rebukes President Zardari over ‘threats’ as new provinces row intensifies",
-     "s": "Muttahida Qaumi Movement-Pakistan (MQM-P) Chairman Dr Khalid Maqbool Siddiqui on Monday slammed President Asif Ali Zardari for his remarks opposing the creation of provinces in the country. On Sunday, in his first public remarks on the ongoing debate on new administrative units, President Zardari voiced his opposition to the possible creation of a Karachi province, saying that the metropolis was the “jugular vein of Sindh”. “I say for my Sindhu mother: no one sells their mother,” the president told a huge gathering in Larkana’s Garhi Khuda Bakhsh to mark the 19th death anniversary of former prime minister…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054344/we-are-not-your-slaves-mqm-p-rebukes-president-zardari-over-threats-as-new-provinces-row-intensifies",
-     "date": "2026-12-28T17:41:21+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "NCCIA summons comedian over 'offensive, derogatory' remark on deceased women",
-     "s": "KARACHI: The National Cyber Crime Investigation Agency (NCCIA) on Monday issued a notice to comedian Shehzad Ghias summoning him on Dec 31, following “a large number” of complaints from the public against allegedly offensive and derogatory remarks. Ghias allegedly made the remarks while appearing as a guest on a podcast hosted by other comedians, a clip from which surfaced on social media last week. In the clip, Ghias acknowledged he got “confused” after fellow comedians reacted to his comment, which allegedly pertained to necrophilia. He later publicly apologised for his remarks. Meanwhile, other participants…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054372/nccia-summons-comedian-over-offensive-derogatory-remark-on-deceased-women",
-     "date": "2026-12-28T17:32:51+00:00"
-    },
-    {
-     "cat": "Security",
-     "t": "Counter-terrorism assurances must translate into concrete steps, FO says on Afghan minister's remarks",
-     "s": "Responding to remarks by the Afghan Taliban’s acting foreign minister, the Foreign Office (FO) stressed on Monday that Kabul’s assurances of counter-terrorism efforts must translate into concrete action. The two countries have been locked in a cycle of cross-border attacks since late last year, with trade and travel also disrupted. A truce was negotiated in Qatar’s capital Doha in October 2025, but soon collapsed. In an interview published on Sunday, Taliban For­­eign Minister Amir Khan Muttaqi told Al Jazeera that Afgha­ni­stan has not withdrawn from negotiations to end hostilities with Pakistan, but…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054373/counter-terrorism-assurances-must-translate-into-concrete-steps-fo-says-on-afghan-ministers-remarks",
-     "date": "2026-12-28T15:15:26+00:00",
-     "top": "terror"
     },
     {
      "cat": "Politics",
@@ -307,6 +306,23 @@
    ],
    "ur": [
     {
+     "cat": "پاکستان",
+     "t": "پاکستان میں نئی دفاعی انڈسٹریل اتھارٹی: فیلڈ مارشل کی سربراہی میں بورڈ کو کیا اختیارات ملیں گے؟",
+     "s": "یہ اتھارٹی کیوں بنائی گئی اور اس کا مقصد کیا ہے؟ فیلڈ مارشل عاصم منیر کو کیا اختیارات حاصل ہوں گے اور اتھارٹی کو سرکاری خریداری کے موجودہ قوانین سے استثنیٰ دینے پر کیوں سوال اٹھ رہا ہے؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c8vggk3465k1o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-29T03:43:15+00:00"
+    },
+    {
+     "cat": "صحت",
+     "t": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، ایک ڈاکو ہلاک، 3 ملزمان زخمی حالت میں گرفتار، ایک فرار",
+     "s": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851614/karachi-police-encounters-in-different-areas-of-the-city-one-robber-killed-3-suspects-arrested-in-injured-condition-one-escapes-2851614",
+     "date": "2026-12-28T20:42:50+00:00",
+     "top": "health"
+    },
+    {
      "cat": "پانی",
      "t": "بلوچستان میں خون جما دینے والی سردی، درجہ حرارت منفی 10 ڈگری تک گر گیا",
      "s": "شدید سردی کے باعث گھروں کی پانی کی ٹنکیوں اور پائپ لائنوں میں پانی جم گیا",
@@ -331,14 +347,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851610/karachi-fires-at-two-locationsin-a-container-and-a-timber-shophave-been-brought-under-control-2851610",
      "date": "2026-12-28T19:03:15+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "کراچی پولیس کے لیے 2026 قربانیوں اور شہادتوں کا سال بن گیا",
-     "s": "متعدد پولیس اہلکار اور شہید ایس ایچ او کی اہلیہ بھی زخمی ہوگئیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851609/for-the-karachi-police-2026-became-a-year-of-sacrifices-and-martyrdoms-2851609",
-     "date": "2026-12-28T18:11:27+00:00"
     },
     {
      "cat": "پانی",
@@ -401,19 +409,61 @@
      "url": "https://www.bbc.com/urdu/articles/cmeqq9wzyl1wo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-28T06:48:48+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "’یہ فوج کے وڈیرے ہیں‘: سقوط ڈھاکہ کے بعد بھٹو کو اقتدار میں لانے والی فوجی بغاوت اور جرنیلوں کی برطرفی کی کہانی",
-     "s": "یہ پہلا موقع تھا کہ جونیئر افسران نے فوجی قیادت میں تبدیلی کروائی۔ مجموعی طور پر بری فوج، بحریہ اور فضائیہ کے 44 سینیئر افسران کو برطرف کر دیا گیا۔ پاکستان کی تاریخ میں ایک ساتھ اتنی بڑی تعداد میں اعلیٰ فوجی قیادت کی برطرفی کی کوئی اور نظیر نہیں ملتی۔ اقتدار کی اس منتقلی کی وجہ بننے والی فوجی بغاوت کیسے ہوئی؟",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/ck0jjnvj4yp3o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-28T04:18:05+00:00"
     }
    ]
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Gold ticks up as dollar rally pauses",
+     "s": "Gold prices edged higher on Tuesday as a rally in the ‌dollar stalled, while investors awaited minutes of the Federal Reserve’s latest policy meeting for clues on the US interest rate outlook. Spot gold was up 0.3% at $3,602.22 per ounce, as of 0203 GMT, after ​a more than 1% drop on Monday, while US gold futures for February ​delivery gained 0.3% to $3,615.00. “The slowing of momentum of the dollar, at ⁠least for now, has given gold the window of opportunity for a modest bounce ​following yesterday’s decline,” said Tim Waterer, chief market analyst at KCM Trade. “But in the ​absence of a larger dollar or oil…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses",
+     "date": "2026-12-29T04:01:51+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Indian rupee may deepen slide with year-end dollar bids, oil prices in focus",
+     "s": "MUMBAI: The Indian rupee may open steady on Tuesday but could face another bout of weakness after slipping to its ​weakest level in over a month in the previous session, ‌hurt by a stronger dollar and year-end corporate flows. The Indian rupee is expected to open in the 93.45-93.55 range, per traders, after settling at 93.4950 against the ​dollar on Monday. Dollar demand from large corporates and state-run ​oil refiners has been a sore spot for the rupee ⁠over the last week as firms make month-end payments and ​remit dividends and royalties to overseas parent units, traders said.",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455783/indian-rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-in-focus",
+     "date": "2026-12-29T03:58:37+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Stakeholders propose crypto tax codes for businesses' virtual asset and blockchain work",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054529/stakeholders-propose-crypto-tax-codes-for-businesses-virtual-asset-and-blockchain-work",
+     "date": "2026-12-29T03:13:54+00:00"
+    },
+    {
+     "cat": "Prices",
+     "t": "Costly food squeezes Pakistani consumers in 2026",
+     "s": "KARACHI: Food prices showed a mixed trend in 2026, but wheat and wheat flour remained a heavy burden on consumers despite a 4.3 per cent increase in wheat production to 29.61 million tonnes and continued grain imports, which have yet to bring any relief. The Sensitive Price Index showed consumers are paying Rs2,520-4,000 for a 20 kg wheat flour bag and Rs200 for one kg of fine flour versus Rs1,810-2,773 and Rs135 per kg on Jan 1 due to a hike in the 10 kg wheat price to Rs1,611 from Rs1,092. The prices of average-quality beef with bones and mutton increased to Rs1,000-1,600 per kg and Rs1,800-3,000 per kg from…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054468/costly-food-squeezes-pakistani-consumers-in-2026",
+     "date": "2026-12-29T03:11:26+00:00",
+     "top": "prices"
+    },
+    {
+     "cat": "Business",
+     "t": "Zong introduces Pakistan’s first 5G Fixed Wireless Access for areas without fibre optic network",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054527/zong-introduces-pakistans-first-5g-fixed-wireless-access-for-areas-without-fibre-optic-network",
+     "date": "2026-12-29T03:08:59+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Arab Power, NCD to set up electronics, home appliances assembly unit in Faisalabad following merger",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054526/arab-power-ncd-to-set-up-electronics-home-appliances-assembly-unit-in-faisalabad-following-merger",
+     "date": "2026-12-29T03:05:41+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Business",
      "t": "SECP directs TRG to hold overdue AGMs within 45 days",
@@ -432,40 +482,6 @@
     },
     {
      "cat": "Business",
-     "t": "Pakistan Cables adopts 500 mangroves at Clifton Urban Forest",
-     "s": "KARACHI: Following the successful completion of its nationwide electrical safety campaign, Pakistan Cables has announced the adoption of 500 mature mangroves at the Clifton Urban Forest, Karachi. The step offsets the 3.9 tonnes (3,922 kg) of carbon emissions generated by the campaign’s market activation across Pakistan’s top 10 cities. The Company’s public service campaign, “Safety Par Why Compromise?”, was led by Safety Express, the industry’s first mobile learning unit for electrical and fire safety. Travelling by road from Karachi to Peshawar, it trained more than 1,600 electricians and dealers in electrical…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455739/pakistan-cables-adopts-500-mangroves-at-clifton-urban-forest",
-     "date": "2026-12-29T00:12:13+00:00"
-    },
-    {
-     "cat": "Security",
-     "t": "Islamabad CTD to be designated investigating agency in money laundering cases",
-     "s": "ISLAMABAD: The National Executive Committee (NEC) on Anti-Money Laundering and Countering the Financing of Terrorism (AML-CFT) on Monday approved the designation of the Islamabad Counter-Terrorism Department (CTD) as an investigating and prosecuting agency under the Anti-Money Laundering Act 2010 . According to a statement , the meeting, chaired by Finance Minister Muhammad Aurangzeb, also deferred the approval of the proposed Modern Investigative Techniques Rules 2025, pending legal vetting by the Law and Justice Division. The meeting was attended by the chairman of the National AML/CFT Authority, the director…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054379/islamabad-ctd-to-be-designated-investigating-agency-in-money-laundering-cases",
-     "date": "2026-12-28T18:53:33+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "Business",
-     "t": "Govt keeps petrol, diesel rates unchanged",
-     "s": "& · ● ●",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054376/govt-keeps-petrol-diesel-rates-unchanged",
-     "date": "2026-12-28T17:00:06+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning",
-     "s": "ISLAMABAD: The Economic Coordination Committee (ECC) of the Cabinet on Monday approved Rs129 billion for the clearance of circular debt in the power sector and Rs1.5bn for promoting digital learning among students across the country. The meeting, presided over by Finance Minister Muhammad Aurangzeb, approved a technical supplementary grant (TSG) of Rs129bn on a summary of the Power Division out of the existing budgetary allocation, primarily for the clearance of the outstanding stock of circular debt. An official announcement by the finance ministry said the measure would also help reduce financing costs arising…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning",
-     "date": "2026-12-28T14:24:44+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Business",
      "t": "Petrol, diesel prices to remain unchanged for December 29",
      "s": "Petrol stays at Rs305 per litre, while high-speed diesel is priced at Rs314 per litre",
      "src": "The Express Tribune",
@@ -479,14 +495,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647816/psx-turns-volatile-sheds-118-points",
      "date": "2026-12-28T03:58:27+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "The IMF love affair — till debt do us part",
-     "s": "The Pakistan-IMF relationship remains a vexatious issue in our national economic dialogue. Both parties have come together 24 times since 1965. Till debt do us part. Our economists have said enough about the technical aspects—fiscal and trade deficits, interest and exchange rates, GDP growth, tax reforms etc. Let us take a citizens’ view, a non-technical view. But let us also take a hard-headed view. Firstly, let us recognise that the IMF is a financial institution, albeit a special sort—a “multilateral” in the lingo. Like any bank, once the IMF lends money, its priority is to get its money back. It is…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054284/the-imf-love-affair-till-debt-do-us-part",
-     "date": "2026-12-28T03:42:52+00:00"
     },
     {
      "cat": "Business",
@@ -507,6 +515,15 @@
    ],
    "ur": [
     {
+     "cat": "سلامتی",
+     "t": "2026 میں پاکستان نے امریکہ اور ایران میں جنگ بندی کیسے ممکن بنائی؟",
+     "s": "28 فروری 2026 کو امریکہ اور اسرائیل کے ایران پر حملوں کے بعد مشرق وسطیٰ ایک نئی جنگ کی لپیٹ میں آ گیا۔ تہران نے جوابی کارروائی کرتے ہوئے اسرائیل اور خلیجی خطے میں امریکی فوجی اڈوں کو نشانہ بنایا، جبکہ آبنائے ہرمز میں جہازرانی متاثر ہونے سے عالمی تیل کی ترسیل اور معیشت پر بھی دباؤ بڑھنے لگا۔ تقریباً 40 روز تک جاری رہنے والی اس لڑائی کو روکنے کے لیے کئی سفارتی کوششیں ہوئیں، جن میں پاکستان نے اہم کردار ادا کیا۔ اسلام آباد نے نہ صرف دونوں ملکوں کو مذاکرات کی میز پر لانے کی کوشش کی بلکہ اپریل میں دو ہفتوں کی جنگ بندی ممکن بنانے اور بعد ازاں جون میں 14 نکاتی مفاہمتی یادداشت طے کروانے میں بھی ثالثی کی۔ تاہم، سال 2026…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189408",
+     "date": "2026-12-29T02:19:15+00:00",
+     "top": "terror"
+    },
+    {
      "cat": "توانائی",
      "t": "بلوچستان کے کان کنی والے علاقوں میں ’پلورل پولیسنگ‘",
      "s": "بلوچستان معدنی وسائل کے اعتبار سے پاکستان کے اہم ترین خطوں میں شمار ہوتا ہے۔ تانبا، سونا، کوئلہ، قدرتی گیس اور دیگر ذخائر صوبے کی قومی معیشت کے لیے غیر معمولی اہمیت بڑھاتے ہیں۔ ریکوڈک اور سیندک اس کی نمایاں مثالیں ہیں۔ تاہم ان منصوبوں کی کامیابی صرف سرمایہ کاری اور پیداوار سے وابستہ نہیں، اس کا انحصار امن، مقامی آبادی کے اعتماد، شفاف انتظام اور مؤثر سکیورٹی گورننس پر بھی ہے۔ سیاسی محرومی، وسائل کی تقسیم، نمائندگی، لاپتہ افراد اور بنیادی سہولتوں سے متعلق شکایات نے ریاست اور بعض مقامی آبادیوں کے درمیان اعتماد کے بحران کو بظاہر گہرا کیا ہے۔ اس لیے کان کنی کے علاقوں میں سکیورٹی کو وسیع سماجی، سیاسی اور ادارہ جاتی…",
@@ -514,28 +531,35 @@
      "url": "https://www.independenturdu.com/node/189400",
      "date": "2026-12-29T01:30:04+00:00",
      "top": "utility"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "قائد آباد موبائل مارکیٹ پر پولیس چھاپہ، ہوائی فائرنگ سے راہگیر زخمی، دکانداروں کا احتجاج",
-     "s": "فائرنگ سے 20 سالہ راہگیر غفار زخمی ہوگیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851593/police-raid-quaidabad-mobile-market-a-passerby-is-injured-by-aerial-gunfire-leading-to-a-protest-by-shopkeepers-2851593",
-     "date": "2026-12-28T15:48:31+00:00"
-    },
-    {
-     "cat": "سرمایہ کاری",
-     "t": "بانیِ پاکستان نے وکالت، سٹاک مارکیٹ اور پراپرٹی میں سرمایہ کاری سے دولت کیسے کمائی اور اپنی کروڑوں کی جائیداد کس کے نام کی؟",
-     "s": "'سنہ 1926 میں بمبئی ڈائنگ، ٹاٹا سٹیل اور ٹرام وے کمپنی میں ان کے حصص کی مالیت 14 لاکھ روپے تھی۔' آج کی کرنسی کی قدر کے مطابق یہ رقم کروڑوں میں بنتی ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/c50mmzpe473yo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-25T03:10:59+00:00",
-     "top": "invest"
     }
    ]
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Asia shares gain on hopes Cuba tensions will be brief",
+     "s": "SYDNEY: Asian share markets edged higher on Tuesday on relief a US military ​strike on Cuba had not drawn any retaliation, holding out the hope the incident would ‌be contained. Sentiment in the tech sector was cautious after President Donald Trump said he would allow a bill intended to restrict China’s access to advanced AI chips to become law, even while warning that it would harm relations with Beijing. Trump said ​US warplanes bombed military facilities in Cuba’s capital Havana in the early hours of Monday to ​destroy drones and other weapons, asserting that the communist-led country represented a “direct…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455781/asia-shares-gain-on-hopes-cuba-tensions-will-be-brief",
+     "date": "2026-12-29T03:53:58+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+     "s": "TOKYO: The dollar stood strong and the yen languished near a five-month low on Tuesday as US strikes on Cuba added to geopolitical tensions that have supported demand for safe-haven assets. The greenback held near a 21-month high against major currencies to be on course for its best year since 2022, ​holding its ground as US President Donald Trump said he had ordered the strikes because Cuba was a “direct threat” to the United States. A US bill ‌meant to curb China’s access to advanced AI chips is now due to become law, raising the likelihood of continued trade frictions between the economic superpowers, while…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455780/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers",
+     "date": "2026-12-29T03:50:07+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "AI models boost early warning of grasshopper plagues",
+     "s": "Researchers have developed two new machine-learning frameworks that integrate grasshopper developmental mechanisms to improve outbreak prediction accuracy and practical usability, addressing key limitations of existing early-warning models.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html",
+     "date": "2026-12-29T02:20:01+00:00"
+    },
     {
      "cat": "Science",
      "t": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
@@ -595,14 +619,6 @@
     },
     {
      "cat": "Science",
-     "t": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
-     "s": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
-     "date": "2026-12-28T21:00:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Scientists turned fish cells into lasers",
      "s": "No word on whether the fish were ill-tempered, before or after the lasers.",
      "src": "Ars Technica",
@@ -632,25 +648,25 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
      "date": "2026-12-28T16:53:48+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "A common mineral may hold the key to shutting down gut inflammation",
-     "s": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more targeted treatments for inflammatory bowel disease and other chronic inflammatory conditions.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
-     "date": "2026-12-28T15:23:23+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Big scientific publisher down for five days due to cybersecurity incident",
-     "s": "So far, no details on what's gone wrong, or schedule for restoring access.",
-     "src": "Ars Technica",
-     "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-     "date": "2026-12-28T15:13:05+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "کیوبا پر امریکی حملے کے خلاف سلامتی کونسل کا ہنگامی اجلاس آج",
+     "s": "اقوام متحدہ کی سلامتی کونسل منگل کو کیوبا پر امریکی حملے کے معاملے پر ہنگامی اجلاس منعقد کر رہی ہے، جس کی درخواست روس اور چین نے کی تھی۔ خبر رساں ادارے اے ایف پی کے مطابق اجلاس مقامی وقت کے مطابق 1500 جی ایم ٹی پر شروع ہو گا۔ اس سے قبل امریکی صدر ڈونلڈ ٹرمپ کے حکم پر پیر کو کیوبا کے دارالحکومت ہوانا میں بحری جہازوں کی مرمت کے ایک کارخانے پر امریکی حملے کے بعد دنیا کے مختلف ملکوں نے اس کی مذمت کی تھی۔ یہ 1961 میں بے آف پگز حملے کی ناکام کوشش کے بعد کیوبا کے خلاف امریکہ کی پہلی براہِ راست فوجی کارروائی ہے۔ اقوام متحدہ کے سیکریٹری جنرل انتونیو گوتریش نے اس حملے کو بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189409",
+     "date": "2026-12-29T03:47:06+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "کیوبا پر امریکی حملوں کے خلاف یورپی عوام سڑکوں پر نکل آئی، کئی ممالک میں بڑے احتجاجی مظاہرے",
+     "s": "مظاہرین نے مختلف ملکوں میں قائم امریکی سفارتخانے کے باہر مظاہرہ کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851616/european-public-takes-to-the-streets-against-us-attacks-on-cuba-large-scale-protests-held-in-several-countries-2851616",
+     "date": "2026-12-28T21:19:02+00:00"
+    },
     {
      "cat": "سائنس",
      "t": "اقوام متحدہ نے کیوبا پر امریکی حملے کو عالمی قوانین کی خلاف ورزی قرار دے دیا",
@@ -666,38 +682,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189407",
      "date": "2026-12-28T13:48:12+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "کیوبا پر امریکی میزائل حملوں کے بعد ٹرمپ کی مزید ’شدید‘ حملوں کی دھمکی",
-     "s": "امریکی صدر ڈونلڈ ٹرمپ نے پیر کی صبح کیوبا پر امریکی حملوں کے بعد خبردار کیا ہے کہ اگر کیوبا نے جوابی کارروائی کی تو اسے ’مزید طاقتور اور شدید حملے‘ کا سامنا کرنا پڑے گا۔ کئی ماہ سے بڑھتی ہوئی کشیدگی کے بعد امریکہ نے ہوانا کی بندرگاہ پر ایک فوجی تنصیب اور بحری جہازوں کی تیاری اور مرمت کے مرکز کو نشانہ بناتے ہوئے ’انتہائی درستگی سے حملے‘ کیے۔ امریکہ کے مطابق ان حملوں کا مقصد ایسے ڈرونز کو تباہ کرنا تھا جنہیں وہ اپنے لیے خطرہ قرار دیتا ہے۔ ٹرمپ نے سوشل میڈیا پر جاری ایک بیان میں خبردار کیا: ’اگر کیوبا نے امریکہ کے خلاف کوئی جارحانہ اقدام کیا تو اس پر کہیں زیادہ طاقتور اور شدید حملہ کیا جائے گا۔ ہم پوری طرح مسلح اور…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189399",
-     "date": "2026-12-28T07:36:03+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "سربیا میں طلبہ نے کیسے ایک پروفیسر کو ملک کا صدر بنوا دیا؟",
-     "s": "کیمسٹری کے پروفیسر اور سیاست میں نووارد رادومیر سائی چچ نے اتوار کو سربیا کے صدارتی انتخاب میں فتح کا اعلان کیا ہے جس سے طویل عرصے سے برسر اقتدار قوم پرستوں کے خلاف طلبہ کی قیادت میں چلنے والی تحریک کی اکتوبر کی تاریخی کامیابی مزید مضبوط ہو گئی۔ اے ایف پی کے مطابق انتخابی کمیشن نے کہا کہ 98 فیصد کے قریب پولنگ سٹیشنوں کے نتائج کے مطابق طلبہ تحریک کی حمایت یافتہ اور سیاست میں نووارد سائی چچ نے 84.75 فیصد ووٹ حاصل کیے۔ یورپی یونین کی سربراہ ارسلا فان ڈیر لائن نے پیر کو رادومیر سائی چچ کو مبارک باد دی اور کہا کہ ان کی یہ بھاری فتح ’مضبوط جمہوری اداروں کے لیے‘ ایک مینڈیٹ ہے۔ فان ڈیر لائن نے ایکس پر لکھا کہ ’سربیا کے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189398",
-     "date": "2026-12-28T07:17:48+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "’ہاتھ کٹوا دوں گا مگر دستخط نہیں کروں گا‘: سندھ کی تقسیم پر صدر زرداری کا سخت موقف کیا معنی رکھتا ہے؟",
-     "s": "اس تقریر کا اہم حصہ آخر میں آیا جب صدر زرداری نے اپنے ایک ہاتھ کی طرف اشارہ کرتے ہوئے کہا کہ ’اینڈ آف دی ڈے، سٹارٹنگ آف دی ڈے، اس قلم نے دستخط کرنے ہیں اور یہ قلم جو ہے ہاتھ تو کٹوا دے گا مگر آپ کے خلاف دستخط نہیں کرے گا۔‘",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/c6744eqv9kzgo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T17:05:55+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "بلوچستان کی تشہیر کے لیے 10 لاکھ کی پیشکش کا دعویٰ، ٹک ٹاکر ندیم نانی والا کے خلاف مقدمہ اور گھر پر چھاپہ",
-     "s": "ندیم مبارک نے چند روز قبل سوشل میڈیا پر ایک ویڈیو میں دعویٰ کیا تھا کہ انھیں بلوچستان جا کر تشہیری وی لاگ بنانے کے عوض 10 لاکھ روپے دینے کی پیشکش کی گئی تھی۔ ادھر بلوچستان کے حکام نے اس دعوے کی تردید کی ہے اور کہا ہے کہ 21 سے 24 دستمبر کے دوران ہونے والے ’ڈیجیٹل بلوچستان ایکسپو 2026‘ میں شرکت کے لیے کسی انفلوئنسر کو پیسوں کی پیشکش نہیں کی گئی تھی۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cmg445kpy4r7o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T14:51:31+00:00"
     },
     {
      "cat": "سائنس",
@@ -721,14 +705,6 @@
     },
     {
      "cat": "Agriculture",
-     "t": "SAU, SWAT’s ADU sign accord to assess flood risks in Sindh",
-     "s": "HYDERABAD: Sindh Agriculture University (SAU), Tandojam, and the Agriculture Delivery Unit (ADU) of the Sindh Water and Agriculture Transformation (SWAT) Project, Government of Sindh, have signed a consultancy services agreement to conduct an impact study of the Flood Emergency Response Component (FERC), with a focus on generating scientific data and recommendations to help assess potential flood risks, rainfall patterns and drainage challenges in Sindh. The study will examine the impacts, challenges and improvement opportunities associated with FERC through technical assessments, field investigations and…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455738/sau-swats-adu-sign-accord-to-assess-flood-risks-in-sindh",
-     "date": "2026-12-29T00:12:13+00:00"
-    },
-    {
-     "cat": "Agriculture",
      "t": "9 Things to Do With Your Christmas Tree After the Holidays",
      "s": "Pity the poor evergreen, which rarely gets to see the inside of anyone's house except for a few short weeks in December. But alas, Christmas has passed, and you still have your Christmas tree in your house. Here's 9 things you can do with it once the holidays are over. The post 9 Things to Do With Your Christmas Tree After the Holidays appeared first on Modern Farmer .",
      "src": "Modern Farmer",
@@ -744,19 +720,19 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851606/video-cannot-be-used-as-evidence-without-a-forensic-analysis-supreme-court-2851606",
      "date": "2026-12-28T17:53:37+00:00"
-    },
-    {
-     "cat": "زراعت",
-     "t": "کیوبا اپنے سے کئی گنا طاقتور حریف کا مقابلہ کرنے کی کتنی صلاحیت رکھتا ہے؟",
-     "s": "کیوبا کے صدر میگوئل دیاز کانیل نے حال ہی میں کہا تھا کہ ’کیوبا امریکہ کے ساتھ محاذ آرائی نہیں چاہتا‘، تاہم ان کے مطابق ملک نے ممکنہ فوجی کارروائیوں کے لیے ایسی تیاری کر رکھی ہے کہ ’کسی بھی حملہ آور کے لیے یہ سرزمین جہنم بن جائے گی۔‘",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cwkggrnkgyevo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-27T11:52:59+00:00"
     }
    ]
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "Oil edges up as Hormuz attacks stoke supply concern",
+     "s": "Oil prices edged higher in early Asian trading on Tuesday , as attacks on shipping in the Strait of Hormuz kept ​investors focused on Gulf supply risks after a brief boost ‌from US airstrikes on Cuba faded. Brent crude futures were up 41 cents, or 0.5%, at $90.56 a barrel by 0105 GMT, while US West Texas Intermediate futures traded 44 ​cents higher, or 0.6%, at $80.33. Brent futures settled down 65 cents, ​or 0.7%, at $90.15 a barrel on Monday. Prices briefly spiked on ⁠Monday after US President Donald Trump ordered airstrikes on military facilities in Havana, ​ramping up his threats to overthrow the island…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern",
+     "date": "2026-12-29T03:44:30+00:00"
+    },
     {
      "cat": "Education",
      "t": "Motorcycle driving licences: ITP ends 42-day learner period requirement",
