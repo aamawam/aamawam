@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-29T18:54:32.462597+00:00",
+ "updated": "2026-12-29T19:53:17.082686+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/electronics/china-s-tighter-in-flight-power-bank-rules-seen-buoying-charger-maker-anker",
-     "date": "2026-12-29T18:53:54.818721+00:00"
-    },
     {
      "cat": "World",
      "t": "Can Vietnam's motorbike nation go electric?",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/asean-money/can-vietnam-s-motorbike-nation-go-electric",
-     "date": "2026-12-29T18:53:54.818317+00:00"
+     "date": "2026-12-29T19:52:38.835566+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/companies/over-300-japan-companies-to-report-operating-profit-under-new-rules",
-     "date": "2026-12-29T18:53:54.817768+00:00"
+     "date": "2026-12-29T19:52:38.835026+00:00"
     },
     {
      "cat": "World",
@@ -33,87 +25,95 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/us-strike-on-cuba-tests-china-s-support-raises-taiwan-questions",
-     "date": "2026-12-29T18:53:54.817224+00:00"
+     "date": "2026-12-29T19:52:38.834497+00:00"
     },
     {
      "cat": "World",
-     "t": "US warns American nationals in the Middle East to exercise heightened vigilance",
+     "t": "Thailand raises barriers to cheap imports in e-commerce shake-up",
      "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/us-warns-american-nationals-in-the-middle-east-to-exercise-heightened-vigilance",
-     "date": "2026-12-29T18:53:36+00:00"
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/retail/thailand-raises-barriers-to-cheap-imports-in-e-commerce-shake-up",
+     "date": "2026-12-29T19:52:38.833952+00:00"
     },
     {
      "cat": "World",
-     "t": "How to save on your insurance in 2027",
-     "s": "Annual insurance premiums have skyrocketed 55 per cent since the onset of COVID, making them one of the fastest-rising household expenses.",
+     "t": "U.N. chief, U.S. allies condemn Trump strikes at emergency meeting",
+     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "date": "2026-12-29T19:50:24+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cyberattack on German email marketing firm may have exposed political parties’ subscriber data",
+     "s": "Firm provides mailing services to parliamentary groups of far-right AfD and conservative CDU/CSU alliance",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/cyberattack-on-german-email-marketing-firm-may-have-exposed-political-parties-subscriber-data/4175060",
+     "date": "2026-12-29T19:47:51+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Wildlife hospital treating up to 300 animals a day as demand surges",
+     "s": "A frog with a fractured femur is among the unique cases treated at this wildlife hospital, where the influx of animals needing care is putting pressure on frontline workers.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/how-to-save-on-your-health-home-and-car-insurance-in-2027/107532702",
-     "date": "2026-12-29T18:49:49+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-30/wildlife-hospital-wacol-demand-rise-injured-animals/107474822",
+     "date": "2026-12-29T19:47:50+00:00"
     },
     {
      "cat": "World",
-     "t": "Stocks falter for a second day as Treasury yields rise: Live updates",
+     "t": "Two teens still on the run after overpowering guard with insect spray and escaping juvenile jail",
+     "s": "The third teen allegedly involved in the attack and escape turned himself in",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/crime/new-orleans-teens-escape-juvenile-jail-b3109746.html",
+     "date": "2026-12-29T19:45:36+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Does Pope Leo have a dog? Vatican clears air over mysterious puppy",
+     "s": "Does Pope Leo have a dog? Vatican clears air over mysterious puppy The Vatican on Tuesday released photographs of Max, a six-month-old white chow chow living with Pope Leo XIV’s household, after pictures of other dogs circulated online under his name. Italian public broadcaster...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696983-does-pope-leo-have-a-dog-vatican-clears-air-over-mysterious-puppy",
+     "date": "2026-12-29T19:45:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UK government refuses to back Trump’s Cuba strikes as international backlash grows",
+     "s": "Andy Burnham says Britain has not seen evidence attacks are justified by international law",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html",
+     "date": "2026-12-29T19:44:30+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "School graduation marks milestone in Canberra family's fight for inclusion",
+     "s": "Nineteen-year-old Sethmi Lekamarachchi is working towards award-wage employment through her microbusiness and support from her Canberra school.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140",
+     "date": "2026-12-29T19:40:36+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "FACTBOX - From Cold War coups to Cuba strikes: A history of US intervention in Latin America",
+     "s": "US strikes on Cuba follow decades of military interventions, covert operations, political pressure across the region",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/factbox-from-cold-war-coups-to-cuba-strikes-a-history-of-us-intervention-in-latin-america/4175053",
+     "date": "2026-12-29T19:40:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Renter says her Sydney home heats up 'like a pizza oven' in summer",
+     "s": "Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860",
+     "date": "2026-12-29T19:40:07+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
      "s": "U.S. stocks fell on Tuesday, while Treasury yields moved higher as investors readied to wrap up the final trading week of 2026.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-     "date": "2026-12-29T18:49:15+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Burnham says UK has not seen the evidence to back US strike on Cuba",
-     "s": "LONDON: Britain cannot support the United States’ strike on Cuba because it has not seen any evidence that would have justified the military action, Prime Minister Andy Burnham said on Tuesday. His comments stopped short of those of French President Emmanuel Macron, who on Monday condemned the strikes as a violation of international law. “We haven’t seen evidence to justify US action in Cuba and can’t support it,” Burnham posted on X. “We are focusing on de-escalation and diplomacy and are in touch with the US and partners.” Earlier, Foreign Secretary Ed Miliband declined to say if the US strike was a breach of…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455874/burnham-says-uk-has-not-seen-the-evidence-to-back-us-strike-on-cuba",
-     "date": "2026-12-29T18:48:37+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-     "s": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-     "date": "2026-12-29T18:48:34+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Was 2026 the year the energy transition went mainstream?",
-     "s": "Glaciers collapsed, fuel prices surged and the world was set to overshoot 1.5 degrees of warming. But as the use of EVs and batteries surged, the energy transition went mainstream in 2026.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676",
-     "date": "2026-12-29T18:47:14+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Hezbollah supporters block Beirut’s Ring Bridge with burning tires in fresh protest",
-     "s": "Demonstrations continue against Lebanese government’s decision to refer Dahr al-Baidar explosives case to Judicial Council",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/hezbollah-supporters-block-beirut-s-ring-bridge-with-burning-tires-in-fresh-protest/4175036",
-     "date": "2026-12-29T18:46:03+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Who ruled Hollywood in 2026 and who struggled to stay on top?",
-     "s": "Who ruled Hollywood in 2026 and who struggled to stay on top? Hollywood has seen many of ups and downs in 2026. While some stars had an amazing year with successful films, awards and exciting new projects, others faced criticism and struggled to keep their fans happy. The cast...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/696977-who-ruled-hollywood-in-2026-and-who-struggled-to-stay-on-top",
-     "date": "2026-12-29T18:46:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Student prac payment increase among January 1 changes",
-     "s": "A new year means a host of new laws, regulations and guidelines. Here are some of the changes coming into effect on New Year's Day.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830",
-     "date": "2026-12-29T18:44:58+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Pete Hegseth’s father mocked for defending son and Trump on Cuba: ‘Defense Secretary’s dad yelling at his TV’",
-     "s": "Brian Hegseth attacked Fox News correspondent Jennifer Griffin on X after she questioned whether ‘crude’ drones struck in Havana posed an ‘imminent threat’ to the US mainland",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/pete-hegseth-dad-brian-cuba-strikes-b3109743.html",
-     "date": "2026-12-29T18:44:32+00:00"
+     "date": "2026-12-29T19:37:14+00:00"
     }
    ],
    "ur": [
@@ -124,6 +124,22 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cwz00r2yk4ydo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T15:18:03+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "تیز رفتار سلائیڈ پر شہری خطرناک حادثے سے بال بال بچ گیا",
+     "s": "برازیل کی مشہور سلائیڈ کا شمار دنیا کی بلند ترین سلائیڈز میں ہوتا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851731/terrifying-moment-thrillseeker-2851731",
+     "date": "2026-12-29T14:24:04+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "استور میں برفباری سے نظام زندگی مفلوج، حکومت ہنگامی اقدامات کرے، رانا فرمان علی",
+     "s": "صورتحال کو ہنگامی بحران سمجھتے ہوئے فوری اور مؤثر اقدامات کیے جائیں، رکن اسمبلی کی وفاقی و صوبائی حکومتوں سے اپیل",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851729/astore-snowfall-life-paralyzed-government-urged-to-take-emergency-measures-says-rana-farman-ali-2851729",
+     "date": "2026-12-29T13:53:00+00:00"
     },
     {
      "cat": "عالمی",
@@ -175,22 +191,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "اسلام آباد: جسم میں ہائی پریشر سلنڈر سے ہوا بھرنے کا انسانیت سوز واقعہ، مزدور جاں بحق",
-     "s": "واقعہ 16 دسمبر کو پیش آیا، نوجوان اسپتال میں دوران علاج دم توڑ گیا، والد کا پولیس تفتیش پر عدم اعتماد",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851709/islamabad-man-died-in-inhumane-incidents-2851709",
-     "date": "2026-12-29T10:19:32+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "امیتابھ بچن نے ’جلسہ‘ تنازع ختم کرنے کےلیے 2 ارب بھارتی روپے کی پیشکش کردی",
-     "s": "امیتابھ بچن اس جائیداد کے معاملے کو عدالت سے باہر باہمی رضامندی کے ذریعے حل کرنے کی کوشش کررہے ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851704/amitabh-bachchan-has-offered-2-billion-indian-rupees-to-resolve-the-jalsa-dispute-2851704",
-     "date": "2026-12-29T09:31:56+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "370 سے زائد ٹیسٹ میچوں کی کمنٹری کرنے والے جم میکسویل ریٹائر",
      "s": "آسٹریلیا کے سینیئر کرکٹ کمنٹیٹر جم میکسویل نے 53 سال کے دوران 370 سے زائد ٹیسٹ میچوں میں کمنٹری کرنے کے بعد منگل کو ریٹائرمنٹ کا اعلان کر دیا، جس پر وزیر اعظم انتھونی البانیز نے ان کا شکریہ ادا کرتے ہوئے کہا: ’یادگار لمحات کے لیے شکریہ۔‘ 76 سالہ جم میکسویل، جنہیں کرکٹ کمنٹری کی دنیا کی ایک انتہائی معتبر شخصیت سمجھا جاتا ہے اور جو ’موسم گرما کی آواز‘ کے نام سے مشہور ہیں، اگلے ہفتے سڈنی میں آسٹریلیا اور نیوزی لینڈ کے درمیان چوتھے ٹیسٹ میچ کے بعد اپنے طویل کیریئر کا اختتام کریں گے۔ طویل عرصے سے آسٹریلیا کے قومی نشریاتی ادارے اے بی سی کی کرکٹ کوریج میں مرکزی کردار ادا کرنے والے میکسویل نے کہا کہ یہ ان کی زندگی کا…",
      "src": "انڈپینڈنٹ اردو",
@@ -209,6 +209,14 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
+     "s": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will. Trump announced before dawn on Monday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island’s drone programme posed a threat to US national security. The Caribbean island’s leadership…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
+     "date": "2026-12-29T19:34:39+00:00"
+    },
     {
      "cat": "Politics",
      "t": "PTI urges govt to ‘clarify stance’ on new provinces before NA, stresses consensus",
@@ -235,14 +243,6 @@
      "url": "https://www.brecorder.com/news/40455871/apns-congratulates-mazhar-abbas-on-election-as-karachi-press-club-president",
      "date": "2026-12-29T17:59:57+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
-     "s": "Pakistan on Tuesday called for “utmost restraint” as the United Nations Security Council held an emergency meeting on the United States’ strikes on Cuba . Meanwhile, the threat of fresh US military action hung over Cuba, with American aircraft still deployed nearby after US President Donald Trump warned he would make its communist leaders bend to his will. Trump announced before dawn on Monday that he had ordered a strike on a naval shipyard in the Cuban capital, as his administration argued that the impoverished island’s drone programme posed a threat to US national security. The Caribbean island’s leadership…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba",
-     "date": "2026-12-29T17:56:29+00:00"
     },
     {
      "cat": "Fuel",
@@ -280,6 +280,15 @@
      "date": "2026-12-29T15:25:37+00:00"
     },
     {
+     "cat": "Politics",
+     "t": "Federal ministers bristle at Bilawal’s remarks, say no cabinet member is conspiring against PM Shehbaz",
+     "s": "Tariq Fazal, Azam Nazeer urge PPP leaders to avoid rhetoric, saying key issues should be resolved through consensus",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648020/federal-ministers-bristle-at-bilawals-remarks-say-no-cabinet-member-is-conspiring-against-pm-shehbaz",
+     "date": "2026-12-29T12:47:11+00:00",
+     "top": "politics"
+    },
+    {
      "cat": "Health",
      "t": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated",
      "s": "Video is AI-generated, visuals of the religious scholar predate inauguration of the hospital by more than two years",
@@ -303,15 +312,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2647984/bilawal-rules-out-joining-any-conspiracy-against-pm-or-punjab-backs-premiers-full-constitutional",
      "date": "2026-12-29T04:51:49+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "'Not a single threatening statement': PPP defends Zardari, Bilawal amid backlash over Sindh division remarks",
-     "s": "Minister recalls president's emphasis on reconciliation as political philosophy inherited from Benazir Bhutto",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647966/not-a-single-threatening-statement-ppp-defends-zardari-bilawal-amid-backlash-over-sindh-",
-     "date": "2026-12-29T02:14:41+00:00",
-     "top": "politics"
     }
    ],
    "ur": [
@@ -322,6 +322,23 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cqe9983234x4o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T14:04:33+00:00"
+    },
+    {
+     "cat": "سرمایہ کاری",
+     "t": "پاکستان کا جی سی سی کے ساتھ آزاد تجارتی معاہدہ، سعودی عرب کا خیر مقدم",
+     "s": "معاہدے سے پاکستان کو خلیجی منڈیوں تک زیادہ رسائی ملے گی، سرمایہ کاری آئے گی، ترجمان سعودی سفارت خانہ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851728/this-is-an-important-step-forward-for-pakistan-2851728",
+     "date": "2026-12-29T13:33:26+00:00",
+     "top": "invest"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "اردو بولنے والے پیپلزپارٹی سے محبت نہیں کرتے، ترجمان سندھ حکومت سعدیہ جاوید",
+     "s": "آپ کہہ سکتے ہیں اردو بولنے پر پیپلزپارٹی سے نفرت کرتے ہیں، والدہ مسلم لیگ میں تھیں، پاور کاسٹ میں گفتگو",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851727/urdu-speaking-do-not-like-ppp-sadia-javed-2851727",
+     "date": "2026-12-29T13:27:18+00:00"
     },
     {
      "cat": "پاکستان",
@@ -340,14 +357,6 @@
      "date": "2026-12-29T12:14:44+00:00"
     },
     {
-     "cat": "پاکستان",
-     "t": "جونیئر اوپن اسکواش چیمپئن شپ، آٹھ پاکستانی کھلاڑی سیمی فائنل میں",
-     "s": "اسکاٹش جونیئر اوپن اسکواش چیمپئن شپ 2026 میں پاکستانی کھلاڑیوں کی شاندار کارکردگی کا سلسلہ جاری ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851718/scottish-junior-open-2851718",
-     "date": "2026-12-29T12:00:28+00:00"
-    },
-    {
      "cat": "سلامتی",
      "t": "امریکہ کا کیوبا پر حملہ، صورت حال پر گہری نظر ہے: پاکستان",
      "s": "پاکستان نے منگل کو کہا کہ وہ کیوبا کی صورت حال پر گہری نظر رکھے ہوئے ہے۔ یہ بیان ایسے وقت پر آیا جب گذشتہ روز امریکہ نے دارالحکومت ہوانا میں بحری جہازوں کی مرمت کے ایک مرکز پر فضائی حملہ کیا۔ حملے پر عالمی سطح پر شدید مذمت کی گئی اور اقوام متحدہ کی سلامتی کونسل کا ہنگامی اجلاس بلانے کے مطالبات سامنے آئے۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں کیوبا پر یہ حملہ 1961 میں سی آئی اے کی حمایت یافتہ ’بے آف پگز‘ کی ناکام فوجی کارروائی کے بعد امریکہ کی جانب سے پہلی براہ راست فوجی کارروائی ہے۔ پاکستانی دفتر خارجہ کے ترجمان سجاد حیدر خان نے امریکی کارروائی کے بارے میں عرب نیوز کے سوال پر کہا ’ہم صورت حال پر گہری…",
@@ -355,14 +364,6 @@
      "url": "https://www.independenturdu.com/node/189419",
      "date": "2026-12-29T11:53:09+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "کراچی میں معمول سے تیز ہوائیں چلنے کے سبب سردی میں اضافہ",
-     "s": "درجہ حرارت 8.5 سے 9.5 پر آگیا تاہم ہوا کی رفتار بڑھنے سے سردی زیادہ محسوس کی گئی، اگلے 3 روز موسم خشک اور سرد رہنے کا امکان",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851716/cold-weather-increases-in-karachi-due-to-stronger-than-usual-winds-2851716",
-     "date": "2026-12-29T11:37:44+00:00"
     },
     {
      "cat": "پاکستان",
@@ -402,6 +403,22 @@
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "State minister assures bank deposits secure amid cyberattack reports, digital wallet disruptions",
+     "s": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed reports that many digital banking services, including the digital wallets Easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers. Easypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack. Asked about the reports of cyberattacks and disruption to…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions",
+     "date": "2026-12-29T19:49:07+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Banks cyberattack reports: State minister says deposits secure, govt 'working' on issue",
+     "s": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed reports that many digital banking services, including the digital wallets Easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers. Easypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack. Asked about the reports of cyberattacks and disruption to…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054604/banks-cyberattack-reports-state-minister-says-deposits-secure-govt-working-on-issue",
+     "date": "2026-12-29T19:43:26+00:00"
+    },
     {
      "cat": "Prices",
      "t": "Hafizabad wheat scandal caused a loss of Rs6bn to national exchequer, NA panel told",
@@ -445,9 +462,18 @@
      "date": "2026-12-29T14:07:12+00:00"
     },
     {
+     "cat": "Investment",
+     "t": "Saudi cabinet authorises signing of draft Pakistan-GCC free trade agreement",
+     "s": "SIFC says this marks a significant step towards strengthening trade ties, advancing regional economic integration",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648022/saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+     "date": "2026-12-29T13:25:06+00:00",
+     "top": "invest"
+    },
+    {
      "cat": "Business",
      "t": "Banking, payment apps face reported disruptions in Pakistan as cyber threats affect banks worldwide",
-     "s": "Digital payment services face outages in Pakistan as cybersecurity incidents affect financial institutions worldwide",
+     "s": "Easypaisa Digital Bank says application has been temporarily taken offline for system maintenance",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648021/banking-payment-apps-face-reported-disruptions-in-pakistan-as-cyber-threats-affect-banks-worldwide",
      "date": "2026-12-29T12:51:45+00:00"
@@ -462,36 +488,11 @@
     },
     {
      "cat": "Business",
-     "t": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-     "s": "Oil prices rose around one per cent on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks. Brent crude futures were up 80 cents, or 0.9pc, at $90.95 a barrel by 0901 GMT (2:01pm PKT), while US West Texas Intermediate futures traded $1.18 higher, or 1.5pc, at $81.07. The US military said on Monday it had destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz. Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz, the United Kingdom Maritime Trade Operations…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054557/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns",
-     "date": "2026-12-29T09:44:36+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "All industries to get electricity at Rs25.2 per unit from January: PM Shehbaz",
      "s": "Says government has addressed industry's demand for competitive power tariff to boost production",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648003/all-industries-to-get-electricity-at-rs252-per-unit-from-january-pm-shehbaz",
      "date": "2026-12-29T07:26:21+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Stakeholders propose crypto tax codes for businesses' virtual asset and blockchain work",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054529/stakeholders-propose-crypto-tax-codes-for-businesses-virtual-asset-and-blockchain-work",
-     "date": "2026-12-29T03:13:54+00:00"
-    },
-    {
-     "cat": "Prices",
-     "t": "PSX gains 312 points as volatility erodes early advance",
-     "s": "Oil price rise, Gulf tensions keep investors cautious amid selective buying",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647967/psx-gains-840-points-as-stock-buying-sustains-upward-momentum",
-     "date": "2026-12-29T02:19:09+00:00",
-     "top": "prices"
     }
    ],
    "ur": [
@@ -529,19 +530,19 @@
      "url": "https://www.express.pk/story/2851717/petrol-price-increase-diesel-decrease-notification-issued-2851717",
      "date": "2026-12-29T11:40:28+00:00",
      "top": "fuel"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "جمعہ کو ملک بھر میں بینک بند رکھنے کا اعلان",
-     "s": "اسٹیٹ بینک آف پاکستان نے اس حوالے سے اعلامیہ جاری کردیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851705/banks-to-remain-closed-across-the-country-on-friday-2851705",
-     "date": "2026-12-29T09:44:30+00:00"
     }
    ]
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "New AI tool spots signs of heart attack risk years before routine scans",
+     "s": "New AI tool spots signs of heart attack risk years before routine scans Scientists at the University of Oxford have developed an artificial intelligence tool that can flag a higher risk of a heart attack years in advance, even when a routine scan shows no calcium deposits in the arteries...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696981-new-ai-tool-spots-signs-of-heart-attack-risk-years-before-routine-scans",
+     "date": "2026-12-29T19:31:00+00:00"
+    },
     {
      "cat": "Science",
      "t": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
@@ -645,14 +646,6 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
      "date": "2026-12-29T09:46:34+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Trump's remarks raise concerns in Taiwan over US policy shift",
-     "s": "US President Donald Trump’s description of Taiwan as part of China has raised alarm in Taipei over a shift in Washington’s policy, prompting the opposition KMT party to demand an explanation from President Lai Ching-te on Tuesday. Trump made the remark in a social media post on Sunday while criticising a bill aimed at restricting China’s access to advanced AI chips. “Remember, almost all Chips are made in China (Taiwan!),” Trump said in a Truth Social post, a description of Taiwan at odds with Washington’s longstanding position on the island’s status. Under its “One China” policy, Washington officially takes no…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054546/trumps-remarks-raise-concerns-in-taiwan-over-us-policy-shift",
-     "date": "2026-12-29T08:32:05+00:00"
     }
    ],
    "ur": [
@@ -662,7 +655,7 @@
      "s": "سیکریٹری جنرل انتونیو گوتریس کا کہنا تھا کہ اقوامِ متحدہ کا منشور واضح ہے اور یہ کسی بھی ریاست کی علاقائی سالمیت یا سیاسی آزادی کے خلاف طاقت کے استعمال یا اس کی دھمکی دینے کی ممانعت کرتا ہے۔ دوسری جانب اقوامِ متحدہ میں امریکہ کے سفیر مائیک والٹز نے کیوبا پر امریکی حملوں کا دفاع کرتے ہوئے کہا ہے کہ صدر ڈونلڈ ٹرمپ نے امریکی سرزمین کو بڑھتے ہوئے فوجی خطرے سے محفوظ رکھنے کے لیے اپنی ذمہ داری پوری کی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T18:54:30.347189+00:00"
+     "date": "2026-12-29T19:53:14.693349+00:00"
     },
     {
      "cat": "سائنس",
@@ -771,17 +764,7 @@
      "date": "2026-12-28T20:58:44+00:00"
     }
    ],
-   "ur": [
-    {
-     "cat": "سیاست",
-     "t": "پنجاب میں نجی اسکولوں میں 10 فیصد مفت تعلیم کا قانون، سنگین بے ضابطگیوں کا انکشاف",
-     "s": "پنجاب اسمبلی کی پبلک اکاؤنٹس کمیٹی میں نجی اسکولوں کی کارکردگی سے متعلق آڈٹ رپورٹ پیش کی گئی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851707/serious-irregularities-uncovered-in-punjabs-law-requiring-private-schools-to-provide-10-free-education-2851707",
-     "date": "2026-12-29T10:11:57+00:00",
-     "top": "politics"
-    }
-   ]
+   "ur": []
   }
  }
 }
