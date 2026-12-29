@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-29T22:39:01.717064+00:00",
+ "updated": "2026-12-29T23:39:21.559034+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Côte d'Ivoire sends troops to fight gangs in Haiti",
+   "s": "The West African country is joining the international Gang Suppression Force in Haiti. The first troops, due to arrive on December 29, will be tasked with 'securing' the country alongside soldiers deployed since April.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/30/cote-d-ivoire-sends-troops-to-fight-gangs-in-haiti_6815932_124.html",
+   "date": "2026-12-29T23:31:05+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+   "s": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "date": "2026-12-29T23:29:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
+   "s": "Beijing’s military modernization closely tied to broader national strategy of achieving 'great rejuvenation of the Chinese nation' by 2049, report says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/pentagon-report-warns-of-chinas-expanding-military-capabilities-increasing-pressure-around-taiwan/4175153",
+   "date": "2026-12-29T23:28:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+   "s": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+   "date": "2026-12-29T23:24:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "s": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "date": "2026-12-29T23:23:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+   "s": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+   "date": "2026-12-29T23:18:10+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran condemns South Korea’s expansion of naval operations near Strait of Hormuz",
+   "s": "Foreign Ministry spokesman says Seoul will be held responsible for consequences of its ‘shortsighted decision’",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/iran-condemns-south-korea-s-expansion-of-naval-operations-near-strait-of-hormuz/4175150",
+   "date": "2026-12-29T23:13:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
+   "s": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+   "date": "2026-12-29T23:12:08+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
+   "s": "Experts and lawmakers familiar with U.S. intelligence have cast doubt on that supposed national security threat",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
+   "date": "2026-12-29T23:08:28+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "The “impossible” LED breakthrough that could change everything",
+   "s": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light. The breakthrough could unlock powerful new technologies for cancer detection, deep-tissue imaging, and high-speed data transmission.",
+   "src": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222034215.htm",
+   "date": "2026-12-29T23:07:29+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
@@ -730,6 +830,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "ججز کارکردگی، قواعد سازی کیلیے رولز کمیٹی اجلاس 5 جنوری کو طلب",
+   "s": "جسٹس عامر فاروق کی سربراہی میں کمیٹی ججز تقرری رولز 2024 میں ترامیم پر بھی غور کریگی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851745/rules-committee-meeting-convened-on-january-5-to-review-judges-performance-and-formulate-rules-2851745",
+   "date": "2026-12-29T18:20:45+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Flooding and power outages as storms hit US coasts",
    "s": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
@@ -771,6 +881,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "کراچی، رواں ماہ 31 شہری نامعلوم سمت سے آئی گولیاں لگنے سے زخمی",
+   "s": "پولیس شہر میں اسلحے کے غیر قانونی اور بے دریغ استعمال کو روکنے میں ناکام",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851743/karachi-31-citizens-injured-this-month-after-being-struck-by-bullets-coming-from-an-unknown-direction-2851743",
+   "date": "2026-12-29T17:59:21+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Prices",
    "t": "Hafizabad wheat scandal caused a loss of Rs6bn to national exchequer, NA panel told",
    "s": "ISLAMABAD: The Hafizabad wheat scandal caused a loss of Rs6 billion to the national exchequer, the food ministry told a National Assembly panel on Tuesday. Last month, the FIA launched an inquiry after reports of the alleged theft of thousands of wheat bags from the stores of Pakistan Agricultural Storage and Services Corporation (Passco) in Hafizabad. On Tuesday, the National Assembly Standing Committee on National Food Security, chaired by MNA Syed Hussain Tariq, held a meeting in Islamabad where it discussed the Passco theft case and the sugar sector. During the meeting, the food ministry reported that a…",
@@ -780,6 +900,16 @@
    "top": "prices",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "لیبارٹری ٹیسٹوں کی قیمتوں میں اضافے سے مریضوں کو مشکلات",
+   "s": "چھوٹی لیبارٹریوں کی رپورٹیں مشکوک، پرائیویٹ لیبارٹریوں پر چیک اینڈ بیلنس نہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851741/rising-prices-of-laboratory-tests-cause-hardship-for-patients-2851741",
+   "date": "2026-12-29T17:49:16+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "World",
