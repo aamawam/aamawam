@@ -1,6 +1,107 @@
 {
- "updated": "2026-12-30T02:00:56.051218+00:00",
+ "updated": "2026-12-30T02:53:51.782466+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Spicy noodles, Chinese dramas, ube cross borders in India, SE Asia in 2026",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/business-trends/spicy-noodles-chinese-dramas-ube-cross-borders-in-india-se-asia-in-2026",
+   "date": "2026-12-30T02:53:11.463384+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Ito-Yokado to sell 90% stake in China business to local retailer",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
+   "date": "2026-12-30T02:53:11.462829+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "AJK PM assesses losses after bridge collapse",
+   "s": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gillani on Tuesday visited snowbound Sharda in Neelum Valley to inspect the site of a bridge collapse and meet families affected by the incident. The visit came a day after Prime Minister She­hbaz Sharif called Mr Gillani to express sorrow over the losses caused by heavy rains and snowfall in AJK and asked him to personally visit Neelum Valley to assess the situation. Accompanied by PML-N AJK president Shah Ghulam Qadir, Legislative Assembly Speaker Chaudhry Tariq Farooq and Education Minister Umair Naeem, Mr Gillani inspected the damaged bridge…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+   "date": "2026-12-30T02:52:14+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "WNBL insists it is not affected by recent refereeing controversies",
+   "s": "A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324",
+   "date": "2026-12-30T02:37:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Industry to get power boost for ‘many years’, says PM as power relief package announced",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054727/industry-to-get-power-boost-for-many-years-says-pm-as-power-relief-package-announced",
+   "date": "2026-12-30T02:34:33+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump touts 'extremely good' Cuba talks as UN warns US against further military action",
+   "s": "People take to the streets of Rome, Italy, on December 28, 2026, to protest against US military action in Cuba and express solidarity with the Cuban people.—Reuters Guterres, China and Russia urge US to halt military action.Diaz-Canel vows \"Nobody here surrenders\" as Cubans fear...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/696999-trump-touts-extremely-good-cuba-talks-as-un-warns-us-against-further-military-action",
+   "date": "2026-12-30T02:28:53+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "EV company urges customers to ground trucks after charging station fire",
+   "s": "Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
+   "date": "2026-12-30T02:27:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "s": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "date": "2026-12-30T02:19:40+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Opponents of Congo President released from 20 year prison sentence",
+   "s": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+   "date": "2026-12-30T02:12:03+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+   "s": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T02:07:07+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "China's Moore Threads unveil new chips for AI model training",
@@ -10,6 +111,16 @@
    "date": "2026-12-30T02:00:15.740367+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "’میں اپنا چہرہ ڈھانپے بغیر مرنا چاہتا ہوں۔۔۔‘: جب صدام حسین ہاتھ میں قرآن اٹھائے پھانسی گھاٹ کی جانب بڑھے",
+   "s": "عراق کے سرکاری ٹی وی پر نشر ہونے والی فوٹیج میں دکھایا گیا کہ نقاب پوشوں کے ایک گروپ نے صدام حسین کو پھانسی کے تختے پر چڑھایا، تاہم پھانسی لگنے کے لمحات کو ٹی وی پر نشر نہیں کیا گیا۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cl4e8d7e4l1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T01:53:49+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -212,6 +323,17 @@
    "lang": "en"
   },
   {
+   "cat": "Fuel",
+   "t": "Pakistan, Jordan agree to deepen oil, gas, minerals cooperation",
+   "s": "ISLAMABAD: Paki­s­tan and Jordan on Tuesday agreed to deepen bilateral cooperation in oil, gas and mineral sectors, with particular focus on joint exploration and tapping into Jordan’s vast potash reserves to support Pakis­tan’s fertiliser industry. During a meeting between Petroleum Mini­ster Ali Pervaiz Malik and Jordanian Ambassador Dr Maen Khreasat, both sides decided to appoint focal persons and arrange virtual business-to-business sessions to fast-track practical collaboration. During the meeting, the two countries agreed that there is significant potential to deepen cooperation and translate the existing…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054715/pakistan-jordan-agree-to-deepen-oil-gas-minerals-cooperation",
+   "date": "2026-12-29T23:29:16+00:00",
+   "top": "fuel",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
    "cat": "World",
    "t": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
    "s": "Beijing’s military modernization closely tied to broader national strategy of achieving 'great rejuvenation of the Chinese nation' by 2049, report says",
@@ -400,6 +522,16 @@
    "date": "2026-12-29T21:40:01+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "مونا لیزا پینٹنگ کی چوری نے عام کو دنیا کا عظیم شاہکار بنا دیا",
+   "s": "ملزم وِنچینزو پیروجا نے اگست1911 میں پیرس کے لوو میوزیم سے فن پارہ چرایا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851754/the-theft-of-the-mona-lisa-painting-turned-it-into-the-worlds-greatest-masterpiece-2851754",
+   "date": "2026-12-29T21:39:01+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -616,6 +748,16 @@
    "date": "2026-12-29T21:05:59+00:00",
    "sec": "kids",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 3 زخمیوں سمیت 4 ملزمان گرفتار",
+   "s": "گرفتار ملزمان کے قبضے سے اسلحہ، موبائل فون، نقد رقم اور موٹرسائیکلیں برآمد",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851753/karachi-police-encounters-in-various-parts-of-the-city-3-suspects-arrested-in-injured-condition-2851753",
+   "date": "2026-12-29T20:59:06+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "صحت",
@@ -1067,6 +1209,17 @@
    "url": "https://www.express.pk/story/2851747/fire-breaks-out-in-shops-near-bolton-market-in-karachi-fire-brigade-brings-the-fire-under-control-2851747",
    "date": "2026-12-29T18:33:29+00:00",
    "sec": "business",
+   "lang": "ur"
+  },
+  {
+   "cat": "مہنگائی",
+   "t": "پاکستان کا بنگلہ دیش کو سرکاری سطح پر چینی برآمد کرنے کا فیصلہ",
+   "s": "حکومت نے شوگر ملوں سے 12 لاکھ ٹن چینی خریدنے کیلیے 140 ارب روپے مختص کردیے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851746/pakistans-decision-to-export-sugar-to-bangladesh-at-the-government-level-2851746",
+   "date": "2026-12-29T18:30:25+00:00",
+   "top": "prices",
+   "sec": "pakistan",
    "lang": "ur"
   },
   {

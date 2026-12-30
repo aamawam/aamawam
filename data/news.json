@@ -1,31 +1,15 @@
 {
- "updated": "2026-12-30T02:00:56.069615+00:00",
+ "updated": "2026-12-30T02:53:51.800192+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
-     "date": "2026-12-30T02:00:15.742119+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Berkshire-backed Mitsui bets on Asia healthcare and nutrition needs",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/editor-s-picks/interview/berkshire-backed-mitsui-bets-on-asia-healthcare-and-nutrition-needs",
-     "date": "2026-12-30T02:00:15.741518+00:00"
-    },
     {
      "cat": "World",
      "t": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents",
-     "date": "2026-12-30T02:00:15.740911+00:00"
+     "date": "2026-12-30T02:53:11.464451+00:00"
     },
     {
      "cat": "World",
@@ -33,23 +17,23 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
-     "date": "2026-12-30T02:00:15.740367+00:00"
+     "date": "2026-12-30T02:53:11.463921+00:00"
     },
     {
      "cat": "World",
-     "t": "2026: The year Chinese competition upended the 'German model'",
-     "s": "Challenged by China in its industrial strongholds, Europe’s former export powerhouse is rethinking its long-held beliefs about free trade, public debt and the role of the state. Four major shifts marked the transformation of its economic model in 2026.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/economy/article/2026/12/30/2026-the-year-chinese-competition-upended-the-german-model_6816031_19.html",
-     "date": "2026-12-30T01:52:43+00:00"
+     "t": "Spicy noodles, Chinese dramas, ube cross borders in India, SE Asia in 2026",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/business-trends/spicy-noodles-chinese-dramas-ube-cross-borders-in-india-se-asia-in-2026",
+     "date": "2026-12-30T02:53:11.463384+00:00"
     },
     {
      "cat": "World",
-     "t": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
-     "s": "Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
-     "date": "2026-12-30T01:51:16+00:00"
+     "t": "Ito-Yokado to sell 90% stake in China business to local retailer",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
+     "date": "2026-12-30T02:53:11.462829+00:00"
     },
     {
      "cat": "World",
@@ -57,47 +41,63 @@
      "s": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "date": "2026-12-30T01:48:14+00:00"
+     "date": "2026-12-30T02:46:25+00:00"
     },
     {
      "cat": "World",
-     "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-     "s": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-     "date": "2026-12-30T01:46:12+00:00"
+     "t": "WNBL insists it is not affected by recent refereeing controversies",
+     "s": "A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324",
+     "date": "2026-12-30T02:37:31+00:00"
     },
     {
      "cat": "World",
-     "t": "Cyberattacks force Wyoming to declare state of emergency and deploy National Guard",
-     "s": "Wyoming joins Maryland, Missouri and Kansas in issuing an emergency declaration this month as officials link the incidents to a wider campaign targeting state web applications",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html",
-     "date": "2026-12-30T01:40:11+00:00"
+     "t": "Trump touts 'extremely good' Cuba talks as UN warns US against further military action",
+     "s": "People take to the streets of Rome, Italy, on December 28, 2026, to protest against US military action in Cuba and express solidarity with the Cuban people.—Reuters Guterres, China and Russia urge US to halt military action.Diaz-Canel vows \"Nobody here surrenders\" as Cubans fear...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/696999-trump-touts-extremely-good-cuba-talks-as-un-warns-us-against-further-military-action",
+     "date": "2026-12-30T02:28:53+00:00"
     },
     {
      "cat": "World",
-     "t": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+     "t": "Trump: U.S. is having \"extremely good talks\" with Cuba",
      "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-     "date": "2026-12-30T01:33:14+00:00"
+     "date": "2026-12-30T02:28:46+00:00"
     },
     {
      "cat": "World",
-     "t": "Cuba backlash puts distance between US and European allies",
-     "s": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+     "t": "Four dead after storms in US northeast as West Coast braces for severe weather",
+     "s": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
      "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T01:33:11+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T02:28:36+00:00"
     },
     {
      "cat": "World",
-     "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "s": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T01:21:28+00:00"
+     "t": "EV company urges customers to ground trucks after charging station fire",
+     "s": "Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
+     "date": "2026-12-30T02:27:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Nigerian presidential candidate pledges to restore fuel subsidies",
+     "s": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+     "date": "2026-12-30T02:19:40+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Opponents of Congo President released from 20 year prison sentence",
+     "s": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition figure André Okombi Salissa were each sentenced to 20 years in prison.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
+     "date": "2026-12-30T02:12:03+00:00"
     },
     {
      "cat": "World",
@@ -105,18 +105,34 @@
      "s": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
      "src": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T01:21:01+00:00"
+     "date": "2026-12-30T02:07:18+00:00"
     },
     {
      "cat": "World",
-     "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
-     "s": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
-     "date": "2026-12-30T01:13:25+00:00"
+     "t": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "s": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T02:07:07+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "’میں اپنا چہرہ ڈھانپے بغیر مرنا چاہتا ہوں۔۔۔‘: جب صدام حسین ہاتھ میں قرآن اٹھائے پھانسی گھاٹ کی جانب بڑھے",
+     "s": "عراق کے سرکاری ٹی وی پر نشر ہونے والی فوٹیج میں دکھایا گیا کہ نقاب پوشوں کے ایک گروپ نے صدام حسین کو پھانسی کے تختے پر چڑھایا، تاہم پھانسی لگنے کے لمحات کو ٹی وی پر نشر نہیں کیا گیا۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cl4e8d7e4l1o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T01:53:49+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "مونا لیزا پینٹنگ کی چوری نے عام کو دنیا کا عظیم شاہکار بنا دیا",
+     "s": "ملزم وِنچینزو پیروجا نے اگست1911 میں پیرس کے لوو میوزیم سے فن پارہ چرایا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851754/the-theft-of-the-mona-lisa-painting-turned-it-into-the-worlds-greatest-masterpiece-2851754",
+     "date": "2026-12-29T21:39:01+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "اے آئی کے بڑھتے خطرات پر امریکا میں بڑا قدم، کانگریس میں دنیا کی بڑی ٹیک کمپنیاں طلب",
@@ -140,14 +156,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851745/rules-committee-meeting-convened-on-january-5-to-review-judges-performance-and-formulate-rules-2851745",
      "date": "2026-12-29T18:20:45+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "کالا پانی (آخری قسط)",
-     "s": "کالا پانی کے قیدی جعفر تھانیسری لکھتے ہیں ’’میری بیوی کی جلد موت واقع ہوگئی، اس کے بعد میں دو برس مجرد رہا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851739/kala-pani-aakhri-qist-2851739",
-     "date": "2026-12-29T16:19:01+00:00"
     },
     {
      "cat": "عالمی",
@@ -183,14 +191,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "’یہ ایرانی شاہد ڈرونز جیسے دکھائی دیتے ہیں‘: کیوبا کے ڈرون اور ہتھیار امریکہ کے لیے کتنے خطرناک ہیں؟",
-     "s": "ہوانا کے متعدد رہائشی پیر کی صبح دھماکوں کی آوازوں سے بیدار ہوئے جبکہ شہر کے مختلف علاقوں سے آسمان پر دھوئیں کے گہرے بادل اٹھتے دکھائی دیے۔ کیوبا کے ڈرون پروگرام سے کیا واقعی امریکہ کو خطرے کا سامنا تھا؟",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqzeednr76njo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T10:57:42+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "370 سے زائد ٹیسٹ میچوں کی کمنٹری کرنے والے جم میکسویل ریٹائر",
      "s": "آسٹریلیا کے سینیئر کرکٹ کمنٹیٹر جم میکسویل نے 53 سال کے دوران 370 سے زائد ٹیسٹ میچوں میں کمنٹری کرنے کے بعد منگل کو ریٹائرمنٹ کا اعلان کر دیا، جس پر وزیر اعظم انتھونی البانیز نے ان کا شکریہ ادا کرتے ہوئے کہا: ’یادگار لمحات کے لیے شکریہ۔‘ 76 سالہ جم میکسویل، جنہیں کرکٹ کمنٹری کی دنیا کی ایک انتہائی معتبر شخصیت سمجھا جاتا ہے اور جو ’موسم گرما کی آواز‘ کے نام سے مشہور ہیں، اگلے ہفتے سڈنی میں آسٹریلیا اور نیوزی لینڈ کے درمیان چوتھے ٹیسٹ میچ کے بعد اپنے طویل کیریئر کا اختتام کریں گے۔ طویل عرصے سے آسٹریلیا کے قومی نشریاتی ادارے اے بی سی کی کرکٹ کوریج میں مرکزی کردار ادا کرنے والے میکسویل نے کہا کہ یہ ان کی زندگی کا…",
      "src": "انڈپینڈنٹ اردو",
@@ -209,6 +209,24 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Politics",
+     "t": "AJK PM assesses losses after bridge collapse",
+     "s": "MUZAFFARABAD: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gillani on Tuesday visited snowbound Sharda in Neelum Valley to inspect the site of a bridge collapse and meet families affected by the incident. The visit came a day after Prime Minister She­hbaz Sharif called Mr Gillani to express sorrow over the losses caused by heavy rains and snowfall in AJK and asked him to personally visit Neelum Valley to assess the situation. Accompanied by PML-N AJK president Shah Ghulam Qadir, Legislative Assembly Speaker Chaudhry Tariq Farooq and Education Minister Umair Naeem, Mr Gillani inspected the damaged bridge…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054721/ajk-pm-assesses-losses-after-bridge-collapse",
+     "date": "2026-12-30T02:52:14+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Fuel",
+     "t": "Pakistan, Jordan agree to deepen oil, gas, minerals cooperation",
+     "s": "ISLAMABAD: Paki­s­tan and Jordan on Tuesday agreed to deepen bilateral cooperation in oil, gas and mineral sectors, with particular focus on joint exploration and tapping into Jordan’s vast potash reserves to support Pakis­tan’s fertiliser industry. During a meeting between Petroleum Mini­ster Ali Pervaiz Malik and Jordanian Ambassador Dr Maen Khreasat, both sides decided to appoint focal persons and arrange virtual business-to-business sessions to fast-track practical collaboration. During the meeting, the two countries agreed that there is significant potential to deepen cooperation and translate the existing…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054715/pakistan-jordan-agree-to-deepen-oil-gas-minerals-cooperation",
+     "date": "2026-12-29T23:29:16+00:00",
+     "top": "fuel"
+    },
     {
      "cat": "Pakistan",
      "t": "Pakistan calls for 'utmost restraint' as UNSC meets on US strikes on Cuba",
@@ -259,24 +277,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40455927/punjab-police-finalize-security-plan-for-new-years-eve",
      "date": "2026-12-29T21:16:42+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "PTI urges govt to ‘clarify stance’ on new provinces before NA, stresses consensus",
-     "s": "PTI Chairman Barrister Gohar Ali Khan on Tuesday urged the PML-N-led federal government to clarify its stance on the creation of new provinces before the National Assembly, stressing consensus among all political stakeholders. Gohar has previously cautioned against any hasty decision on the matter, while PTI’s Senator Ali Zafar has said their party founder Imran Khan favours new units. At the same time, the PTI has stressed that any decision on their stance would be made according to directives of the jailed ex-premier. Speaking to the media outside the Adiala jail in Rawalpindi, Gohar said, “The government…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054577/pti-urges-govt-to-clarify-stance-on-new-provinces-before-na-stresses-consensus",
-     "date": "2026-12-29T18:38:47+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
-     "t": "‘This is not political maturity’: PPP slams ‘hateful’ reaction to leadership’s remarks on new provinces",
-     "s": "Sindh Senior Minister Sharjeel Inam Memon on Tuesday condemned recent remarks by the Muttahida Qaumi Movement-Pakistan (MQM-P) and others regarding the PPP leadership’s stance against creating new provinces, saying that such remarks did not demonstrate “political maturity”. His condemnation, expressed during a press conference in Karachi, comes after MQM-P Chairman Dr Khalid Maqbool Siddiqui slammed President Asif Ali Zardari for his Sunday remarks opposing the creation of a Karachi province. “To make such comments is tantamount to mutiny against the state. Pakistan was threatened and it is important to take…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054543/this-is-not-political-maturity-ppp-slams-hateful-reaction-to-leaderships-remarks-on-new-provinces",
-     "date": "2026-12-29T17:15:49+00:00",
-     "top": "politics"
     },
     {
      "cat": "Pakistan",
@@ -332,20 +332,21 @@
      "date": "2026-12-29T18:46:02+00:00"
     },
     {
+     "cat": "مہنگائی",
+     "t": "پاکستان کا بنگلہ دیش کو سرکاری سطح پر چینی برآمد کرنے کا فیصلہ",
+     "s": "حکومت نے شوگر ملوں سے 12 لاکھ ٹن چینی خریدنے کیلیے 140 ارب روپے مختص کردیے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851746/pakistans-decision-to-export-sugar-to-bangladesh-at-the-government-level-2851746",
+     "date": "2026-12-29T18:30:25+00:00",
+     "top": "prices"
+    },
+    {
      "cat": "پاکستان",
      "t": "کراچی، رواں ماہ 31 شہری نامعلوم سمت سے آئی گولیاں لگنے سے زخمی",
      "s": "پولیس شہر میں اسلحے کے غیر قانونی اور بے دریغ استعمال کو روکنے میں ناکام",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851743/karachi-31-citizens-injured-this-month-after-being-struck-by-bullets-coming-from-an-unknown-direction-2851743",
      "date": "2026-12-29T17:59:21+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "نیا بلدیاتی نظام",
-     "s": "سندھ سمیت کسی صوبائی حکومت نے صوبائی مالیاتی کمیشن قائم نہیں کیا۔ یوں بلدیاتی اداروں کو ملنے والی گرانٹ کا تعین نہ ہوسکا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851736/naya-baldiati-nizam-2851736",
-     "date": "2026-12-29T15:59:38+00:00"
     },
     {
      "cat": "پاکستان",
@@ -402,6 +403,14 @@
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Industry to get power boost for ‘many years’, says PM as power relief package announced",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054727/industry-to-get-power-boost-for-many-years-says-pm-as-power-relief-package-announced",
+     "date": "2026-12-30T02:34:33+00:00"
+    },
     {
      "cat": "Fuel",
      "t": "PSO Turns 50 with nearly half of Pakistan’s white oil market and AAA rating",
@@ -497,14 +506,6 @@
     },
     {
      "cat": "Business",
-     "t": "Oil prices rise as Hormuz tanker attacks revive supply concerns",
-     "s": "Oil prices rose around one per cent on Tuesday, as attacks on shipping in the Strait of Hormuz and renewed geopolitical tensions in the Gulf kept investors focused on supply risks. Brent crude futures were up 80 cents, or 0.9pc, at $90.95 a barrel by 0901 GMT (2:01pm PKT), while US West Texas Intermediate futures traded $1.18 higher, or 1.5pc, at $81.07. The US military said on Monday it had destroyed an Iranian sea drone suspected of attempting to lay mines in the Strait of Hormuz. Two tankers were struck on Monday near Oman while transiting the Strait of Hormuz, the United Kingdom Maritime Trade Operations…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054557/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concerns",
-     "date": "2026-12-29T09:44:36+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "All industries to get electricity at Rs25.2 per unit from January: PM Shehbaz",
      "s": "Says government has addressed industry's demand for competitive power tariff to boost production",
      "src": "The Express Tribune",
@@ -513,6 +514,14 @@
     }
    ],
    "ur": [
+    {
+     "cat": "کاروبار",
+     "t": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 3 زخمیوں سمیت 4 ملزمان گرفتار",
+     "s": "گرفتار ملزمان کے قبضے سے اسلحہ، موبائل فون، نقد رقم اور موٹرسائیکلیں برآمد",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851753/karachi-police-encounters-in-various-parts-of-the-city-3-suspects-arrested-in-injured-condition-2851753",
+     "date": "2026-12-29T20:59:06+00:00"
+    },
     {
      "cat": "کاروبار",
      "t": "کراچی، بولٹن مارکیٹ کے قریب دکانوں میں آتشزدگی، فائر بریگیڈ نے آگ پر قابو پالیا",
@@ -663,7 +672,7 @@
      "s": "سیکریٹری جنرل انتونیو گوتریس کا کہنا تھا کہ اقوامِ متحدہ کا منشور واضح ہے اور یہ کسی بھی ریاست کی علاقائی سالمیت یا سیاسی آزادی کے خلاف طاقت کے استعمال یا اس کی دھمکی دینے کی ممانعت کرتا ہے۔ دوسری جانب اقوامِ متحدہ میں امریکہ کے سفیر مائیک والٹز نے کیوبا پر امریکی حملوں کا دفاع کرتے ہوئے کہا ہے کہ صدر ڈونلڈ ٹرمپ نے امریکی سرزمین کو بڑھتے ہوئے فوجی خطرے سے محفوظ رکھنے کے لیے اپنی ذمہ داری پوری کی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T02:00:53.157187+00:00"
+     "date": "2026-12-30T02:53:48.598932+00:00"
     },
     {
      "cat": "سائنس",
