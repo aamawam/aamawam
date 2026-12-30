@@ -1,6 +1,157 @@
 {
- "updated": "2026-12-30T14:00:47.585484+00:00",
+ "updated": "2026-12-30T14:55:02.544216+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "K-pop star Rain faces calls to cancel planned New Year performance in Myanmar",
+   "s": "South Korean singer and actor Rain has arrived in Myanmar’s largest city ahead of a planned performance at a New Year countdown show",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/pop-star-rain-faces-calls-cancel-planned-new-139257291",
+   "date": "2026-12-30T14:54:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "s": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T14:53:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement",
+   "s": "Snap Inc said on Wednesday it has reached an up to $500 million settlement with some US states that sued the Snapchat parent over allegations its social media platform was designed to make young users addicted and misled the public about its safety. The company said it would pay about $350 million to settle claims brought by 38 attorneys general across US states and territories and the District of Columbia over children’s and teenagers’ use of Snapchat. The sum could rise to $500 million if more jurisdictions join the agreement. Beyond the financial penalty, the 10-year agreement lays out a broader overhaul of…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456038/snap-to-pay-up-to-500-million-overhaul-platform-in-us-teen-safety-harm-settlement",
+   "date": "2026-12-30T14:53:32+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Guterres renews call for immediate release of UN staff, aid workers detained by Yemen’s Houthis",
+   "s": "‘Humanitarian work is not a crime,’ outgoing UN chief says, describing plight of detained colleagues as a ‘profound personal concern’",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/guterres-renews-call-for-immediate-release-of-un-staff-aid-workers-detained-by-yemen-s-houthis/4175997",
+   "date": "2026-12-30T14:53:16+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "5 children among 10 civilians injured in Houthi missile strike in Yemen's Taiz",
+   "s": "Houthis have imposed a tightened siege on Taiz city, home to 1.6 million people, since Oct. 4",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/5-children-among-10-civilians-injured-in-houthi-missile-strike-in-yemens-taiz/4175996",
+   "date": "2026-12-30T14:52:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Prediction market bets on US attack on Cuba draw scrutiny over possible leaks",
+   "s": "A report by analysis firm BetInt identifies 61 newly created accounts that staked about $17,000 (about €16,000), reigniting suspicions that privileged military information was used.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/prediction-market-bets-on-us-attack-on-cuba-draw-scrutiny-over-possible-leaks",
+   "date": "2026-12-30T14:50:30+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Pedro Pascal snaps at critic tearing down 'Behemoth!'",
+   "s": "Pedro Pascal snaps at critic tearing down 'Behemoth!' Pedro Pascal fired back at a critic mocking his new release, Behemoth!, and his response is going viral across social media. The 51-year-old actor took to Instagram and responded to a comment saying, \"Heard your...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697067-pedro-pascal-snaps-at-critic-tearing-down-behemoth",
+   "date": "2026-12-30T14:46:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "How climate change is complicating lending to some of the world's poorest",
+   "s": "From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-climate-complicating-world-poorest.html",
+   "date": "2026-12-30T14:40:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Stellantis to sell US battery stake to Samsung for €760m in EV rethink",
+   "s": "The maker of Jeep, Fiat and Peugeot is pulling out of its second North American battery venture this year as it scales back its electric vehicle ambitions amid efforts to return to profitability.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/stellantis-to-sell-us-battery-stake-to-samsung-for-760m-in-ev-rethink",
+   "date": "2026-12-30T14:38:32+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Giant radio bubbles offer clues to the origin of odd radio circles",
+   "s": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of mysterious faint radio circles, known as \"odd radio circles.\" This kind of finding could help connect different types of large-scale radio structures and reveal the origin of odd radio circles. The discovery paper was published in The Astrophysical Journal Letters on Nov. 25.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html",
+   "date": "2026-12-30T14:30:02+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Health",
+   "t": "Medical board says Bushra Bibi facing chronic eye issues, notes overall fitness after limited check-up",
+   "s": "ISLAMABAD: A high-powered medical board constituted to evaluate the health of Bushra Bibi, the wife of former prime minister Imran Khan, has declared her medically fit apart from having “chronic ocular complications”, a report revealed on Wednesday. The report regarding the Dec 16 examination, submitted in the Islamabad High Court (IHC), noted that Bushra Bibi was comfortable and free of pain, though she may choose to undergo upcoming surgical interventions. According to the document titled ‘Medical Board Report of Bushra Bibi W/O Imran Ahmad Khan’, a four-member panel examined her. The board was chaired by Prof…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054785/medical-board-says-bushra-bibi-facing-chronic-eye-issues-notes-overall-fitness-after-limited-check-up",
+   "date": "2026-12-30T14:24:17+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, reports",
+   "s": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI’s custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday. Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said, citing people familiar with the matter. The total value of Oracle’s chip purchases could exceed the loan amount, according to the report. Reuters could not immediately verify the report. Oracle…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports",
+   "date": "2026-12-30T14:21:13+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Gravity shapes seafloor volcanoes on ocean worlds",
+   "s": "When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several planetary bodies within our own solar system that have subsurface oceans that could be teeming with life as we know it, or even as we don't know it. These include worlds like Jupiter's moon Europa and Saturn's moon Enceladus, which both harbor vast subsurface oceans. But could the seafloors of these intriguing worlds have volcanic and geologic similarities to Earth's, and what processes could be responsible for forming them?",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html",
+   "date": "2026-12-30T14:20:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Butterfly numbers booming in an 'unlikely spot'",
+   "s": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+   "src": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T14:14:11+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "تعلیم",
+   "t": "نفٹاک: نیکٹا کا ’نیشنل انٹیلیجنس سینٹر‘ وزارت داخلہ کا ماتحت ادارہ بننے کے بجائے آئی ایس آئی کے حوالے",
+   "s": "پاکستانی حکومت نے مختلف اداروں کے درمیان انٹیلیجنس معلومات کے تبادلے اور سکیورٹی خطرات کے تجزیے میں اہم کردار ادا کرنے والے نیشنل انٹیلیجنس فیوژن اینڈ تھریٹ اسیسمنٹ سینٹر (نفٹاک) کو نیشنل کاؤنٹر ٹیررازم اتھارٹی (نیکٹا) سے لے کر انٹر سروسز انٹیلیجنس (آئی ایس آئی) کے حوالے کر دیا ہے۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/c6782dgr8l77o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T14:09:28+00:00",
+   "sec": "kids",
+   "lang": "ur"
+  },
   {
    "cat": "World",
    "t": "Kingdom reaffirms Arab rights charter commitment",
@@ -142,6 +293,28 @@
    "lang": "en"
   },
   {
+   "cat": "Politics",
+   "t": "PM Shehbaz vows to recover ‘every single penny looted' from national kitty",
+   "s": "Prime Minister Shehbaz Sharif chairs a weekly review meeting on the ongoing reforms in the Federal Board of Revenue in Islamabad on December 30, 2026. — APPRs75 billion withholding tax fraud uncovered in Punjab.FBR directed to recover fraud amounts in coordination with Punjab.Enhanced...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697070-pm-shehbaz-vows-to-recover-every-single-penny-looted-from-national-kitty",
+   "date": "2026-12-30T13:29:21+00:00",
+   "top": "politics",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM vows zero tolerance for tax evasion, orders digital monitoring of production",
+   "s": "Prime Minister Shehbaz Sharif on Wednesday pledged to maintain a zero-tolerance policy against tax evasion, directing that the digital monitoring system of production in key economic sectors be completed and made operational. The development came as the prime minister had directed the Federal Board of Revenue (FBR) to complete the digital monitoring system of production in major industries by the end of December. According to a statement by the Prime Minister’s Office (PMO), the premier held a weekly meeting on ongoing FBR reforms in Islamabad. وزیراعظم محمد شہباز شریف کی زیر صدارت ایف بی آر میں جاری اصلاحات پر…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
+   "date": "2026-12-30T13:20:44+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
    "cat": "Science",
    "t": "A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion",
    "s": "The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the early 1900s. Even after a specimen was obtained in 1931, this big cat left researchers in a zoological dilemma until a recent study revisited the museum specimen, this time with tools to unlock secrets hidden in the marozi's DNA.",
@@ -161,6 +334,16 @@
    "top": "terror",
    "sec": "pakistan",
    "lang": "ur"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Four-year-old dog bite victim dies in Sindh's Dadu",
+   "s": "A local resident plays with stray dogs on a street before feeding them with chicken waste from shops in Rawalpindi on March 21, 2021. — AFPDog mauled four-year-old boy 40 days ago.Child died while being taken to Hyderabad.DC says probe into death is underway. A four-year-old...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697065-four-year-old-dog-bite-victim-dies-in-sindhs-dadu",
+   "date": "2026-12-30T13:03:03+00:00",
+   "sec": "pakistan",
+   "lang": "en"
   },
   {
    "cat": "Science",
@@ -892,6 +1075,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "مشہور برازیلی فٹبالر کشتی حادثے میں ہلاک",
+   "s": "افسوسناک واقعہ برازیل کی ریاست ریو ڈی جنیرو کے ساحلی علاقے بوزیوس میں پیش آیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851846/missing-footballer-found-dead-2851846",
+   "date": "2026-12-30T09:36:19+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Lavrov says Russia sees no sign of US retreat from actions threatening its security interests",
    "s": "Lavrov calls US Operation Iron Gates ‘reckless attempt’ to interfere by force in Caspian affairs",
@@ -931,6 +1124,27 @@
    "top": "politics",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "سندھ طاس معاہدہ بدستور نافذالعمل ہے، پاکستان کے مفادات کا ہر قمیت تحفظ کیا جائےگا، سروسز چیفس",
+   "s": "سروسز چیفس کانفرنس میں دہشت گردی کے نیٹ ورکس، بیرونی سرپرستوں کے خلاف کارروائیاں جاری رکھنے کے عزم کا اظہار کیا گیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851843/the-indus-waters-treaty-remains-in-force-and-pakistans-interests-will-be-protected-at-all-costs-service-chiefs-2851843",
+   "date": "2026-12-30T09:10:03+00:00",
+   "top": "terror",
+   "sec": "science",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "دبئی میں ہمایوں سعید اور نیتو کپور کی ملاقات، ساتھ مل کر گانا بھی گایا",
+   "s": "وائرل ویڈیو میں دونوں فنکار پاکستانی ڈرامے ’’میرے پاس تم ہو‘‘ کا مقبول ٹائٹل سانگ گاتے دکھائی دیے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851842/humayun-saeed-and-neetu-kapoor-meet-in-dubai-they-even-sang-a-song-together-2851842",
+   "date": "2026-12-30T09:08:06+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "Energy",
@@ -974,6 +1188,16 @@
    "top": "prices",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "معروف انگلش کرکٹر پر دو خواتین سے جنسی زیادتی اور مشروب میں نشہ آور چیز ملانے کے الزامات",
+   "s": "پولیس نے معاملے کی تحقیقات مکمل کرکے شواہد پراسیکیوشن حکام کو بھجوا دیے ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851839/prominent-english-cricketer-faces-allegations-of-sexually-assaulting-two-women-and-spiking-their-drinks-2851839",
+   "date": "2026-12-30T08:24:00+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Business",
@@ -1074,6 +1298,16 @@
    "date": "2026-12-30T08:03:34+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "سائبر سیکیورٹی قومی سلامتی کیطرح اہم معاملہ قرار، وزیراعظم کی مؤثر اقدامات کی ہدایت",
+   "s": "شہری مضبوط پاس ورڈ، ٹو فیکٹر تصدیق فعال رکھیں اور اپنا پاس ورڈ یا ون ٹائم پاس ورڈ کسی کے ساتھ شیئر نہ کریں، اعلامیہ",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851836/cybersecurity-termed-a-critical-national-security-issue-prime-minister-directs-effective-measures-2851836",
+   "date": "2026-12-30T08:02:22+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
