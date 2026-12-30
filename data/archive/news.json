@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-30T10:49:05.239962+00:00",
+ "updated": "2026-12-30T11:44:33.483190+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Polish premier accepts deputy foreign minister’s resignation following court ruling",
+   "s": "Warsaw appeals court largely upholds ruling ordering Wladyslaw Teofil Bartoszewski to repay more than $3.6M",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/polish-premier-accepts-deputy-foreign-minister-s-resignation-following-court-ruling/4175756",
+   "date": "2026-12-30T11:40:34+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Astronauts successfully replace cooling pump on ISS: NASA",
+   "s": "Two spacewalking astronauts on Tuesday successfully completed the installation of a new cooling pump for the International Space Station, NASA said.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-astronauts-successfully-cooling-iss-nasa.html",
+   "date": "2026-12-30T11:40:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "As Paraguay River rises, locals ask themselves: Stay or go?",
+   "s": "All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call to evacuate, others are hanging tough.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-paraguay-river-locals-stay.html",
+   "date": "2026-12-30T11:40:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Five policemen martyred in DI Khan attack",
+   "s": "A file photo of Khyber Pakhtunkhwa police. —APP DI KHAN: At least five policemen were martyred on Wednesday after armed assailants attacked their mobile van on Bypass Road in Dera Ismail Khan district of Khyber Pakhtunkhwa, officials said. Police said three policemen died on the...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697044-five-policemen-martyred-in-di-khan-attack",
+   "date": "2026-12-30T11:39:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Italy opposes military intervention in Cuba, calls for end to communist rule",
+   "s": "'We need a Gorbachev in Cuba, not the guardians of an increasingly exhausted and reactionary Castroism,' says Foreign Minister Antonio Tajani",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/italy-opposes-military-intervention-in-cuba-calls-for-end-to-communist-rule/4175751",
+   "date": "2026-12-30T11:37:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "s": "Police have ⁠not ruled out links to other cyberattacks on public bodies and strategic ⁠companies across Spain in recent weeks",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/europe/spain-dgt-cyber-hack-ai-b3110079.html",
+   "date": "2026-12-30T11:36:30+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Air Europa halts Madrid–Havana flights until 4 January after US airstrikes on Cuba",
+   "s": "The company, the only Spanish airline still operating flights to Cuba, has cancelled its services between Madrid and Havana from 30 December to 4 January 2027. The measure comes after a recommendation from the European Union Aviation Safety Agency (EASA).",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/air-europa-halts-madridhavana-flights-until-4-january-after-us-airstrikes-on-cuba",
+   "date": "2026-12-30T11:36:15+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Switzerland ready to mediate between US, Cuba following military strikes",
+   "s": "Swiss Foreign Ministry says Bern is prepared to offer its diplomatic services at request of either party",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/switzerland-ready-to-mediate-between-us-cuba-following-military-strikes/4175747",
+   "date": "2026-12-30T11:35:08+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fan violence halts football game in Mogadishu",
+   "s": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss",
+   "date": "2026-12-30T11:33:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Swiss company unveils tiny electric SUV for drivers as young as 14",
+   "s": "Measuring less than three metres in length, the Microverdi can be transformed from a miniature SUV into a pick-up or beach buggy. The Swiss-designed electric vehicle is set to enter an increasingly competitive European market for lightweight alternatives to conventional cars.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/30/swiss-company-unveils-tiny-electric-suv-for-drivers-as-young-as-14",
+   "date": "2026-12-30T11:31:17+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Lindsay Clancy returns to court as prosecutors fight to ban cameras and supporters from murder retrial",
+   "s": "Lindsay Clancy is due back in court for a Wednesday hearing ahead of her March retrial",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/crime/lindsay-clancy-plymouth-murder-retrial-b3110074.html",
+   "date": "2026-12-30T11:31:13+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "s": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T11:29:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
+   "s": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+   "date": "2026-12-30T11:28:25+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "India central bank report sees banks' bad loans stable, flags stress in consumer, gold loans",
+   "s": "BENGALURU: Bad loans at Indian banks are expected to stay low through March 2028, the Reserve Bank of India said on Wednesday, though it flagged signs of stress and overleverage in consumption and gold loans The stress, the central bank said, is not a systemic risk but “warrants attention”. Gross bad loans at Indian banks are expected to remain steady at 1.6% of total loans through March 2028, under a baseline scenario that assumes no major macroeconomic shocks, the RBI said in its biannual financial stability report. The aggregate core equity tier-1 capital ratio of banks may decline from 15.6% in September…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456028/india-central-bank-report-sees-banks-bad-loans-stable-flags-stress-in-consumer-gold-loans",
+   "date": "2026-12-30T11:24:02+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "In Antarctica, an ice pilot takes on the frozen ocean",
+   "s": "After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html",
+   "date": "2026-12-30T11:20:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Message from the Chinese Consul General",
+   "s": "I am deeply honored to be the 18th Consul General of China in Karachi. The consular district of our Consulate General covers Sindh and Balochistan provinces of Pakistan. Sindh is a major industrial and agricultural base of Pakistan, with its economic strength consistently among the top in the country. Its capital, Karachi, is Pakistan’s largest city as well as economic, financial, trade center and shipping hub. Accounting for approximately 43.6 percent of Pakistan’s land, Balochistan is endowed with abundant mineral and marine resources, a unique geographical location, and tremendous development potential. Both…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456025/message-from-the-chinese-consul-general",
+   "date": "2026-12-30T11:13:16+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Agriculture",
+   "t": "Fearne Cotton shares 2026 reflection as she reveals plans for year ahead",
+   "s": "Fearne Cotton shares 2026 reflection as she reveals plans for year ahead Fearne Cotton has opened up about her feelings surrounding her return to television, revealing that she is 'terrified' of taking her first presenting role after more than a decade away from the...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697038-f",
+   "date": "2026-12-30T11:10:00+00:00",
+   "sec": "agri",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Palm extends gains to fourth session on Dalian olein support",
+   "s": "KUALA LUMPUR: Malaysian palm oil futures pared early losses to close slightly higher on Wednesday, a fourth consecutive gain, as Dalian palm olein strength offset profit-taking. The benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained 7 ringgit, or 0.15%, to 4,780ringgit ($1,146.56) a metric ton at the close. The market traded higher following gains in Dalian palm olein futures, but weaker energy prices, a widening premium of palm oil over gas oil, and a stronger ringgit triggered profit-taking, which pushed prices lower as trading progressed, said Anilkumar Bagani,…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456024/palm-extends-gains-to-fourth-session-on-dalian-olein-support",
+   "date": "2026-12-30T11:09:06+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "’زندہ بچنے کی امید نہیں تھی‘: کشمیر میں چار دن تک برف میں دبے ڈرائیور کو ریسکیو کر لیا گیا",
+   "s": "ہسپتال میں زیرِ علاج فیاض احمد نے بتایا کہ وہ چار دن تک گاڑی میں موجود کمبل کی مدد سے خود کو شدید سردی سے بچانے کی کوشش کرتے رہے تھے۔",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/cmy44lxy7922o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T11:06:40+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "Business",
+   "t": "Indian rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+   "s": "MUMBAI: The Indian rupee ended weaker on Wednesday, lingering near its weakest level in over a month, as the dollar marched higher and demand for the greenback picked up as state-run oil firms stepped up purchases. The Indian rupee closed at 93.6750 per dollar, down 0.1% from its previous closing level. India’s central bank has allowed state-run oil refiners to meet most of their dollar needs in the open market, Reuters reported earlier, marking a further easing of foreign exchange curbs as the rupee stabilises. While the move is expected to ease pressure on foreign exchange reserves, which the Reserve Bank of…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456023/indian-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids",
+   "date": "2026-12-30T11:04:22+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Another jaguar spotted in Arizona, raising hope for species in US",
+   "s": "Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-jaguar-arizona-species.html",
+   "date": "2026-12-30T11:00:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "سیاست",
+   "t": "حکومت کا اسلام آباد کی اپنی قانون ساز اسمبلی بنانے کا منصوبہ",
+   "s": "پارلیمانی امور کے وزیر طارق فضل چوہدری نے بدھ کو ایک تقریب سے خطاب میں کہا کہ حکومت اسلام آباد میں اپنی قانون ساز اسمبلی کے ساتھ ایک الگ انتظامی اکائی قائم کرنے کا منصوبہ بنا رہی ہے۔ ان کا یہ بیان ملک میں طرز حکمرانی اور عوام کو بنیادی سہولیات کی فراہمی بہتر بنانے کے لیے نئے صوبوں کے قیام پر جاری بحث کے دوران سامنے آیا ہے۔ چار صوبوں پر مشتمل وفاق پاکستان میں انتظامی ڈھانچے کی ازسرنو تشکیل کے مطالبات میں جولائی سے پھر تیزی آئی ہے، جب وزیر داخلہ محسن نقوی نے چھوٹی انتظامی اکائیاں بنانے کی حمایت کرتے ہوئے کہا تھا کہ موجودہ نظام حکمرانی شہریوں کی ضروریات پوری کرنے میں ناکام رہا ہے۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189435",
+   "date": "2026-12-30T10:59:06+00:00",
+   "top": "politics",
+   "sec": "kids",
+   "lang": "ur"
+  },
   {
    "cat": "World",
    "t": "King Charles beats cancer: Delightful announcement looms",
@@ -741,6 +962,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "ڈی آئی خان؛ پولیس پر حملوں میں 5 اہلکار شہید، ایس ایچ او اور ہیڈ کانسٹیبل زخمی",
+   "s": "جوابی کارروائی میں حملہ آور فرار ہو گئے، شہید اہل کاروں کی لاشیں اسپتال منتقل کردی گئیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851821/di-khan-5-personnel-martyred-in-attacks-on-police-sho-and-head-constable-injured-2851821",
+   "date": "2026-12-30T06:06:58+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "'The space mission that's kept me awake at night'",
    "s": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
@@ -749,6 +980,16 @@
    "date": "2026-12-30T06:05:25+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "کراچی سیف سٹی منصوبہ؛ مزید 18 ایمرجنسی رسپانس گاڑیاں خریدنے، ٹھیکہ این آر ٹی سی کو دینے کی منظوری",
+   "s": "ایمرجنسی گاڑیوں پر 10 کروڑ 80 لاکھ روپے لاگت آئے گی، گاڑیاں این آر ٹی سی فراہم کرے گی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851819/karachi-safe-city-project-purchase-of-18-more-emergency-response-vehicles-and-award-of-contract-to-nrtc-approved-2851819",
+   "date": "2026-12-30T06:03:06+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -789,6 +1030,16 @@
    "date": "2026-12-30T05:49:35+00:00",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "صوبائی اکائیوں کو کمزور کرنے سے وفاق بھی کمزور ہوگا، سینیئر رہنما پی پی شازیہ مری",
+   "s": "نئے صوبوں کے قیام کے حوالے سے پاکستان پیپلز پارٹی کا مؤقف بالکل واضح ہے، سینیئر رہنما پی پی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851818/weakening-provinces-will-also-weaken-the-federation-says-ppps-shazia-marri-2851818",
+   "date": "2026-12-30T05:46:58+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -880,6 +1131,16 @@
    "date": "2026-12-30T05:41:37+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "تعلیم",
+   "t": "انٹرمیڈیٹ کے ضمنی امتحانات 2026ء کے نتائج کا اعلان، اہم سنگ میل عبور",
+   "s": "نتائج بورڈ کی ویب سائٹ www.biek.edu.pk پر بھی اپ لوڈ کردیے گئے ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851817/karachi-intermediate-results-2026-2851817",
+   "date": "2026-12-30T05:40:03+00:00",
+   "sec": "kids",
+   "lang": "ur"
   },
   {
    "cat": "Business",
@@ -1052,6 +1313,16 @@
    "src": "ایکسپریس اردو",
    "url": "https://www.express.pk/story/2851813/israeli-intelligence-allegedly-warned-trump-of-iranian-drones-in-cuba-2851813",
    "date": "2026-12-30T04:53:35+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "امریکی ایئرپورٹ پر دو ایف 16 طیارے ٹکرا گئے، دونوں میں آگ بھڑک اٹھی",
+   "s": "امریکی فضائیہ کے مطابق حادثے میں دونوں پائلٹ بظاہر محفوظ رہے اور انہیں کوئی زخم نہیں آئے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851812/two-us-f-16-fighter-jets-collide-on-ground-at-arizona-airport-2851812",
+   "date": "2026-12-30T04:53:31+00:00",
    "sec": "world",
    "lang": "ur"
   },
