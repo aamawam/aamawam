@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-30T00:59:37.061433+00:00",
+ "updated": "2026-12-30T02:00:56.069615+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour",
-     "date": "2026-12-30T00:58:55.740665+00:00"
-    },
     {
      "cat": "World",
      "t": "China Vanke shares hit record low on $1.9bn debt restructuring plan",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
-     "date": "2026-12-30T00:58:55.740088+00:00"
+     "date": "2026-12-30T02:00:15.742119+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/berkshire-backed-mitsui-bets-on-asia-healthcare-and-nutrition-needs",
-     "date": "2026-12-30T00:58:55.739532+00:00"
+     "date": "2026-12-30T02:00:15.741518+00:00"
     },
     {
      "cat": "World",
@@ -33,23 +25,31 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents",
-     "date": "2026-12-30T00:58:55.738976+00:00"
+     "date": "2026-12-30T02:00:15.740911+00:00"
     },
     {
      "cat": "World",
-     "t": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-     "date": "2026-12-30T00:56:24+00:00"
+     "t": "China's Moore Threads unveil new chips for AI model training",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+     "date": "2026-12-30T02:00:15.740367+00:00"
     },
     {
      "cat": "World",
-     "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-     "s": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-     "date": "2026-12-30T00:45:12+00:00"
+     "t": "2026: The year Chinese competition upended the 'German model'",
+     "s": "Challenged by China in its industrial strongholds, Europe’s former export powerhouse is rethinking its long-held beliefs about free trade, public debt and the role of the state. Four major shifts marked the transformation of its economic model in 2026.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/economy/article/2026/12/30/2026-the-year-chinese-competition-upended-the-german-model_6816031_19.html",
+     "date": "2026-12-30T01:52:43+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+     "s": "Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
+     "date": "2026-12-30T01:51:16+00:00"
     },
     {
      "cat": "World",
@@ -57,66 +57,74 @@
      "s": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "date": "2026-12-30T00:24:26+00:00"
+     "date": "2026-12-30T01:48:14+00:00"
     },
     {
      "cat": "World",
-     "t": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
-     "s": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
-     "date": "2026-12-30T00:20:30+00:00"
+     "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+     "s": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+     "date": "2026-12-30T01:46:12+00:00"
     },
     {
      "cat": "World",
-     "t": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-     "s": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuban regime.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-     "date": "2026-12-30T00:17:50+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
-     "s": "The United Nations held an emergency meeting on Tuesday at the request of Cuba, Russia and China. It was in response to the U.S. bombing of military targets in the Port of Havana. Ed O'Keefe has more details.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
-     "date": "2026-12-30T00:14:24+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "In Israel, new government's military ambitions clash with budgetary constraints",
-     "s": "After three years of war, the new government plans to further increase military spending, while honoring financial commitments to its coalition partners. Passing the budget, on which the government's survival depends, looks set to be perilous.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/international/article/2026/12/30/in-israel-new-government-s-military-ambitions-clash-with-budgetary-constraints_6815965_4.html",
-     "date": "2026-12-30T00:09:15+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "France sets up new police unit to intercept migrant boats launching from remote beaches",
-     "s": "The move comes as Channel crossings fall to their lowest annual total in six years, with 25,636 migrants arriving in the UK so far in 2026",
+     "t": "Cyberattacks force Wyoming to declare state of emergency and deploy National Guard",
+     "s": "Wyoming joins Maryland, Missouri and Kansas in issuing an emergency declaration this month as officials link the incidents to a wider campaign targeting state web applications",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html",
-     "date": "2026-12-30T00:01:21+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html",
+     "date": "2026-12-30T01:40:11+00:00"
     },
     {
      "cat": "World",
-     "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-     "s": "Border residents weigh security concerns against family ties and livelihoods.",
+     "t": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "date": "2026-12-30T01:33:14+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba backlash puts distance between US and European allies",
+     "s": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T01:33:11+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "s": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T01:21:28+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Google says cutting-edge AI code stolen in Christmas hack",
+     "s": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T01:21:01+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+     "s": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
      "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-     "date": "2026-12-30T00:01:08+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US senator urges major tech executives to testify on potential risks of AI",
-     "s": "Bernie Sanders says hearing would examine impact of increasingly powerful AI systems on jobs, children's mental health, privacy and retirement benefits",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/us-senator-urges-major-tech-executives-to-testify-on-potential-risks-of-ai/4175155",
-     "date": "2026-12-30T00:00:35+00:00"
+     "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+     "date": "2026-12-30T01:13:25+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "اے آئی کے بڑھتے خطرات پر امریکا میں بڑا قدم، کانگریس میں دنیا کی بڑی ٹیک کمپنیاں طلب",
+     "s": "ایلون مسک، سیم آلٹمین، مارک زکربرگ، سندر پچائی اور ڈاریو اموڈی امریکی ایوانِ نمائندگان میں طلب",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851751/big-step-in-america-on-the-growing-dangers-of-ai-congress-calls-for-answers-from-the-worlds-major-tech-companies-2851751",
+     "date": "2026-12-29T19:52:15+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "روس، مسافر طیارہ لینڈنگ گیئر ٹوٹنے کے باوجود خوفناک حادثے سے بال بال بچ گیا",
@@ -140,14 +148,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851739/kala-pani-aakhri-qist-2851739",
      "date": "2026-12-29T16:19:01+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "اولین ترجیح",
-     "s": "ہمارے سیاست دان اچھی طرح جانتے ہیں کہ ملک کے ہر شہری کو طبی سہولیات کی فراہمی عوام کا حق ہے مگر یہاں یہ حق سیاست دانوں کو ملتا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851738/awwaleen-tarjeeh-2851738",
-     "date": "2026-12-29T15:59:39+00:00"
     },
     {
      "cat": "عالمی",
@@ -315,6 +315,15 @@
    ],
    "ur": [
     {
+     "cat": "صحت",
+     "t": "کراچی، ٹریفک حادثے اور فائرنگ کے واقعات میں ایک راہگیر ہلاک، ایک زخمی",
+     "s": "متوفی کی لاش اور زخمی کو اسپتال منتقل کر دیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851752/karachi-one-passerby-killed-another-injured-in-traffic-accident-and-firing-incidents-2851752",
+     "date": "2026-12-29T20:55:01+00:00",
+     "top": "health"
+    },
+    {
      "cat": "پاکستان",
      "t": "شادی کے لیے کراچی آنے والی برطانوی خاتون ایئرپورٹ پر پھنس گئیں، وجہ کیا بنی؟",
      "s": "برطانوی خاتون کی کراچی میں ایک پاکستانی نوجوان سے آج شادی طے تھی",
@@ -345,15 +354,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cqe9983234x4o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T14:04:33+00:00"
-    },
-    {
-     "cat": "سرمایہ کاری",
-     "t": "پاکستان کا جی سی سی کے ساتھ آزاد تجارتی معاہدہ، سعودی عرب کا خیر مقدم",
-     "s": "معاہدے سے پاکستان کو خلیجی منڈیوں تک زیادہ رسائی ملے گی، سرمایہ کاری آئے گی، ترجمان سعودی سفارت خانہ",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851728/this-is-an-important-step-forward-for-pakistan-2851728",
-     "date": "2026-12-29T13:33:26+00:00",
-     "top": "invest"
     },
     {
      "cat": "سلامتی",
@@ -544,6 +544,14 @@
    "en": [
     {
      "cat": "Science",
+     "t": "How white dwarf magnetism could power alien habitability",
+     "s": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+     "date": "2026-12-30T01:20:02+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "New AI method turns rock scans into 3D models with less manual work",
      "s": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
      "src": "Phys.org",
@@ -617,14 +625,6 @@
     },
     {
      "cat": "Science",
-     "t": "Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving",
-     "s": "The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion. Forty years ago, a U.S.–Swedish research team with members from Chalmers University of Technology and MIT succeeded for the first time in measuring the movement of Earth's tectonic plates—a shift of just 1.7 centimeters per year. Radio telescopes' precision measurements have since become critical for global timekeeping, navigation and climate monitoring.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html",
-     "date": "2026-12-29T18:40:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Flooding and power outages as storms hit US coasts",
      "s": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
      "src": "BBC Science",
@@ -663,7 +663,7 @@
      "s": "سیکریٹری جنرل انتونیو گوتریس کا کہنا تھا کہ اقوامِ متحدہ کا منشور واضح ہے اور یہ کسی بھی ریاست کی علاقائی سالمیت یا سیاسی آزادی کے خلاف طاقت کے استعمال یا اس کی دھمکی دینے کی ممانعت کرتا ہے۔ دوسری جانب اقوامِ متحدہ میں امریکہ کے سفیر مائیک والٹز نے کیوبا پر امریکی حملوں کا دفاع کرتے ہوئے کہا ہے کہ صدر ڈونلڈ ٹرمپ نے امریکی سرزمین کو بڑھتے ہوئے فوجی خطرے سے محفوظ رکھنے کے لیے اپنی ذمہ داری پوری کی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T00:59:33.818094+00:00"
+     "date": "2026-12-30T02:00:53.157187+00:00"
     },
     {
      "cat": "سائنس",

@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-30T00:59:37.043238+00:00",
+ "updated": "2026-12-30T02:00:56.051218+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "China's Moore Threads unveil new chips for AI model training",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
+   "date": "2026-12-30T02:00:15.740367+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "2026: The year Chinese competition upended the 'German model'",
+   "s": "Challenged by China in its industrial strongholds, Europe’s former export powerhouse is rethinking its long-held beliefs about free trade, public debt and the role of the state. Four major shifts marked the transformation of its economic model in 2026.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/economy/article/2026/12/30/2026-the-year-chinese-competition-upended-the-german-model_6816031_19.html",
+   "date": "2026-12-30T01:52:43+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+   "s": "Holmes was convicted in 2022 of defrauding investors with false claims of what her blood-testing startup could achieve and is serving a 10-year sentence in Texas.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
+   "date": "2026-12-30T01:51:16+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "s": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "date": "2026-12-30T01:46:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cyberattacks force Wyoming to declare state of emergency and deploy National Guard",
+   "s": "Wyoming joins Maryland, Missouri and Kansas in issuing an emergency declaration this month as officials link the incidents to a wider campaign targeting state web applications",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/wyoming-cyberattacks-state-of-emergency-national-guard-b3109851.html",
+   "date": "2026-12-30T01:40:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cuba backlash puts distance between US and European allies",
+   "s": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T01:33:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Google says cutting-edge AI code stolen in Christmas hack",
+   "s": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T01:21:01+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "How white dwarf magnetism could power alien habitability",
+   "s": "The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html",
+   "date": "2026-12-30T01:20:02+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "s": "The US Department of Justice has accused Walid Badih El Hage of bribery to acquire contracts during Maduro's tenure.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+   "date": "2026-12-30T01:13:25+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
@@ -528,6 +618,17 @@
    "lang": "en"
   },
   {
+   "cat": "صحت",
+   "t": "کراچی، ٹریفک حادثے اور فائرنگ کے واقعات میں ایک راہگیر ہلاک، ایک زخمی",
+   "s": "متوفی کی لاش اور زخمی کو اسپتال منتقل کر دیا گیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851752/karachi-one-passerby-killed-another-injured-in-traffic-accident-and-firing-incidents-2851752",
+   "date": "2026-12-29T20:55:01+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Where will oil prices go? Asia could determine 2027 direction",
    "s": "",
@@ -706,6 +807,16 @@
    "date": "2026-12-29T19:52:38.833952+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "اے آئی کے بڑھتے خطرات پر امریکا میں بڑا قدم، کانگریس میں دنیا کی بڑی ٹیک کمپنیاں طلب",
+   "s": "ایلون مسک، سیم آلٹمین، مارک زکربرگ، سندر پچائی اور ڈاریو اموڈی امریکی ایوانِ نمائندگان میں طلب",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851751/big-step-in-america-on-the-growing-dangers-of-ai-congress-calls-for-answers-from-the-worlds-major-tech-companies-2851751",
+   "date": "2026-12-29T19:52:15+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Business",
