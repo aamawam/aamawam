@@ -1,6 +1,147 @@
 {
- "updated": "2026-12-30T18:52:23.050854+00:00",
+ "updated": "2026-12-30T19:52:54.400084+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "India extends free e-visas to all visitors from ASEAN countries",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/travel-leisure/india-extends-free-e-visas-to-all-visitors-from-asean-countries",
+   "date": "2026-12-30T19:52:16.272226+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Prediction market traders are split on rate outlook for 2027",
+   "s": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "date": "2026-12-30T19:47:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "s": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "date": "2026-12-30T19:43:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Athlete's diagnosis prompts study on 'heartbreaking' under-fuelling condition",
+   "s": "Experts say the chronic under-fuelling condition impacts sporty teenagers and recreational athletes, not just elite competitors.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/triathlete-diagnosis-inspires-phd/107460284",
+   "date": "2026-12-30T19:40:55+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Police uncover massive arsenal from alleged road rage killer who shot 19 year old",
+   "s": "Suspect’s mother opened a police scanner app more than 500 times after fatal shooting, authorities said",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/crime/minnesota-road-rage-fatal-shooting-teen-b3110328.html",
+   "date": "2026-12-30T19:40:45+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US power grid emergency: Six plants ordered to stay on standby across five states this winter",
+   "s": "US power grid emergency: Six plants ordered to stay on standby across five states this winter Federal emergency orders are keeping power plants on standby across several U.S. states to minimize the risk of electricity shortages this winter, the Department of Energy has...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697114-us-power-grid-emergency-six-plants-ordered-to-stay-on-standby-across-five-states-this-winter",
+   "date": "2026-12-30T19:39:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Houthi siege, military escalation forced 34,000 families to flee Yemen’s Taiz: Yemeni gov’t",
+   "s": "Food, medicine supplies drop 90% as siege disrupts essential services, worsens humanitarian conditions",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/houthi-siege-military-escalation-forced-34-000-families-to-flee-yemen-s-taiz-yemeni-gov-t/4176225",
+   "date": "2026-12-30T19:36:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "It's our five-round mega news quiz on the big moments of 2026",
+   "s": "Our quiz-apalooza will help you send off 2026 with a bang. May your score be as impressive as Taylor and Travis's guest list.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198",
+   "date": "2026-12-30T19:32:39+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
+   "s": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
+   "date": "2026-12-30T19:32:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company",
+   "s": "From Sesame Street favourites to Fraggle Rock and The Dark Crystal, Jim Henson's puppets have delighted generations and are on display in a world-exclusive exhibition in Brisbane.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248",
+   "date": "2026-12-30T19:31:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Education",
+   "t": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+   "s": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+   "src": "NASA",
+   "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+   "date": "2026-12-30T19:21:39+00:00",
+   "sec": "kids",
+   "lang": "en"
+  },
+  {
+   "cat": "Investment",
+   "t": "Pakistan's trade deficit widens to $15.5bn as imports grow faster than exports in July-Nov",
+   "s": "Vehicles move past a warehouse yard with shipping containers near port area in Karachi, July 31, 2025. — ReutersRemittances rose 14.3% to $18.4bn in July–November period.Foreign investment surged to $4.2bn from $330.4m a year earlier.SBP reserves reached $22.5bn, taking total liquid...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697113-pakistans-trade-deficit-widens-to-155bn-as-imports-outpace-exports",
+   "date": "2026-12-30T19:20:17+00:00",
+   "top": "invest",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Education",
+   "t": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+   "s": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+   "src": "NASA",
+   "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+   "date": "2026-12-30T19:07:59+00:00",
+   "sec": "kids",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Editorial: Clamping down on foreign media deepens fears for independent journalism in Pakistan",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054824/editorial-clamping-down-on-foreign-media-deepens-fears-for-independent-journalism-in-pakistan",
+   "date": "2026-12-30T18:59:38+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "From eggs to toilet paper, Japan's claw machine arcades tap new demand",
@@ -729,6 +870,16 @@
    "lang": "en"
   },
   {
+   "cat": "سائنس",
+   "t": "سال 2026 میں 4 ہزار 813 دہشت گرد ہلاک، افغانستان میں 871 مارے گئے، وزارت اطلاعات",
+   "s": "افغانستان میں دہشت گردوں کے ٹھکانوں کے خلاف بھی 163 انٹیلی جنس بنیادوں پر کارروائیاں کی گئیں، وزارت اطلاعات",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851875/more-than-77000-anti-terrorism-operations-in-2026-4813-terrorists-killed-2851875",
+   "date": "2026-12-30T14:46:30+00:00",
+   "sec": "science",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Pedro Pascal snaps at critic tearing down 'Behemoth!'",
    "s": "Pedro Pascal snaps at critic tearing down 'Behemoth!' Pedro Pascal fired back at a critic mocking his new release, Behemoth!, and his response is going viral across social media. The 51-year-old actor took to Instagram and responded to a comment saying, \"Heard your...",
@@ -759,6 +910,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "انسٹاگرام پر ریاست مخالف پروپیگنڈے میں ملوث ملزم گرفتار، پیکا کے تحت مقدمہ درج",
+   "s": "ملزم کی شناخت فرہاد شاہد کے نام سے ہوئی، موبائل فون بھی برآمد",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851874/accused-involved-in-anti-state-propaganda-on-instagram-arrested-case-registered-under-peca-2851874",
+   "date": "2026-12-30T14:37:52+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Giant radio bubbles offer clues to the origin of odd radio circles",
    "s": "Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of mysterious faint radio circles, known as \"odd radio circles.\" This kind of finding could help connect different types of large-scale radio structures and reveal the origin of odd radio circles. The discovery paper was published in The Astrophysical Journal Letters on Nov. 25.",
@@ -767,6 +928,16 @@
    "date": "2026-12-30T14:30:02+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "صدر مملکت کی بے نظیر بھٹو کے مزار پر حاضری اور فاتحہ خوانی",
+   "s": "صدر مملکت نے درجات کی بلندی اور مغفرت کے لیے دعا کی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851872/president-zardari-visit-benazir-shrine-2851872",
+   "date": "2026-12-30T14:26:13+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Health",
@@ -940,6 +1111,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "کراچی: سال نو کے موقع پر ٹریفک پولیس نے خصوصی انتظامات جاری کر دیے",
+   "s": "ترجمان ٹریفک پولیس کراچی کے مطابق سی ویو کے اطراف ٹریفک کو متبادل راستوں سے گزارا جائے گا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851871/karachi-traffic-police-have-announced-special-arrangements-for-the-new-year-2851871",
+   "date": "2026-12-30T13:44:45+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Business",
    "t": "Yearender: Pakistan's IPO market breaks records in 2026. Here are the 10 biggest listings",
    "s": "The outgoing 2026 proved to be one of the best years for initial public offerings (IPOs) at the Pakistan Stock Exchange (PSX), as the equities market witnessed a record revival with 14 companies and funds raising Rs27.2 billion through listings on the bourse. The number of IPOs more than doubled from seven offerings in each of the previous two years, marking the highest IPO activity in over two decades. Total funds raised reached a record Rs27.2 billion, including pre-IPO proceeds, up 6.3 times year-on-year and surpassing the previous high of Rs19.9 billion recorded in 2021. All 14 offerings were oversubscribed,…",
@@ -956,6 +1137,16 @@
    "src": "ایکسپریس اردو",
    "url": "https://www.express.pk/story/2851870/notorious-french-gangster-2851870",
    "date": "2026-12-30T13:40:46+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "کئی اسٹارز کو شہرت دلانے والے مشہور یوٹیوبر اچانک چل بسے",
+   "s": "یوٹیوبر میں 2014 میں اپنا چینل شروع کیا اور اس دوران انہوں نے لاکھوں ویوز حاصل کیے، رپورٹ",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851869/famous-youtuber-dies-suddenly-2851869",
+   "date": "2026-12-30T13:40:44+00:00",
    "sec": "world",
    "lang": "ur"
   },
@@ -1008,6 +1199,17 @@
    "date": "2026-12-30T13:29:21+00:00",
    "top": "politics",
    "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Security",
+   "t": "4,813 terrorists eliminated in over 77,000 operations across Pakistan in 2026: MOIB",
+   "s": "Government says 1,408 people, including 534 civilians and 874 security personnel, died fighting terrorism in 2026",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648170/4813-terrorists-eliminated-in-over-77000-operations-across-pakistan-in-2026-information-ministry",
+   "date": "2026-12-30T13:23:23+00:00",
+   "top": "terror",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
