@@ -1,130 +1,122 @@
 {
- "updated": "2026-12-30T15:51:50.054537+00:00",
+ "updated": "2026-12-30T16:50:04.706980+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Japan's AI ambitions run up against an old outsourcing habit",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/opinion/japan-s-ai-ambitions-run-up-against-an-old-outsourcing-habit",
-     "date": "2026-12-30T15:51:10.514017+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Japanese paper industry fears steel sector's fate as China imports surge",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/materials/japanese-paper-industry-fears-steel-sector-s-fate-as-china-imports-surge",
-     "date": "2026-12-30T15:51:10.513554+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Japan set to shelve plans for tougher smartphone location data protection",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/telecommunication/japan-set-to-shelve-plans-for-tougher-smartphone-location-data-protection",
-     "date": "2026-12-30T15:51:10.513062+00:00"
-    },
     {
      "cat": "World",
      "t": "ASICS offers one-finger-lacing sneaker for easy on, off",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/consumer/asics-offers-one-finger-lacing-sneaker-for-easy-on-off",
-     "date": "2026-12-30T15:51:10.512693+00:00"
+     "date": "2026-12-30T16:49:24.286700+00:00"
     },
     {
      "cat": "World",
-     "t": "IRGC commander says US must accept its defeat in the war",
+     "t": "Japan automakers set to sell more cars in India than China for 1st time",
      "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/irgc-commander-says-us-must-accept-its-defeat-in-the-war",
-     "date": "2026-12-30T15:48:35+00:00"
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/japan-automakers-set-to-sell-more-cars-in-india-than-china-for-1st-time",
+     "date": "2026-12-30T16:49:24.286204+00:00"
     },
     {
      "cat": "World",
-     "t": "Turkish defense firm Havelsan's tactical data link goes live across NATO",
-     "s": "Havelsan's tactical data link network planning software enters service as NATO Automated JICO Tools after final system acceptance in Germany to support planning, management of multi-TDL networks across allied platforms, command-and-control elements",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/economy/turkish-defense-firm-havelsans-tactical-data-link-goes-live-across-nato/4176075",
-     "date": "2026-12-30T15:47:54+00:00"
+     "t": "2026 saw short AI dramas capture China's attention, BTS make a comeback",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/media-entertainment/2026-saw-short-ai-dramas-capture-china-s-attention-bts-make-a-comeback",
+     "date": "2026-12-30T16:49:24.285618+00:00"
     },
     {
      "cat": "World",
-     "t": "Türkiye's BIST 100 up at midweek's close",
-     "s": "Borsa Istanbul earns some 41 points",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/economy/turkiyes-bist-100-up-at-midweeks-close/4176074",
-     "date": "2026-12-30T15:47:02+00:00"
+     "t": "Private credit manager Benefit Street sees no AI bubble contagion risk",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/editor-s-picks/interview/private-credit-manager-benefit-street-sees-no-ai-bubble-contagion-risk",
+     "date": "2026-12-30T16:49:24.285059+00:00"
     },
     {
      "cat": "World",
-     "t": "Greek premier under fire over alleged interference in wiretapping trial",
-     "s": "Main opposition PASOK party accuses Mitsotakis of invoking national security to undermine judicial independence, shield government from accountability",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/greek-premier-under-fire-over-alleged-interference-in-wiretapping-trial/4176071",
-     "date": "2026-12-30T15:45:47+00:00"
+     "t": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+     "s": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+     "date": "2026-12-30T16:48:34+00:00"
     },
     {
      "cat": "World",
-     "t": "Israel’s genocidal war on Gaza kills over 12,500 women, displaces 1 million women and girls",
-     "s": "Some 702,000 women and girls face acute food insecurity in Gaza, while women now head more than 86,000 households, Palestinian ministry says",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/israel-s-genocidal-war-on-gaza-kills-over-12-500-women-displaces-1-million-women-and-girls/4176069",
-     "date": "2026-12-30T15:42:49+00:00"
+     "t": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "s": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+     "date": "2026-12-30T16:46:30+00:00"
     },
     {
      "cat": "World",
-     "t": "Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac",
-     "s": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac",
-     "date": "2026-12-30T15:40:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "s": "The latest attacks have drawn condemnation from countries around the world.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T15:35:16+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Oxford researchers develop AI tool to predict heart attack risk years ahead",
-     "s": "The technology can identify warning signs of cardiovascular disease from routine heart scans without the need for contrast dye injections or additional radiation.",
+     "t": "Díaz-Canel vows Cuba will never surrender despite US pressure and military intervention",
+     "s": "Three days after the US bombed the naval shipyard in Havana, President Díaz-Canel says Cuba will \"never\" bow to US pressure, while Trump says both sides have had \"extremely good\" talks.",
      "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
-     "date": "2026-12-30T15:33:08+00:00"
+     "url": "https://www.euronews.com/2026/12/30/diaz-canel-vows-cuba-will-never-surrender-despite-us-pressure-and-military-intervention",
+     "date": "2026-12-30T16:44:48+00:00"
     },
     {
      "cat": "World",
-     "t": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-     "s": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T15:32:19+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "At least 14 US colleges and campuses to shut down in 2027. Here’s the affected locations",
-     "s": "Penn State has announced the closure of seven of its Commonwealth campuses in the 2026-2027 academic year",
+     "t": "Europe on fire: Interactive maps lay bare the devastation of deadly wildfires",
+     "s": "Wildfires are burning more intensely than ever in Europe, and taking a growing toll on daily life as they focus near population centres. Alex Croft speaks to experts about the chilling numbers behind a year of intense blazes",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-college-campus-closures-2027-list-b3110225.html",
-     "date": "2026-12-30T15:31:20+00:00"
+     "url": "https://www.independent.co.uk/news/world/europe/europe-wildfires-numbers-2026-climate-b3096782.html",
+     "date": "2026-12-30T16:38:17+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "CNN’s Kaitlan Collins savages MAGA rep with subtle barb ahead of heated Cuba debate",
+     "s": "Collins pressed the voted-out congressman on President Trump’s motivations for F-35 strike",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/kaitlan-collins-mike-lawler-cuba-strikes-b3110186.html",
+     "date": "2026-12-30T16:38:01+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "GTA 6 relationship system update could cost Jason, Lucia five points in just 15 minutes",
+     "s": "GTA 6 relationship system update could cost Jason, Lucia five points in just 15 minutes Grand Theft Auto VI players could lose five relationship points within 15 minutes of Jason and Lucia going their separate ways, according to a dataminer who says Rockstar Games has cut the time the...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697095-gta-6-relationship-system-update-could-cost-jason-lucia-five-points-in-just-15-minutes",
+     "date": "2026-12-30T16:38:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US-Cuba strikes latest: Havana threatens direct attack after Trump says Washington ‘will never apologize’",
+     "s": "Cuba’s ambassador to Iran said ‘we will launch a military strike against the US if necessary’ in the latest threat",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html",
+     "date": "2026-12-30T16:37:03+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UK funds new French police unit amid fears migrant crossings could shift westward",
+     "s": "Unit based in northwestern France's Normandy region to use specialized techniques to intercept so-called ‘taxi boats’ that pick up migrants along coast",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/uk-funds-new-french-police-unit-amid-fears-migrant-crossings-could-shift-westward/4176110",
+     "date": "2026-12-30T16:36:24+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump overturns Obama's openings to Iran and Cuba",
+     "s": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba. FRANCE 24’s Leela Jacinto explains the rationals and links between the conflicts in the Middle East and the Caribbean – and how President Trump has overturned the Obama administration’s openings to Iran and Cuba, sparking two new wars in a year with Washington's old foes.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+     "date": "2026-12-30T16:35:02+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
+     "s": "Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "date": "2026-12-30T16:34:22+00:00"
     }
    ],
    "ur": [
-    {
-     "cat": "عالمی",
-     "t": "اسرائیل کا لبنان میں ’اسلحے سے بھری بس‘ کو نشانہ بنانے کا دعویٰ، لبنانی صدر کو ’مسافر بس‘ پر حملے پر تشویش",
-     "s": "لبنان کی سرکاری خبر رساں ایجنسی نیشنل نیوز ایجنسی کے مطابق اسرائیلی ڈرون نے طرابلس کے شمال میں البداوی کے علاقے میں ایک شاہراہ پر شامی نمبر پلیٹ والی مسافر بس کو تین میزائلوں سے نشانہ بنایا۔ تاہم واقعے میں کسی کے زخمی ہونے کی اطلاع نہیں ملی۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T15:51:47.477014+00:00"
-    },
     {
      "cat": "عالمی",
      "t": "جب ایئرپورٹ پر اداکار ذیشان ایوب سے پوچھا گیا کہ ’صرف مسلمانوں کے ساتھ کام کرتے ہو یا ہندوؤں کے ساتھ بھی؟‘",
@@ -188,11 +180,36 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189430",
      "date": "2026-12-30T07:45:34+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "حسینہ واجد کی سرحد پر موجودگی، ڈھاکہ کا احتجاج اور دلی کا جواب: ’دروازے بند تھے، مسلح افراد انڈیا کی سرزمین پر پتھر پھینک رہے تھے‘",
+     "s": "انڈیا کی وزارت خارجہ نے کہا ہے کہ بنگلہ دیش کی سابق وزیراعظم شیخ حسینہ نے اپنے طور پر بنگلہ دیش واپس جانے کا فیصلہ کیا تھا، تاہم ’سرحد پر دروازے بند تھے اور مسلح افراد بنگلہ دیش کی جانب سے پتھر پھینک رہے تھے جس کے بعد حسینہ واجد نے خود انڈیا کی طرف لوٹنے کا فیصلہ کیا۔‘",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cmy55nkn04zzo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T03:38:08+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Over 4,800 India-backed terrorists eliminated in 2026: ministry",
+     "s": "Security personnel stand guard in Bajaur district of Khyber Pakhtunkhwa. — AFP/File 874 security personnel, 534 civilians martyred in 2026.2,153 terrorists killed in Khyber Pakhtunkhwa operations.1,779 terrorists eliminated in Balochistan operations. Security...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697091-security-forces-leas-killed-4813-terrorists-in-77610-operations-during-2026",
+     "date": "2026-12-30T16:31:00+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Proposed Islamabad administrative unit to devolve powers to its assembly head: Tariq Fazal",
+     "s": "Parliamentary Affairs Minister Tariq Fazal Chaudhry on Wednesday said that the proposed Islamabad administrative unit would have its own legislative assembly with powers devolved to its head to manage public services. Earlier this month, the minister stated that Islamabad would “very soon” become an “independent administrative unit” with its own legislative assembly and a share of the National Finance Commission (NFC) award. He had said there was “verbal consensus among all political parties” on this matter. Addressing the inaugural ceremony of a hepatitis C screening campaign in Islamabad’s Bhara Kahu on…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054788/proposed-islamabad-administrative-unit-to-devolve-powers-to-its-assembly-head-tariq-fazal",
+     "date": "2026-12-30T16:06:23+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Health",
      "t": "Medical board says Bushra Bibi facing chronic eye issues, notes overall fitness after limited check-up",
@@ -218,15 +235,6 @@
      "url": "https://www.dawn.com/news/2054772/at-least-4-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
      "date": "2026-12-30T13:23:23+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "Politics",
-     "t": "PM vows zero tolerance for tax evasion, orders digital monitoring of production",
-     "s": "Prime Minister Shehbaz Sharif on Wednesday pledged to maintain a zero-tolerance policy against tax evasion, directing that the digital monitoring system of production in key economic sectors be completed and made operational. The development came as the prime minister had directed the Federal Board of Revenue (FBR) to complete the digital monitoring system of production in major industries by the end of December. According to a statement by the Prime Minister’s Office (PMO), the premier held a weekly meeting on ongoing FBR reforms in Islamabad. وزیراعظم محمد شہباز شریف کی زیر صدارت ایف بی آر میں جاری اصلاحات پر…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
-     "date": "2026-12-30T13:20:44+00:00",
-     "top": "politics"
     },
     {
      "cat": "Pakistan",
@@ -264,6 +272,14 @@
    ],
    "ur": [
     {
+     "cat": "پاکستان",
+     "t": "شیخ حسینہ کی انڈیا اور بنگلہ دیش سرحد پر آمد، پاکستان کا ردعمل: ’کسی ملک کی سرزمین دوسرے کو غیر مستحکم کرنے کے لیے استعمال نہ ہو‘",
+     "s": "پاکستان کے دفتر خارجہ کے ترجمان نے ایک بیان میں کہا کہ ’ہم اس بات پر پختہ یقین رکھتے ہیں کہ کسی بھی ملک کی سرزمین دوسرے خودمختار ملک کو غیر مستحکم کرنے کی سرگرمیوں کے لیے استعمال نہیں ہونی چاہیے۔‘ ترجمان نے مزید کہا کہ پاکستان بنگلہ دیش کے عوام کی امن، خوشحالی اور علاقائی استحکام کی خواہشات کی حمایت کرتا ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T16:50:01.784120+00:00"
+    },
+    {
      "cat": "صحت",
      "t": "عمران خان کا دستخط شدہ بیٹ تقریباً 18 کروڑ روپے میں نیلام، کراچی میں شوکت خانم کا افتتاح اور سٹیج پر ’خالی کرسی‘",
      "s": "عمران خان نے اپنی والدہ شوکت خانم کی کینسر سے وفات کے بعد پاکستان میں کینسر کے علاج کے لیے ہسپتال قائم کرنے کا منصوبہ شروع کیا تھا۔ تین دہائیوں سے زیادہ عرصے کے دوران یہ منصوبہ لاہور اور پشاور کے بعد اب کراچی تک پھیل چکا ہے۔",
@@ -292,6 +308,22 @@
     },
     {
      "cat": "پاکستان",
+     "t": "پاکستانی کھلاڑیوں نے اسکاٹش جونیئر اوپن اسکواش چیمپین شپ میں 4 ٹائٹل جیت لیے",
+     "s": "پاکستان کے 6 کھلاڑی 5 ایونٹس کے فائنل میں پہنچے تھے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851858/pakistani-players-won-4-titles-at-the-scottish-junior-open-squash-championship-2851858",
+     "date": "2026-12-30T11:38:23+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سندھ کے بلدیاتی نظام کو مزید بااختیار بنانے بلاول بھٹو متحرک",
+     "s": "تمام سیاسی جماعتوں، اسٹیک ہولڈرز سے ملاقات اور تجاویز لینے پر بھی اتفاق",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851855/bilawal-bhutto-mobilizes-to-further-empower-sindhs-local-government-system-2851855",
+     "date": "2026-12-30T11:01:37+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "اسلام آباد میں بین الاقوامی منشیات اسمگلنگ نیٹ ورک پکڑا گیا، 6 نائیجیرین باشندے گرفتار",
      "s": "گروہ ہر ماہ تقریباً 40 سے 50 ہزار ڈالر مالیت کی منشیات منگواتا تھا اور اسے دیگر ممالکت بھیجتا تھا، ایس پی سٹی",
      "src": "ایکسپریس اردو",
@@ -316,15 +348,6 @@
      "top": "health"
     },
     {
-     "cat": "سیاست",
-     "t": "پی ٹی آئی کے اسیر رہنماؤں کی نئے صوبوں پر ریفرنڈم کی حمایت، لاڑکانہ تقاریر پر شدید تنقید",
-     "s": "صوبوں کے معاملے کو پارلیمنٹ میں زیر بحث لایا جائے اور شفاف ریفرنڈم کے ذریعے عوام کی رائے حاصل کی جائے، خط",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851832/pti-prisoners-leaders-letter-regrading-new-province-2851832",
-     "date": "2026-12-30T07:43:26+00:00",
-     "top": "politics"
-    },
-    {
      "cat": "پاکستان",
      "t": "بنگلہ دیش کا ترک ہیلی کاپٹر خریدنے کا معاہدہ: ٹی 129 جسے ماضی میں پاکستان بھی خریدنا چاہتا تھا",
      "s": "کمپنی کے مطابق ٹی 129 اٹیک ہیلی کاپٹر اعلیٰ کارکردگی، تیزی اور مہارت سے سمت تبدیل کرنے کی صلاحیت، مختلف ترتیب میں ہتھیار لے جانے کی سہولت، کم شور اور ریڈار پر کم نمایاں ہونے، شدید ضرب برداشت کرنے اور گولیوں کے اثرات سے محفوظ رہنے جیسی خصوصیات کے باعث مختلف جنگی حالات میں مؤثر کارروائیاں انجام دے سکتے ہیں۔",
@@ -339,19 +362,19 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c5lyyn423d7do?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-30T03:53:10+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "اسلام آباد میں ’جسم کے نازک حصے میں ہائی پریشر ہوا داخل کرنے سے‘ نوجوان کی ہلاکت: ’میرے بیٹے کے منھ سے خون نکل رہا تھا‘",
-     "s": "مدعی کے مطابق ملزمان نے مبینہ طور پر احمد رضا کو پیچھے سے پکڑا اور اس کے مقعد میں ہائی پریشر ایئر کمپریسر کی نوزل داخل کر کے ہوا کا دباؤ کھول دیا، جس سے اس کے جسم کے اندرونی اعضا کو شدید نقصان پہنچا اور اس کی حالت غیر ہو گئی۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqe9983234x4o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T14:04:33+00:00"
     }
    ]
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Diesel rate reduced by Rs2 per litre; petrol price unchanged",
+     "s": "& · ● ●",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054797/diesel-rate-reduced-by-rs2-per-litre-petrol-price-unchanged",
+     "date": "2026-12-30T16:34:49+00:00"
+    },
     {
      "cat": "Business",
      "t": "Rupee registers gain against US dollar",
@@ -386,36 +409,20 @@
     },
     {
      "cat": "Business",
-     "t": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
-     "s": "Most Gulf stock markets ended higher on Wednesday, though gains were limited as investors weighed the latest Houthi strikes on Saudi Arabia and risks to regional shipping. Saudi Arabia’s benchmark index rose 0.2%, led by a 1% rise in Al Rajhi Bank and a 0.2% increase in oil major Saudi Aramco. An unidentified projectile struck a tanker at Saudi Aramco’s Jazan refinery. The crew was safe and no environmental impact was identified, the British navy-affiliated UKMTO said on Wednesday. Separately, the Saudi Arabian civil defence mechanism sounded a brief alert in Jazan before declaring the threat over, as Yemen’s…",
+     "t": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
+     "s": "MUMBAI: India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said. The Reserve Bank of India (RBI), in a written advisory issued last week, asked lenders to assess their ability to withstand and respond to attacks that could compromise customer data and funds, the sources said, requesting anonymity because the instructions were confidential. The central bank’s advisory to banks has not been previously…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456034/gulf-bourses-gain-as-investors-shrug-off-shipping-risks-geopolitics",
-     "date": "2026-12-30T13:50:18+00:00"
+     "url": "https://www.brecorder.com/news/40456040/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
+     "date": "2026-12-30T15:06:57+00:00"
     },
     {
      "cat": "Politics",
-     "t": "PM Shehbaz vows to recover ‘every single penny looted' from national kitty",
-     "s": "Prime Minister Shehbaz Sharif chairs a weekly review meeting on the ongoing reforms in the Federal Board of Revenue in Islamabad on December 30, 2026. — APPRs75 billion withholding tax fraud uncovered in Punjab.FBR directed to recover fraud amounts in coordination with Punjab.Enhanced...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697070-pm-shehbaz-vows-to-recover-every-single-penny-looted-from-national-kitty",
-     "date": "2026-12-30T13:29:21+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Business",
-     "t": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-     "s": "India’s central bank has asked banks to simulate more than two dozen cyberattack and fraud scenarios to test their defences as financial firms worldwide grapple with threats from hackers using advanced AI tools, three people directly familiar with the matter said. The Reserve Bank of India (RBI), in a written advisory issued last week, asked lenders to assess their ability to withstand and respond to attacks that could compromise customer data and funds, the sources said, requesting anonymity because the instructions were confidential. Banks must submit the results to the central bank within 10 days of…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054751/india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount-sources-say",
-     "date": "2026-12-30T07:25:07+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Easypaisa restores key app services following disruptions",
-     "s": "Says remaining services will also be restored soon",
+     "t": "Not a single penny lost in over a dozen cyberattacks on banks, says SBP deputy governor",
+     "s": "Says more than a dozen cyberattacks targeted Pakistani banks in 12 days",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648144/easypaisa-restores-key-app-services-following-disruptions",
-     "date": "2026-12-30T06:46:29+00:00"
+     "url": "https://tribune.com.pk/story/2648156/not-a-single-penny-lost-in-over-a-dozen-cyberattacks-on-banks-says-sbp-deputy-governor",
+     "date": "2026-12-30T10:38:05+00:00",
+     "top": "politics"
     },
     {
      "cat": "Business",
@@ -469,6 +476,14 @@
    "ur": [
     {
      "cat": "کاروبار",
+     "t": "پیٹرولیم مصنوعات کی قیمتوں کے تعین کا اعلان",
+     "s": "پیٹرول کی قیمت برقرار، ہائی اسپیڈ ڈیزل 2 روپے سستا کرنے کا نوٹی فکیشن جاریذ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851856/petrolium-prices-announce-for-31-dec-2026-2851856",
+     "date": "2026-12-30T11:30:52+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "پاکستان اور ایشیائی ترقیاتی بینک کے 46 کروڑ 80 لاکھ ڈالر رعایتی قرضوں کے معاہدوں پر دستخط",
      "s": "پنجاب میں سیلاب سے تحفظ اور کے پی میں آب پاشی کے نظام کی بہتری کے منصوبوں کی مالی معاونت کی جائےگی، وزارت اقتصادی امور",
      "src": "ایکسپریس اردو",
@@ -506,11 +521,43 @@
    "en": [
     {
      "cat": "Science",
+     "t": "Cyberattack predictions for 2027: Experts warn of AI-driven incidents and quantum threats",
+     "s": "Cyberattack predictions for 2027: Experts warn of AI-driven incidents and quantum threats Cybersecurity experts are cautioning that AI-driven incidents, quantum threats, and identity and hardware issues will define the threat landscape in 2027 and suggest that IT teams need to get ready...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697094-cyberattack-predictions-for-2027-experts-warn-of-ai-driven-incidents-and-quantum-threats",
+     "date": "2026-12-30T16:34:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "How fights over mates may have given walruses their tusks",
+     "s": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-walruses-tusks.html",
+     "date": "2026-12-30T16:20:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Life on Mars could be hiding just millimeters beneath the surface",
+     "s": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+     "date": "2026-12-30T15:49:22+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
      "s": "In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise the buyer. At Nigerian nightclubs, parties and weddings, there is almost always a hypeman: a performer whose job is to make one person feel like the most important person in the room.",
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html",
      "date": "2026-12-30T15:40:02+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
+     "s": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
+     "date": "2026-12-30T15:20:12+00:00"
     },
     {
      "cat": "Science",
@@ -547,14 +594,6 @@
     },
     {
      "cat": "Science",
-     "t": "Century-old unfinished manuscript asks how money began",
-     "s": "This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did write were not published until 1982.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html",
-     "date": "2026-12-30T15:00:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, reports",
      "s": "Oracle has arranged to borrow nearly $16 billion from Broadcom to purchase OpenAI’s custom-designed Jalapeño chips in the first such financing arrangement for the AI developer, the Information reported on Tuesday. Broadcom has agreed to provide Oracle with a loan of up to $15.7 billion to finance the purchases under an arrangement that could see Oracle own the chips outright and lease them back to OpenAI, the report said, citing people familiar with the matter. The total value of Oracle’s chip purchases could exceed the loan amount, according to the report. Reuters could not immediately verify the report. Oracle…",
      "src": "Business Recorder",
@@ -571,51 +610,27 @@
     },
     {
      "cat": "Science",
+     "t": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+     "s": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "date": "2026-12-30T14:13:57+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+     "s": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+     "date": "2026-12-30T13:40:21+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Customers paid the price for smart gadget companies’ growing pains in 2026",
      "s": "Op-ed: A fridge should keep food cold, even without the latest software.",
      "src": "Ars Technica",
      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
      "date": "2026-12-30T13:00:27+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-     "s": "One court after another rejects claim that sports event contracts aren't gambling.",
-     "src": "Ars Technica",
-     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-     "date": "2026-12-30T12:00:04+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "New woodland on course for half a million trees",
-     "s": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T10:19:59+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "How raising cows taught city school kids about their food",
-     "s": "How four city school teenagers raised calves and took them to the abattoir",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T07:25:07+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "What is the state of wildlife and nature in the West?",
-     "s": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T06:20:43+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-     "s": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-     "date": "2026-12-29T23:18:10+00:00"
     }
    ],
    "ur": [
@@ -626,6 +641,15 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189437",
      "date": "2026-12-30T12:31:22+00:00"
+    },
+    {
+     "cat": "سیاست",
+     "t": "خیبرپختونخوا میں گورنر راج کے خلاف پارٹی کارکنان کے احتجاج پر بلاول بھٹو کا نوٹس، 3 رکنی کمیٹی قائم",
+     "s": "تین رکنی کمیٹی احتجاج کرنے والوں کی رائے سینٹرل ایگزیکٹو کمیٹی کے اگلے اجلاس میں پیش کرے، بلاول کی ہدایت",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851857/bilawal-notice-ppp-workers-protest-against-kpk-governor-rule-2851857",
+     "date": "2026-12-30T11:38:05+00:00",
+     "top": "politics"
     },
     {
      "cat": "سلامتی",
