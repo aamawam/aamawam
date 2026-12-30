@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-30T03:55:23.577173+00:00",
+ "updated": "2026-12-30T04:58:15.286607+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "China's Moore Threads unveil new chips for AI model training",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/china-tech/china-s-moore-threads-unveil-new-chips-for-ai-model-training",
-     "date": "2026-12-30T03:54:45.627974+00:00"
-    },
     {
      "cat": "World",
      "t": "Spicy noodles, Chinese dramas, ube cross borders in India, SE Asia in 2026",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/business-trends/spicy-noodles-chinese-dramas-ube-cross-borders-in-india-se-asia-in-2026",
-     "date": "2026-12-30T03:54:45.627640+00:00"
+     "date": "2026-12-30T04:57:35.175329+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/retail/ito-yokado-to-sell-90-stake-in-china-business-to-local-retailer",
-     "date": "2026-12-30T03:54:45.627280+00:00"
+     "date": "2026-12-30T04:57:35.174801+00:00"
     },
     {
      "cat": "World",
@@ -33,55 +25,63 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-opens-new-doors-for-north-korean-it-operatives-in-japan-nikkei-probe",
-     "date": "2026-12-30T03:54:45.626907+00:00"
+     "date": "2026-12-30T04:57:35.174202+00:00"
     },
     {
      "cat": "World",
-     "t": "Police condemn antisemitic graffiti sprayed in Newcastle's CBD",
-     "s": "Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.",
+     "t": "BYD takes drivers off-road to stand out in China's crowded car market",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-takes-drivers-off-road-to-stand-out-in-china-s-crowded-car-market",
+     "date": "2026-12-30T04:57:35.173629+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+     "s": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+     "date": "2026-12-30T04:51:27+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Dry lightning starts bushfires in Tasmania's south-west wilderness",
+     "s": "Dry lightning has started at least five fires in Tasmania's remote south-west, prompting the closure of the South Coast Track. Meanwhile, the Three Capes Track in the state's south-east will reopen after a bushfire there was extinguished.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950",
-     "date": "2026-12-30T03:53:50+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330",
+     "date": "2026-12-30T04:50:17+00:00"
     },
     {
      "cat": "World",
-     "t": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-     "s": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+     "t": "Hundreds of Ukraine miners trapped by blackout after Russian strike",
+     "s": "The strike on President Zelensky's hometown leaves the city 'in a complete blackout,' just hours before US-brokered New Year's ceasefire comes into effect.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/30/hundreds-of-ukraine-miners-trapped-by-blackout-after-russian-strike_6816100_4.html",
+     "date": "2026-12-30T04:42:25+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "The honey biscuit's journey from medieval Europe to modern South Australia",
+     "s": "Honey biscuits have found their way into many South Australian family traditions since the recipe was first brought to the state by German migrants.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-30/honey-biscuit-history-german-migrants-south-australia-christmas/107542582",
+     "date": "2026-12-30T04:40:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Princess Kate takes action before William, Harry make ‘regrettable' move",
+     "s": "Princess Kate takes action before William, Harry make ‘regrettable’ move Princess Kate is taking on a mammoth task for 2027 as one crucial event requires the royals to put aside their differences and come together in peace. Prince William and Prince Harry have remained estranged...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697002-princess-kate-takes-action-before-william-harry-make-regrettable-move",
+     "date": "2026-12-30T04:39:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+     "s": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-     "date": "2026-12-30T03:52:15+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Google says cutting-edge AI code stolen in Christmas hack",
-     "s": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T03:43:45+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Ukraine-Russia war latest: Putin’s forces launch airstrikes on Kyiv ahead of New Year ceasefire",
-     "s": "Strikes hit social services building and garage complex as explosions rock capital ahead of 48-hour truce",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-kyiv-strikes-ceasefire-b3109894.html",
-     "date": "2026-12-30T03:43:33+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
-     "s": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres.",
-     "src": "Sky News",
-     "url": "https://news.sky.com/story/homes-evacuated-on-hawaiis-big-island-as-fast-moving-brush-fire-threatens-neighbourhoods-13628563",
-     "date": "2026-12-30T03:35:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-     "s": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "date": "2026-12-30T03:27:58+00:00"
+     "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+     "date": "2026-12-30T04:38:07+00:00"
     },
     {
      "cat": "World",
@@ -89,34 +89,42 @@
      "s": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-     "date": "2026-12-30T03:26:36+00:00"
+     "date": "2026-12-30T04:37:33+00:00"
     },
     {
      "cat": "World",
-     "t": "Oil prices dip despite Gulf tanker attacks",
-     "s": "",
+     "t": "Tanker struck by unknown projectile at Saudi Arabia’s Jizan refinery: UKMTO",
+     "s": "Crew reported safe, with no environmental impact identified at oil processing facility on kingdom’s southwestern Red Sea coast",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190",
+     "date": "2026-12-30T04:34:45+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Death toll from Bangladesh unrest over Hasina rises to 17",
+     "s": "DHAKA: The death toll from violence around ousted Bangladeshi Prime Minister Sheikh Hasina’s failed return from India has risen to at least 17 people, authorities said on Tuesday, with one of the nation’s most feted cricketers among scores arrested. The unrest, which spread across a quarter of Bangladesh’s 64 districts, has raised fears of a wider campaign of reprisals against Hasina supporters in the nation of 170 million people where she tried to return on Monday. After the 79-year-old’s aborted attempt to walk across the border, clashes erupted between Awami League supporters, rival political activists and…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/oil-prices-dip-despite-gulf-tanker-attacks",
-     "date": "2026-12-30T03:24:37+00:00"
+     "url": "https://www.dawn.com/news/2054694/death-toll-from-bangladesh-unrest-over-hasina-rises-to-17",
+     "date": "2026-12-30T04:28:55+00:00"
     },
     {
      "cat": "World",
-     "t": "Saudi civil defence lifts danger warning in Jazan after Houthi threats",
-     "s": "Saudi civil defence authorities said on Wednesday the threat had passed just minutes after issuing an alert against potential danger in ​the southern region of Jazan, which borders Yemen and is ‌home to a Saudi Aramco refinery, amid threats by Yemen’s Houthis against Saudi energy facilities and Red Sea ports. The authorities did not identify the threat or ​say whether any site had been affected. The Jazan refinery has ​capacity to process 400,000 barrels of crude oil per day. ⁠Houthis said late on Tuesday they had attacked energy facilities in the southern ​Saudi regions of Najran and Jazan and an Aramco pumping…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455982/saudi-civil-defence-lifts-danger-warning-in-jazan-after-houthi-threats",
-     "date": "2026-12-30T03:14:40+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Where to catch the fireworks in your city this New Year's Eve",
-     "s": "2026 is over and Australia's 2027 is set to begin with a bang. Here's your guide to where to go, what's on offer and how to get there this New Year's Eve.",
+     "t": "Steve Smith says he is unsure whether this is his last MCG Test",
+     "s": "Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932",
-     "date": "2026-12-30T03:02:07+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678",
+     "date": "2026-12-30T04:27:13+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "سعودی عرب کے ساحل پر آئل ٹینکر نامعلوم پروجیکٹائل کا نشانہ بن گیا: برطانوی ادارہ",
+     "s": "برطانوی میری ٹائم ٹریڈ آپریشنز (یو کے ایم ٹی او) کے مطابق، سعودی عرب کے ساحل کے قریب ایک آئل ٹینکر کو نامعلوم پروجیکٹائل سے نشانہ بنائے جانے کی اطلاع ملی ہے۔ تجارتی بحری جہازوں کی نقل و حرکت کی نگرانی کرنے والے برطانوی ادارے نے منگل کی رات بتایا کہ اسے جنوبی سعودی عرب میں جیزان کی آئل ریفائنری کے قریب ایک واقعے کی اطلاع موصول ہوئی ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T04:58:11.430550+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "حسینہ واجد کی سرحد پر موجودگی، ڈھاکہ کا احتجاج اور دلی کا جواب: ’دروازے بند تھے، مسلح افراد انڈیا کی سرزمین پر پتھر پھینک رہے تھے‘",
@@ -143,6 +151,22 @@
     },
     {
      "cat": "عالمی",
+     "t": "سہیل عدنان اسکاٹش جونیئر اوپن اسکواش چیمپئن شپ کے فائنل میں پہنچ گئے",
+     "s": "فائنل میں سہیل عدنان کا مقابلہ اسکاٹ لینڈ کے سیکنڈ سیڈ کالم اسمتھ سے ہوگا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851760/sohail-adnan-reaches-scottish-junior-open-final-2851760",
+     "date": "2026-12-29T23:42:53+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران معاہدے کے لیے بے چین ہے، ڈیموکریٹس رکاوٹ بن رہے ہیں، ٹرمپ کا دعویٰ",
+     "s": "امریکی صدر نے آبنائے ہرمز میں امریکی بحری ناکہ بندی کو تاریخ کی کامیاب ترین ناکہ بندی قرار دیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851757/trump-claims-iran-is-eager-for-a-deal-blames-democrats-for-blocking-agreement-2851757",
+     "date": "2026-12-29T23:24:49+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "مونا لیزا پینٹنگ کی چوری نے عام کو دنیا کا عظیم شاہکار بنا دیا",
      "s": "ملزم وِنچینزو پیروجا نے اگست1911 میں پیرس کے لوو میوزیم سے فن پارہ چرایا",
      "src": "ایکسپریس اردو",
@@ -156,22 +180,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851751/big-step-in-america-on-the-growing-dangers-of-ai-congress-calls-for-answers-from-the-worlds-major-tech-companies-2851751",
      "date": "2026-12-29T19:52:15+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "روس، مسافر طیارہ لینڈنگ گیئر ٹوٹنے کے باوجود خوفناک حادثے سے بال بال بچ گیا",
-     "s": "طیارے میں 188 مسافر اور عملے کے 6 ارکان سوار تھے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851750/in-russia-a-passenger-plane-narrowly-avoided-a-catastrophic-accident-despite-its-landing-gear-breaking-2851750",
-     "date": "2026-12-29T19:44:18+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ججز کارکردگی، قواعد سازی کیلیے رولز کمیٹی اجلاس 5 جنوری کو طلب",
-     "s": "جسٹس عامر فاروق کی سربراہی میں کمیٹی ججز تقرری رولز 2024 میں ترامیم پر بھی غور کریگی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851745/rules-committee-meeting-convened-on-january-5-to-review-judges-performance-and-formulate-rules-2851745",
-     "date": "2026-12-29T18:20:45+00:00"
     },
     {
      "cat": "عالمی",
@@ -191,14 +199,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "’نوجوانوں کو سیاست کی طرف راغب کرنا چاہتی ہوں‘: زیرِ جامہ میں اپنے فوٹو شوٹ کا دفاع کرنے والی جاپانی سیاستدان",
-     "s": "جاپان کی 33 سالہ سیاستدان کانا شندو کا خیال ہے کہ سیاستدانوں کو اپنی روایتی شناخت سے ہٹ کر بھی لوگوں تک پہنچنے کی کوشش کرنی چاہیے، خصوصاً ان نوجوانوں تک جو سیاسی معاملات میں زیادہ دلچسپی نہیں رکھتے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cxzddny9y24zo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T12:59:27+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "370 سے زائد ٹیسٹ میچوں کی کمنٹری کرنے والے جم میکسویل ریٹائر",
      "s": "آسٹریلیا کے سینیئر کرکٹ کمنٹیٹر جم میکسویل نے 53 سال کے دوران 370 سے زائد ٹیسٹ میچوں میں کمنٹری کرنے کے بعد منگل کو ریٹائرمنٹ کا اعلان کر دیا، جس پر وزیر اعظم انتھونی البانیز نے ان کا شکریہ ادا کرتے ہوئے کہا: ’یادگار لمحات کے لیے شکریہ۔‘ 76 سالہ جم میکسویل، جنہیں کرکٹ کمنٹری کی دنیا کی ایک انتہائی معتبر شخصیت سمجھا جاتا ہے اور جو ’موسم گرما کی آواز‘ کے نام سے مشہور ہیں، اگلے ہفتے سڈنی میں آسٹریلیا اور نیوزی لینڈ کے درمیان چوتھے ٹیسٹ میچ کے بعد اپنے طویل کیریئر کا اختتام کریں گے۔ طویل عرصے سے آسٹریلیا کے قومی نشریاتی ادارے اے بی سی کی کرکٹ کوریج میں مرکزی کردار ادا کرنے والے میکسویل نے کہا کہ یہ ان کی زندگی کا…",
      "src": "انڈپینڈنٹ اردو",
@@ -211,36 +211,46 @@
    "en": [
     {
      "cat": "Pakistan",
-     "t": "Harsh cold drives wildlife into populated areas in Hazara",
-     "s": "MANSEHRA: Wildlife department workers install plastic sheets at the Dodial Peasantry to protect pheasants from the cold.—Dawn MANSEHRA: The harsh cold spell that has gripped Hazara division for the last couple of weeks has compelled wildlife to leave their natural habitats and move into densely populated villages in search of food. “Yes, this is the case as wild animals have been leaving their habitats in search of food amid heavy snowfall and severe cold. They have even attacked and killed herds of goats and sheep in recent days,” Aftab Ahmad, the assistant commissioner of Balakot, told reporters after…",
+     "t": "Pakistan in 2027",
+     "s": "A guard personnel hoists flag at the he mausoleum of Muhammad Ali Jinnah during the Defence Day ceremonies, or Pakistan's Memorial Day, in Karachi, Pakistan September 6, 2020. — Reuters Pakistan is set to enter the new year on Friday, surrounded by challenges that heavily overshadow...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697001-pakistan-in-2027",
+     "date": "2026-12-30T04:48:00+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Heavy snowfall cripples connectivity in Gilgit-Baltistan",
+     "s": "• KKH closed for fourth day in a row, Baltistan Road for sixth • Affected areas face shortages of food, medicines, firewood • Fresh spell of snowfall forecast from Jan 2 to 6 GILGIT: Major roads in Gilgit-Baltistan, including the Karakoram Highway (KKH), Baltistan Road, Ghizer-Shandur Road and link roads to upper areas, remained blocked on Tuesday, while flight operations between GB and other cities also remained suspended. With thousands of people stranded in upper areas, particularly in Astore district, the government decided to take emergency steps to restore roads and provide relief to the affected people.…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054698/harsh-cold-drives-wildlife-into-populated-areas-in-hazara",
-     "date": "2026-12-30T03:54:10+00:00"
+     "url": "https://www.dawn.com/news/2054687/heavy-snowfall-cripples-connectivity-in-gilgit-baltistan",
+     "date": "2026-12-30T04:47:46+00:00"
+    },
+    {
+     "cat": "Health",
+     "t": "‘Sindh’s routine childhood immunisation coverage rises to 75pc’, says health minister",
+     "s": "KARACHI: Sindh Health Minister Dr Azra Pechuho on Tuesday said routine childhood immunisation coverage in the province had reached 75 per cent in 2026 from 44pc in 2024, while the government aimed to increase it to over 90pc next year. Speaking at a press conference, she attributed the improved vaccination coverage to better coordination betw­e­en the Expanded Programme on Imm­u­nisation (EPI) and the Polio Programme. She emphasised that the government alone could not achieve the set targets without parents’ support. Responding to concerns over an increase in cases of measles and associated mortalities, she said…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054646/sindhs-routine-childhood-immunisation-coverage-rises-to-75pc-says-health-minister",
+     "date": "2026-12-30T04:43:08+00:00",
+     "top": "health"
     },
     {
      "cat": "Politics",
-     "t": "Minister meets Bangladesh premier, opposition leader",
-     "s": "DHAKA: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal on Tuesday met Bangladeshi Prime Minister Tarique Rahman and Leader of the Opposition Dr Md Shafiqur Rahman to discuss ways to strengthen bilateral relations and expand cooperation in areas of mutual interest. Minister of State-I for Foreign Affairs Humaiun Kobir, Minister of State-II for Foreign Affairs Shama Obaed and Pakistani High Commissioner Imran Hai­der were also present at the meeting with the premier. Separately, during a meeting with Opposition Leader Dr Md Shafiqur Rahman, both sides discussed matters of mutual…",
+     "t": "Bahria Town’s plea challenging accountability court’s jurisdiction dismissed",
+     "s": "KARACHI: An accountability court has dismissed an application filed by Bahria Town (Pvt) Ltd challenging the court’s territorial jurisdiction to hear a reference filed by the National Account­ability Bureau (NAB) against real estate tycoon Malik Riaz and others over alleged cheating of the public at large and corruption and corrupt practices. According to NAB prosecutor Syed Manzoor Ali Shah, with the chairman’s approval, the watchdog filed a reference in October before the court after allegedly receiving public complaints against the owners, directors and management of Bahria Town. He added that the…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054700/minister-meets-bangladesh-premier-opposition-leader",
-     "date": "2026-12-30T03:47:43+00:00",
+     "url": "https://www.dawn.com/news/2054654/bahria-towns-plea-challenging-accountability-courts-jurisdiction-dismissed",
+     "date": "2026-12-30T04:39:47+00:00",
      "top": "politics"
     },
     {
-     "cat": "Pakistan",
-     "t": "Islamabad serves as ‘mediator of choice’ in major disputes, says Pakistan envoy to US",
-     "s": "",
+     "cat": "Health",
+     "t": "Biker killed by hit-and-run pickup driver at Karachi's Seaview",
+     "s": "KARACHI: A man was killed and two others were injured when a recklessly driven pickup truck hit his motorcycle at Seaview in the wee hours of Tuesday morning, officials said. A traffic police official said the motorcyclists were passing near Kolachi Restaurant at Do Darya on main Abdul Sattar Edhi Avenue at around 2am when a fast-moving Toyota Revo (LU-2662) hit them. As a result, they sustained critical injuries, while a passer-by, Usman Mustafa, 22, was also injured. The injured were taken to the Trauma Centre of the Dr Ruth Pfau Civil Hospital Karachi, where Asif Ali, 27, was pronounced dead, while his friend…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054733/islamabad-serves-as-mediator-of-choice-in-major-disputes-says-pakistan-envoy-to-us",
-     "date": "2026-12-30T03:19:40+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Industry itself to repay relief debt, no other category of consumers to bear burden, says power minister",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054732/industry-itself-to-repay-relief-debt-no-other-category-of-consumers-to-bear-burden-says-power-minister",
-     "date": "2026-12-30T03:07:08+00:00"
+     "url": "https://www.dawn.com/news/2054655/biker-killed-by-hit-and-run-pickup-driver-at-karachis-seaview",
+     "date": "2026-12-30T04:38:01+00:00",
+     "top": "health"
     },
     {
      "cat": "Jobs",
@@ -278,40 +288,47 @@
     },
     {
      "cat": "Pakistan",
+     "t": "Digital wallets disrupted amid cyberattack fear",
+     "s": "Customers report failed transactions and inaccessible accounts",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648060/digital-wallets-disrupted-amid-cyberattack-fear",
+     "date": "2026-12-29T18:41:17+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "JCP to revisit judges' evaluation rules",
+     "s": "Scoring plan sparks debate over independence and tenure",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648061/jcp-to-revisit-judges-evaluation-rules",
+     "date": "2026-12-29T18:41:17+00:00"
+    },
+    {
+     "cat": "Security",
+     "t": "3,801 killed in 2026 terror attacks",
+     "s": "Overall violence in Pakistan increased by more than 11%",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648057/3801-killed-in-2026-terror-attacks",
+     "date": "2026-12-29T17:45:02+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Pakistan",
      "t": "Musadik Malik continues fire at HC Tipu Usman for alleged mishandling of UK trip",
      "s": "Minister accuses UK high commissioner of violating rules of business, dismisses car controversy",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648033/musadik-malik-continues-fire-at-hc-tipu-usman-for-alleged-mishandling-of-uk-trip",
      "date": "2026-12-29T15:18:27+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "Federal ministers bristle at Bilawal’s remarks, say no cabinet member is conspiring against PM Shehbaz",
-     "s": "Tariq Fazal, Azam Nazeer urge PPP leaders to avoid rhetoric, saying key issues should be resolved through consensus",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648020/federal-ministers-bristle-at-bilawals-remarks-say-no-cabinet-member-is-conspiring-against-pm-shehbaz",
-     "date": "2026-12-29T12:47:11+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Health",
-     "t": "Fact check: Viral video of Tariq Jameel praying for Imran's release ahead of Shaukat Khanum Hospital Karachi's inauguration is AI-generated",
-     "s": "Video is AI-generated, visuals of the religious scholar predate inauguration of the hospital by more than two years",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648009/fact-check-viral-video-of-tariq-jameel-praying-for-imrans-release-ahead-of-shaukat-khanum-hospital",
-     "date": "2026-12-29T08:32:12+00:00",
-     "top": "health"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan urges 'utmost restraint, responsibility' in UNSC's emergency meeting on Cuba missile strikes by US",
-     "s": "FO says Pakistan 'closely monitoring' the situation after recent strikes",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647993/fo-says-pakistan-closely-monitoring-situation-after-us-strikes-on-cuba",
-     "date": "2026-12-29T06:33:18+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "پاکستان",
+     "t": "نو سال قبل صوابی سے لاپتہ ہونے والا نوجوان جو افغانستان میں کابل کی سڑک سے ملا",
+     "s": "ابراہیم ان نو برسوں میں کہاں رہے، وہ صوابی سے کابل کیسے پہنچے اور پھر اُن کے ساتھ کیا کچھ ہوا، یہ سوال ابراہیم کے پاکستان پہنچنے کے باوجود اب بھی جواب طلب ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c5lyyn423d7do?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T03:53:10+00:00"
+    },
     {
      "cat": "سیاست",
      "t": "سعودی کابینہ کی جی سی سی اور پاکستان میں آزاد تجارتی معاہدے پر دستخط کی منظوری",
@@ -403,6 +420,14 @@
   "business": {
    "en": [
     {
+     "cat": "Business",
+     "t": "PSX closes marginally higher on value-hunting",
+     "s": "KARACHI: The Paki­stan Stock Exchange (PSX) closed in the green on Tuesday, as value-hunting at attractive valuations helped the benchmark KSE-100 index stage a mild recovery after persistent bearish sentiment stemming from regional and political uncertainties in recent days. Topline Securities Ltd said the index closed in the green, settling at 167,051.29, up 312.01 points, or 0.19 per cent. Although the benchmark touched an intraday low of 166,990.09 and high of 167,884.45, up 1,145.17 points, investors saw profit-taking at higher levels amid relatively low market volumes. Engro Holdings, United Bank, Lucky…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054672/psx-closes-marginally-higher-on-value-hunting",
+     "date": "2026-12-30T04:14:04+00:00"
+    },
+    {
      "cat": "Politics",
      "t": "National Assembly panel proposes 15-year agriculture plan",
      "s": "ISLAMABAD: The National Assembly Standing Committee on National Food Security on Tuesday recommended formulating and implementing a comprehensive, consistent, long-term 15-year ‘National Agriculture Development Plan’ to ensure the sustainable revival, growth, and modernisation of the agricultural sector. The committee meeting, chaired by MNA Syed Hussain Tariq, stressed that agricultural policies and strategies should maintain continuity rather than undergo frequent changes and new experiments every year. The committee underscored the importance of a clearly defined roadmap, supported by specific targets,…",
@@ -410,14 +435,6 @@
      "url": "https://www.dawn.com/news/2054676/national-assembly-panel-proposes-15-year-agriculture-plan",
      "date": "2026-12-30T03:38:19+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Business",
-     "t": "Industrial tariff cut: At whose cost?",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054735/industrial-tariff-cut-at-whose-cost",
-     "date": "2026-12-30T03:32:43+00:00"
     },
     {
      "cat": "Business",
@@ -460,12 +477,13 @@
      "date": "2026-12-30T02:34:33+00:00"
     },
     {
-     "cat": "Business",
-     "t": "Rupee gains 1.4pc vs US dollar in 2026",
-     "s": "KARACHI: The rupee appreciated against the US dollar in 2026, while the Indian currency and the Bangladeshi taka depreciated. It is also important to note that the Dollar Index appreciated by 8.15 per cent in 2026, reflecting the greenback’s strengthening against global currencies. According to data from the Exchange Companies Association of Pakistan, the US dollar traded at Rs280.15 on Jan 1 and weakened to Rs276.10 on Dec 29 against the local currency in the interbank market, reflecting the rupee’s 1.44pc appreciation. Similarly, the greenback traded at Rs281.15 on Jan 1 and fell to Rs277.11 on Dec 29 in the…",
+     "cat": "Politics",
+     "t": "Rightsizing panel directs speedy privatisation",
+     "s": "ISLAMABAD: The Cabinet Com­mit­tee on Rightsizing of the federal government on Tuesday called for expediting the privatisation, merger and winding up of entities operating under the Ministry of Industries and Production. The committee, presided over by Finance Minister Muhammad Aurangzeb, also stressed the need for clearly defined timelines to implement earlier cabinet decisions. An official announcement issued after the meeting also urged the government to withdraw from activities that the private sector could undertake more effectively and to improve the operational efficiency of institutions retained on…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054677/rupee-gains-14pc-vs-us-dollar-in-2026",
-     "date": "2026-12-29T23:30:48+00:00"
+     "url": "https://www.dawn.com/news/2054675/rightsizing-panel-directs-speedy-privatisation",
+     "date": "2026-12-29T23:30:48+00:00",
+     "top": "politics"
     },
     {
      "cat": "Politics",
@@ -665,14 +683,6 @@
    "ur": [
     {
      "cat": "سائنس",
-     "t": "کیوبا پر امریکی حملے بین الاقوامی قوانین کی خلاف ورزی ہیں: سیکریٹری جنرل اقوامِ متحدہ",
-     "s": "سیکریٹری جنرل انتونیو گوتریس کا کہنا تھا کہ اقوامِ متحدہ کا منشور واضح ہے اور یہ کسی بھی ریاست کی علاقائی سالمیت یا سیاسی آزادی کے خلاف طاقت کے استعمال یا اس کی دھمکی دینے کی ممانعت کرتا ہے۔ دوسری جانب اقوامِ متحدہ میں امریکہ کے سفیر مائیک والٹز نے کیوبا پر امریکی حملوں کا دفاع کرتے ہوئے کہا ہے کہ صدر ڈونلڈ ٹرمپ نے امریکی سرزمین کو بڑھتے ہوئے فوجی خطرے سے محفوظ رکھنے کے لیے اپنی ذمہ داری پوری کی۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T03:55:21.216274+00:00"
-    },
-    {
-     "cat": "سائنس",
      "t": "کراچی، سابق ایس ایچ او پاک کالونی کے خلاف سوشل میڈیا مہم کی انکوائری میں کلیئر قرار",
      "s": "فیصل گل کے خلاف کی جانے والی انکوائری میں وائرل آڈیو ایڈٹ شدہ نکلی",
      "src": "ایکسپریس اردو",
@@ -753,38 +763,6 @@
      "url": "https://www.brecorder.com/news/40455930/mdcat-result-manipulation-na-panel-lauds-uhs-action-corrective-measures",
      "date": "2026-12-29T21:16:42+00:00",
      "top": "health"
-    },
-    {
-     "cat": "Education",
-     "t": "NASA Awards Program Analysis, Support Services Contract",
-     "s": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
-     "src": "NASA",
-     "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-     "date": "2026-12-29T21:05:59+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "Dramatic, Colorful Scene in Orion A",
-     "s": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
-     "src": "NASA",
-     "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-     "date": "2026-12-29T15:23:02+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-     "s": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
-     "src": "NASA",
-     "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-     "date": "2026-12-29T05:05:00+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "Counting Down to 2027: Three",
-     "s": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-     "src": "NASA",
-     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-     "date": "2026-12-29T05:00:00+00:00"
     }
    ],
    "ur": [
