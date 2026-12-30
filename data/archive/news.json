@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-30T08:12:50.846103+00:00",
+ "updated": "2026-12-30T09:52:53.302971+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "ASICS offers one-finger-lacing sneaker for easy on, off",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/consumer/asics-offers-one-finger-lacing-sneaker-for-easy-on-off",
+   "date": "2026-12-30T09:52:14.355913+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "دبئی: ایرانی میزائلوں سے متاثر ’دنیا کے محفوظ‘ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا",
+   "s": "’دبئی میں سب کچھ پہلے جیسا ہے، سوائے اس احساس کے کہ یہاں کچھ نہیں ہو سکتا۔۔‘ دبئی کے بعض علاقوں میں ہوٹل کے کمروں اور رہائشی مکانات کے کرایوں میں تقریباً 15 سے 20 فیصد کمی آئی ہے، مگر کیا اب بھی دبئی محفوظ ہے؟",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/ck7vvzl2v0vdo?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-30T09:50:00+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "World",
+   "t": "Why Mongolia’s new 11-year-old spiritual leader could increase tensions with China",
+   "s": "The boy has been recognised as the 10th reincarnation of a figure known as the Jebtsundamba Khutuktu",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/asia/mongolian-buddhist-leader-china-dalai-lama-b3109988.html",
+   "date": "2026-12-30T09:49:25+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "U.N. Security Council members condemn U.S. strikes on Cuba",
+   "s": "International condemnation of the US strikes on Cuba is mounting, with the UN Security Council and world leaders calling for restraint and respect for international law.",
+   "src": "NPR World",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6095401/u-n-security-council-members-condemn-u-s-strikes-on-cuba",
+   "date": "2026-12-30T09:42:33+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Historian shares what Cubans want for the island's future",
+   "s": "NPR's Leila Fadel asks Pulitzer Prize-winning historian Ada Ferrer what Cubans and Cuban Americans want for the island's future.",
+   "src": "NPR World",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6095349/historian-shares-what-cubans-want-for-the-islands-future",
+   "date": "2026-12-30T09:42:29+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Bangladesh launches fresh crackdown after political violence leaves at least 17 dead",
+   "s": "13 members of Awami League and its affiliates, 3 ruling party members and a police officer killed between Dec. 20 and 28",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/bangladesh-launches-fresh-crackdown-after-political-violence-leaves-at-least-17-dead/4175588",
+   "date": "2026-12-30T09:40:10+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Armenia picks French firm to design Trump-backed trade route",
+   "s": "The road and rail link, called the Trump Route for International Peace and Prosperity, aims to open a new trade route between Asia and Europe, bypassing Russia and Iran. The corridor could bolster Washington's influence in the strategically important South Caucasus region.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/30/armenia-picks-french-firm-to-design-trump-backed-trade-route_6816131_4.html",
+   "date": "2026-12-30T09:40:07+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia fires missiles on Kyiv hours before New Year truce",
+   "s": "Ukrainian authorities said one person was killed on Wednesday after Russia sent missiles across Ukraine ahead of a New Year truce.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/30/russia-fires-missiles-on-kyiv-hours-before-new-year-truce_6816130_4.html",
+   "date": "2026-12-30T09:39:49+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Lavrov says Russia sees no sign of US retreat from actions threatening its security interests",
+   "s": "Lavrov calls US Operation Iron Gates ‘reckless attempt’ to interfere by force in Caspian affairs",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/lavrov-says-russia-sees-no-sign-of-us-retreat-from-actions-threatening-its-security-interests/4175581",
+   "date": "2026-12-30T09:34:07+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Tanker hit at Saudi Arabian port",
+   "s": "Yemen’s Houthi rebels say they have attacked energy facilities in Saudi Arabia, while calling for the evacuation of Red Sea ports. The group claims to have targeted the southern regions of Najran and Jazan, as well as an Aramco pumping station east of Yanbu. The announcement follows a report by a British maritime agency that an unidentified projectile struck a tanker at the Aramco Jazan refinery on Wednesday, although its crew were unharmed. Fighting between the Iran-backed Houthis and the Saudi-backed coalition has intensified since the rebels seized strategic positions along Yemen’s Red Sea coast in September.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port",
+   "date": "2026-12-30T09:34:05+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Widespread power cuts as Russia strikes ahead of truce",
+   "s": "Russian overnight attacks have disrupted water and electricity supplies across Ukraine, including in the capital, Kyiv, just ahead of a planned 48-hour New Year truce. The attacks come as Moscow and Kyiv prepare for a prisoner-of-war exchange. France 24's Emanuelle Chaze reports.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce",
+   "date": "2026-12-30T09:31:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM thanks MBS after Saudi cabinet authorises signing of Pakistan-GCC free trade agreement",
+   "s": "Prime Minister Shehbaz Sharif on Wednesday expressed his gratitude to Saudi Crown Prince Mohammed bin Salman and the kingdom’s cabinet for authorising the signing of a proposed free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council (GCC). Saudi Press Agency reported on Tuesday that the cabinet had authorised the industry ministry and the General Authority of Foreign Trade to sign a draft FTA between GCC members and Pakistan. In a post on X, PM Shehbaz described it as “a huge and proud step for our brotherly nations”. “We look forward to signing it soon,” he added. Alhamdolillah! My deepest…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054763/pm-thanks-mbs-after-saudi-cabinet-authorises-signing-of-pakistan-gcc-free-trade-agreement",
+   "date": "2026-12-30T09:31:24+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Energy",
+   "t": "Newly elected FPCCI President S.M. Tanveer pays tribute to the Prime Minister for the historic reduction in industrial electricity tariffs, bringing the rate to Rs 25.20 per unit",
+   "s": "S.M. Tanveer, the newly elected President of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI), has warmly welcomed the historic announcement by Prime Minister Mian Muhammad Shehbaz Sharif to reduce industrial electricity tariffs across the country to Rs 25.20 per unit (approximately 9 US cents), effective from January 2027. He described this as a decisive turning point for Pakistan’s manufacturing sector and the fulfillment of a long-standing, fundamental demand of the country’s apex trade body. It is noteworthy that two days prior, S.M. Tanveer had met with Prime Minister Mian Muhammad…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456015/newly-elected-fpcci-president-sm-tanveer-pays-tribute-to-the-prime-minister-for-the-historic-reduction-in-industrial-electricity-tariffs-bringing-the-rate-to-rs-2520-per-unit",
+   "date": "2026-12-30T08:49:17+00:00",
+   "top": "utility",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "صحت",
+   "t": "شیخوپورہ: ورکشاپ سے ملحقہ عمارت کی چھت گرنے سے چھ اموات",
+   "s": "ایمرجنسی سروسز فراہم کرنے والے ادارے ریسکیو 1122 کے مطابق بدھ کو شیخوپورہ میں واقع میاں انڈسٹریل ورکشاپ سے ملحقہ ورکرز کی رہائشی عمارت کی چھت گرنے سے کم از کم چھ افراد جان سے گئے جبکہ 14 زخمی ہوگئے۔ ڈسٹرکٹ ایمرجنسی افسر شیخوپورہ رانا اعجاز نے انڈپینڈنٹ اردو کو بتایا: ’آج بدھ کی صبح ایک کال موصول ہوئی کہ لاہور روڈ پر واقع میاں انڈسٹریل ورکشاپ میں ورکرز کی رہائشی عمارت کی چھت گری گئی اور عمارت میں موجود کئی مزدور ملبے تلے دب گئے ہیں، لہذا ریسکیو کی ٹیموں نے فوری وہاں پہنچ کر امدادی آپریشن شروع کر دیا۔‘ رانا اعجاز نے واقعے میں چھ اموات اور 14 زخمیوں کی تصدیق کی۔ ان کے مطابق زخمیوں کو طبی امداد کے لیے ہسپتال منتقل…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189433",
+   "date": "2026-12-30T08:49:09+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "Business",
+   "t": "Global economy’s pulse runs through Hormuz, disruption serves no one: Pezeshkian",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/1976395/global-economys-pulse-runs-through-hormuz-disruption-serves-no-one-pezeshkian",
+   "date": "2026-12-30T08:46:53+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Prices",
+   "t": "Gold price drops by Rs5,900 per tola in Pakistan",
+   "s": "Gold prices in Pakistan decreased on Wednesday in line with their loss in the international market. In the local market, gold price per tola reached Rs378,536 after a decline of Rs5,900 during the day. Similarly, 10-gram gold was sold at 324,533 after it decreased by Rs5,058, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). & & & &&&&&&&",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456011/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+   "date": "2026-12-30T08:33:44+00:00",
+   "top": "prices",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "South African rand steady as month-end data trickles in",
+   "s": "JOHANNESBURG: The South African rand held steady in early trade on Wednesday ​as month-end economic data began to ‌trickle in while thin holiday trading kept market activity subdued. The rand last traded at ​17.8999 against the dollar , close to ​its previous close The risk-sensitive currency plunged ⁠to its weakest level of 2026 ​on Monday after US airstrikes on Cuba ​and has remained near that level since The US dollar , meanwhile, hovered near a 22-month high, on ​track for its biggest annual gain ​in more than a decade, buoyed by safe-haven demand South ‌Africa’s ⁠National Treasury is due to release November…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456009/south-african-rand-steady-as-month-end-data-trickles-in",
+   "date": "2026-12-30T08:23:17+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "India asks banks to 'simulate cyberattacks' as AI-powered threats mount",
+   "s": "A Reserve Bank of India logo is seen inside its headquarters in Mumbai, India, April 6, 2023.— ReutersBanks asked to simulate more than two dozen cyberattack scenarios.Exercises cover payment infrastructure, customer credentials.AI advances heighten cybersecurity risks for financial...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697022-india-asks-banks-to-simulate-cyberattacks-as-ai-powered-threats-mount",
+   "date": "2026-12-30T08:13:03+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Japanese paper industry fears steel sector's fate as China imports surge",
@@ -750,6 +934,17 @@
    "lang": "en"
   },
   {
+   "cat": "سیاست",
+   "t": "آزاد تجارتی معاہدے پر دستخط کی منظوری، وزیراعظم کا سعودی ولی عہد سے اظہار تشکر",
+   "s": "پاکستان اور سعودی عرب سمیت برادر ممالک کے لیے یہ ایک بڑا اور قابلِ فخر سنگِ میل ہے، شہباز شریف",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851808/pm-thanks-saudi-crown-prince-for-approving-signing-of-free-trade-agreement-with-gcc-countries-2851808",
+   "date": "2026-12-30T04:38:19+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Health",
    "t": "Biker killed by hit-and-run pickup driver at Karachi's Seaview",
    "s": "KARACHI: A man was killed and two others were injured when a recklessly driven pickup truck hit his motorcycle at Seaview in the wee hours of Tuesday morning, officials said. A traffic police official said the motorcyclists were passing near Kolachi Restaurant at Do Darya on main Abdul Sattar Edhi Avenue at around 2am when a fast-moving Toyota Revo (LU-2662) hit them. As a result, they sustained critical injuries, while a passer-by, Usman Mustafa, 22, was also injured. The injured were taken to the Trauma Centre of the Dr Ruth Pfau Civil Hospital Karachi, where Asif Ali, 27, was pronounced dead, while his friend…",
@@ -789,6 +984,17 @@
    "date": "2026-12-30T04:27:13+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "سیاست",
+   "t": "سندھ ہائیکورٹ کے آئینی بینچ کا غیر قانونی تعمیرات کیخلاف کیسز میں بڑا فیصلہ",
+   "s": "غیر قانونی تعمیرات کے خلاف کارروائی کے لیے مجاز اتھارٹی سندھ بلڈنگ کنٹرول اتھارٹی ہے، عدالت",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851807/sindh-high-courts-constitutional-bench-issues-major-ruling-in-cases-against-illegal-constructions-2851807",
+   "date": "2026-12-30T04:18:43+00:00",
+   "top": "politics",
+   "sec": "science",
+   "lang": "ur"
   },
   {
    "cat": "Business",
@@ -859,6 +1065,16 @@
    "date": "2026-12-30T03:52:15+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "کیا کیٹی پیری اور جسٹن ٹروڈو جلد منگنی کرنے والے ہیں؟",
+   "s": "کیٹی پیری اور جسٹن ٹروڈو کی جانب سے تاحال منگنی کا باضابطہ اعلان نہیں کیا گیا۔",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851806/are-katy-perry-and-justin-trudeau-going-to-get-engaged-soon-2851806",
+   "date": "2026-12-30T03:52:06+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Politics",
@@ -934,6 +1150,17 @@
    "lang": "en"
   },
   {
+   "cat": "Prices",
+   "t": "PSX erases early gains as buying momentum weakens amid falling oil prices",
+   "s": "Trading volume stands at 35.08 million shares, while the traded value amounts to Rs3.09 billion",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648118/psx-erases-early-gains-as-buying-momentum-weakens-amid-falling-oil-prices",
+   "date": "2026-12-30T03:25:31+00:00",
+   "top": "prices",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
    "cat": "World",
    "t": "Oil prices dip despite Gulf tanker attacks",
    "s": "",
@@ -994,6 +1221,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "بھارت سے 25 سال قبل شادی کرکے پاکستان آنے والی خاتون کو ہراساں کرنے پر 3 ملزمان گرفتار",
+   "s": "شوہر کے انتقال کے بعد سسرالی رشتہ دار گھر سے بے دخل کرنے کے لیے ہراساں کر رہے ہیں، متاثرہ خاتون",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851804/three-arrested-for-harassing-woman-who-moved-to-pakistan-from-india-25-years-ago-after-marriage-2851804",
+   "date": "2026-12-30T03:15:40+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "پانی",
    "t": "بلوچستان کے ماہی گیروں کا مسئلہ صرف سیاسی یا صوبائی نہیں",
    "s": "گوادر میں جب ٹرالرنگ کی بات آتی ہے تو عموماً اس کے ماحولیاتی اور طویل المدتی معاشی نقصانات کم ہی توجہ کا مرکز بنتے ہیں۔ سمندر کے قدرتی ماحولیاتی توازن اور درجۂ حرارت میں خلل پڑنے کے اثرات صرف موجودہ ماہی گیروں تک محدود نہیں رہیں گے بلکہ آنے والی نسلوں کے لیے خدشہ ہے کہ یہ جگہ محض ایک تفریحی مقام بن کر رہ جائے۔ حالیہ دنوں میں گوادر کے ماہی گیروں کے حوالے سے سوشل میڈیا پر ایک بحث کا آغاز ہوا ہے، جس میں دیکھا گیا ہے کہ بلوچستان کے وزیر ماہی گیری مولانا ہدایت الرحمٰن نے کراچی سے آنے والے ماہی گیروں کو ’غیر قانونی طور پر صوبے کے سمندری پانیوں میں ٹرالرنگ سے روکا‘ جس کے بعد ان اور کراچی کے ماہی گیروں کے سربراہ کے…",
@@ -1023,6 +1260,16 @@
    "date": "2026-12-30T03:10:22+00:00",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "میلبورن ٹیسٹ ڈرا ہونے سے ورلڈ ٹیسٹ چیمپئن شپ فائنل کی دوڑ مزید دلچسپ",
+   "s": "بارش کے باعث میچ ڈرا ہونے سے آسٹریلیا اور نیوزی لینڈ کو 4، 4 پوائنٹس مل گئے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851803/rain-impacts-new-zealand-wtc-final-race-2851803",
+   "date": "2026-12-30T03:08:14+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Science",
@@ -1114,6 +1361,16 @@
    "date": "2026-12-30T02:52:14+00:00",
    "top": "politics",
    "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Oil falls more than 1% as investors shrug off recent attacks",
+   "s": "Brent crude futures fall $1.22, or 1.4%, to $88.15 a barrel",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648112/oil-falls-more-than-1-as-investors-shrug-off-recent-attacks",
+   "date": "2026-12-30T02:49:29+00:00",
+   "sec": "business",
    "lang": "en"
   },
   {
