@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-30T21:42:56.957718+00:00",
+ "updated": "2026-12-30T22:43:10.474376+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Wild video reveals trail of destruction after 80-year-old crashes SUV through Hobby Lobby",
+   "s": "Police released social media footage showing the white vehicle lodged in an aisle filled with hats, backpacks and craft supplies",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/hobby-lobby-suv-crash-video-colorado-b3110393.html",
+   "date": "2026-12-30T22:42:01+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Judge opens door for Trump-packed panel to push through his DC projects in NYE meeting",
+   "s": "Trump-packed panel is set to vote on several projects, including a Lincoln Memorial promenade and a revamp of a DC golf course",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-dc-projects-new-years-eve-meeting-b3110392.html",
+   "date": "2026-12-30T22:34:50+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Is Kit Harington envious of Robert Pattinson?",
+   "s": "Is Kit Harington envious of Robert Pattinson? Robert Pattinson may be heading toward another career-defining role as James Bond, but a new report claims his success is creating an uncomfortable comparison for fellow Brit Kit Harington. According to Rob Shuter, the Game of Thrones...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697130-is-kit-harington-envious-of-robert-pattinson",
+   "date": "2026-12-30T22:31:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Cuba ready for constructive relations with US based on mutual respect: Envoy",
+   "s": "Havana’s UN envoy rejects allegations that Cuba posed a military threat to its northern neighbor",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/cuba-ready-for-constructive-relations-with-us-based-on-mutual-respect-envoy/4176332",
+   "date": "2026-12-30T22:16:13+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Musk disputes report on SpaceX's covert use of Claude to train Grok",
+   "s": "SpaceX CEO downplays significance of Anthropic coding examples, says he suspended access to AI company's models over data ownership dispute",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/musk-disputes-report-on-spacexs-covert-use-of-claude-to-train-grok/4176331",
+   "date": "2026-12-30T22:16:07+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UNIFIL concludes mandate in Lebanon, begins one-year withdrawal process",
+   "s": "'Since its establishment in 1978, UNIFIL has helped advance peace and stability in Lebanon,' UN says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
+   "date": "2026-12-30T22:14:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Powerful winter storm unleashes floods across northern California",
+   "s": "A powerful winter storm flooded northern California towns, stranding cars, damaging businesses and prompting warnings of more floods and mudslides.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/30/powerful-winter-storm-unleashes-floods-across-northern-california",
+   "date": "2026-12-30T22:12:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Consumers urged to check credit scores after Equifax breach",
+   "s": "Consumers are advised to be vigilant to fraud attempts after Equifax confirmed an unauthorised third party had accessed some credit files.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+   "date": "2026-12-30T22:12:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Trump admin sues California over ‘No Kings’ state laws that restrict ICE",
@@ -613,6 +693,16 @@
    "date": "2026-12-30T17:31:50+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "2027 چیف جسٹس پاکستان یحییٰ آفریدی کی ریٹائرمنٹ کا سال",
+   "s": "نئی آئینی ترمیم کے مطابق ان کی 3 سال مقرر ، وہ 25 اکتوبر2027 کو مکمل ہو جائیگی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851885/2027-is-the-year-of-retirement-of-chief-justice-of-pakistan-yahya-afridi-2851885",
+   "date": "2026-12-30T17:20:50+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "Security",
