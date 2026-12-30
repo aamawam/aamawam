@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-29T23:39:21.576419+00:00",
+ "updated": "2026-12-30T00:59:37.061433+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Japan tech's corporate gender balance trails South Korea and Taiwan",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/spotlight/gender/japan-tech-s-corporate-gender-balance-trails-south-korea-and-taiwan",
-     "date": "2026-12-29T23:38:42.694398+00:00"
-    },
     {
      "cat": "World",
      "t": "Taiwan's Europe diplomacy faces test as Lithuania ties sour",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-europe-diplomacy-faces-test-as-lithuania-ties-sour",
-     "date": "2026-12-29T23:38:42.693922+00:00"
+     "date": "2026-12-30T00:58:55.740665+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/china-debt-crunch/china-vanke-shares-hit-record-low-on-1.9bn-debt-restructuring-plan",
-     "date": "2026-12-29T23:38:42.693391+00:00"
+     "date": "2026-12-30T00:58:55.740088+00:00"
     },
     {
      "cat": "World",
@@ -33,23 +25,31 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/berkshire-backed-mitsui-bets-on-asia-healthcare-and-nutrition-needs",
-     "date": "2026-12-29T23:38:42.692867+00:00"
+     "date": "2026-12-30T00:58:55.739532+00:00"
     },
     {
      "cat": "World",
-     "t": "Côte d'Ivoire sends troops to fight gangs in Haiti",
-     "s": "The West African country is joining the international Gang Suppression Force in Haiti. The first troops, due to arrive on December 29, will be tasked with 'securing' the country alongside soldiers deployed since April.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/le-monde-africa/article/2026/12/30/cote-d-ivoire-sends-troops-to-fight-gangs-in-haiti_6815932_124.html",
-     "date": "2026-12-29T23:31:05+00:00"
+     "t": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents",
+     "date": "2026-12-30T00:58:55.738976+00:00"
     },
     {
      "cat": "World",
-     "t": "UK government refuses to back Trump’s Cuba strikes as international backlash grows",
-     "s": "Andy Burnham says Britain has not seen evidence attacks are justified by international law",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/uk/politics/cuba-miliband-burnham-trump-uk-b3109499.html",
-     "date": "2026-12-29T23:29:41+00:00"
+     "t": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
+     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "date": "2026-12-30T00:56:24+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+     "s": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+     "date": "2026-12-30T00:45:12+00:00"
     },
     {
      "cat": "World",
@@ -57,66 +57,74 @@
      "s": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-     "date": "2026-12-29T23:29:24+00:00"
+     "date": "2026-12-30T00:24:26+00:00"
     },
     {
      "cat": "World",
-     "t": "Pentagon report warns of China's expanding military capabilities, increasing pressure around Taiwan",
-     "s": "Beijing’s military modernization closely tied to broader national strategy of achieving 'great rejuvenation of the Chinese nation' by 2049, report says",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/pentagon-report-warns-of-chinas-expanding-military-capabilities-increasing-pressure-around-taiwan/4175153",
-     "date": "2026-12-29T23:28:02+00:00"
+     "t": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+     "s": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+     "date": "2026-12-30T00:20:30+00:00"
     },
     {
      "cat": "World",
-     "t": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-     "s": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-     "date": "2026-12-29T23:24:49+00:00"
+     "t": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+     "s": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuban regime.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+     "date": "2026-12-30T00:17:50+00:00"
     },
     {
      "cat": "World",
-     "t": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-     "s": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-     "date": "2026-12-29T23:23:27+00:00"
+     "t": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
+     "s": "The United Nations held an emergency meeting on Tuesday at the request of Cuba, Russia and China. It was in response to the U.S. bombing of military targets in the Port of Havana. Ed O'Keefe has more details.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
+     "date": "2026-12-30T00:14:24+00:00"
     },
     {
      "cat": "World",
-     "t": "US-Cuba strikes latest: Trump ‘damn right’ to strike Cuba, US insists as Russia and China condemn action",
-     "s": "The American justification found little sympathy among close allies during an emergency UN meeting",
+     "t": "In Israel, new government's military ambitions clash with budgetary constraints",
+     "s": "After three years of war, the new government plans to further increase military spending, while honoring financial commitments to its coalition partners. Passing the budget, on which the government's survival depends, looks set to be perilous.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/30/in-israel-new-government-s-military-ambitions-clash-with-budgetary-constraints_6815965_4.html",
+     "date": "2026-12-30T00:09:15+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "France sets up new police unit to intercept migrant boats launching from remote beaches",
+     "s": "The move comes as Channel crossings fall to their lowest annual total in six years, with 25,636 migrants arriving in the UK so far in 2026",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
-     "date": "2026-12-29T23:22:09+00:00"
+     "url": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html",
+     "date": "2026-12-30T00:01:21+00:00"
     },
     {
      "cat": "World",
-     "t": "Iran condemns South Korea’s expansion of naval operations near Strait of Hormuz",
-     "s": "Foreign Ministry spokesman says Seoul will be held responsible for consequences of its ‘shortsighted decision’",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-condemns-south-korea-s-expansion-of-naval-operations-near-strait-of-hormuz/4175150",
-     "date": "2026-12-29T23:13:44+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Palestinian-American father held in Israel’s Ofer prison without charge",
-     "s": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
+     "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+     "s": "Border residents weigh security concerns against family ties and livelihoods.",
      "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-     "date": "2026-12-29T23:12:08+00:00"
+     "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+     "date": "2026-12-30T00:01:08+00:00"
     },
     {
      "cat": "World",
-     "t": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar-a-Lago",
-     "s": "Experts and lawmakers familiar with U.S. intelligence have cast doubt on that supposed national security threat",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
-     "date": "2026-12-29T23:08:28+00:00"
+     "t": "US senator urges major tech executives to testify on potential risks of AI",
+     "s": "Bernie Sanders says hearing would examine impact of increasingly powerful AI systems on jobs, children's mental health, privacy and retirement benefits",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/us-senator-urges-major-tech-executives-to-testify-on-potential-risks-of-ai/4175155",
+     "date": "2026-12-30T00:00:35+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "روس، مسافر طیارہ لینڈنگ گیئر ٹوٹنے کے باوجود خوفناک حادثے سے بال بال بچ گیا",
+     "s": "طیارے میں 188 مسافر اور عملے کے 6 ارکان سوار تھے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851750/in-russia-a-passenger-plane-narrowly-avoided-a-catastrophic-accident-despite-its-landing-gear-breaking-2851750",
+     "date": "2026-12-29T19:44:18+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "ججز کارکردگی، قواعد سازی کیلیے رولز کمیٹی اجلاس 5 جنوری کو طلب",
@@ -140,14 +148,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851738/awwaleen-tarjeeh-2851738",
      "date": "2026-12-29T15:59:39+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "عورتوں کے نام",
-     "s": "میرا خیال ہے کہ انسان کو زندگی میں روٹی، خواب اور محبت کے ساتھ اعتراف کی بھی ضرورت ہوتی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851737/aurtton-ke-naam-2851737",
-     "date": "2026-12-29T15:59:38+00:00"
     },
     {
      "cat": "عالمی",
@@ -316,6 +316,14 @@
    "ur": [
     {
      "cat": "پاکستان",
+     "t": "شادی کے لیے کراچی آنے والی برطانوی خاتون ایئرپورٹ پر پھنس گئیں، وجہ کیا بنی؟",
+     "s": "برطانوی خاتون کی کراچی میں ایک پاکستانی نوجوان سے آج شادی طے تھی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851748/a-british-woman-arriving-in-karachi-for-a-wedding-got-stuck-at-the-airportwhat-was-the-reason-2851748",
+     "date": "2026-12-29T18:46:02+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "کراچی، رواں ماہ 31 شہری نامعلوم سمت سے آئی گولیاں لگنے سے زخمی",
      "s": "پولیس شہر میں اسلحے کے غیر قانونی اور بے دریغ استعمال کو روکنے میں ناکام",
      "src": "ایکسپریس اردو",
@@ -346,14 +354,6 @@
      "url": "https://www.express.pk/story/2851728/this-is-an-important-step-forward-for-pakistan-2851728",
      "date": "2026-12-29T13:33:26+00:00",
      "top": "invest"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "اردو بولنے والے پیپلزپارٹی سے محبت نہیں کرتے، ترجمان سندھ حکومت سعدیہ جاوید",
-     "s": "آپ کہہ سکتے ہیں اردو بولنے پر پیپلزپارٹی سے نفرت کرتے ہیں، والدہ مسلم لیگ میں تھیں، پاور کاسٹ میں گفتگو",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851727/urdu-speaking-do-not-like-ppp-sadia-javed-2851727",
-     "date": "2026-12-29T13:27:18+00:00"
     },
     {
      "cat": "سلامتی",
@@ -515,6 +515,14 @@
    "ur": [
     {
      "cat": "کاروبار",
+     "t": "کراچی، بولٹن مارکیٹ کے قریب دکانوں میں آتشزدگی، فائر بریگیڈ نے آگ پر قابو پالیا",
+     "s": "آتشزدگی کے باعث ہونے والے نقصانات کی تفصیلات تاحال سامنے نہیں آسکیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851747/fire-breaks-out-in-shops-near-bolton-market-in-karachi-fire-brigade-brings-the-fire-under-control-2851747",
+     "date": "2026-12-29T18:33:29+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "لیبارٹری ٹیسٹوں کی قیمتوں میں اضافے سے مریضوں کو مشکلات",
      "s": "چھوٹی لیبارٹریوں کی رپورٹیں مشکوک، پرائیویٹ لیبارٹریوں پر چیک اینڈ بیلنس نہیں",
      "src": "ایکسپریس اردو",
@@ -529,28 +537,19 @@
      "url": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-29T16:43:43+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "پاکستان کے بینکس اور ڈیجیٹل مالیاتی اداروں پر سائبر حملوں کا انکشاف",
-     "s": "منگل کو چند پاکستانی بینکس کو ہیکرز نے نشانہ بنانے کی کوشش کی جبکہ 1 مائیکرو فنانس ادارے نے صارفین کیلیے سروسز عارضی معطل بھی کیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851726/cyber-attacks-on-pakistani-banks-and-digital-financial-institutions-revealed-2851726",
-     "date": "2026-12-29T13:11:44+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "‏ بجلی کے بلوں میں شامل بھاری ٹیکسز ختم کرکے صرف اصل قیمت وصول کی جائے، حافظ نعیم الرحمان",
-     "s": "بجلی کی قیمت میں کمی کا اعلان خوش آئند ہےمگرگھریلو اور کمرشل صارفین کے لیے بھی قیمت میں کمی کی جائیں، امیرجماعت اسلامی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851723/heavy-taxes-in-electricity-bills-should-be-abolished-and-only-actual-cost-charged-hafiz-naeemur-rehman-2851723",
-     "date": "2026-12-29T12:59:07+00:00"
     }
    ]
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "New AI method turns rock scans into 3D models with less manual work",
+     "s": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+     "date": "2026-12-29T23:40:04+00:00"
+    },
     {
      "cat": "Science",
      "t": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
@@ -642,14 +641,6 @@
     },
     {
      "cat": "Science",
-     "t": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
-     "s": "A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
-     "date": "2026-12-29T17:00:03+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
      "s": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
      "src": "Ars Technica",
@@ -672,7 +663,15 @@
      "s": "سیکریٹری جنرل انتونیو گوتریس کا کہنا تھا کہ اقوامِ متحدہ کا منشور واضح ہے اور یہ کسی بھی ریاست کی علاقائی سالمیت یا سیاسی آزادی کے خلاف طاقت کے استعمال یا اس کی دھمکی دینے کی ممانعت کرتا ہے۔ دوسری جانب اقوامِ متحدہ میں امریکہ کے سفیر مائیک والٹز نے کیوبا پر امریکی حملوں کا دفاع کرتے ہوئے کہا ہے کہ صدر ڈونلڈ ٹرمپ نے امریکی سرزمین کو بڑھتے ہوئے فوجی خطرے سے محفوظ رکھنے کے لیے اپنی ذمہ داری پوری کی۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cwx2251l0yr4t?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-29T23:39:18.842038+00:00"
+     "date": "2026-12-30T00:59:33.818094+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "کراچی، سابق ایس ایچ او پاک کالونی کے خلاف سوشل میڈیا مہم کی انکوائری میں کلیئر قرار",
+     "s": "فیصل گل کے خلاف کی جانے والی انکوائری میں وائرل آڈیو ایڈٹ شدہ نکلی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851749/karachi-former-sho-pak-colony-cleared-in-inquiry-into-social-media-campaign-against-him-2851749",
+     "date": "2026-12-29T19:12:25+00:00"
     },
     {
      "cat": "سائنس",

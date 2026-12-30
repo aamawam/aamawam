@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-29T23:39:21.559034+00:00",
+ "updated": "2026-12-30T00:59:37.043238+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Thailand eyes temporary Ramadan truce with Malay-Muslim insurgents",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/thailand-eyes-temporary-ramadan-truce-with-malay-muslim-insurgents",
+   "date": "2026-12-30T00:58:55.738976+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "s": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+   "date": "2026-12-30T00:45:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fidel Castro's daughter says Cuba's government needs to be \"pushed out\"",
+   "s": "In a broadcast exclusive, Alina Fernandez told CBS News she thinks this is the closest Cuba has been to freedom in 67 years, when her father rose to power.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+   "date": "2026-12-30T00:20:30+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+   "s": "Alina Fernández, the estranged daughter of Fidel Castro, the late Cuban revolutionary-turned-dictator, shared her message of hope with Cristian Benavides. She also warned not to underestimate the Cuban regime.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+   "date": "2026-12-30T00:17:50+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
+   "s": "The United Nations held an emergency meeting on Tuesday at the request of Cuba, Russia and China. It was in response to the U.S. bombing of military targets in the Port of Havana. Ed O'Keefe has more details.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
+   "date": "2026-12-30T00:14:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "In Israel, new government's military ambitions clash with budgetary constraints",
+   "s": "After three years of war, the new government plans to further increase military spending, while honoring financial commitments to its coalition partners. Passing the budget, on which the government's survival depends, looks set to be perilous.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/international/article/2026/12/30/in-israel-new-government-s-military-ambitions-clash-with-budgetary-constraints_6815965_4.html",
+   "date": "2026-12-30T00:09:15+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "France sets up new police unit to intercept migrant boats launching from remote beaches",
+   "s": "The move comes as Channel crossings fall to their lowest annual total in six years, with 25,636 migrants arriving in the UK so far in 2026",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/uk/politics/france-migrant-taxi-boats-police-unit-b3109724.html",
+   "date": "2026-12-30T00:01:21+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+   "s": "Border residents weigh security concerns against family ties and livelihoods.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+   "date": "2026-12-30T00:01:08+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US senator urges major tech executives to testify on potential risks of AI",
+   "s": "Bernie Sanders says hearing would examine impact of increasingly powerful AI systems on jobs, children's mental health, privacy and retirement benefits",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/us-senator-urges-major-tech-executives-to-testify-on-potential-risks-of-ai/4175155",
+   "date": "2026-12-30T00:00:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "New AI method turns rock scans into 3D models with less manual work",
+   "s": "Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by about a factor of four.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+   "date": "2026-12-29T23:40:04+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Côte d'Ivoire sends troops to fight gangs in Haiti",
@@ -658,6 +758,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "روس، مسافر طیارہ لینڈنگ گیئر ٹوٹنے کے باوجود خوفناک حادثے سے بال بال بچ گیا",
+   "s": "طیارے میں 188 مسافر اور عملے کے 6 ارکان سوار تھے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851750/in-russia-a-passenger-plane-narrowly-avoided-a-catastrophic-accident-despite-its-landing-gear-breaking-2851750",
+   "date": "2026-12-29T19:44:18+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Business",
    "t": "Banks cyberattack reports: State minister says deposits secure, govt 'working' on issue",
    "s": "State Minister for Finance Bilal Azhar Kayani on Tuesday said the government was “working” on reports of cyberattacks against some banking services, assuring the public that their deposits were secure. His remarks followed reports that many digital banking services, including the digital wallets Easypaisa and JazzCash, faced disruptions for unknown reasons, inconveniencing customers. Easypaisa Digital Bank said its application was temporarily unavailable due to system maintenance, while JazzCash, in response to BBC Urdu , denied facing any cyberattack. Asked about the reports of cyberattacks and disruption to…",
@@ -717,6 +827,16 @@
    "top": "politics",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "سائنس",
+   "t": "کراچی، سابق ایس ایچ او پاک کالونی کے خلاف سوشل میڈیا مہم کی انکوائری میں کلیئر قرار",
+   "s": "فیصل گل کے خلاف کی جانے والی انکوائری میں وائرل آڈیو ایڈٹ شدہ نکلی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851749/karachi-former-sho-pak-colony-cleared-in-inquiry-into-social-media-campaign-against-him-2851749",
+   "date": "2026-12-29T19:12:25+00:00",
+   "sec": "science",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -779,6 +899,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "شادی کے لیے کراچی آنے والی برطانوی خاتون ایئرپورٹ پر پھنس گئیں، وجہ کیا بنی؟",
+   "s": "برطانوی خاتون کی کراچی میں ایک پاکستانی نوجوان سے آج شادی طے تھی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851748/a-british-woman-arriving-in-karachi-for-a-wedding-got-stuck-at-the-airportwhat-was-the-reason-2851748",
+   "date": "2026-12-29T18:46:02+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Who ruled Hollywood in 2026 and who struggled to stay on top?",
    "s": "Who ruled Hollywood in 2026 and who struggled to stay on top? Hollywood has seen many of ups and downs in 2026. While some stars had an amazing year with successful films, awards and exciting new projects, others faced criticism and struggled to keep their fans happy. The cast...",
@@ -817,6 +947,16 @@
    "date": "2026-12-29T18:40:01+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "کراچی، بولٹن مارکیٹ کے قریب دکانوں میں آتشزدگی، فائر بریگیڈ نے آگ پر قابو پالیا",
+   "s": "آتشزدگی کے باعث ہونے والے نقصانات کی تفصیلات تاحال سامنے نہیں آسکیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851747/fire-breaks-out-in-shops-near-bolton-market-in-karachi-fire-brigade-brings-the-fire-under-control-2851747",
+   "date": "2026-12-29T18:33:29+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "Fuel",
