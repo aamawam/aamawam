@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-30T23:39:35.909283+00:00",
+ "updated": "2026-12-31T00:57:46.080967+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "India extends free e-visas to all visitors from ASEAN countries",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/travel-leisure/india-extends-free-e-visas-to-all-visitors-from-asean-countries",
-     "date": "2026-12-30T23:38:58.665730+00:00"
-    },
     {
      "cat": "World",
      "t": "ICJ's genocide ruling pushes Myanmar away from return to ASEAN",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
-     "date": "2026-12-30T23:38:58.665286+00:00"
+     "date": "2026-12-31T00:57:06.601530+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading",
-     "date": "2026-12-30T23:38:58.664787+00:00"
+     "date": "2026-12-31T00:57:06.600912+00:00"
     },
     {
      "cat": "World",
@@ -33,15 +25,47 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
-     "date": "2026-12-30T23:38:58.664358+00:00"
+     "date": "2026-12-31T00:57:06.600419+00:00"
     },
     {
      "cat": "World",
-     "t": "Man dies after being pulled from water at Merimbula beach",
-     "s": "Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man was pulled unconscious from the water.",
+     "t": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
+     "date": "2026-12-31T00:57:06.599865+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
+     "s": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+     "date": "2026-12-31T00:56:20+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+     "date": "2026-12-31T00:55:08+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Organisers halt Rose Parade as California pummelled by relentless storm",
+     "s": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T00:51:48+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Youths post video on social media of allegedly stolen car being rolled",
+     "s": "At least 11 cars have been stolen across the Top End in the past week, with one man \"gutted\" his prized ute was rolled and destroyed.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940",
-     "date": "2026-12-30T23:36:01+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994",
+     "date": "2026-12-31T00:49:08+00:00"
     },
     {
      "cat": "World",
@@ -49,71 +73,47 @@
      "s": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-     "date": "2026-12-30T23:34:30+00:00"
+     "date": "2026-12-31T00:44:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Arsenal extend lead at top as Man United ease relegation fears in Premier Leageu",
-     "s": "Liverpool come from 2 goals down to win 5-2 against 10-man Aston Villa, Chelsea secure 4-0 victory at Ipswich",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/sports/arsenal-extend-lead-at-top-as-man-united-ease-relegation-fears-in-premier-leageu/4176345",
-     "date": "2026-12-30T23:22:03+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "UN chief condemns escalating violence in Mozambique after deadly attacks",
-     "s": "Antonio Guterres calls on all parties to respect international human rights law, per statement",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/un-chief-condemns-escalating-violence-in-mozambique-after-deadly-attacks/4176343",
-     "date": "2026-12-30T23:15:32+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Leverkusen building collapse: crews clear debris after eight killed",
-     "s": "Emergency workers remove debris from a collapsed apartment building where eight people were killed in Leverkusen, Germany, on 30 December 2026.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/video/2026/12/31/leverkusen-building-collapse-crews-clear-debris-after-eight-killed",
-     "date": "2026-12-30T23:14:59+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-     "s": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+     "t": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+     "s": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-     "date": "2026-12-30T23:13:14+00:00"
+     "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
+     "date": "2026-12-31T00:40:17+00:00"
     },
     {
      "cat": "World",
-     "t": "Cuban dissidents and human rights groups say government is cracking down",
-     "s": "Cuba's President says his country would not \"kneel before the empire,\" while President Trump says the U.S. is not done with with Cuba and the communist nation will \"be free soon.\"",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down",
-     "date": "2026-12-30T23:11:23+00:00"
+     "t": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
+     "s": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
+     "date": "2026-12-31T00:36:15+00:00"
     },
     {
      "cat": "World",
-     "t": "Millions of Brazilians swelter under suffocating heatwave",
-     "s": "Temperatures between 5°C and 7°C above seasonal averages are expected to persist until January 7. The phenomenon, caused by an atmospheric blockage, is being amplified by climate change and the El Niño weather pattern.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/environment/article/2026/12/31/millions-of-brazilians-swelter-under-suffocating-heatwave_6816724_114.html",
-     "date": "2026-12-30T23:00:07+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Unpacking the social media food trends of 2026",
-     "s": "The food trends that won over algorithms in the past 12 months.",
+     "t": "How an internal meeting about Gucci's 'tough time' made things much worse",
+     "s": "Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230",
-     "date": "2026-12-30T23:00:00+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082",
+     "date": "2026-12-31T00:32:51+00:00"
     },
     {
      "cat": "World",
-     "t": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-     "s": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+     "t": "California hit with record breaking storm, impacting millions",
+     "s": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
      "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-     "date": "2026-12-30T22:46:57+00:00"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+     "date": "2026-12-31T00:30:02+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+     "s": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+     "date": "2026-12-31T00:24:13+00:00"
     }
    ],
    "ur": [
@@ -314,7 +314,33 @@
      "s": "پاکستان کے دفتر خارجہ کے ترجمان نے ایک بیان میں کہا کہ ’ہم اس بات پر پختہ یقین رکھتے ہیں کہ کسی بھی ملک کی سرزمین دوسرے خودمختار ملک کو غیر مستحکم کرنے کی سرگرمیوں کے لیے استعمال نہیں ہونی چاہیے۔‘ ترجمان نے مزید کہا کہ پاکستان بنگلہ دیش کے عوام کی امن، خوشحالی اور علاقائی استحکام کی خواہشات کی حمایت کرتا ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T23:39:33.970465+00:00"
+     "date": "2026-12-31T00:57:43.339181+00:00"
+    },
+    {
+     "cat": "توانائی",
+     "t": "اسلام آباد ہائیکورٹ بار میں آتشزدگی، آج بجلی بند رکھنے کا ہنگامی نوٹس جاری",
+     "s": "عمارت کی دوسری منزل پر واقع الیکٹریکل روم میں آگ لگی، قاسم نواز عباسی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851894/fire-at-islamabad-high-court-bar-emergency-notice-issued-to-keep-electricity-supply-suspended-today-2851894",
+     "date": "2026-12-30T19:24:09+00:00",
+     "top": "utility"
+    },
+    {
+     "cat": "صحت",
+     "t": "کراچی، سپرہائی وے نیو سبزی منڈی کے قریب تیز رفتار کار الٹ گئی ایک شخص جاں بحق",
+     "s": "متوفی کی لاش کو عباسی شہید اسپتال منتقل کردیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851893/karachi-a-speeding-car-overturned-near-the-new-sabzi-mandi-on-the-super-highway-resulting-in-the-death-of-one-person-2851893",
+     "date": "2026-12-30T19:04:45+00:00",
+     "top": "health"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "بھارتی جیل میں جاں بحق پاکستانی ماہی گیر کی میت کراچی پہنچ گئی",
+     "s": "پاکستانی ماہی گیر کی شناخت اختیار علی ولد امام جوکھیو سے ہوئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851891/the-body-of-a-pakistani-fisherman-who-died-in-an-indian-jail-has-arrived-in-karachi-2851891",
+     "date": "2026-12-30T18:52:44+00:00"
     },
     {
      "cat": "صحت",
@@ -324,31 +350,6 @@
      "url": "https://www.express.pk/story/2851890/karachi-two-people-injured-in-separate-firing-incidents-across-various-parts-of-the-city-2851890",
      "date": "2026-12-30T18:28:32+00:00",
      "top": "health"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "2027 چیف جسٹس پاکستان یحییٰ آفریدی کی ریٹائرمنٹ کا سال",
-     "s": "نئی آئینی ترمیم کے مطابق ان کی 3 سال مقرر ، وہ 25 اکتوبر2027 کو مکمل ہو جائیگی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851885/2027-is-the-year-of-retirement-of-chief-justice-of-pakistan-yahya-afridi-2851885",
-     "date": "2026-12-30T17:20:50+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "بانی پاکستان اور جمہوریت",
-     "s": "بانی پاکستان بیرسٹر محمد علی جناح کی زندگی کا ایک بڑا حصہ انسانی حقوق کی بالادستی اور آزادئ صحافت کے تحفظ کی جدوجہد میں گزرا۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851882/bani-e-pakistan-aur-jamhooriyat-2851882",
-     "date": "2026-12-30T15:55:23+00:00"
-    },
-    {
-     "cat": "مہنگائی",
-     "t": "سستی توانائی، خوشحال پاکستان کا خواب",
-     "s": "پاکستان کو اس وقت سیاسی اختلافات سے بالاتر ہوکر قومی معاشی اہداف کے گرد یکجا ہونے کی ضرورت ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851878/sasti-tawanai-khushhal-pakistan-ka-khwab-2851878",
-     "date": "2026-12-30T15:49:50+00:00",
-     "top": "prices"
     },
     {
      "cat": "صحت",
@@ -443,6 +444,14 @@
      "top": "utility"
     },
     {
+     "cat": "Business",
+     "t": "New Year's Eve: Major traffic curbs, security measures announced across major cities",
+     "s": "A general view shows traffic on Korangi Road in Karachi.— Reuters/FileCheckpoints planned at recreational spots; heavy vehicles barred after 2pm.Lahore schedules fireworks at nine venues, with main event at Liberty Market.Nine parking sites designated as road closures, diversions begin at...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697129-new-years-eve-major-traffic-curbs-security-measures-announced-across-cities",
+     "date": "2026-12-30T21:19:44+00:00"
+    },
+    {
      "cat": "Prices",
      "t": "Headline inflation projected to reach up to 10.5pc in December",
      "s": "ISLAMABAD: Despite a substantial decline in international oil prices, the government on Wednesday projected inflation up to 10.5 per cent this month amid slowing industrial growth, shrinking fiscal surpluses and a widening merchandise trade deficit. In its Monthly Economic Update and Outlook for December , the finance ministry expressed optimism about continued economic recovery but identified renewed tensions in the Middle East, energy price volatility and tighter global financial conditions as major risks to the economic outlook. “Headline inflation is projected at 9.5 to 10.5pc for December 2026, partly…",
@@ -511,6 +520,14 @@
    ],
    "ur": [
     {
+     "cat": "کاروبار",
+     "t": "کراچی میں متعدد ڈکیتیوں کی وارداتوں میں ملوث ماسٹر مائنڈ گرفتار",
+     "s": "پولیس نے ملزم کے قبضے سے 9 ایم ایم پستول، لوڈڈ میگزین اور 3 زندہ گولیاں برآمد کرلیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851892/mastermind-behind-multiple-robbery-incidents-in-karachi-arrested-2851892",
+     "date": "2026-12-30T18:57:51+00:00"
+    },
+    {
      "cat": "سیاست",
      "t": "’ہر جگہ ٹرانزیکشن ناکام‘: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
      "s": "پاکستان میں منگل کے دن ڈیجیٹل مالیاتی خدمات فراہم کرنے والے مختلف اداروں، بشمول ایزی پیسہ اور جاز کیش، کی ایپس میں تعطل اور لین دین میں مشکلات کی شکایات سامنے آنے کے بعد وزیر اعظم شہباز شریف کی جانب سے سائبر سکیورٹی ٹاسک فورس کی تشکیل کا اعلان کیا گیا ہے۔",
@@ -539,6 +556,14 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "England's record-breaking coastal path facing rerouting in battle with sea",
+     "s": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T00:10:50+00:00"
+    },
     {
      "cat": "Science",
      "t": "Powerful storm pummels California, flooding streets and submerging vehicles",
@@ -642,17 +667,17 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
      "date": "2026-12-30T14:13:57+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
-     "s": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
-     "date": "2026-12-30T13:40:21+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "2026پاکستان کیلئے خلائی تحقیق، جدت اور تکنیکی ترقی کا سال",
+     "s": "نومبر میں چین کے شین ژو-24 انسانی خلائی مشن کے ذریعے پہلے پاکستانی خلاباز محمد ذیشان علی نے خلا کا سفر کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851895/2026-is-the-year-of-space-research-innovation-and-technological-development-for-pakistan-2851895",
+     "date": "2026-12-30T19:33:06+00:00"
+    },
     {
      "cat": "سائنس",
      "t": "سال 2026 میں 4 ہزار 813 دہشت گرد ہلاک، افغانستان میں 871 مارے گئے، وزارت اطلاعات",
@@ -660,14 +685,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851875/more-than-77000-anti-terrorism-operations-in-2026-4813-terrorists-killed-2851875",
      "date": "2026-12-30T14:46:30+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "کراچی میں جعلی ایس ایس پی اصل پولیس کے ہتھے چڑ گیا",
-     "s": "تھانہ ڈیفنس پولیس نے ملزم کے خلاف مقدمہ درج کے گرفتار کر کے تفتیش شروع کردی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851868/in-karachi-a-fake-ssp-has-fallen-into-the-hands-of-the-real-police-2851868",
-     "date": "2026-12-30T13:35:12+00:00"
     },
     {
      "cat": "سائنس",
