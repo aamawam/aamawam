@@ -1,6 +1,106 @@
 {
- "updated": "2026-12-31T19:46:05.235338+00:00",
+ "updated": "2026-12-31T20:42:39.520889+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Labubu challenger Yuy gains ground in fierce China character goods market",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/media-entertainment/labubu-challenger-yuy-gains-ground-in-fierce-china-character-goods-market",
+   "date": "2026-12-31T20:42:01.254678+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "South Korean investors strap in for AI's wild ride",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/opinion/south-korean-investors-strap-in-for-ai-s-wild-ride",
+   "date": "2026-12-31T20:42:01.254226+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Fujitsu plans $1.8bn quantum computing build-up in Japan",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan",
+   "date": "2026-12-31T20:42:01.253739+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US-Cuba strikes latest: Trump declares America ‘winning like never before’ as he golfs for third consecutive day after attack",
+   "s": "Cuban president vows island nation will ‘never surrender’ as White House defends strikes as ‘consistent’ with American interests",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-live-updates-b3110833.html",
+   "date": "2026-12-31T20:34:09+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US appeals court says California school gender identity law likely violates parents’ rights",
+   "s": "Court upholds challenge to restrictions on mandatory parental notification policies, with injunction limited to 7 parents who filed lawsuit",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/us-appeals-court-says-california-school-gender-identity-law-likely-violates-parents-rights/4177487",
+   "date": "2026-12-31T20:32:47+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran reaffirms commitment to diplomacy as US reportedly weighs renewed strikes",
+   "s": "Tehran plans to host meeting of regional countries in coming days, Foreign Ministry spokesman says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/politics/iran-reaffirms-commitment-to-diplomacy-as-us-reportedly-weighs-renewed-strikes/4177484",
+   "date": "2026-12-31T20:30:53+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Users report ChatGPT outage across OpenAI services",
+   "s": "Outage tracker Downdetector says 84% of reported problems involve ChatGPT, while OpenAI's status page lists all systems operational",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/science-technology/users-report-chatgpt-outage-across-openai-services/4177482",
+   "date": "2026-12-31T20:29:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The world welcomes in 2027 with fireworks and celebrations",
+   "s": "From far-flung islands in the Pacific to some of the world's biggest metropolises, revellers farewelled 2026 and celebrated the start of a new year.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+   "date": "2026-12-31T20:26:05+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oklahoma attorney general says DOJ has ‘absolutely no defense’ for withholding Epstein files",
+   "s": "The state is suing to gain access to records being withheld by Trump’s Department of Justice",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-files-oklahoma-lawsuit-b3110819.html",
+   "date": "2026-12-31T20:25:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Canada not arranging evacuation flights from Cuba after US military strikes: Report",
+   "s": "Global Affairs Canada says commercial flights remain available but warns options could become limited on short notice",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/canada-not-arranging-evacuation-flights-from-cuba-after-us-military-strikes-report/4177478",
+   "date": "2026-12-31T20:21:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Fujifilm to deploy real-time AI diagnostics in medical imaging",
@@ -29,6 +129,16 @@
    "url": "https://www.aa.com.tr/en/americas/trump-says-us-working-to-evacuate-americans-stranded-in-cuba/4177441",
    "date": "2026-12-31T19:39:11+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Karachi aerial firing leaves 18 injured as police arrest over 35 suspects",
+   "s": "Fireworks at the Numaish Chowrangi to welome the new year. — The News/File At least 27 people, including two girls and eight women, were injured in aerial firing during New Year celebrations in several parts of Karachi, while police arrested 15 suspects from different areas,...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697257-nine-injured-11-arrested-over-aerial-firing-during-karachi-new-year-celebrations",
+   "date": "2026-12-31T19:33:44+00:00",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
@@ -725,6 +835,16 @@
    "lang": "en"
   },
   {
+   "cat": "سائنس",
+   "t": "لاہور میں سال 2026 کا آخری اور 2027 کا پہلا مقدمہ کس کے خلاف کیوں درج ہوا؟",
+   "s": "پولیس نے ملزمان کو گرفتار کرکے حوالات میں بند کر دیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852045/against-whom-and-for-what-reason-was-the-last-case-of-2026-and-the-first-case-of-2027-registered-in-lahore-2852045",
+   "date": "2026-12-31T14:58:25+00:00",
+   "sec": "science",
+   "lang": "ur"
+  },
+  {
    "cat": "سلامتی",
    "t": "چینی سرمایہ کار کی شہباز شریف سے اپیل: پاکستان سے گدھوں کا گوشت اور کھالیں برآمد کرنے والی کمپنی کے آپریشنز معطل کیوں کیے گئے؟",
    "s": "گدھوں کا گوشت اور کھالیں چین برآمد کرنے والی اس کمپنی کا دعویٰ ہے کہ اسے پاکستان کی وزارت غذائی تحفظ و تحقیق کی طرف سے رکاوٹوں کا سامنا ہے تاہم وزارت نے اس کی تردید کرتے ہوئے کہا ہے کہ چینی کسٹمز کی جانب سے اٹھائے گئے اعتراضات کے بعد کمپنی کے آپریشنز معطل کیے گئے تھے۔",
@@ -917,6 +1037,16 @@
    "date": "2026-12-31T14:10:42+00:00",
    "sec": "pakistan",
    "lang": "ur"
+  },
+  {
+   "cat": "Business",
+   "t": "Chinese company writes to PM Shehbaz about bureaucratic obstacles to Gwadar exports",
+   "s": "Says it is willing to address any shortcomings, calls for fairness, transparency and evidence-based regulation",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648331/chinese-company-writes-to-pm-shehbaz-about-bureaucratic-obstacles-to-gwadar-exports",
+   "date": "2026-12-31T14:06:51+00:00",
+   "sec": "business",
+   "lang": "en"
   },
   {
    "cat": "World",
