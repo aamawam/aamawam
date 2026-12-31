@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-31T02:00:04.265790+00:00",
+ "updated": "2026-12-31T02:53:54.438487+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "ICJ's genocide ruling pushes Myanmar away from return to ASEAN",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
-     "date": "2026-12-31T01:59:26.961528+00:00"
-    },
     {
      "cat": "World",
      "t": "Investors turn selective on Japan tech supply chain in volatile AI trading",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading",
-     "date": "2026-12-31T01:59:26.960908+00:00"
+     "date": "2026-12-31T02:53:15.246010+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
-     "date": "2026-12-31T01:59:26.960397+00:00"
+     "date": "2026-12-31T02:53:15.245614+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +25,31 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
-     "date": "2026-12-31T01:59:26.959835+00:00"
+     "date": "2026-12-31T02:53:15.245181+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/photos/through-the-lens-how-a-longtime-kmt-stronghold-fell-in-taiwan-s-tsmc-heartland",
+     "date": "2026-12-31T02:53:15.244640+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump signs law banning prediction bets on war, death",
+     "s": "Bipartisan legislation bars federally regulated prediction markets from offering bets on assassinations, terrorism and US military operations",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/trump-signs-law-banning-prediction-bets-on-war-death/4176359",
+     "date": "2026-12-31T02:47:50+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump, cabinet officials gather to discuss next steps on Iran: Report",
+     "s": "Officials described gathering as 'high-level' meeting involving principals of Trump's national security team, says CNN",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/trump-cabinet-officials-gather-to-discuss-next-steps-on-iran-report/4176358",
+     "date": "2026-12-31T02:47:31+00:00"
     },
     {
      "cat": "World",
@@ -41,23 +57,15 @@
      "s": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-     "date": "2026-12-31T01:56:47+00:00"
+     "date": "2026-12-31T02:46:35+00:00"
     },
     {
      "cat": "World",
-     "t": "Rideshare driver charged with sexually assaulting customer",
-     "s": "Police say the woman alleged was using a rideshare service when the driver took her to a remote location and assaulted her.",
+     "t": "Epstein report exposes 'societal failures' for not investigating abuse",
+     "s": "New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/rideshare-driver-court-sexual-assault-canberra/107547168",
-     "date": "2026-12-31T01:54:10+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Woolworths reveals $1 billion cost of cyber attack",
-     "s": "The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
-     "date": "2026-12-31T01:39:03+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
+     "date": "2026-12-31T02:44:04+00:00"
     },
     {
      "cat": "World",
@@ -65,55 +73,47 @@
      "s": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-     "date": "2026-12-31T01:38:29+00:00"
+     "date": "2026-12-31T02:42:53+00:00"
     },
     {
      "cat": "World",
-     "t": "Revellers flock to secure prime New Year's Eve fireworks spots",
-     "s": "Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.",
+     "t": "Kiwis brush off online ball-tampering accusations as a 'low five'",
+     "s": "An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
-     "date": "2026-12-31T01:36:02+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
+     "date": "2026-12-31T02:31:01+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+     "s": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
+     "date": "2026-12-31T02:20:23+00:00"
     },
     {
      "cat": "World",
      "t": "California's Rose Parade postponed for first time ever over relentless storm",
-     "s": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+     "s": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
      "src": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T01:34:18+00:00"
+     "date": "2026-12-31T02:19:56+00:00"
     },
     {
      "cat": "World",
-     "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-     "s": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-     "date": "2026-12-31T01:25:51+00:00"
+     "t": "US deported about 770 Pakistani nationals under Trump administration: sources",
+     "s": "WASHINGTON: The United States has deported about 770 Pakistani nationals since President Donald Trump returned to office, diplomatic sources told Dawn on Sunday. The number stands in contrast to a sharp increase in immigration enforcement against Asian communities under the Trump administration. Data compiled by Stop AAPI Hate show that deportation actions involving people from Asian countries rose by 1,103 per cent compared with an equivalent period under the previous administration. The organisation’s Asian and Pacific Islander (A/PI) ICE Tracker recorded 9,913 deportation actions involving people from Asian…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2046311/us-deported-about-770-pakistani-nationals-under-trump-administration-sources",
+     "date": "2026-12-31T02:01:50+00:00"
     },
     {
      "cat": "World",
-     "t": "NT projects that were delivered and delayed in 2026",
-     "s": "The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252",
-     "date": "2026-12-31T01:25:34+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "s": "The latest attacks have drawn condemnation from countries around the world.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T01:16:09+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98",
-     "s": "Fashion mogul and film producer Sidney Kimmel has died at 98",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-hollywood-ceo-california-beverly-hills-b3110447.html",
-     "date": "2026-12-31T00:56:29+00:00"
+     "t": "Controversy over the legacy of the Qing, China's last imperial dynasty",
+     "s": "Chinese nationalists have taken to the internet to attack the historical legacy of the Qing, who were of Manchu origin. Their criticism challenges the vision of a great multiethnic nation championed by China's current government, which has shelved the release of a patriotic film about the conquest of Taiwan.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/31/controversy-over-the-legacy-of-the-qing-china-s-last-imperial-dynasty_6816790_4.html",
+     "date": "2026-12-31T02:00:05+00:00"
     }
    ],
    "ur": [
@@ -194,6 +194,30 @@
   "pakistan": {
    "en": [
     {
+     "cat": "Pakistan",
+     "t": "Zaffar Abbas retires as Dawn Editor today; Bahzad Alam takes over",
+     "s": "The editor of Dawn , Mr Zaffar Abbas, retires today after 16 years as the editor of the newspaper founded by Quaid-i-Azam Mohammad Ali Jinnah. Zaffar Abbas worked for 45 years as a journalist with the DAWN Group of Newspapers, now referred to as Dawn Media. “For the last 16 years, he served at the apex of Pakistani journalism as editor Dawn ,” said a senior spokesman for the Dawn management. Mr Abbas will be succeeded in the post of editor from Jan 1, 2027, by seasoned journalist Mr Bahzad Alam Khan. Zaffar Abbas began his journalism career in 1981 at The Star , Karachi. He later worked as the bureau chief and…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054941/zaffar-abbas-retires-as-dawn-editor-today-bahzad-alam-takes-over",
+     "date": "2026-12-31T02:49:34+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Sindh rebuilds 1m homes amid provinces debate",
+     "s": "• Another 750,000 houses targeted for completion by 2028 • Women to receive 800,000 land titles under initiative TANDO ALLAHYAR: Amid a raging political debate over the creation of new provinces, nearly 60 per cent of the 1.75 million verified homes targeted for reconstruction by 2028, out of a total 2.1m houses damaged or destroyed in Sindh’s 2022 flood, have now been completed. The initiative offers new hope to some of the province’s most impoverished communities and is setting in motion a silent transformation that could play a significant role in future political and democratic processes. A media visit to a…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054940/sindh-rebuilds-1m-homes-amid-provinces-debate",
+     "date": "2026-12-31T02:41:36+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "PTI says ruling allies engaged in shadow-boxing",
+     "s": "ISLAMABAD: The opposition PTI has criticised the PPP and PML-N for engaging in a “political game of ping-pong” over the creation of new provinces, saying that despite their exchange of harsh statements, the two parties would never part ways on issues affecting the public becau­­se of their intertwined political interests. In a statement issued by the PTI’s Central Media Department on Wednes­day, Sheikh Waqas Akram, the party’s central information secretary, said the two ruling parties were staging a “mock wrestling match” over the creation of new provinces. He described their sudden verbal confrontation as a…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054934/pti-says-ruling-allies-engaged-in-shadow-boxing",
+     "date": "2026-12-31T02:31:42+00:00"
+    },
+    {
      "cat": "Politics",
      "t": "ECP gives lawmakers deadline to file details of assets",
      "s": "ISLAMABAD: All the legislators — comprising members of the Parliament and those of the provincial assemblies — are required to submit to the electoral body their annual wealth statements for the previous fiscal year, latest by 31st December (today), the annual deadline to file the required statements. In the recent weeks, the Election Commission of Pakistan (ECP) has issued reminders to the members of the Parliament and the provincial assemblies to submit to the ECP by 31 December 2026, the yearly statements of their assets and liabilities, including those of their spouses and dependent children, for the…",
@@ -247,32 +271,6 @@
      "date": "2026-12-30T18:59:38+00:00"
     },
     {
-     "cat": "Pakistan",
-     "t": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
-     "s": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in cyberattacks. The SBP said on Wednesday that there was a “global surge in cyber-attacks targeting organisations across all sectors, including financial institutions”. #SBP Reaffirms the Safety and Soundness of Pakistan's Banking System. There is a global surge in cyber-attacks targeting organizations across all sectors, including financial…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
-     "date": "2026-12-30T17:57:53+00:00"
-    },
-    {
-     "cat": "Security",
-     "t": "Bilawal takes notice of PPP workers' protest against governor's rule in KP",
-     "s": "PPP Chairman Bilawal Bhutto-Zardari on Wednesday took notice of a protest staged by the party’s position-holders and workers against the governor’s rule in Khyber Pakhtunkhwa. In October, the PML-N-led federal government, with the confidence and support of its ally PPP and other coalition partners , imposed emergency and governor’s rule in KP. It cited the PTI provincial government’s “deliberate disengagement” from the fight against terrorism. Following the implementation of the governor’s rule, the powers of the chief minister were delegated to the governor and a KP Advisory Council was formed to oversee…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054806/bilawal-takes-notice-of-ppp-workers-protest-against-governors-rule-in-kp",
-     "date": "2026-12-30T17:50:31+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "Security",
-     "t": "5 cops martyred as terrorists attack police vehicle in KP's Dera Ismail Khan",
-     "s": "Five cops were martyred after terrorists opened fire on a police vehicle during a counter-terrorism operation in Khyber Pakhtunkhwa’s Dera Ismail Khan district, police said. In a statement, the police said a heavy exchange of fire ensued between the cops and Fitna Al Khawarij , during which five of the personnel embraced martyrdom. Fitna al Khawarij is a term the state uses for terrorists belonging to the banned Tehreek-i-Taliban Pakistan (TTP). Police further said there were reports of six terrorists being killed, while the rest of the “coward Kharijis ” fled, leaving behind the vehicle they were using. A…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054772/5-cops-martyred-as-terrorists-attack-police-vehicle-in-kps-dera-ismail-khan",
-     "date": "2026-12-30T17:13:42+00:00",
-     "top": "terror"
-    },
-    {
      "cat": "Security",
      "t": "4,813 terrorists eliminated in over 77,000 operations across Pakistan in 2026: MOIB",
      "s": "Government says 1,408 people, including 534 civilians and 874 security personnel, died fighting terrorism in 2026",
@@ -314,7 +312,15 @@
      "s": "پاکستان کے دفتر خارجہ کے ترجمان نے ایک بیان میں کہا کہ ’ہم اس بات پر پختہ یقین رکھتے ہیں کہ کسی بھی ملک کی سرزمین دوسرے خودمختار ملک کو غیر مستحکم کرنے کی سرگرمیوں کے لیے استعمال نہیں ہونی چاہیے۔‘ ترجمان نے مزید کہا کہ پاکستان بنگلہ دیش کے عوام کی امن، خوشحالی اور علاقائی استحکام کی خواہشات کی حمایت کرتا ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T02:00:01.957705+00:00"
+     "date": "2026-12-31T02:53:51.723683+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "کراچی، سال 2026 کا آخری سورج طلوع، شہر قائد میں نئے سال کے استقبال کی تیاریاں",
+     "s": "محکمہ موسمیات کے مطابق کراچی میں سردی کی لہر برقرار رہے گی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851900/karachi-the-final-sunrise-of-2026-preparations-underway-in-the-city-of-the-quaid-to-welcome-the-new-year-2851900",
+     "date": "2026-12-30T21:39:29+00:00"
     },
     {
      "cat": "توانائی",
@@ -341,15 +347,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851891/the-body-of-a-pakistani-fisherman-who-died-in-an-indian-jail-has-arrived-in-karachi-2851891",
      "date": "2026-12-30T18:52:44+00:00"
-    },
-    {
-     "cat": "صحت",
-     "t": "کراچی، شہر کے مختلف علاقوں میں فائرنگ کے واقعات میں 2 افراد زخمی",
-     "s": "زخمیوں کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851890/karachi-two-people-injured-in-separate-firing-incidents-across-various-parts-of-the-city-2851890",
-     "date": "2026-12-30T18:28:32+00:00",
-     "top": "health"
     },
     {
      "cat": "صحت",
@@ -521,6 +518,14 @@
    "ur": [
     {
      "cat": "کاروبار",
+     "t": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 زخمیوں سمیت 4 ملزمان گرفتار",
+     "s": "ملزمان کے قبضے سے غیر قانونی اسلحہ، ایمونیشن، موبائل فون اور نقدی برآمد",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851899/karachi-police-encounters-in-various-parts-of-the-city-4-suspects-arrested-including-2-who-sustained-injuries-2851899",
+     "date": "2026-12-30T21:32:23+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "حکومتی معاشی اصلاحات کے مثبت نتائج، 2026 پاکستان کی معاشی و صنعتی کامیابیوں کا سال",
      "s": "ایف بی آر نے جون میں 13 ہزار ارب روپے کی ٹیکس وصولیوں کا ہدف حاصل کیا",
      "src": "ایکسپریس اردو",
@@ -566,14 +571,6 @@
    "en": [
     {
      "cat": "Science",
-     "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-     "s": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-     "src": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T01:52:39+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Study identifies invasive plants that can intensify wildfires in Chile",
      "s": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
      "src": "Phys.org",
@@ -582,7 +579,7 @@
     },
     {
      "cat": "Science",
-     "t": "World prepares to turn page on turbulent year marked by wars, climate disasters, AI scares",
+     "t": "A planet in flux, millions in peril: The human story behind 2026's defining upheavals",
      "s": "Revellers around the world will bid farewell to 2026 on Thursday, a turbulent year marked by a widening conflict in the Middle East, upheaval in international politics, growing concerns over artificial intelligence and climate-related disasters that affected millions. Australia's...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697131-world-prepares-to-turn-page-on-year-marked-by-wars-climate-disasters-and-ai-fears",
@@ -675,6 +672,14 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
      "date": "2026-12-30T15:20:12+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Butterfly numbers booming in an 'unlikely spot'",
+     "s": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T14:14:11+00:00"
     }
    ],
    "ur": [
@@ -779,6 +784,15 @@
     }
    ],
    "ur": [
+    {
+     "cat": "سلامتی",
+     "t": "سول اسپتال کوئٹہ دھماکے کے شہید وکیل کی بیٹی ڈاکٹر بن گئیں، والد کا خواب پورا کردیا",
+     "s": "ڈاکٹر گل لالہ قاضی نے پنجاب میڈیکل کالج فیصل آباد سے ایم بی بی ایس کی ڈگری مکمل کی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851898/the-daughter-of-a-lawyer-martyred-in-the-civil-hospital-quetta-blast-has-become-a-doctor-fulfilling-her-fathers-dream-2851898",
+     "date": "2026-12-30T20:49:58+00:00",
+     "top": "terror"
+    },
     {
      "cat": "تعلیم",
      "t": "نفٹاک: نیکٹا کا ’نیشنل انٹیلیجنس سینٹر‘ وزارت داخلہ کا ماتحت ادارہ بننے کے بجائے آئی ایس آئی کے حوالے",
