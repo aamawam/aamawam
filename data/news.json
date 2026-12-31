@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:55:06.020022+00:00",
+ "updated": "2026-12-31T09:53:00.687094+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/photos/through-the-lens-how-a-longtime-kmt-stronghold-fell-in-taiwan-s-tsmc-heartland",
-     "date": "2026-12-31T08:54:27.541844+00:00"
+     "date": "2026-12-31T09:52:22.732488+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know",
-     "date": "2026-12-31T08:54:27.541430+00:00"
+     "date": "2026-12-31T09:52:22.731981+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/most-read-in-2026/xi-s-global-summitry-and-domestic-grip-top-stories-on-china-taiwan-of-2026",
-     "date": "2026-12-31T08:54:27.540902+00:00"
+     "date": "2026-12-31T09:52:22.731349+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,79 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/travel-leisure/kazakh-winter-tourism-boom-puts-almaty-s-mountains-under-pressure",
-     "date": "2026-12-31T08:54:27.540458+00:00"
+     "date": "2026-12-31T09:52:22.730792+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Booker, Gillespie hit late 3s to lift Suns past 76ers 123-117 as LeBron sits on 42nd birthday",
+     "s": "Booker, Gillespie hit late 3s to lift Suns past 76ers 123-117 as LeBron sits on 42nd birthday The Phoenix Suns picked up an impressive 123-117 win over the Philadelphia 76ers at Mortgage Matchup Centre on Wednesday night. The loss ended the Sixers’ three-game winning...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697164-booker-gillespie-hit-late-3s-to-lift-suns-past-76ers-123-117",
+     "date": "2026-12-31T09:44:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "2026 in review: Top 10 stories that Dawn readers locked in on",
+     "s": "It might not be entirely wrong to describe 2026 as a year of conflicts as stories emerging from the US-Israel war against Iran dominated the screens of Dawn ’s readers. But our readers also continued to keep tabs on other developments, whether it was cricket, mango harvests or what the politicians were saying. Scroll down to read more about 10 stories published by Dawn that saw the highest digital traffic in the outgoing year. See if some of these entries surprise you. 10. Former cricket captains, including India’s Gavaskar and Kapil, issue humanitarian appeal for jailed Imran Published: Feb 17 Ex-premier Imran…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054360/2026-in-review-top-10-stories-that-dawn-readers-locked-in-on",
+     "date": "2026-12-31T09:42:14+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'",
+     "s": "From the capture of Venezuela's Nicolas Maduro to the war in Iran and from the French student protests to the \"blunami\" that positioned Democrats to rein in US President Donald Trump, FRANCE 24 looks back at 10 key events that shaped 2026.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami",
+     "date": "2026-12-31T09:39:46+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "s": "While major combat operations against Iran have been paused for several months, multiple recent incidents have been recorded in the region, including a tanker docked at a Saudi refinery being struck by two drones.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say",
+     "date": "2026-12-31T09:38:04+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "At least 60 trapped after avalanche sweeps through Himalayan village in Kashmir",
+     "s": "At least 60 people have been trapped beneath an avalanche in a remote village in Indian-controlled Kashmir",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/60-trapped-after-avalanche-sweeps-himalayan-village-kashmir-139277140",
+     "date": "2026-12-31T09:37:41+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Dozens feared dead after avalanche buries Kashmir village",
+     "s": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T09:34:08+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine-Russia war latest: New Year ceasefire begins after deadly strikes and prisoner swap",
+     "s": "Moscow says it will observe truce while Kyiv warns public not to ignore air raid alerts even during this period",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-ceasefire-strikes-pow-b3110467.html",
+     "date": "2026-12-31T09:32:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "23 dead as New Year tour bus plunges off road in northeast Turkiye",
+     "s": "A coach carrying tourists from eastern Turkiye to Georgia to celebrate New Year skidded off an icy mountainous roadside early Thursday, killing 23 people and injuring 25 others, officials said. “Unfortunately, 23 people have lost their lives and 25 others have been injured,” Interior Minister Mustafa Ciftci wrote on X of the crash that occurred on a northeastern highway in wintry conditions. Erzurum’un Tortum ilçesinde meydana gelen trafik kazasında ilk belirlemelere göre maalesef 23 vatandaşımız vefat etti, 25 vatandaşımız yaralandı. Kazanın ardından ilgili tüm ekiplerimiz süratle olay yerine sevk edildi.…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054966/23-dead-as-new-year-tour-bus-plunges-off-road-in-northeast-turkiye",
+     "date": "2026-12-31T09:31:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Your party glitter could end up in the ocean. Is this plant-based alternative the solution?",
+     "s": "This dissolvable plant-based glitter could keep the sparkle in New Year without polluting the oceans.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/your-party-glitter-could-end-up-in-the-ocean-is-this-plant-based-alternative-the-solution",
+     "date": "2026-12-31T09:30:19+00:00"
     },
     {
      "cat": "World",
@@ -41,89 +113,17 @@
      "s": "A bus crash in Turkey has killed 23 people and injured 26",
      "src": "ABC News (US)",
      "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
-     "date": "2026-12-31T08:50:19+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-     "s": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
-     "src": "ABC News (US)",
-     "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
-     "date": "2026-12-31T08:50:16+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "China accuses US of ‘weaponizing’ trade after Trump signs 15-year ban on Chinese cars",
-     "s": "Beijing warns protectionist measures will hurt American consumers, undermine US industrial development and disrupt global supply chains",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/economy/china-accuses-us-of-weaponizing-trade-after-trump-signs-15-year-ban-on-chinese-cars/4176680",
-     "date": "2026-12-31T08:48:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Dozens feared dead after avalanche buries Kashmir village",
-     "s": "Rescue operations are still under way and the death toll has not yet been confirmed.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T08:48:16+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Displaced Palestinians in Gaza face New Year amid fears of flooding, sewage",
-     "s": "Families sheltering in worn-out tents along Khan Younis coast fear further storms, seawater and sewage flooding",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/displaced-palestinians-in-gaza-face-new-year-amid-fears-of-flooding-sewage-/4176674",
-     "date": "2026-12-31T08:44:30+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Oil prices jump more than 4% as crude heads for biggest annual gain in five years",
-     "s": "Oil prices jumped amid renewed fears of an escalation in the Iran war, as Asian stocks mostly fell on Thursday and European markets opened little changed at the end of a volatile year marked by the AI boom and geopolitical tensions.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years",
-     "date": "2026-12-31T08:41:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions",
-     "s": "US dollar index tops 107 for first time since March 2025 as investors price in 2 Fed rate hikes next year",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/economy/global-markets-struggle-for-direction-on-final-trading-day-of-2026-amid-rate-hike-fears-geopolitical-tensions/4176668",
-     "date": "2026-12-31T08:40:29+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-     "s": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "date": "2026-12-31T08:40:01+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Oil prices spike after reports Trump considering new strikes on Iran",
-     "s": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-     "date": "2026-12-31T08:39:21+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "At least 60 people feared buried under avalanche in Indian Kashmir valley",
-     "s": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
-     "date": "2026-12-31T08:38:58+00:00"
+     "date": "2026-12-31T09:30:14+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "سعودی عرب کا ریاض کی جانب داغا گیا حوثیوں کا بیلسٹک میزائل تباہ کرنے کا دعویٰ",
-     "s": "سعودی فوجی اتحاد نے اعلان کیا ہے کہ ان کے فضائی دفاعی نظام نے حوثیوں کی جانب سے دارالحکومت ریاض کی طرف داغے گئے ایک بیلسٹک میزائل کو فضا میں ہی روک کر تباہ کر دیا ہے۔ اس سے قبل حوثیوں نے ریاض میں ایک تجارتی عمارت کو نشانہ بنانے کی دھمکی دی تھی۔",
+     "t": "وادی گریز میں برفانی تودہ گرنے سے کم از کم 28 افراد ہلاک، درجنوں لاپتہ: ہلاکتوں کی تعداد 60 تک ہو سکتی ہے، وزیر اعلیٰ کو خدشہ",
+     "s": "انڈیا کے زیرِ انتظام کشمیر میں حکام نے ایک دور افتادہ گاؤں میں برفانی تودے گرنے کے باعث کم از کم 28 افراد ہلاک ہوئے ہیں جبکہ درجنوں تاحال لاپتہ ہیں۔ کشمیر کے وزیرِ اعلیٰ عمر عبداللہ کے مطابق ہلاک ہونے والوں کی حتمی تعداد ابھی معلوم نہیں ہو سکی، تاہم ابتدائی اطلاعات کے مطابق یہ تعداد تقریباً 60 تک ہو سکتی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T08:55:03.202128+00:00"
+     "date": "2026-12-31T09:52:58.598158+00:00"
     },
     {
      "cat": "عالمی",
@@ -159,6 +159,14 @@
     },
     {
      "cat": "عالمی",
+     "t": "امریکی حملے کا نشانہ بننے والی جگہ پر کیا تیار ہوتا تھا؟ کیوبا کے صدر کا انکشاف",
+     "s": "امریکی فوج نے 28 دسمبر کو کیوبا پر حملہ کرتے ہوئے دارالحکومت ہوانا میں مختلف مقامات کو نشانہ بنایا تھا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851966/miguel-diaz-canel-accuses-us-of-seeking-to-seize-cubas-resources-2851966",
+     "date": "2026-12-31T03:09:31+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "الشفا ٹرسٹ آئی ہسپتال میں بچوں کے آنکھوں کے سرطان کے 841 کیسز رپورٹ",
      "s": "600 سے زائد بچے علاج مکمل کر چکے ہیں، جبکہ 108 بچے انتقال کر گئے",
      "src": "ایکسپریس اردو",
@@ -172,14 +180,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851954/new-revelations-have-emerged-regarding-the-virtual-marriage-of-ai-agents-2851954",
      "date": "2026-12-31T02:33:33+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "پاناما کے سابق صدر کو منی لانڈرنگ کے جرم میں 10 سال قید کی سزا",
-     "s": "عدالت نے مارٹینیلی کو 10 سال قید کے علاوہ تقریباً ایک کروڑ 12 لاکھ ڈالر جرمانہ ادا کرنے کا بھی حکم دیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851953/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering-2851953",
-     "date": "2026-12-31T02:31:34+00:00"
     },
     {
      "cat": "عالمی",
@@ -215,7 +215,7 @@
      "s": "LAHORE: Lahore ranked as the world’s most polluted major city on Thursday morning, with an air quality index (AQI) of 332, while several other cities in Punjab also recorded hazardous levels of air pollution. According to IQAir’s live global major-city ranking for 9am to 10am on Dec 31, Lahore stood at the top with an AQI of 332, followed by Delhi at 249 and Hanoi at 231. Bishkek recorded an AQI of 220, while Kabul’s AQI was recorded at 214 and Dhaka’s at 210. The Pakistan city ranking showed Kasur and Rahim Yar Khan recording the country’s highest pollution levels, with AQI readings of 583 and 570,…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
-     "date": "2026-12-31T08:47:54+00:00",
+     "date": "2026-12-31T08:51:46+00:00",
      "top": "health"
     },
     {
@@ -285,14 +285,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648200/jailed-pti-leaders-demand-referendum",
      "date": "2026-12-30T17:06:00+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pak economy set for top-20 leap",
-     "s": "New BRICS+ Thinking projects rapid growth by 2050",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648199/pak-economy-set-for-top-20-leap",
-     "date": "2026-12-30T17:06:00+00:00"
     }
    ],
    "ur": [
@@ -360,36 +352,19 @@
      "url": "https://www.express.pk/story/2851952/meeting-of-the-cabinet-committee-on-state-owned-enterprises-approval-of-key-decisions-2851952",
      "date": "2026-12-31T02:30:16+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "ڈی آئی خان جھڑپ میں پانچ پولیس اہلکار، چھ عسکریت پسند مارے گئے",
-     "s": "خیبر پختونخوا کے ضلع ڈیرہ اسماعیل خان میں بدھ کو پولیس اور عسکریت پسندوں کے درمیان فائرنگ کے تبادلے میں پانچ پولیس اہلکار اور چھ حملہ آور جان سے گئے۔ ڈائریکٹر پبلک ریلیشنز خیبر پختونخوا پولیس کی جانب سے 30 دسمبر کو جاری بیان کے مطابق فائرنگ کا تبادلہ اس وقت ہوا جب پولیس نے علاقے میں کارروائی کی۔ بیان میں کہا گیا ہے کہ کارروائی کے دوران چھ عسکریت پسند مارے گئے، جبکہ دیگر حملہ آور اپنی زیر استعمال گاڑی چھوڑ کر فرار ہو گئے۔ پولیس کے مطابق فائرنگ کے تبادلے میں پانچ اہلکار بہادری سے لڑتے ہوئے جان سے گئے۔ وفاقی وزیرداخلہ محسن نقوی کی ڈیرہ اسماعیل خان کے علاقے میں پولیس موبائل پر فتنہ الہندوستان کے دہشتگردوں کے حملے کی…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189439",
-     "date": "2026-12-30T13:09:40+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "’انتظار کی سولی پر نہ لٹکایا جائے‘، بحیرۂ عدن میں لاپتہ پاکستانیوں کے اہل خانہ پریشان",
-     "s": "’ہم پہلے ہی ایک تکلیف دہ صورت حال سے گزر رہے ہیں۔ ہماری اپیل ہے کہ اس معاملے کو جلد از جلد آگے بڑھایا جائے تاکہ ہمیں اپنے والد کے بارے میں کوئی حتمی جواب مل سکے۔‘ یہ کہنا تھا بحیرۂ عدن میں 16 دسمبر کو آئل ٹینکر ایم ٹی لائلک پر میزائل حملے کے بعد لاپتہ ہونے والے پاکستانی تھرڈ انجینیئر ندیم اختر کی بیٹی انعم کا، جن کے والد سمیت جہاز کے عملے کے چار ارکان تاحال لاپتہ ہیں۔ لاپتہ افراد میں کراچی سے تعلق رکھنے والے ندیم اختر اور پنجاب کے ضلع خانیوال سے تعلق رکھنے والے 29 سالہ آئلر ارسل عارف شامل ہیں۔ دیگر دو لاپتہ افراد انڈین شہری ہیں۔ انعم نے انڈپینڈنٹ اردو سے گفتگو میں بتایا کہ ان کے والد حملے کے وقت جہاز کے انجن…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189438",
-     "date": "2026-12-30T12:33:08+00:00",
-     "top": "terror"
     }
    ]
   },
   "business": {
    "en": [
     {
-     "cat": "Business",
-     "t": "China's factory slump persists in December as demand sags",
-     "s": "BEIJING: China’s factories reported worsening conditions for a third consecutive month in December, an official survey showed on Thursday, as sluggish demand weighed on orders, even as output picked up. The official manufacturing purchasing managers’ index (PMI) came in at 49.5, matching the median forecast in a Reuters poll. The November reading was 49.4. The 50-mark separates expansion from contraction. Sputtering growth momentum could test policymakers’ resolve in holding back large-scale stimulus and keeping the economy reliant on external demand, an approach that risks further hurting business confidence…",
+     "cat": "Prices",
+     "t": "Gold prices remain unchanged in Pakistan",
+     "s": "Gold prices in Pakistan remained unchanged on Thursday in line with the trend in the international market. In the local market, gold price per tola steadied at Rs378,536 after it saw no change during the day. Similarly, 10-gram gold was sold at Rs324,533 as it remained unchanged, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). On Wednesday, gold price per tola reached Rs378,536 after a decline of Rs5,900 during the day. The international rate of gold also remained unchanged at $3,560 per ounce. Meanwhile, the price of silver decreased by Rs84 to reach Rs4,688 per…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456154/chinas-factory-slump-persists-in-december-as-demand-sags",
-     "date": "2026-12-31T05:57:13+00:00"
+     "url": "https://www.brecorder.com/news/40456173/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+     "date": "2026-12-31T09:36:38+00:00",
+     "top": "prices"
     },
     {
      "cat": "Business",
@@ -484,14 +459,6 @@
     },
     {
      "cat": "کاروبار",
-     "t": "عالمی منڈی میں خام تیل کی قیمت 86 ڈالر فی بیرل سے تجاوز کرگئی",
-     "s": "قیمتوں میں یہ اضافہ ایک روز قبل کی کمی کے بعد سامنے آیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851942/oil-prices-rise-24-as-brent-crude-climbs-above-86-a-barrel-2851942",
-     "date": "2026-12-31T01:57:03+00:00"
-    },
-    {
-     "cat": "کاروبار",
      "t": "’اب اچھی خبریں آنا شروع ہو جائیں گی‘: پاکستان اور خلیج تعاون کونسل کے درمیان ’فری ٹریڈ معاہدہ‘ کیوں اہم ہے؟",
      "s": "جی سی سی کے ساتھ فری ٹریڈ معاہدے سے کون سی پاکستانی مصنوعات کی برآمد بڑھ سکتی ہے اور پاکستانی ایکسپورٹرز کو کن چیلنجز کا سامنا ہو گا؟",
      "src": "بی بی سی اردو",
@@ -534,14 +501,6 @@
      "src": "BBC Science",
      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T06:10:39+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Banks strengthen their defences amid wave of year-end cyber attacks",
-     "s": "LONDON: Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays. The moves this week follow a rise in risks from hackers using advanced AI tools to exploit software vulnerabilities. In China, the country’s biggest banks are reinstating manual checks on corporate payments and tightening scrutiny of third-party systems after hackers stole millions of yuan from some businesses last week, it was reported on Wednesday. Some Belgian and Dutch banks restricted access to online services for a second consecutive day as they sought to…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054916/banks-strengthen-their-defences-amid-wave-of-year-end-cyber-attacks",
-     "date": "2026-12-31T04:24:13+00:00"
     },
     {
      "cat": "Science",
@@ -614,9 +573,25 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
      "date": "2026-12-30T15:20:12+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+     "s": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+     "src": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "date": "2026-12-30T14:13:57+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "دوست، رشتہ دار اور شریکِ حیات: آپ کے انتہائی قریبی لوگ بھی آپ کو جلد بوڑھا کر سکتے ہیں، تحقیق",
+     "s": "کیا آپ کی زندگی میں بھی کوئی ایسا شخص ہے جس سے آپ محبت تو کرتے ہیں، لیکن اُس کی باتیں اور رویہ اکثر آپ کو پریشان بھی کر دیتا ہے۔ ایک نئی تحقیق میں محبت اور تکلیف پر مبنی ایسے رشتے اور ہماری جسمانی عمر کے درمیان ایک حیران کن تعلق سامنے آیا ہے۔ تو ایسے رشتوں سے نمٹنے کا بہتر طریقہ کیا ہے؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cq8ee76r2x5go?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T09:19:49+00:00"
+    },
     {
      "cat": "سلامتی",
      "t": "ڈونلڈ ٹرمپ ایران پر نئے حملوں پر غور کر رہے ہیں: رپورٹ",
@@ -628,7 +603,7 @@
     },
     {
      "cat": "سلامتی",
-     "t": "’انڈین سرپرستی میں دہشت گرد گروہوں‘ کو خاتمے تک نشانہ بناتے رہیں گے: پاکستان",
+     "t": "2026 میں 77 ہزار کارروائیوں میں 4813 عسکریت پسند مارے گئے: پاکستان",
      "s": "پاکستان کی وزارت اطلاعات و نشریات نے بدھ کو بتایا ہے کہ 2026 میں ملک بھر میں کی گئی 77 ہزار سے زائد کارروائیوں میں چار ہزار سے زائد، جبکہ افغانستان میں 163 کارروائیوں کے دوران 871 عسکریت پسندوں کو مارا گیا۔ وزارت نے اس عزم کا بھی اظہار کیا کہ ’انڈیا کی سرپرستی میں دہشت گرد گروہوں‘ کو ان کے خاتمے تک نشانہ بنایا جاتا رہے گا۔ ایکس پر شیئر کی گئی پوسٹ میں وزارت اطلاعات و نشریات نے 2026 میں پاکستانی سکیورٹی فورسز کی عسکریت پسندوں کے خلاف کارروائیوں کی تفصیل بیان کی۔ وزارت کہا: ’جب ہم 2027 میں قدم رکھ رہے ہیں، پاکستان کی حکومت اور اس کی سکیورٹی فورسز، جنہیں پاکستان کے بہادر عوام کی حمایت حاصل ہے، یہ عزم کرتی ہیں کہ وہ…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189442",
@@ -641,11 +616,11 @@
    "en": [
     {
      "cat": "Agriculture",
-     "t": "Chicago soybeans, wheat and corn set for annual gains",
-     "s": "BEIJING: Chicago soybean futures edged higher on Thursday and were on track for a second straight annual gain, supported partly by China’s commitment to buy 25 million metric tons of US soybeans in the current marketing year. Wheat and corn futures were also set to post their first annual gains in four years. The most-traded soybean contract on the Chicago Board of Trade (CBOT) rose 0.3% to $12.64 a bushel by 0132 GMT, bringing its gain for the year to 20.67%. Soyoil added 1.05% to 58.69 cents per pound, tracking higher crude oil prices. Oil prices rose more than 2% on Thursday following fresh Houthi strikes on…",
+     "t": "Fewer rules, firmer contracts",
+     "s": "My previous article argued that the missing ingredient in Pakistan’s agriculture is the cooperative. Much of the feedback accepted the diagnosis but blamed a single culprit: the state. The picture is more mixed. The private sector can often move further and faster than it is given credit for, and some failures attributed to the state are in fact private ones. The state does fall short, however, and its failings deserve to be named precisely, because they are not the ones most commonly assumed. A cooperative needs only a handful of willing producers; new state requirements would merely add to a compliance burden…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456155/chicago-soybeans-wheat-and-corn-set-for-annual-gains",
-     "date": "2026-12-31T06:14:30+00:00"
+     "url": "https://www.brecorder.com/news/40456047/fewer-rules-firmer-contracts",
+     "date": "2026-12-31T09:24:23+00:00"
     },
     {
      "cat": "Agriculture",
@@ -711,6 +686,14 @@
     }
    ],
    "ur": [
+    {
+     "cat": "تعلیم",
+     "t": "صحت مند سمجھی جانے والی 6 عادتیں جنہیں آپ 2027 میں چھوڑ سکتے ہیں",
+     "s": "ہر سال کے آخر میں صحت بہتر بنانے کے مشوروں کی کوئی کمی نہیں ہوتی، لیکن کیوں نہ ان چیزوں کی فہرست دیکھی جائے جن کی فکر اب چھوڑ دینی چاہیے؟ امریکی اخبار واشنگٹن پوسٹ میں صحت برقرار رکھنے کے حوالے سے شائع ہونے والی ایک رپورٹ کے مطابق صحت سے جڑی کچھ مشہور عادتوں پر اتنی محنت کرنا فضول ہے، جب کہ بعض الٹا نقصان بھی پہنچا سکتی ہیں۔ اس لیے اگر آپ ورزش نہ کر پانے پر شرمندہ ہوتے ہیں یا نیند کے سکور پر پریشان رہتے ہیں، تو شاید آپ نے خود پر غیر ضروری معیار لاگو کر رکھے ہیں۔ وہ کون سی ’صحت مند‘ عادتیں ہیں جن پر لوگ وقت، پیسہ اور توانائی ضائع کرنا چھوڑ دیں، اور اس کی بجائے کیا کرنا زیادہ مفید ہے؟ 10 ہزار قدم چلنا یونیورسٹی…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189447",
+     "date": "2026-12-31T09:30:26+00:00"
+    },
     {
      "cat": "تعلیم",
      "t": "پاکستان عہد در عہد، ایران میں پاکستانی ثقافتی تاریخ پر مبنی نمائش",
