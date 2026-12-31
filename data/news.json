@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-31T03:54:13.319091+00:00",
+ "updated": "2026-12-31T04:57:57.846713+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Investors turn selective on Japan tech supply chain in volatile AI trading",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading",
-     "date": "2026-12-31T03:53:35.604416+00:00"
-    },
     {
      "cat": "World",
      "t": "BYD and Chinese EV stocks rally on Beijing's new subsidies",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
-     "date": "2026-12-31T03:53:35.603942+00:00"
+     "date": "2026-12-31T04:57:20.630263+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
-     "date": "2026-12-31T03:53:35.603401+00:00"
+     "date": "2026-12-31T04:57:20.629736+00:00"
     },
     {
      "cat": "World",
@@ -33,87 +25,95 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/photos/through-the-lens-how-a-longtime-kmt-stronghold-fell-in-taiwan-s-tsmc-heartland",
-     "date": "2026-12-31T03:53:35.602739+00:00"
+     "date": "2026-12-31T04:57:20.629090+00:00"
     },
     {
      "cat": "World",
-     "t": "BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'",
-     "s": "The crew of New Caledonian yacht BCI Origami has been presented with the trophy for Overall Honours. Meanwhile in the Melbourne to Hobart Yacht Race, Line Honours winner Cadibarra has also been named Overall winner.",
+     "t": "China's role in Russia-inflicted chaos in Europe: 4 things to know",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know",
+     "date": "2026-12-31T04:57:20.628603+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Katie Alexander shuts down from counselling job following Eamonn Holmes' death",
+     "s": "Katie Alexander shuts down from counselling job following Eamonn Holmes' death Eamonn Holmes' girlfriend Katie Alexander has reportedly stepped down from her job as a counsellor after revealing that she has been struggling since the television presenter died on December...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697138-k",
+     "date": "2026-12-31T04:57:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Alone in a crowd, Moeen Faruqi's figures drift through Kahaniyaan",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054956/alone-in-a-crowd-moeen-faruqis-figures-drift-through-kahaniyaan",
+     "date": "2026-12-31T04:54:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+     "s": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+     "date": "2026-12-31T04:44:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Man arrested over alleged tomahawk attack in Alice Springs",
+     "s": "A 28-year-old man is arrested after allegedly throwing a tomahawk at police officers.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930",
-     "date": "2026-12-31T03:39:36+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834",
+     "date": "2026-12-31T04:41:10+00:00"
     },
     {
      "cat": "World",
-     "t": "Lucien Hervé, the photographer who fell in love with architecture",
-     "s": "Montpellier's Pavillon Populaire presents a major retrospective of the Hungarian-born artist who settled in Paris and worked alongside Le Corbusier.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/culture/article/2026/12/31/lucien-herve-the-photographer-who-fell-in-love-with-architecture_6816792_30.html",
-     "date": "2026-12-31T03:34:33+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Ice cream maker apologises as supply problems prompt customer 'angst'",
-     "s": "In-store shortages of Golden North ice cream products have left freezers empty and customers frosty, prompting an apology from the company which says it is working \"to restore supply as quickly as possible\".",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/golden-north-acknowledges-ice-cream-supply-issue/107547004",
-     "date": "2026-12-31T03:28:58+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Australia, NZ dollars drift into New Year with greenback out ahead",
-     "s": "SYDNEY: The Australian and New Zealand dollars were drifting into New Year on Thursday as a resoundingly hawkish outlook from the US Federal Reserve helped the greenback extend its bull run to a fourth straight month. Markets imply an 85% chance the Fed will hike by a quarter point when it next meets on January 27, and follow up with at least one more by April. That left the Aussie subdued at $0.6472, having dipped 0.3% overnight. Support lies at a recent 17-month trough of $0.63755, with resistance at $0.6536 and $0.6681. The kiwi dollar was flat at $0.5347, after also falling 0.3% the previous session. Support…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456141/australia-nz-dollars-drift-into-new-year-with-greenback-out-ahead",
-     "date": "2026-12-31T03:28:22+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-     "s": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-     "date": "2026-12-31T03:26:20+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "At least 400 civilians killed in Israeli strikes on residential areas in Iran: Report",
-     "s": "Israel repeatedly struck targets in residential neighborhoods despite evident risks to civilian lives, says New York Times",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/at-least-400-civilians-killed-in-israeli-strikes-on-residential-areas-in-iran-report/4176363",
-     "date": "2026-12-31T03:24:29+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Critical infrastructure will be attacked in 2027, AI exec warns",
-     "s": "Artificial intelligence will cause a \"major loss of control incident\" next year, Microsoft's AI chief has warned - and has described the rapid development in the technology as \"the greatest challenge our species has ever faced\".",
-     "src": "Sky News",
-     "url": "https://news.sky.com/story/critical-infrastructure-will-be-attacked-in-2027-microsoft-ai-exec-warns-13628808",
-     "date": "2026-12-31T03:14:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US-Cuba strikes latest: Trump spends aftermath golfing at his Florida resort while global allies condemn attacks",
-     "s": "Democrats in Congress, as well as some Republicans, have sharply criticized the attacks and called for hearings.",
+     "t": "US-Cuba strikes latest: Cuban president says ‘will not kneel before empire’ and calls drone threat ‘ridiculous’",
+     "s": "Miguel Diaz-Canel insists Havana poses no security threat to America",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-live-updates-attack-havana-b3109899.html",
-     "date": "2026-12-31T03:07:38+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3110470.html",
+     "date": "2026-12-31T04:41:03+00:00"
     },
     {
      "cat": "World",
-     "t": "Israeli president condemns racist attacks against Arab minority",
-     "s": "Israeli President, Isaac Herzog, condemned racist attacks against Palestinian citizens of Israel.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
-     "date": "2026-12-31T03:05:58+00:00"
+     "t": "Iran media broadcasts video that depicts Trump's assassination",
+     "s": "Iranian state media has broadcast a video that depicts Donald Trump being assassinated.",
+     "src": "Sky News",
+     "url": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
+     "date": "2026-12-31T04:41:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
-     "s": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
-     "date": "2026-12-31T03:03:33+00:00"
+     "t": "Salmon company Tassal to start using antibiotic florfenicol in Tasmania",
+     "s": "Salmon company Tassal has announced plans to start using the antibiotic florfenicol, triggering concerns from critics about the impact on public waterways and wild fisheries in Tasmania.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928",
+     "date": "2026-12-31T04:40:27+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Kylie Jenner, Timothee Chalamet link up with Biebers amid engagement buzz",
+     "s": "Kylie Jenner, Timothee Chalamet link up with Biebers amid engagement buzz Kylie Jenner and Timothee Chalamet are currently on vacation in Aspen, Colorado and friends Hailey and Justin Bieber just joined them for a double date. The Marty Supreme star and Jenner are...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697135-kylie-jenner-timothee-chalamet-link-up-with-biebers-amid-engagement-buzz",
+     "date": "2026-12-31T04:40:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "International law experts call Cuba attack unlawful",
+     "s": "WASHINGTON/HAVANA: More than 100 US-based international law scholars, including those from institutions such as Harvard, Stanford and Yale, signed a letter on Tuesday saying Monday’s US strikes on Cuba violated international law. The signatories included professors, leaders of international law associations, former government legal advisers and former military lawyers, according to the open letter published on the Just Security law and policy journal’s website. “The attack on Cuba is manifestly unlawful,” the letter said. It called the US military action “an act of aggression in manifest violation of the United…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054910/international-law-experts-call-cuba-attack-unlawful",
+     "date": "2026-12-31T04:39:13+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Baltic societies draw ever closer amid Russian threat",
+     "s": "'The Baltics in Moscow's crosshairs' (2/3). Moscow actively spreads propaganda in the Baltic states, mainly targeting Russian-speaking populations in Latvia and Estonia and, to a lesser degree, Lithuania, where they are fewer in number. But the effectiveness of its messages remains limited – or even counterproductive.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2026/12/31/baltic-societies-draw-ever-closer-amid-russian-threat_6816823_4.html",
+     "date": "2026-12-31T04:31:09+00:00"
     }
    ],
    "ur": [
@@ -127,27 +127,35 @@
     },
     {
      "cat": "عالمی",
-     "t": "روس اور یوکرین کے درمیان دوسری مرتبہ 48 گھنٹے کی جنگ بندی نافذ",
-     "s": "بیلاروس میں دونوں ممالک کے درمیان قیدیوں کے تبادلے کا پہلا مرحلہ بھی مکمل ہوگیا",
+     "t": "گلگت بلتستان میں شدید برفباری؛ ایف ڈبلیو او امدادی سرگرمیوں میں مصروف",
+     "s": "ایف ڈبلیو او کے اہلکارجلد ازجلد سڑک کو بحال کرنے کیلئے بھرپورکوششیں جاری رکھے ہوئے ہیں",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851896/russia-and-ukraine-agree-to-a-second-48-hour-ceasefire-2851896",
-     "date": "2026-12-30T19:55:17+00:00"
+     "url": "https://www.express.pk/story/2851909/heavy-snowfall-in-gilgit-baltistan-fwo-engaged-in-relief-operations-2851909",
+     "date": "2026-12-30T23:46:37+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "ہمارے غیرشائستہ رویے",
-     "s": "قانون کسی بھی فرد کو یہ اختیار نہیں دیتا کہ وہ قانون کے نفاذ یا نظم و ضبط کے نام پر انسانیت کے بنیادی آداب کو پامال کرے",
+     "t": "کی بورڈ کو نئے جیسا صاف رکھنے کے لیے یہ طریقے آزمائیں",
+     "s": "بٹنوں کے درمیان پھنسی گندگی نکالنے کے لیے کمپریسڈ ایئر کا استعمال بھی مؤثر ثابت ہو سکتا ہے۔",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851884/hamare-ghair-shaista-rawayye-2851884",
-     "date": "2026-12-30T15:55:24+00:00"
+     "url": "https://www.express.pk/story/2851907/try-these-methods-to-keep-your-keyboard-as-clean-as-new-2851907",
+     "date": "2026-12-30T23:32:41+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "مارشل میکلوہن،نیل پوسٹ مین اور ابلاغ",
-     "s": "نیل پوسٹ مین کا شمار ان مغربی دانشوروں میں ہوتا ہے جنھوں نے ٹیلی ویژن کے سماجی کردار پر انتہائی اہم سوالات اٹھائے۔",
+     "t": "ایران پر دوبارہ امریکی حملوں کا خطرہ، ٹرمپ نے فوجی کارروائی پر غور شروع کردیا",
+     "s": "یہ اجلاس ایسے وقت میں ہوا جب امریکی نائب صدر وینس کی قیادت میں امریکی حکام نے اوہائیو میں اسرائیلی وفد سے ملاقات کی",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851883/marshall-mcluhan-neil-postman-aur-iblagh-2851883",
-     "date": "2026-12-30T15:55:23+00:00"
+     "url": "https://www.express.pk/story/2851905/trump-considers-new-military-strikes-on-iran-amid-rising-tensions-2851905",
+     "date": "2026-12-30T23:29:04+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "سعودی دارالحکومت ریاض میں دھماکے کی آواز، مجدول ٹاور کو فضائی حملے کی دھمکی کے بعد الرٹ جاری",
+     "s": "یہ پیش رفت یمن کے حوثی باغیوں کی جانب سے مجدول ٹاور کو نشانہ بنانے کی دھمکی کے بعد سامنے آئی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851904/explosion-heard-in-riyadh-after-aerial-threat-alert-near-majdoul-tower-2851904",
+     "date": "2026-12-30T23:28:46+00:00"
     },
     {
      "cat": "عالمی",
@@ -187,38 +195,44 @@
    "en": [
     {
      "cat": "Pakistan",
-     "t": "Pakistan does not need a Musk or a Buffett. It needs its own generosity to last longer than a month",
-     "s": "",
+     "t": "Action ordered against illegal housing societies in Peshawar",
+     "s": "PESHAWAR: Peshawar Division Commissioner Khalid Mehmood on Wednesday ordered strict legal action against illegal housing societies and directed the immediate transfer of plots reserved for public amenities to the relevant civic bodies. Chairing a meeting here to review the implementation of the provincial government’s directives, he said no housing society violating the prescribed laws and regulations would be spared. The commissioner directed the revenue department staff to immediately complete the process of transferring plots reserved for welfare and basic amenities to the respective local government bodies,…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054953/pakistan-does-not-need-a-musk-or-a-buffett-it-needs-its-own-generosity-to-last-longer-than-a-month",
-     "date": "2026-12-31T03:51:21+00:00"
+     "url": "https://www.dawn.com/news/2054834/action-ordered-against-illegal-housing-societies-in-peshawar",
+     "date": "2026-12-31T04:53:11+00:00"
     },
     {
-     "cat": "Politics",
-     "t": "National Assembly body okays bill on reconstitution of Privatisation Commission",
-     "s": "ISLAMABAD: A standing committee of the National Assembly gave its approval on Wednesday to a bill proposing reconstitution of the Privatisa­tion Commission as “Pri­v­atisation and Public Priv­ate Partnership Commis­sion” and repeal of the Pu­­blic Private Partner­ship Authority Act of 2017. The Privatisation Com­mission (Amendment) bill (Government bill) also proposes dissolution of the Public Private Partner­ship Authority (PPPA) and tra­nsfer of its assets, liabilities and functions to the reconstituted commission. A meeting of the Standing Committee on Privatisation, chaired by Dr Farooq Sattar, was briefed…",
+     "cat": "Pakistan",
+     "t": "Three held in raid on illegal kidney transplant centre in Abbottabad",
+     "s": "ABBOTTABAD: The Federal Investigation Agency (FIA) on Wednesday raided an illegal kidney transplant clinic here, rescuing a Saudi Arabian woman who had reportedly undergone a transplant, and arresting three suspects. FIA officials said the action was taken in the Mandian area the other day. During the raid, the FIA team recovered a Saudi patient, who had allegedly undergone an illegal kidney transplant the previous night. The woman was immediately shifted to Ayub Medical Complex, Abbottabad, for medical examination and necessary treatment. The FIA arrested three individuals allegedly involved in the illegal…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054927/national-assembly-body-okays-bill-on-reconstitution-of-privatisation-commission",
-     "date": "2026-12-31T03:43:15+00:00",
-     "top": "politics"
+     "url": "https://www.dawn.com/news/2054836/three-held-in-raid-on-illegal-kidney-transplant-centre-in-abbottabad",
+     "date": "2026-12-31T04:44:31+00:00"
     },
     {
-     "cat": "Water",
-     "t": "AJK okays Rs60m for Muzaffarabad master plan review",
-     "s": "MUZAFFARABAD: The Azad Jammu and Ka­­shmir (AJK) government has approved Rs60 million for a review of Muzaf­far­abad’s master plan and its notified areas to provide a framework for the capital’s future urban development. A notification issued by the Planning and Develop­ment Department stated that the PC-II, titled ‘Rev­iew of Master Plan of Mu­­zaffarabad City and Its No­­tified Areas’, had been in­­c­luded in the Annual Dev­e­lopment Programme (ADP) for 2026-27 following appr­oval by the government. The scheme has been placed under the Develop­ment Authority Muzaffar­abad (DAM), the notification added.…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054931/ajk-okays-rs60m-for-muzaffarabad-master-plan-review",
-     "date": "2026-12-31T03:36:34+00:00",
-     "top": "water"
+     "cat": "Pakistan",
+     "t": "Year of economic contradictions",
+     "s": "A currency broker stands near his booth, which is decorated with pictures of currency notes, while dealing with customers, along a road in Karachi, January 27, 2023. — Reuters When the US and Israel attacked Iran in February, we had two reasons to worry. We import much of our oil from...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697137-year-of-economic-contradictions",
+     "date": "2026-12-31T04:44:00+00:00"
     },
     {
-     "cat": "Politics",
-     "t": "Govt moves Supreme Court over motorway police ticket scam",
-     "s": "ISLAMABAD: The Supreme Court on Wed­n­esday issued notices to 20 respondents while hearing a federal government challenge to the reinstatement of National High­ways and Mot­orway Police (NHMP) officers dismissed over an alleged e-ticketing embezzlement scam . A two-judge bench headed by Chief Justice Yahya Afridi and comprising Jus­tice Malik Shahzad Ahmad Khan issued the notices on a joint petition filed by the communications secretary, the NHMP inspe­c­tor general and the sector comman­ders of M-2 Chakri and M-5 Multan. However, the bench issued noti­ces to only 20 officers, while 112 other officials involved…",
+     "cat": "Pakistan",
+     "t": "Islamabad-Washington renewed partnership faces tests ahead",
+     "s": "• Rapprochement’s durability depends on institutional engagement, broader political support, tangible economic gains • Incoming Congress may scrutinise Trump-linked deals WASHINGTON: As Pakistan and the United States ended 2026 by resuming formal bilateral political consultations in Islamabad on Dec 10, their first face-to-face meeting in nearly a decade aimed to provide a durable institutional framework for improving relations, political developments in Washington in coming months may test their efforts. Led by Foreign Secretary Asim Iftikhar Ahmad and US Under Secretary of State for Political Affairs Allison…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054920/govt-moves-supreme-court-over-motorway-police-ticket-scam",
-     "date": "2026-12-31T03:09:02+00:00",
-     "top": "politics"
+     "url": "https://www.dawn.com/news/2054922/islamabad-washington-renewed-partnership-faces-tests-ahead",
+     "date": "2026-12-31T04:42:31+00:00"
+    },
+    {
+     "cat": "Fuel",
+     "t": "High court suspends Peshawar DC’s CNG ban order",
+     "s": "PESHAWAR: Peshawar High Court on Wednesday suspended an order of the Peshawar deputy commissioner of banning operation of all CNG stations in the district for a period of one month. A bench consisting of Justice Babar Sattar and Justice Syed Muddaser Ameer issued notices to the secretary of ministry of energy (petroleum division), Khyber Pakhtunkhwa chief secretary and Peshawar deputy commissioner, seeking their comments within two weeks to a petition challenging the Dec 24 order of the DC as well as a letter of the ministry to the KP government. “Meanwhile, the impugned order will stay suspended till the next…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054835/high-court-suspends-peshawar-dcs-cng-ban-order",
+     "date": "2026-12-31T04:39:17+00:00",
+     "top": "fuel"
     },
     {
      "cat": "Politics",
@@ -255,15 +269,6 @@
      "url": "https://www.brecorder.com/news/40456064/pm-for-accelerated-empowerment-of-youth",
      "date": "2026-12-30T23:10:51+00:00",
      "top": "jobs"
-    },
-    {
-     "cat": "Investment",
-     "t": "Pakistan's trade deficit widens to $15.5bn as imports grow faster than exports in July-Nov",
-     "s": "Vehicles move past a warehouse yard with shipping containers near port area in Karachi, July 31, 2025. — ReutersRemittances rose 14.3% to $18.4bn in first five months of FY26.Foreign investment surged to $4.2bn from $330.4m year earlier.SBP reserves reached $22.5bn, taking total liquid...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697113-pakistans-trade-deficit-widens-to-155bn-as-imports-outpace-exports",
-     "date": "2026-12-30T19:20:17+00:00",
-     "top": "invest"
     },
     {
      "cat": "Security",
@@ -307,8 +312,24 @@
      "s": "وزارتِ اطلاعات و نشریات نے 30 دسمبر کو دہشت گردی کی روک تھام کے لیے سنہ 2026 کے دوران کی گئی کارروائیوں کے اعداد و شمار جاری کیے ہیں جس کے مطابق ملک بھر میں مجموعی طور پر 77 ہزار 610 کارروائیاں کی گئیں، جن میں 4813 شدت پسند اور عسکریت پسند ہلاک ہوئے۔ حکام کا دعویٰ ہے کہ یہ تعداد 2025 کے مقابلے میں 85 فیصد زیادہ ہے اور کسی ایک سال کے دوران ایسی کارروائیوں میں ہلاک ہونے والوں کی اب تک کی سب سے بڑی تعداد ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T03:54:10.960561+00:00",
+     "date": "2026-12-31T04:57:55.757879+00:00",
      "top": "terror"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "بڑھتی ہوئی فوجی طاقت، پاکستان کی حمایت اور انڈیا سے تعلقات: پنٹاگون کی چین پر رپورٹ میں کیا انکشافات کیے گئے ہیں؟",
+     "s": "پاکستان اور انڈیا کے بارے میں امریکی رپورٹ میں کیا کہا گیا ہے اور چین نے کون سی نئی فوجی صلاحیتیں حاصل کی ہیں؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/ckzdd3v25jn1o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T04:49:59+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سرگودھا: پانچ سالہ اکلوتے بیٹے کے قتل اور نازک اعضا زخمی کرنے کے الزام میں ماں گرفتار، ’ملزمہ کو ڈارک ویب گیم پر ہدایات مل رہی تھیں‘",
+     "s": "پولیس کا دعویٰ ہے کہ خاتون کو ڈارک ویب گیم پر ہدایات ملتی تھیں اور انھوں نے مبینہ طور پر اپنے پانچ سالہ اکلوتے بیٹے کے ساتھ جو کچھ کیا، اسے لائیو نشر بھی کیا اور اپلوڈ بھی۔۔۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c5djjl3ex3r8o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T04:06:41+00:00"
     },
     {
      "cat": "پاکستان",
@@ -352,15 +373,6 @@
      "top": "utility"
     },
     {
-     "cat": "صحت",
-     "t": "عمران خان کا دستخط شدہ بیٹ تقریباً 18 کروڑ روپے میں نیلام، کراچی میں شوکت خانم کا افتتاح اور سٹیج پر ’خالی کرسی‘",
-     "s": "عمران خان نے اپنی والدہ شوکت خانم کی کینسر سے وفات کے بعد پاکستان میں کینسر کے علاج کے لیے ہسپتال قائم کرنے کا منصوبہ شروع کیا تھا۔ تین دہائیوں سے زیادہ عرصے کے دوران یہ منصوبہ لاہور اور پشاور کے بعد اب کراچی تک پھیل چکا ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/ckqxx4j4zp3yo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T15:22:38+00:00",
-     "top": "health"
-    },
-    {
      "cat": "سلامتی",
      "t": "ڈیرہ اسماعیل خان: جھڑپ میں پانچ پولیس اہلکار اور چھ عسکریت پسند مارے گئے",
      "s": "خیبر پختونخوا کے ضلع ڈیرہ اسماعیل خان میں بدھ کو پولیس اور عسکریت پسندوں کے درمیان فائرنگ کے تبادلے میں پانچ پولیس اہلکار اور چھ حملہ آور جان سے گئے۔ ڈائریکٹر پبلک ریلیشنز خیبر پختونخوا پولیس کی جانب سے 30 دسمبر کو جاری بیان کے مطابق فائرنگ کا تبادلہ اس وقت ہوا جب پولیس نے علاقے میں کارروائی کی۔ بیان میں کہا گیا ہے کہ کارروائی کے دوران چھ عسکریت پسند مارے گئے، جبکہ دیگر حملہ آور اپنی زیر استعمال گاڑی چھوڑ کر فرار ہو گئے۔ پولیس کے مطابق فائرنگ کے تبادلے میں پانچ اہلکار بہادری سے لڑتے ہوئے جان سے گئے۔ وفاقی وزیرداخلہ محسن نقوی کی ڈیرہ اسماعیل خان کے علاقے میں پولیس موبائل پر فتنہ الہندوستان کے دہشتگردوں کے حملے کی…",
@@ -386,19 +398,43 @@
      "url": "https://www.independenturdu.com/node/189433",
      "date": "2026-12-30T08:49:09+00:00",
      "top": "health"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "بنگلہ دیش کا ترک ہیلی کاپٹر خریدنے کا معاہدہ: ٹی 129 جسے ماضی میں پاکستان بھی خریدنا چاہتا تھا",
-     "s": "کمپنی کے مطابق ٹی 129 اٹیک ہیلی کاپٹر اعلیٰ کارکردگی، تیزی اور مہارت سے سمت تبدیل کرنے کی صلاحیت، مختلف ترتیب میں ہتھیار لے جانے کی سہولت، کم شور اور ریڈار پر کم نمایاں ہونے، شدید ضرب برداشت کرنے اور گولیوں کے اثرات سے محفوظ رہنے جیسی خصوصیات کے باعث مختلف جنگی حالات میں مؤثر کارروائیاں انجام دے سکتے ہیں۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqd00n74my88o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T05:51:17+00:00"
     }
    ]
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "PSX: buying at equities, KSE-100 up over 400 points",
+     "s": "Positive sentiments were observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 400 points during the opening minutes of trading on Thursday. At 9:35am, the benchmark index hovered at 167,476.54, up 415.71 points or 0.25%. Buying interest was observed in key sectors, including automobile assemblers, commercial banks, oil and gas exploration, OMCs, power generation and refineries. Index-heavy stocks, including ARL, CNERGY, HUBCO, OGDC, POL, PPL, PSO, SSGC, MCB, MEBL and UBL, traded in the green. On Wednesday, PSX closed virtually flat as an early rally triggered by news of a…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456144/psx-buying-at-equities-kse-100-up-over-400-points",
+     "date": "2026-12-31T04:49:36+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Israel plans to step up settlement expansion in West Bank",
+     "s": "BEIT SAHOUR: Israel is expected to decide this week on advancing plans for hundreds of new homes in settlements in the Israeli-occupied West Bank, underscoring the new government’s support for settlements even as it vows to crack down on settler violence. The Higher Planning Council said it would meet to discuss plans announced under the previous government of Benjamin Netanyahu for 427 settlement units, including an outpost previously considered illegal by Israel. New Prime Minister Gadi Eisenkot has promised to confront a surge of settler attacks on Palestinians in the West Bank, but his fragile coalition…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054912/israel-plans-to-step-up-settlement-expansion-in-west-bank",
+     "date": "2026-12-31T04:44:54+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Choppy trading leaves investors undecided",
+     "s": "KARACHI: The Pakis­tan Stock Exchange (PSX) stayed flat on Wednesday as persistent choppiness, amid a lack of positive triggers, left equity investors undecided about the market direction, with no clarity on the political and economic front and uncertainty in the Middle East. Topline Securities Ltd said the benchmark KSE-100 index closed virtually flat, settling at 167,060.84, up 9.55 points, or 0.01 per cent. The benchmark tra­ded within a narrow band throughout the day, touching an intraday high of 167,656.78 (up 605.49 poi­nts) and an intraday low of 166,867.17 (down 184.12 points) before closing marginally…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054930/choppy-trading-leaves-investors-undecided",
+     "date": "2026-12-31T04:04:17+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Commercial banks to observe extended hours for tax collection on Thursday",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054954/commercial-banks-to-observe-extended-hours-for-tax-collection-on-thursday",
+     "date": "2026-12-31T04:01:33+00:00"
+    },
     {
      "cat": "Business",
      "t": "Trump signs legislation to ban Chinese cars through at least 2042",
@@ -414,14 +450,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456142/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1",
      "date": "2026-12-31T03:33:00+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Editorial: Electricity tariff reduction offers an opportunity to revive manufacturing and strengthen country’s export base",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054952/editorial-electricity-tariff-reduction-offers-an-opportunity-to-revive-manufacturing-and-strengthen-countrys-export-base",
-     "date": "2026-12-31T03:23:06+00:00"
     },
     {
      "cat": "Business",
@@ -441,36 +469,11 @@
     },
     {
      "cat": "Business",
-     "t": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
-     "s": "MUMBAI: The Indian rupee is expected to open weaker on Thursday , pressured by a broadly stronger dollar after minutes of ​the Federal Reserve’s last meeting showed policymakers preferred more rate ‌hikes and as oil prices jumped on Middle East risks. The South Asian currency is on course for an annual decline of about 4%, its ninth consecutive fall, ​despite recovering from a series of record lows hit earlier ​in the year. The Indian rupee is expected to open in the ⁠93.80 to 93.85 range, per traders, having settled at 93.6750 to ​the dollar on Wednesday. Traders said the Reserve Bank of India may intervene ​to…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456138/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee",
-     "date": "2026-12-31T03:13:45+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Loan pacts signed with ADB for $468m",
-     "s": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) on Wednesday signed two concessional loan agreements worth $468 million to improve flood protection and irrigation infrastructure in Punjab and Khyber Pakhtunkhwa. Of the total financing, $260m will be utilised for the Integrated Hill Torrent Management Project in Punjab and $208m for the Khyber Pakhtunkhwa Resilient Irrigated Agriculture Livelihoods Development Project. An official announcement from the Economic Affairs Division said the Punjab project envisages improved flood protection and drainage infrastructure in Dera Ghazi Khan and Rajanpur…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054938/loan-pacts-signed-with-adb-for-468m",
-     "date": "2026-12-31T02:00:48+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "New Year's Eve: Major traffic curbs, security measures announced across major cities",
      "s": "A general view shows traffic on Korangi Road in Karachi.— Reuters/FileCheckpoints planned at recreational spots; heavy vehicles barred after 2pm.Lahore schedules fireworks at nine venues, with main event at Liberty Market.Nine parking sites designated as road closures, diversions begin at...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697129-new-years-eve-major-traffic-curbs-security-measures-announced-across-cities",
      "date": "2026-12-30T21:19:44+00:00"
-    },
-    {
-     "cat": "Prices",
-     "t": "Headline inflation projected to reach up to 10.5pc in December",
-     "s": "ISLAMABAD: Despite a substantial decline in international oil prices, the government on Wednesday projected inflation up to 10.5 per cent this month amid slowing industrial growth, shrinking fiscal surpluses and a widening merchandise trade deficit. In its Monthly Economic Update and Outlook for December , the finance ministry expressed optimism about continued economic recovery but identified renewed tensions in the Middle East, energy price volatility and tighter global financial conditions as major risks to the economic outlook. “Headline inflation is projected at 9.5 to 10.5pc for December 2026, partly…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054810/headline-inflation-projected-to-reach-up-to-105pc-in-december",
-     "date": "2026-12-30T18:15:29+00:00",
-     "top": "prices"
     },
     {
      "cat": "Business",
@@ -541,23 +544,6 @@
     },
     {
      "cat": "کاروبار",
-     "t": "پہلی سہ ماہی کے دوران معاشی ترقی میں 3.8 فی صد اضافہ",
-     "s": "ملکی معیشت بدستور استحکام کے طویل مرحلے سے گزررہی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851888/38-percent-increase-in-economic-growth-during-the-first-quarter-2851888",
-     "date": "2026-12-30T18:07:32+00:00"
-    },
-    {
-     "cat": "سیاست",
-     "t": "’ہر جگہ ٹرانزیکشن ناکام‘: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
-     "s": "پاکستان میں منگل کے دن ڈیجیٹل مالیاتی خدمات فراہم کرنے والے مختلف اداروں، بشمول ایزی پیسہ اور جاز کیش، کی ایپس میں تعطل اور لین دین میں مشکلات کی شکایات سامنے آنے کے بعد وزیر اعظم شہباز شریف کی جانب سے سائبر سکیورٹی ٹاسک فورس کی تشکیل کا اعلان کیا گیا ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T07:59:30+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "کاروبار",
      "t": "’اب اچھی خبریں آنا شروع ہو جائیں گی‘: پاکستان اور خلیج تعاون کونسل کے درمیان ’فری ٹریڈ معاہدہ‘ کیوں اہم ہے؟",
      "s": "جی سی سی کے ساتھ فری ٹریڈ معاہدے سے کون سی پاکستانی مصنوعات کی برآمد بڑھ سکتی ہے اور پاکستانی ایکسپورٹرز کو کن چیلنجز کا سامنا ہو گا؟",
      "src": "بی بی سی اردو",
@@ -568,6 +554,22 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Trump signs legislation to ban Chinese cars from US market",
+     "s": "The measure is one of the most significant motor industry actions by Washington in decades.",
+     "src": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T04:30:42+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Banks strengthen their defences amid wave of year-end cyber attacks",
+     "s": "LONDON: Banks in Asia and Europe are tightening cybersecurity after a wave of attacks disrupted financial services during the year-end holidays. The moves this week follow a rise in risks from hackers using advanced AI tools to exploit software vulnerabilities. In China, the country’s biggest banks are reinstating manual checks on corporate payments and tightening scrutiny of third-party systems after hackers stole millions of yuan from some businesses last week, it was reported on Wednesday. Some Belgian and Dutch banks restricted access to online services for a second consecutive day as they sought to…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054916/banks-strengthen-their-defences-amid-wave-of-year-end-cyber-attacks",
+     "date": "2026-12-31T04:24:13+00:00"
+    },
     {
      "cat": "Science",
      "t": "Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says",
@@ -663,25 +665,18 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
      "date": "2026-12-30T17:00:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Life on Mars could be hiding just millimeters beneath the surface",
-     "s": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-     "date": "2026-12-30T15:49:22+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Tiny magnetic whirlwinds reveal hidden flaws in quantum devices",
-     "s": "Physicists have discovered that tiny magnetic whirlwinds can expose hidden imperfections inside quantum devices without taking them apart. The unexpected discovery could lead to better computer memory and more powerful sensors at a fraction of the cost of traditional inspection methods.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
-     "date": "2026-12-30T15:20:12+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سلامتی",
+     "t": "’انڈین سرپرستی میں دہشت گرد گروہوں‘ کو خاتمے تک نشانہ بنایا جاتا رہے گا: پاکستان",
+     "s": "پاکستان کی وزارت اطلاعات و نشریات نے بدھ کو بتایا ہے کہ 2026 میں ملک بھر میں کی گئی 77 ہزار سے زائد کارروائیوں میں چار ہزار سے زائد، جبکہ افغانستان میں 163 کارروائیوں کے دوران 871 عسکریت پسندوں کو مارا گیا۔ وزارت نے اس عزم کا بھی اظہار کیا کہ ’انڈیا کی سرپرستی میں دہشت گرد گروہوں‘ کو ان کے خاتمے تک نشانہ بنایا جاتا رہے گا۔ ایکس پر شیئر کی گئی پوسٹ میں وزارت اطلاعات و نشریات نے 2026 میں پاکستانی سکیورٹی فورسز کی عسکریت پسندوں کے خلاف کارروائیوں کی تفصیل بیان کی۔ وزارت کہا: ’جب ہم 2027 میں قدم رکھ رہے ہیں، پاکستان کی حکومت اور اس کی سکیورٹی فورسز، جنہیں پاکستان کے بہادر عوام کی حمایت حاصل ہے، یہ عزم کرتی ہیں کہ وہ…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189442",
+     "date": "2026-12-31T04:30:57+00:00",
+     "top": "terror"
+    },
     {
      "cat": "سائنس",
      "t": "2026پاکستان کیلئے خلائی تحقیق، جدت اور تکنیکی ترقی کا سال",
@@ -706,14 +701,6 @@
      "url": "https://www.independenturdu.com/node/189427",
      "date": "2026-12-30T09:00:57+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "سائنس",
-     "t": "’آپ اپنی اولاد کا انتخاب نہیں کر سکتے:‘ قید میں صدام حسین کے قصے",
-     "s": "عراق کے سابق صدر صدام حسین نے امریکی حراست کے دوران ایک موقعے پر اپنے بیٹے عدی کے جرائم سے متعلق سوال پر بے بسی ظاہر کرتے ہوئے کہا تھا: ’جارج! بس کرو! آپ اپنی اولاد کا انتخاب نہیں کر سکتے۔ جو اولاد مل جائے، اسی کے ساتھ گزارا کرنا پڑتا ہے۔‘ یہ ان حیران کن واقعات میں سے ایک ہے جن کا انکشاف امریکی تحقیقاتی ادارے ایف بی آئی کے سابق اہلکار جارج پیرو نے صدام سے تفتیش کی بنیاد پر لکھی اپنی کتاب میں کیا ہے۔ پیرو نے 2004 میں بغداد کے ایک امریکی فوجی اڈے پر چھ ماہ تک صدام حسین سے محض نو فٹ لمبی اور نو فٹ چوڑی کوٹھڑی میں تفتیش کی تھی۔ جارج پیرو نے اپنی کتاب ’دی انٹروگیشن آف صدام حسین: مائی سکس منتھس انسائیڈ دی مائنڈ آف اے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189415",
-     "date": "2026-12-30T08:00:44+00:00"
     }
    ]
   },
@@ -736,16 +723,7 @@
      "date": "2026-12-29T00:50:31+00:00"
     }
    ],
-   "ur": [
-    {
-     "cat": "زراعت",
-     "t": "گندم 7 ہزار روپے فی من، آٹے کی قیمتوں میں مزید اضافے کے خدشات بڑھ گئے",
-     "s": "نئی فصل آنے میں 3 ماہ باقی، 10جنوری کے بعد درآمدی گندم سے صورتحال بہتر ہو گی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851887/with-wheat-at-7000-rupees-per-maund-concerns-have-grown-regarding-further-increases-in-flour-prices-2851887",
-     "date": "2026-12-30T17:58:20+00:00"
-    }
-   ]
+   "ur": []
   },
   "kids": {
    "en": [
