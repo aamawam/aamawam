@@ -1,6 +1,190 @@
 {
- "updated": "2026-12-31T07:08:57.510366+00:00",
+ "updated": "2026-12-31T08:55:05.999731+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Kazakh winter tourism boom puts Almaty's mountains under pressure",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/travel-leisure/kazakh-winter-tourism-boom-puts-almaty-s-mountains-under-pressure",
+   "date": "2026-12-31T08:54:27.540458+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Bus crash on highway in Turkey kills 23 people, injures 26, state media reports",
+   "s": "A bus crash in Turkey has killed 23 people and injured 26",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/bus-crash-highway-eastern-turkey-kills-23-people-139277022",
+   "date": "2026-12-31T08:50:19+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "s": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131",
+   "date": "2026-12-31T08:50:16+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "China accuses US of ‘weaponizing’ trade after Trump signs 15-year ban on Chinese cars",
+   "s": "Beijing warns protectionist measures will hurt American consumers, undermine US industrial development and disrupt global supply chains",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/economy/china-accuses-us-of-weaponizing-trade-after-trump-signs-15-year-ban-on-chinese-cars/4176680",
+   "date": "2026-12-31T08:48:54+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Dozens feared dead after avalanche buries Kashmir village",
+   "s": "Rescue operations are still under way and the death toll has not yet been confirmed.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T08:48:16+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Health",
+   "t": "Lahore tops world's most polluted major cities again",
+   "s": "LAHORE: Lahore ranked as the world’s most polluted major city on Thursday morning, with an air quality index (AQI) of 332, while several other cities in Punjab also recorded hazardous levels of air pollution. According to IQAir’s live global major-city ranking for 9am to 10am on Dec 31, Lahore stood at the top with an AQI of 332, followed by Delhi at 249 and Hanoi at 231. Bishkek recorded an AQI of 220, while Kabul’s AQI was recorded at 214 and Dhaka’s at 210. The Pakistan city ranking showed Kasur and Rahim Yar Khan recording the country’s highest pollution levels, with AQI readings of 583 and 570,…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054968/lahore-tops-worlds-most-polluted-major-cities-again",
+   "date": "2026-12-31T08:47:54+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Displaced Palestinians in Gaza face New Year amid fears of flooding, sewage",
+   "s": "Families sheltering in worn-out tents along Khan Younis coast fear further storms, seawater and sewage flooding",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/displaced-palestinians-in-gaza-face-new-year-amid-fears-of-flooding-sewage-/4176674",
+   "date": "2026-12-31T08:44:30+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oil prices jump more than 4% as crude heads for biggest annual gain in five years",
+   "s": "Oil prices jumped amid renewed fears of an escalation in the Iran war, as Asian stocks mostly fell on Thursday and European markets opened little changed at the end of a volatile year marked by the AI boom and geopolitical tensions.",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-4-as-crude-heads-for-biggest-annual-gain-in-five-years",
+   "date": "2026-12-31T08:41:54+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions",
+   "s": "US dollar index tops 107 for first time since March 2025 as investors price in 2 Fed rate hikes next year",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/economy/global-markets-struggle-for-direction-on-final-trading-day-of-2026-amid-rate-hike-fears-geopolitical-tensions/4176668",
+   "date": "2026-12-31T08:40:29+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "s": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "date": "2026-12-31T08:40:01+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oil prices spike after reports Trump considering new strikes on Iran",
+   "s": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+   "date": "2026-12-31T08:39:21+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "At least 60 people feared buried under avalanche in Indian Kashmir valley",
+   "s": "Officials say a rescue operation is underway and they there are coordinating with teams on the ground to facilitate relief operations.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
+   "date": "2026-12-31T08:38:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "تھائی لینڈ کی شوبز سٹارز کا پاکستان سے کیا تعلق؟",
+   "s": "تھائی لینڈ کی شوبز اور فیشن انڈسٹری سے تعلق رکھنے والی کئی معروف سلیبرٹیز کی جڑیں پاکستان سے ملتی ہیں، جن میں ایک ایسی ملکہ حسن بھی شامل ہیں جو کراچی میں پیدا ہوئیں اور اپنی زندگی کے ابتدائی 10 سال پاکستان میں گزارے۔ انڈپینڈنٹ اردو کی تھائی لینڈ سے نمائندہ انعم تنویر کے مطابق پاکستان اور تھائی لینڈ کے درمیان فیشن اور انٹرٹینمنٹ کی دنیا میں بھی ایک دلچسپ ثقافتی تعلق موجود ہے، جس کی مثال تھائی شوبز انڈسٹری کی کئی معروف شخصیات ہیں۔ ان میں تھائی اداکارہ اور ماڈل آمنہ گل بھی شامل ہیں، جنہیں ’آئس‘ کے نام سے جانا جاتا ہے۔ انہوں نے اپنے بچپن کا کچھ عرصہ پاکستان میں گزارا، جس کے بعد وہ واپس تھائی لینڈ چلی گئیں۔ مزید پڑھ…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189448",
+   "date": "2026-12-31T08:26:31+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "Politics",
+   "t": "Pakistan tightens digital assets regulation with FIA, NCCIA",
+   "s": "Pakistan’s virtual assets regulator will work with the Federal Investigation Agency (FIA) and the National Cyber Crime Investigation Agency (NCCIA) to strengthen oversight of digital assets, protect investors and curb financial fraud, the Pakistan Virtual Assets Regulatory Authority (PVARA) said on Thursday. Minister of State and Chairman of PVARA, Bilal Bin Saqib, on Wednesday held a meeting with Director General FIA, Dr Usman Anwar, and Director General NCCIA, Dr Ali Nasir Rizvi, to discuss strengthening Pakistan’s regulatory framework for digital assets and enhancing institutional collaboration. Managing…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456171/pakistan-tightens-digital-assets-regulation-with-fia-nccia",
+   "date": "2026-12-31T08:24:08+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "All passport, Nadra, visa services to go online via PakID app from tomorrow",
+   "s": "ISLAMABAD: All National Database and Registration Authority (Nadra), passport and visa services will be available online through Nadra’s PakID platform from January 1, Interior Minister Mohsin Naqvi said on Thursday. Chairing a high-level meeting at the Nadra headquarters, the minister said citizens across the country and overseas Pakistanis would be able to avail all services from their homes through PakID. Nadra describes its PakID app, launched in 2021, as an “all-in-one app for applying, verifying and accessing identity services, anytime, anywhere”. نیا سال/ بڑی خوشخبری یکم جنوری سے پاک آئی ڈی پلیٹ فارم پر…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2054969/all-passport-nadra-visa-services-to-go-online-via-pakid-app-from-tomorrow",
+   "date": "2026-12-31T08:07:52+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "New Year's Eve: Karachi AIG warns of attempted murder charges over aerial firing",
+   "s": "People watch a fireworks show during New Year celebrations in Karachi on early January 1, 2023. — AFP KARACHI: Karachi Additional Inspector General Azad Khan has warned that attempted murder cases will be registered against anyone engaging in aerial firing on New Year’s Eve. In...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697154-new-years-eve-karachi-aig-warns-of-attempted-murder-charges-over-aerial-firing",
+   "date": "2026-12-31T07:57:00+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Investment",
+   "t": "Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe",
+   "s": "A Chinese investor operating in Gwadar port, Balochistan, has appealed to Prime Minister Shehbaz Sharif to intervene after exports were halted for a second time this year by the food security ministry, warning the stoppage was causing heavy losses and threatening local livelihoods. In an open letter dated December 30, Andy Liao, chairman and chief executive of Hangeng Group, said his company had faced repeated obstacles from the Ministry of National Food Security and Research despite complying with Pakistan’s laws and food safety regulations. “This is already the second time this year that our exports have been…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456165/chinese-investor-appeals-to-pm-shehbaz-over-halted-gwadar-exports-seeks-fair-probe",
+   "date": "2026-12-31T07:40:57+00:00",
+   "top": "invest",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "منگولیا کے 11 سالہ روحانی پیشوا کے انتخاب پر چین کو اعتراض کیوں؟",
+   "s": "مشرقی ایشیائی ملک منگولیا نے ایک 11 سالہ لڑکے کو صدیوں پرانی ایک رسم کے تحت ملک کے روحانی پیشوا کے طور پر منتخب کیا ہے، جو بیجنگ کے ساتھ کشیدگی کو ہوا دے سکتی ہے۔ سنہری اور سرخ آراستہ چغہ پہنے اور اعلیٰ راہبوں میں گھرے ہوئے اس لڑکے نے منگل کو دارالحکومت اولان باتور میں واقع گاندان تیگ چین لنگ خانقاہ میں ایک تقریب میں شرکت کی، جسے کھچا کھچ بھرے ہجوم نے دیکھا اور ملک بھر میں براہ راست نشر کیا گیا۔ اس لڑکے کو، جس کی شناخت صرف ’اے۔ التانار‘ کے طور پر کی گئی ہے، باضابطہ طور پر جیب تسن دمبا خوتوکتو یا بوگد گیگین کے نام سے جانی جانے والی شخصیت کا دسواں اوتار تسلیم کر لیا گیا ہے۔ یہ 11 سالہ لڑکا امریکہ میں ایک امیر…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189444",
+   "date": "2026-12-31T07:15:59+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
   {
    "cat": "World",
    "t": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
@@ -110,6 +294,17 @@
    "date": "2026-12-31T06:49:21+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "سیاست",
+   "t": "پنجاب: پراپرٹی ٹیکس کی مد میں 75 ارب روپے کا مبینہ فراڈ، وزیراعظم کا ریکوری کا حکم",
+   "s": "وزیراعظم شہباز شریف نے پنجاب میں جائیدادوں کی خرید و فروخت پر وصول کیے جانے والے ود ہولڈنگ ٹیکس میں 75 ارب روپے کے مبینہ فراڈ کا نوٹس لیتے ہوئے رقم فوری قومی خزانے میں واپس جمع کروانے کی ہدایت کی ہے۔ وزیراعظم آفس سے جاری اعلامیے کے مطابق بدھ کو فیڈرل بورڈ آف ریونیو (ایف بی آر) میں اصلاحات سے متعلق جائزہ اجلاس میں ایف بی آر اور انٹیلی جنس بیورو (آئی بی) کی مشترکہ تحقیقات کے نتائج پیش کیے گئے، جن میں پنجاب میں جائیدادوں کی خرید و فروخت پر عائد ود ہولڈنگ ٹیکس کی مد میں 75 ارب روپے کے مبینہ فراڈ کا معاملہ سامنے آیا۔ وزیراعظم نے اس موقعے پر ایف بی آر کو ہدایت کی کہ وہ ’پنجاب حکومت کے ساتھ ملک کر تحقیقات کے نتیجے میں…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189446",
+   "date": "2026-12-31T06:30:14+00:00",
+   "top": "politics",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "Agriculture",
@@ -701,6 +896,16 @@
    "lang": "en"
   },
   {
+   "cat": "زراعت",
+   "t": "کراچی پورٹ پر مویشیوں کی خوراک کی آڑ میں 135 ٹن چھالیہ اسمگلنگ ناکام",
+   "s": "چھالیہ کو اینیمل فیڈ بوریوں کے ساتھ علیحدہ بوریوں میں چھپایا گیا تھا، ترجمان کسٹمز",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851969/135-tons-of-betel-nuts-smuggling-foiled-at-karachi-port-under-the-guise-of-animal-feed-2851969",
+   "date": "2026-12-31T03:33:15+00:00",
+   "sec": "agri",
+   "lang": "ur"
+  },
+  {
    "cat": "Business",
    "t": "Trump imposes 15% tariff on refined copper imports from January 1",
    "s": "President Donald Trump signed ​a proclamation on Wednesday that imposed ‌a 15% tariff on refined copper imports starting on January 1, 2027, which would rise to ​30% starting a year later. “I ​determine that it is necessary and ⁠appropriate to impose an import ​duty on refined copper of 15 percent ​starting on January 1, 2027, and of 30 percent starting on January 1, 2028,” ​Trump said in the proclamation ​released by the White House on Wednesday evening. “I also ‌determine ⁠that it is necessary and appropriate to enter into negotiations with trading partners to adjust imports of copper ​articles,” ​Trump added.…",
@@ -771,6 +976,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "آؤٹ! ڈراپڈ! ٹیکن!، انوکھے انداز میں کیچ نے کمنٹیٹر کو بھی چکرا دیا، ویڈیو وائرل",
+   "s": "سڈنی تھنڈرز کو رنز کے اعتبار سے بگ بیش لیگ کی تاریخ کی سب سے بڑی شکست کا سامنا بھی کرنا پڑا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851968/out-dropped-taken-unique-catch-leaves-commentator-stunned-as-video-goes-viral-2851968",
+   "date": "2026-12-31T03:24:00+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Business",
    "t": "Editorial: Electricity tariff reduction offers an opportunity to revive manufacturing and strengthen country’s export base",
    "s": "",
@@ -808,6 +1023,16 @@
    "url": "https://www.bbc.com/urdu/articles/cv9885dz4gpko?at_medium=RSS&at_campaign=rss",
    "date": "2026-12-31T03:19:31+00:00",
    "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "کراچی؛ گلشن اقبال 13ڈی فرنیچر مارکیٹ کی دکان میں آتشزدگی",
+   "s": "آتشزدگی کی اطلاع پر دو فائر ٹینڈر نے آگ بجھانے کا عمل شروع کر دیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851967/fire-breaks-out-at-furniture-market-shop-in-gulshan-e-iqbal-13-d-karachi-2851967",
+   "date": "2026-12-31T03:15:22+00:00",
+   "sec": "business",
    "lang": "ur"
   },
   {
@@ -922,6 +1147,36 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "شیخ حسینہ سے متعلق حالیہ واقعے پر بنگلادیش کے بیان پر پاکستان کا ردعمل سامنے آگیا",
+   "s": "وزارت خارجہ نے بنگلا دیش کی وزارتِ خارجہ کی جانب سے جاری بیان کا نوٹس لیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851962/pakistan-responds-to-bangladeshs-statement-on-recent-sheikh-hasina-incident-2851962",
+   "date": "2026-12-31T02:46:20+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "2026ء جمہوریت پر بھاری اور عوام کے ووٹ کی توہین کا سال تھا، شوکت یوسفزئی",
+   "s": "اللہ کرے 2027 امن، استحکام، ترقی اور خوشحالی کا سال ہو، سیکرٹری جنرل پی ٹی آئی خیبر پختونخوا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851961/2026-was-a-year-that-weighed-heavily-on-democracy-and-insulted-the-publics-vote-says-shaukat-yousafzai-2851961",
+   "date": "2026-12-31T02:45:49+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "2026ء؛ کشیدگی کے باوجود پاکستان نے 7 ہزار سے زائد بھارتی یاتریوں کو ویزے جاری کیے",
+   "s": "2026 میں بھارت سے ہندو یاتری پاکستان نہیں آسکے، حکام",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851958/2026-despite-tensions-pakistan-issued-visas-to-over-7000-indian-pilgrims-2851958",
+   "date": "2026-12-31T02:45:44+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Epstein report exposes 'societal failures' for not investigating abuse",
    "s": "New information about Jeffrey Epstein's abuse of young women at his ranch in New Mexico has been revealed in a report.",
@@ -942,6 +1197,26 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "الشفا ٹرسٹ آئی ہسپتال میں بچوں کے آنکھوں کے سرطان کے 841 کیسز رپورٹ",
+   "s": "600 سے زائد بچے علاج مکمل کر چکے ہیں، جبکہ 108 بچے انتقال کر گئے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851955/841-cases-of-eye-cancer-in-children-reported-at-al-shifa-trust-eye-hospital-2851955",
+   "date": "2026-12-31T02:37:58+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "اے آئی ایجنٹس کی ورچوئل شادی سے متعلق نئے انکشافات سامنے آگئے",
+   "s": "دلچسپ بات یہ ہے کہ ایک ایجنٹ نے دیگر ایجنٹس سے گفتگو کے دوران حسد کا اظہار بھی کیا۔",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851954/new-revelations-have-emerged-regarding-the-virtual-marriage-of-ai-agents-2851954",
+   "date": "2026-12-31T02:33:33+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Pakistan",
    "t": "PTI says ruling allies engaged in shadow-boxing",
    "s": "ISLAMABAD: The opposition PTI has criticised the PPP and PML-N for engaging in a “political game of ping-pong” over the creation of new provinces, saying that despite their exchange of harsh statements, the two parties would never part ways on issues affecting the public becau­­se of their intertwined political interests. In a statement issued by the PTI’s Central Media Department on Wednes­day, Sheikh Waqas Akram, the party’s central information secretary, said the two ruling parties were staging a “mock wrestling match” over the creation of new provinces. He described their sudden verbal confrontation as a…",
@@ -950,6 +1225,16 @@
    "date": "2026-12-31T02:31:42+00:00",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "پاناما کے سابق صدر کو منی لانڈرنگ کے جرم میں 10 سال قید کی سزا",
+   "s": "عدالت نے مارٹینیلی کو 10 سال قید کے علاوہ تقریباً ایک کروڑ 12 لاکھ ڈالر جرمانہ ادا کرنے کا بھی حکم دیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851953/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering-2851953",
+   "date": "2026-12-31T02:31:34+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -962,6 +1247,27 @@
    "lang": "en"
   },
   {
+   "cat": "سیاست",
+   "t": "کابینہ کمیٹی برائے سرکاری ملکیتی ادارہ جات کا اجلاس، اہم فیصلوں کی منظوری",
+   "s": "پی آئی اے انویسٹمنٹ لمیٹڈ کا نام تبدیل کرکے پاکستان انٹرنیشنل انویسٹمنٹس لمیٹڈ رکھنے کا فیصلہ",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851952/meeting-of-the-cabinet-committee-on-state-owned-enterprises-approval-of-key-decisions-2851952",
+   "date": "2026-12-31T02:30:16+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "Business",
+   "t": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+   "s": "Brent crude futures rise $3.11, or 3.7%, to $87.43 a barrel",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648273/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
+   "date": "2026-12-31T02:29:06+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
    "cat": "World",
    "t": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
    "s": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
@@ -970,6 +1276,16 @@
    "date": "2026-12-31T02:20:23+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "تعلیم",
+   "t": "پاکستان عہد در عہد، ایران میں پاکستانی ثقافتی تاریخ پر مبنی نمائش",
+   "s": "تقریب میں طلبہ، سفارت کاروں اور ایرانی شہریوں کی کثیر تعداد نے شرکت کی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851944/iran-exhibition-on-the-theme-of-pakistans-cultural-eras-inaugurated-2851944",
+   "date": "2026-12-31T02:02:41+00:00",
+   "sec": "kids",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -1000,6 +1316,16 @@
    "date": "2026-12-31T02:00:05+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "عالمی منڈی میں خام تیل کی قیمت 86 ڈالر فی بیرل سے تجاوز کرگئی",
+   "s": "قیمتوں میں یہ اضافہ ایک روز قبل کی کمی کے بعد سامنے آیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851942/oil-prices-rise-24-as-brent-crude-climbs-above-86-a-barrel-2851942",
+   "date": "2026-12-31T01:57:03+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "عالمی",
