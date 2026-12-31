@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-31T11:46:10.763745+00:00",
+ "updated": "2026-12-31T12:56:02.650367+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/photos/through-the-lens-how-a-longtime-kmt-stronghold-fell-in-taiwan-s-tsmc-heartland",
-     "date": "2026-12-31T11:45:33.249397+00:00"
-    },
     {
      "cat": "World",
      "t": "China's role in Russia-inflicted chaos in Europe: 4 things to know",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know",
-     "date": "2026-12-31T11:45:33.249084+00:00"
+     "date": "2026-12-31T12:55:25.710314+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/most-read-in-2026/xi-s-global-summitry-and-domestic-grip-top-stories-on-china-taiwan-of-2026",
-     "date": "2026-12-31T11:45:33.248622+00:00"
+     "date": "2026-12-31T12:55:25.709825+00:00"
     },
     {
      "cat": "World",
@@ -33,87 +25,95 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/travel-leisure/kazakh-winter-tourism-boom-puts-almaty-s-mountains-under-pressure",
-     "date": "2026-12-31T11:45:33.248281+00:00"
+     "date": "2026-12-31T12:55:25.709412+00:00"
     },
     {
      "cat": "World",
-     "t": "Istanbul to host major Palestine solidarity march at Galata Bridge on New Year's Day",
-     "s": "Thousands expected to participate in march under slogan 'If everyone falls silent, we will not; we are at Galata for Palestine,' drawing attention to situation in Gaza",
+     "t": "North Korea IT workers trick employers with AI-crafted profiles, code",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/north-korea-it-workers-trick-employers-with-ai-crafted-profiles-code",
+     "date": "2026-12-31T12:55:25.709044+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Around 60 feared dead in avalanche in IIOJK amid worst snowfall in decades",
+     "s": "A man removes snow from a rooftop following heavy snowfall in Dawar village in Gurez Tehsil in Bandipora district, Indian Illegally Occupied Jammu and Kashmir , December 31, 2026. — Reuters Himalayan region battered by heaviest snowfall in decades.CM Omar Abdullah says final death toll...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697188-around-60-feared-dead-in-avalanche-in-iiojk-amid-worst-snowfall-in-decades",
+     "date": "2026-12-31T12:53:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Queen's granddaughter lands surprise new role after Harry's exit",
+     "s": "Queen's granddaughter lands surprise new role after Harry's exit Queen Camilla's rarely seen granddaughter has started new job in London, leaving royal fans stunned with her unexpected role. Lola Parker Bowle, 19, made headlines as she carved out her own path. <p...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697185-queens-granddaughter-lands-surprise-new-role-after-harrys-exit",
+     "date": "2026-12-31T12:51:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "The Middle East: From a year of war to a test of peace",
+     "s": "The defining test of 2027 will be whether exhaustion produces a settlement, alliances develop into effective institutions, and reconstruction creates lasting stability",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/istanbul-to-host-major-palestine-solidarity-march-at-galata-bridge-on-new-years-day/4176974",
-     "date": "2026-12-31T11:41:23+00:00"
+     "url": "https://www.aa.com.tr/en/opinion/the-middle-east-from-a-year-of-war-to-a-test-of-peace/4177060",
+     "date": "2026-12-31T12:47:45+00:00"
     },
     {
      "cat": "World",
-     "t": "Thinking of moving abroad in 2027? These are Europe’s least stressful cities to live in",
-     "s": "A new study has ranked the world’s least stressful cities to live in, revealing where traffic, cost of living and crime perceptions are the highest and lowest.",
+     "t": "Xi says 'historic' meeting with Trump, Putin positive for global stability",
+     "s": "BEIJING: The “historic” trilateral summit in November between the leaders of China, the United States and Russia was positive for global stability and security, Chinese President Xi Jinping said Thursday. “The historic meeting between the leaders of China, Russia, and the United States, and the issuance of a peace declaration, have played a positive role in promoting global stability, security, and development,” Xi said in an end-of-year speech. The three-way summit in Shenzhen, China on November 19 between Xi, Donald Trump and Vladimir Putin on the sidelines of an APEC gathering was the first of its kind. But,…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456189/xi-says-historic-meeting-with-trump-putin-positive-for-global-stability",
+     "date": "2026-12-31T12:46:15+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Who controls Cuba's economy? Inside the military-run business empire under US sanctions",
+     "s": "From luxury hotels and supermarkets to banks and money transfers, Cuba's military-run conglomerate GAESA controls much of the island's economy. But how much money does it make, where does it go and why is Washington targeting it?",
      "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/thinking-of-moving-abroad-in-2027-these-are-europes-least-stressful-cities-to-live-in",
-     "date": "2026-12-31T11:40:01+00:00"
+     "url": "https://www.euronews.com/2026/12/31/who-controls-cubas-economy-inside-the-military-run-business-empire-under-us-sanctions",
+     "date": "2026-12-31T12:45:44+00:00"
     },
     {
      "cat": "World",
-     "t": "Billionaires gather on Caribbean island for £390bn New Year’s Eve party",
-     "s": "Dozens of CEOs and moguls have assembled on the island of St Barts for annual New Year’s Eve festivities",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/billionaires-new-years-eve-party-st-barts-superyachts-b3110571.html",
-     "date": "2026-12-31T11:36:26+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "France's 2027 budget was approved on time, a first in two years",
-     "s": "The Constitutional Council approved tougher, retroactive taxes on severance pay and the early termination of thousands of older solar power contracts, striking down only a handful of measures, including a fee for missed medical appointments.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/politics/article/2026/12/31/france-s-2027-budget-was-approved-on-time-a-first-in-two-years_6816831_5.html",
-     "date": "2026-12-31T11:35:23+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "New Zealand welcomes 2027 with spectacular fireworks display as New Year celebrations begin",
-     "s": "Stunning fireworks displays have ushered in the New Year in Wellington and Auckland",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html",
-     "date": "2026-12-31T11:31:57+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Turkiye expects return to F-35 programme after removal of S-400s",
-     "s": "Ankara says it expects US to lift sanctions, restrictions on Turkiye after Russia's S-400 systems left the country.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/turkiye-expects-return-to-f-35-programme-after-removal-of-s-400s?traffic_source=rss",
-     "date": "2026-12-31T11:29:04+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Avalanche kills at least 65 people in India's Kashmir region",
-     "s": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing an avalanche that has buried a village, killing dozens of people.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-     "date": "2026-12-31T11:28:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Man kills 9-year-old Roma girl in Hungary after alleged racist threats",
-     "s": "Prime Minister Peter Magyar says man suspected of shooting dead a nine-year-old Roma girl posted racist threats online.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/man-kills-9-year-old-roma-girl-in-hungary-after-alleged-racist-threats?traffic_source=rss",
-     "date": "2026-12-31T11:28:13+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Goya prints gifted to Prado highlight France's role in shaping the artist's legacy",
-     "s": "Romantic hero and pioneer of modern art: what role did France play in spreading Francisco Goya's influence across Europe?",
+     "t": "Hungary's PM Péter Magyar urges calm after nine-year-old Roma girl's 'horrific' killing",
+     "s": "The Roma are Hungary's largest minority, making up around 7% of the 9.5 million population, and face discrimination and higher unemployment and poverty rates.",
      "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/31/goya-prints-gifted-to-prado-highlight-frances-role-in-shaping-the-artists-legacy",
-     "date": "2026-12-31T11:27:33+00:00"
+     "url": "https://www.euronews.com/2026/12/31/hungarys-pm-peter-magyar-urges-calm-after-nine-year-old-roma-girls-horrific-killing",
+     "date": "2026-12-31T12:45:23+00:00"
     },
     {
      "cat": "World",
-     "t": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-     "s": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T11:25:36+00:00"
+     "t": "Dutch bank suspends new account applications amid cybercrime threat",
+     "s": "ASN Bank has temporarily stopped accepting new customers as a precaution against cybercrime, amid growing cybersecurity concerns across Europe's financial sector.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/dutch-bank-suspends-new-account-applications-amid-cybercrime-threat",
+     "date": "2026-12-31T12:40:20+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Russia, Ukraine swap 350 POWs each in latest exchange",
+     "s": "KYIV: Russia and Ukraine on Thursday swapped 350 prisoners of war each, Moscow and Kyiv said, completing the latest stage of a US-brokered exchange. “350 Russian servicemen have been returned” from territory controlled by Ukraine, and “in exchange, 350 Ukrainian Armed Forces prisoners of war were handed over,” the Russian defence ministry said. Moscow and Kyiv also exchanged 350 people each on Wednesday. Ukrainian President Volodymyr Zelensky posted images of the released on social media, adding he was “grateful” to the United States “for helping secure these agreements”. Exchanging prisoners of war has been one…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456188/russia-ukraine-swap-350-pows-each-in-latest-exchange",
+     "date": "2026-12-31T12:40:12+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US-Cuba strikes latest: Cuban president says ‘we will not kneel before empire’ and calls Trump drone claim ‘ridiculous’",
+     "s": "Miguel Diaz-Canel insists Havana poses no security threat to America",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3110470.html",
+     "date": "2026-12-31T12:38:07+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine sees ‘window of opportunity’ for peace in 2027: Foreign minister",
+     "s": "In exclusive interview with Anadolu, Andrii Sybiha says Kyiv ready for unconditional, long-term ceasefire, urging Washington to increase pressure on Moscow",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/turkiye/ukraine-sees-window-of-opportunity-for-peace-in-2027-foreign-minister/4177048",
+     "date": "2026-12-31T12:37:19+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,23 @@
      "s": "انڈیا کے زیرِ انتظام کشمیر میں حکام کے مطابق ایک دور افتادہ گاؤں میں برفانی تودے گرنے کے باعث کم از کم 28 افراد ہلاک ہوئے ہیں جبکہ درجنوں تاحال لاپتہ ہیں۔ کشمیر کے وزیرِ اعلیٰ عمر عبداللہ کے مطابق ہلاک ہونے والوں کی حتمی تعداد ابھی معلوم نہیں ہو سکی، تاہم ابتدائی اطلاعات کے مطابق یہ تعداد تقریباً 60 تک ہو سکتی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T11:46:08.582282+00:00"
+     "date": "2026-12-31T12:56:00.951584+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "جب کین ولیم سن ’سر‘ کا اعزاز ملنے والی ای میل کو فضول سمجھ بیٹھے",
+     "s": "نیوزی لینڈ کے سابق کپتان کین ولیم سن کو جمعرات کے روز ملک کی نئے سال کے اعزازات کی فہرست میں نائٹ ہڈ (سر کا خطاب) کے لیے نامزد کیا گیا ہے۔ تاہم بیٹنگ کے عظیم کھلاڑی کا کہنا ہے کہ وہ اس اعزاز کی اطلاع دینے والی ای میل کو سپیم (فضول) سمجھ بیٹھے۔ ولیم سن کے مطابق یہ ای میل ان کے پرانے ہاٹ میل اکاؤنٹ پر موصول ہوئی لیکن وہ فوری طور پر اس کی اہمیت کا اندازہ نہیں کر سکے۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں نیوزی لینڈ کے خبر رساں ادارے Stuff.co.nz کے مطابق ولیم سن نے کہا ’اس کے چند روز بعد کسی نے مجھے اس بارے میں یاد دہانی کروائی، تب میں نے ای میل پڑھی۔ ’یہ بالکل غیر متوقع تھا اور میرے لیے بڑے اعزاز کی بات…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189453",
+     "date": "2026-12-31T12:17:42+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "فیشن ڈیزائننگ، اداکاری اور ماڈلنگ: چائلڈ سٹار تحریم کا خواب",
+     "s": "نیٹ فلکس کی پہلی پاکستانی آفیشل سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ میں فواد خان اور صنم سعید کی بیٹی لیزا کا کردار ادا کرنے والی چائلڈ سٹار تحریم علی حمید کہتی ہیں کہ وہ بڑی ہو کر فیشن ڈیزائنر، اداکار اور ماڈل بننا چاہتی ہیں۔ 13 سالہ تحریم نے انڈپینڈنٹ اردو سے خصوصی گفتگو میں نیٹ فلکس سیریز کے لیے اپنے آڈیشن، اداکاری کے تجربات، اٹلی اور پاکستان میں چائلڈ آرٹسٹس کے لیے کام کے ماحول کے فرق اور اپنے مستقبل کے بارے میں بات کی ہے۔ تحریم جب نیٹ فلکس کے اس پروجیکٹ کے لیے آڈیشن دینے پہنچی تھیں تو ان کی عمر محض 10 سال تھی۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں وہ بتاتی ہیں کہ انہیں اس وقت اندازہ بھی نہیں تھا کہ ان…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189451",
+     "date": "2026-12-31T11:39:39+00:00"
     },
     {
      "cat": "عالمی",
@@ -135,6 +151,14 @@
     },
     {
      "cat": "عالمی",
+     "t": "اسپین بھجوانے کے نام پر فراڈ کرنے والے ایف آئی اے کے تین جعلی اہلکار گرفتار",
+     "s": "ملزمان شہریوں کو اسپین بھجوانے کے نام پر پاسپورٹ اور فی کس 1300 یورو طلب کرتے تھے، ملزمان نے متاثرین کو جعلی ایئر ٹکٹ بھی فراہم کیے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852005/fraud-under-the-guise-of-sending-people-abroad-three-fake-fia-officials-arrested-2852005",
+     "date": "2026-12-31T07:47:19+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "منگولیا کے 11 سالہ روحانی پیشوا کے انتخاب پر چین کو اعتراض کیوں؟",
      "s": "مشرقی ایشیائی ملک منگولیا نے ایک 11 سالہ لڑکے کو صدیوں پرانی ایک رسم کے تحت ملک کے روحانی پیشوا کے طور پر منتخب کیا ہے، جو بیجنگ کے ساتھ کشیدگی کو ہوا دے سکتی ہے۔ سنہری اور سرخ آراستہ چغہ پہنے اور اعلیٰ راہبوں میں گھرے ہوئے اس لڑکے نے منگل کو دارالحکومت اولان باتور میں واقع گاندان تیگ چین لنگ خانقاہ میں ایک تقریب میں شرکت کی، جسے کھچا کھچ بھرے ہجوم نے دیکھا اور ملک بھر میں براہ راست نشر کیا گیا۔ اس لڑکے کو، جس کی شناخت صرف ’اے۔ التانار‘ کے طور پر کی گئی ہے، باضابطہ طور پر جیب تسن دمبا خوتوکتو یا بوگد گیگین کے نام سے جانی جانے والی شخصیت کا دسواں اوتار تسلیم کر لیا گیا ہے۔ یہ 11 سالہ لڑکا امریکہ میں ایک امیر…",
      "src": "انڈپینڈنٹ اردو",
@@ -143,43 +167,27 @@
     },
     {
      "cat": "عالمی",
+     "t": "فیول سبسڈی اسکیم جاری رہے گی یا نہیں؟ وزیراعظم آج فیصلہ کریں گے",
+     "s": "آئی ایم ایف کے دباؤ پر شہریوں کو پیٹرول پر سبسڈی 21 دسمبر سے بند ہے، یکم جنوری کو اسکیم کو جاری رکھنے یا بند کرنے کا حتمی فیصلہ ہوگا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851999/will-the-fuel-subsidy-scheme-continue-or-not-the-prime-minister-will-make-a-decision-today-2851999",
+     "date": "2026-12-31T06:41:41+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "کم عمر بیٹر نے ایک ہی اوور میں 66 رنز بنا کر دنیائے کرکٹ کو حیران کردیا",
+     "s": "نہمے متل نے صرف 59 گیندوں پر 110 رنز کی دھواں دار اننگز کھیلی جس میں 16 چوکے اور 7 چھکے شامل تھے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851998/indian-cricketer-scores-66-runs-in-an-over-after-8-no-balls-2851998",
+     "date": "2026-12-31T06:36:07+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "ملک کے بالائی علاقوں میں بارش اور برفباری کی نئی پیشگوئی، لینڈ سلائیڈنگ کا خدشہ",
      "s": "ملک کے میدانی علاقوں میں دھند کا سلسلہ بھی برقرار رہنے کا امکان ہے",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851997/rain-and-snowfall-forecast-for-northern-areas-risk-of-landslides-2851997",
      "date": "2026-12-31T06:33:07+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "مقبوضہ کشمیر میں برفانی تودہ گرنے سے 65 افراد ہلاک، درجنوں لاپتہ",
-     "s": "یہ سانحہ ایسے وقت پیش آیا ہے جب کشمیر گزشتہ پانچ دہائیوں سے زائد عرصے کے بدترین برفانی طوفان کی لپیٹ میں ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851991/deadly-winter-storm-batters-kashmir-as-avalanche-buries-remote-village-2851991",
-     "date": "2026-12-31T05:54:48+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "سابق کیوی کپتان کین ولیمسن کو تاریخی اعزاز مل گیا",
-     "s": "کین ولیمسن نیوزی لینڈ کی جانب سے ٹیسٹ کرکٹ میں سب سے زیادہ رنز بنانے والے بیٹر ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851989/sir-kane-williamson-former-nz-captain-set-to-receive-knighthood-2851989",
-     "date": "2026-12-31T05:49:50+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "تھانہ گومل پر کواڈ کاپٹرز سمیت چھوٹے اور بھاری ہتھیاروں سے حملہ، عمارت کو شدید نقصان",
-     "s": "پولیس اور سیکیورٹی اہلکاروں کی جانب سے جوابی کارروائی کے بعد حملہ آور فرار ہونے میں کامیاب ہوگئے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851984/attack-on-gomal-police-station-causes-extensive-damage-to-building-2851984",
-     "date": "2026-12-31T05:30:53+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "انسانی جسم روشنی خارج کرتا ہے، مگر ہمیں نظر کیوں نہیں آتی؟",
-     "s": "تصور کیجیے کہ رات کا وقت ہے۔ بجلی چلی گئی ہے، کمرے کے پردے بند ہیں اور چاروں طرف گہرا اندھیرا ہے۔ آپ اپنا ہاتھ چہرے کے سامنے لاتے ہیں، لیکن آپ کو اپنی انگلیاں تک دکھائی نہیں دیتیں۔ کیا آپ یقین کریں گے کہ عین اسی لمحے آپ کا ہاتھ روشنی خارج کر رہا ہے؟ صرف ہاتھ ہی نہیں بلکہ آپ کا چہرہ، جلد اور جسم کے اندر موجود زندہ خلیے بھی انتہائی مدھم روشنی خارج کر رہے ہیں۔ یہ ہی نہیں، کھڑکی کے پاس رکھا پودا اور مٹی میں دبا ننھا سا بیج بھی روشنی خارج کر سکتا ہے۔ ہم ایک ایسی دنیا میں رہتے ہیں جہاں جان داروں کے جسم سے مسلسل روشنی خارج ہوتی رہتی ہے، لیکن ہماری آنکھیں اسے دیکھنے سے قاصر ہیں۔ جسم میں چھپے جگنو گرمیوں کی کسی رات آپ نے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189372",
-     "date": "2026-12-31T03:30:26+00:00"
     },
     {
      "cat": "عالمی",
@@ -211,6 +219,14 @@
    "en": [
     {
      "cat": "Pakistan",
+     "t": "Russian tourist rescued in GB's Ghanche after being stranded due to heavy snowfall",
+     "s": "GILGIT: A Russian tourist, stranded in Hushy Valley of Ghanche district of Gilgit-Baltistan after heavy snowfall, was rescued by the local administration on Thursday. According to a press release, the Ghanche district administration successfully rescued the Russian woman, Pipiakova Natalia, during a specialised rescue operation. She arrived in the remote, snow-covered Hushe Valley of District Ghanche on Dec 24, with special authorisation from the Home Department, but was stranded there due to heavy snowfall and adverse weather conditions, the statement said. It noted that a joint team comprising Rescue 1122,…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054985/russian-tourist-rescued-in-gbs-ghanche-after-being-stranded-due-to-heavy-snowfall",
+     "date": "2026-12-31T12:19:41+00:00"
+    },
+    {
+     "cat": "Pakistan",
      "t": "Rain, snowfall expected in KP, GB, AJK, parts of Punjab: PMD",
      "s": "The Pakistan Meteorological Department (PMD) has forecast rain and snowfall across several parts of the country on January 2 and 3 as a westerly weather system approaches Pakistan, with the possibility of landslides and road closures in vulnerable areas. In a press release issued on Thursday, the department said the weather system was currently located over Iran and was expected to enter the country’s western regions on Friday night before reaching upper parts on Saturday. It may persist until Monday morning, January 4. Under the influence of the system, rain and snowfall are expected in parts of Azad Jammu and…",
      "src": "Business Recorder",
@@ -236,15 +252,6 @@
      "top": "politics"
     },
     {
-     "cat": "Politics",
-     "t": "Register karo before 'vote ko izzat do' — a step-by-step guide",
-     "s": "Have you recently turned 18 and want to register as a voter for the first time? Or have you moved to another area and need to transfer your vote to a different constituency? With local government elections approaching, eligible citizens should ensure that their names are included in the electoral rolls and that their voting details are up to date. Perhaps your name or other particulars have been incorrectly recorded in the electoral rolls, or you want to remove the name of a deceased relative from the voter list. In all these cases, the Election Commission of Pakistan (ECP) has procedures through which eligible…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2052784/register-karo-before-vote-ko-izzat-do-a-step-by-step-guide",
-     "date": "2026-12-31T10:26:12+00:00",
-     "top": "politics"
-    },
-    {
      "cat": "Pakistan",
      "t": "New year brings rain, snowfall forecast for parts of Pakistan under westerly wave",
      "s": "The Pakistan Meteorological Department (PMD) said on Thursday that a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3. The wave, currently located over Iran, is likely to enter western parts of the country on Friday night, grip upper parts on Saturday and persist till Monday morning, according to the PMD. 🌧️ Rain & Snowfall Alert | 02–03 January 2027 A westerly wave is likely to bring rain and snowfall to western and upper parts of Pakistan. Rain is expected in KP, Kashmir, GB, Balochistan and parts of Punjab, including Islamabad. Murree may receive…",
@@ -263,15 +270,6 @@
     },
     {
      "cat": "Politics",
-     "t": "Pakistan tightens digital assets regulation with FIA, NCCIA",
-     "s": "Pakistan’s virtual assets regulator will work with the Federal Investigation Agency (FIA) and the National Cyber Crime Investigation Agency (NCCIA) to strengthen oversight of digital assets, protect investors and curb financial fraud, the Pakistan Virtual Assets Regulatory Authority (PVARA) said on Thursday. Minister of State and Chairman of PVARA, Bilal Bin Saqib, on Wednesday held a meeting with Director General FIA, Dr Usman Anwar, and Director General NCCIA, Dr Ali Nasir Rizvi, to discuss strengthening Pakistan’s regulatory framework for digital assets and enhancing institutional collaboration. Managing…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456171/pakistan-tightens-digital-assets-regulation-with-fia-nccia",
-     "date": "2026-12-31T08:24:08+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
      "t": "All passport, Nadra, visa services to go online via PakID app from tomorrow",
      "s": "ISLAMABAD: All National Database and Registration Authority (Nadra), passport and visa services will be available online through Nadra’s PakID platform from January 1, Interior Minister Mohsin Naqvi said on Thursday. Chairing a high-level meeting at the Nadra headquarters, the minister said citizens across the country and overseas Pakistanis would be able to avail all services from their homes through PakID. Nadra describes its PakID app, launched in 2021, as an “all-in-one app for applying, verifying and accessing identity services, anytime, anywhere”. نیا سال/ بڑی خوشخبری یکم جنوری سے پاک آئی ڈی پلیٹ فارم پر…",
      "src": "Dawn",
@@ -280,23 +278,42 @@
      "top": "politics"
     },
     {
-     "cat": "Pakistan",
-     "t": "Pakistan backs Bangladesh amid strained Delhi ties",
-     "s": "Pakistan backs Bangladesh amid strained Delhi ties",
+     "cat": "Investment",
+     "t": "China backs Pakistan’s counterterrorism drive, eyes deeper CPEC cooperation",
+     "s": "Ambassador Jiang Zaidong says Beijing will support Islamabad's SCO presidency and boost AI, agriculture & mining ties",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648220/pakistan-backs-bangladesh-amid-strained-delhi-ties",
-     "date": "2026-12-30T18:23:51+00:00"
+     "url": "https://tribune.com.pk/story/2648301/china-backs-pakistans-counterterrorism-drive-eyes-deeper-cpec-cooperation",
+     "date": "2026-12-31T07:16:33+00:00",
+     "top": "invest"
     },
     {
      "cat": "Pakistan",
-     "t": "Executive grip on higher judiciary tightens",
-     "s": "Leadership of superior judiciary showed little resistance to efforts to restore judicial independence",
+     "t": "Passport, NADRA, visa services to go online via Pak-ID from Jan 1",
+     "s": "Naqvi says paperless processing system will be introduced to provide all services through platform",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648208/executive-grip-on-higher-judiciary-tightens",
-     "date": "2026-12-30T17:06:00+00:00"
+     "url": "https://tribune.com.pk/story/2648299/passport-nadra-visa-services-to-go-online-via-pak-id-from-jan-1",
+     "date": "2026-12-31T06:49:00+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سیاست",
+     "t": "’ہمارا صوبہ ایک تجربہ گاہ ہے‘: خیبر پختونخوا میں گورنر راج اور بدامنی کے خوف نے نوجوان خواتین کو کیسے متاثر کیا؟",
+     "s": "تعلیم میں رکاوٹیں، بدامنی کا خوف، سیاسی بے یقینی اور ملک چھوڑنے کی خواہش: بی بی سی اُردو کی اس خصوصی رپورٹ میں پڑھیے کہ پشاور، سوات اور لنڈی کوتل کی نوجوان خواتین کیا سوچ رہی ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cqlyy2dxvmnmo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T11:57:09+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "توانائی",
+     "t": "کوئٹہ: گھر میں گیس لیکج کے سبب دھماکا، میاں بیوی جاں بحق",
+     "s": "واقعہ سریاب، لنک بادینی روڈ پر پیش آیا، گھر کو شدید نقصان پہنچا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852002/quetta-explosion-caused-by-gas-leak-in-a-house-husband-and-wife-killed-2852002",
+     "date": "2026-12-31T07:23:21+00:00",
+     "top": "utility"
+    },
     {
      "cat": "پاکستان",
      "t": "کراچی میں نیو ایئر نائٹ پر 7 ہزار سے زائد پولیس اہلکار تعینات کرنے کا فیصلہ",
@@ -336,19 +353,27 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c5djjl3ex3r8o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T04:06:41+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "ہمایوں سعید کے ساتھ ویڈیو: نیتو سنگھ اور دیگر شخصیات کو انڈیا میں ’بائیکاٹ‘ کے مطالبات کا سامنا",
-     "s": "اس ایونٹ کی ایک ویڈیو دبئی میں مقیم لکھاری صادق سلیم نے اپنے انسٹاگرام اکاؤنٹ پر بھی شیئر کی، جس میں ہمایوں سعید اور نیتو سنگھ کو دیکھا جا سکتا ہے، جبکہ راحت فتح علی اس وقت سٹیج پر بیٹھے ہوئے پاکستانی ڈرامے ’میرے پاس تم ہو‘ کا گیت گا رہے تھے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cv9885dz4gpko?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T03:19:31+00:00"
     }
    ]
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Copper surges on Trump tariffs as more metal due to move to US",
+     "s": "LONDON: Copper prices jumped on Thursday after US President Donald Trump imposed tariffs on refined copper imports, with the US market outperforming as traders are expected to continue to ship more metal there. A 15% tariff on refined copper imports will start on January 1, which will double to 30% in 2028. US Comex copper futures surged as much as 18.6% to $6.50 a lb and were up 9% at $5.98 by 1120 GMT. “The tariffs are likely to deepen the divide between US and international copper markets. In the short term, we expect US copper prices to command a higher premium over London prices,” said Ewa Manthey,…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us",
+     "date": "2026-12-31T12:50:56+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025",
+     "s": "LONDON: Gucci-owner Kering discarded more than 150,000 handbags, shoes and other luxury goods in 2025, according to its first public disclosure of the scale of its unsold stock waste, with an estimated retail value running into tens of millions of dollars. The French luxury group said it had sent 157,000 products for recycling, including 53,600 handbags, wallets and other leather goods, 67,500 shoes and 21,500 ready-to-wear garments, according to a report required under new European Union rules. The discarded goods weighed 88.4 metric tons, roughly equivalent to 59 European passenger cars. Based on an average…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456190/gucci-owner-kering-discarded-157000-bags-shoes-worth-tens-of-millions-in-2025",
+     "date": "2026-12-31T12:46:41+00:00"
+    },
     {
      "cat": "Business",
      "t": "India's April-November fiscal deficit at 63.2% of 2026-27 target",
@@ -367,27 +392,11 @@
     },
     {
      "cat": "Business",
-     "t": "Indian rupee falls for ninth year as oil, outflows test RBI defences",
-     "s": "MUMBAI: The Indian rupee ended a turbulent 2026 with a loss of about 4% against the dollar, despite recovering from record lows, as an energy shock and foreign capital exodus prompted extraordinary currency-supportive measures by the central bank. The Indian rupee closed stronger at 93.46 per dollar on Thursday, having hit an all-time low of 96.96 in May and nearing that level again in October. The rupee’s annual performance sat in the middle of the Asian FX pack. While surging oil prices, billions of dollars in equity outflows and a stronger dollar rattled the currency market, the rupee rebounded sharply in the…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456178/indian-rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences",
-     "date": "2026-12-31T10:57:19+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Indian shares rise in year's last session; register first annual loss since 2015",
-     "s": "Indian equity benchmarks advanced on Thursday in the final trading session of 2026, as strength in metal and financial stocks countered concerns over higher oil prices and a hawkish Federal Reserve. The Nifty 50 rose 0.92% to 25,309.90 and the Sensex added 0.86% to 82,249.19. Both indexes fell about 3.1% and 3.5% in 2026, their first annual losses in 11 years, underperforming the 4.3% and 7.3% jumps in emerging . and Asian markets. India’s stock market was weighed down by the global AI trade, to which it offers little exposure, and sustained foreign outflows earlier in the year. Despite registering gains on the…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456177/indian-shares-rise-in-years-last-session-register-first-annual-loss-since-2015",
-     "date": "2026-12-31T10:54:08+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Israel plans to step up settlement expansion in West Bank",
-     "s": "BEIT SAHOUR: Israel is expected to decide this week on advancing plans for hundreds of new homes in settlements in the Israeli-occupied West Bank, underscoring the new government’s support for settlements even as it vows to crack down on settler violence. The Higher Planning Council said it would meet to discuss plans announced under the previous government of Benjamin Netanyahu for 427 settlement units, including an outpost previously considered illegal by Israel. New Prime Minister Gadi Eisenkot has promised to confront a surge of settler attacks on Palestinians in the West Bank, but his fragile coalition…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054912/israel-plans-to-step-up-settlement-expansion-in-west-bank",
-     "date": "2026-12-31T04:44:54+00:00"
+     "t": "PSX gains 1,192 points, ends 2026 down 3.3%",
+     "s": "Late rally fails to rescue KSE-100 from annual loss",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648300/psx-gains-1192-points-ends-2026-down-33",
+     "date": "2026-12-31T07:02:29+00:00"
     },
     {
      "cat": "Business",
@@ -423,6 +432,14 @@
     },
     {
      "cat": "Business",
+     "t": "Loan pacts signed with ADB for $468m",
+     "s": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) on Wednesday signed two concessional loan agreements worth $468 million to improve flood protection and irrigation infrastructure in Punjab and Khyber Pakhtunkhwa. Of the total financing, $260m will be utilised for the Integrated Hill Torrent Management Project in Punjab and $208m for the Khyber Pakhtunkhwa Resilient Irrigated Agriculture Livelihoods Development Project. An official announcement from the Economic Affairs Division said the Punjab project envisages improved flood protection and drainage infrastructure in Dera Ghazi Khan and Rajanpur…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054938/loan-pacts-signed-with-adb-for-468m",
+     "date": "2026-12-31T02:00:48+00:00"
+    },
+    {
+     "cat": "Business",
      "t": "GDP grows 3.84% in first quarter",
      "s": "Agriculture expands 5.1% as industry growth halves to 3.1%",
      "src": "The Express Tribune",
@@ -435,14 +452,6 @@
      "s": "Middle East war sparks surge in oil, gas, electricity prices and inflation rate",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648190/energy-shocks-jolt-economy",
-     "date": "2026-12-30T16:15:35+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "2026 saw 'stability' but businesses lost confidence",
-     "s": "OICCI survey shows overall confidence at -23%, expansion index down 27 percentage points",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648189/2026-saw-stability-but-businesses-lost-confidence",
      "date": "2026-12-30T16:15:35+00:00"
     }
    ],
@@ -483,14 +492,6 @@
     },
     {
      "cat": "کاروبار",
-     "t": "سالِ گذشتہ الوداع، سالِ نو خوش آمدید",
-     "s": "سال رواں کا سورج غروب ہونے کو ہے اور 2027 کا پرامید سورج درِ افق پر دستک دے رہا ہے۔ سال نو کو بڑی تبدیلیوں کے سال کے طور پر دیکھا جا رہا ہے۔ نئے اتحاد منظر دنیا پہ ابھر رہے ہیں۔ طاقت کا توازن تبدیلیوں سے نبرد آزما ہے۔ عالمی تنازعات، معاشی بلاکس اور ایک نئی سرد جنگ نے علاقائی تعاون کی اہمیت کو دوچند کر دیا ہے۔ جہاں وطن عزیز کے لیے 2026 غیر معمولی جدوجہد، اتار چڑھاؤ اور داخلی مشکلات کا سال تھا، وہیں یہ مثبت امکانات کا سال بھی تھا۔ مشرق وسطیٰ میں بڑھتی ہوئی کشیدگی اور جنگ سے منسلک حالات نے عالمی تیل کی قیمت میں خاطر خواه اضافہ کیا ہے، جس سے معیشت پہ بوجھ بڑھتا جا رہا ہے۔ قدرت نے وطن عزیز کو اس سال عالمی طاقتوں کے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189431",
-     "date": "2026-12-31T03:00:49+00:00"
-    },
-    {
-     "cat": "کاروبار",
      "t": "’اب اچھی خبریں آنا شروع ہو جائیں گی‘: پاکستان اور خلیج تعاون کونسل کے درمیان ’فری ٹریڈ معاہدہ‘ کیوں اہم ہے؟",
      "s": "جی سی سی کے ساتھ فری ٹریڈ معاہدے سے کون سی پاکستانی مصنوعات کی برآمد بڑھ سکتی ہے اور پاکستانی ایکسپورٹرز کو کن چیلنجز کا سامنا ہو گا؟",
      "src": "بی بی سی اردو",
@@ -503,20 +504,35 @@
    "en": [
     {
      "cat": "Science",
+     "t": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+     "s": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T12:34:04+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Giant galaxy at cosmic dawn is building stars in an unexpected ring",
+     "s": "Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html",
+     "date": "2026-12-31T12:20:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "The best cars Ars Technica drove in 2026",
+     "s": "Here are the vehicles that pushed our buttons this year—in a good way.",
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+     "date": "2026-12-31T12:00:03+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Yellow weather warning for icy surfaces across NI on NYE",
      "s": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
      "src": "BBC Science",
      "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T11:20:21+00:00"
-    },
-    {
-     "cat": "Investment",
-     "t": "Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe",
-     "s": "A Chinese investor operating in Gwadar port, Balochistan, has appealed to Prime Minister Shehbaz Sharif to intervene after exports were halted for a second time this year by the food security ministry, warning the stoppage was causing heavy losses and threatening local livelihoods. In an open letter dated December 30, Andy Liao, chairman and chief executive of Hangeng Group, said his company had faced repeated obstacles from the Ministry of National Food Security and Research despite complying with Pakistan’s laws and food safety regulations. “This is already the second time this year that our exports have been…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456165/chinese-investor-appeals-to-pm-shehbaz-over-halted-gwadar-exports-seeks-fair-probe",
-     "date": "2026-12-31T07:40:57+00:00",
-     "top": "invest"
     },
     {
      "cat": "Science",
@@ -533,14 +549,6 @@
      "src": "BBC Science",
      "url": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T06:13:34+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "How heatwaves are causing mass fish deaths",
-     "s": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T06:10:39+00:00"
     },
     {
      "cat": "Science",
@@ -581,14 +589,6 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-simple-roots.html",
      "date": "2026-12-30T18:20:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
-     "s": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
-     "date": "2026-12-30T17:00:01+00:00"
     },
     {
      "cat": "Science",
@@ -641,14 +641,6 @@
      "date": "2026-12-31T05:58:19+00:00"
     },
     {
-     "cat": "سائنس",
-     "t": "گرینڈ حیات ٹاور کیس: نیب کا سی ڈی اے کے سابق افسران اور بی این پی لمیٹڈ کے خلاف ریفرنس دائر",
-     "s": "ریفرنس سرکاری اراضی کی مبینہ کرپشن، بے ضابطگیوں اور غیر قانونی سب لیزنگ پر دائر کیا گیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851979/grand-hyatt-tower-case-nab-files-reference-against-former-cda-officials-and-bnp-limited-2851979",
-     "date": "2026-12-31T05:06:53+00:00"
-    },
-    {
      "cat": "سلامتی",
      "t": "ڈونلڈ ٹرمپ ایران پر نئے حملوں پر غور کر رہے ہیں: رپورٹ",
      "s": "دو امریکی میڈیا اداروں نے بدھ کو رپورٹ کیا ہے کہ امریکی صدر ڈونلڈ ٹرمپ ایران کے خلاف نئے فوجی حملوں پر غور کر رہے ہیں۔ امریکہ اور اسرائیل نے رواں برس فروری میں ایران پر مشترکہ حملے کیے تھے، جس کے بعد تہران نے جوابی کارروائی کرتے ہوئے تل ابیب سمیت مشرق وسطیٰ میں واقع امریکی تنصیبات اور مفادات کو نقصان پہنچایا اور ساتھ ہی تیل کی ترسیل کی اہم گزرگارہ آبنائے ہرمز کو بھی عملاً بند کر دیا، جس سے یہ تنازع پورے خطے میں پھیل گیا۔ امریکہ اور ایران میں ثالثی کے لیے پاکستان مستقل کوششیں جاری رکھے ہوئے ہے، جس نے اس سے قبل نہ صرف دونوں ملکوں کو مذاکرات کی میز پر لانے کی کوشش کی بلکہ اپریل میں دو ہفتوں کی جنگ بندی ممکن بنانے…",
@@ -670,14 +662,6 @@
   },
   "agri": {
    "en": [
-    {
-     "cat": "Agriculture",
-     "t": "Fewer rules, firmer contracts",
-     "s": "My previous article argued that the missing ingredient in Pakistan’s agriculture is the cooperative. Much of the feedback accepted the diagnosis but blamed a single culprit: the state. The picture is more mixed. The private sector can often move further and faster than it is given credit for, and some failures attributed to the state are in fact private ones. The state does fall short, however, and its failings deserve to be named precisely, because they are not the ones most commonly assumed. A cooperative needs only a handful of willing producers; new state requirements would merely add to a compliance burden…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456047/fewer-rules-firmer-contracts",
-     "date": "2026-12-31T09:24:23+00:00"
-    },
     {
      "cat": "Agriculture",
      "t": "21 Beautiful Winter Flowers That Bloom in the Cold",
@@ -742,13 +726,12 @@
      "date": "2026-12-31T09:30:26+00:00"
     },
     {
-     "cat": "سیاست",
-     "t": "اسلام آباد میں اسکولوں کی حالتِ زار؛ مارکر اور ڈسٹ بن بھی چندے سے خریدنے کا انکشاف",
-     "s": "قومی اسمبلی کی قائمہ کمیٹی برائے تعلیم کے اجلاس میں اسلام آباد ایجوکیشن اتھارٹی سے متعلق بریفنگ",
+     "cat": "تعلیم",
+     "t": "بنو شاہین پروگرام کا اجرا، نئے سال میں طلبا کیلیے 50 ارب کے وظائف کا اعلان",
+     "s": "طلبا کے لیے فنڈ قائم کیا جارہا ہے، بیرون ملک وظائف پر جانے والے طلبا کے اخراجات اس فنڈ سے ادا کیے جائیں گے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851971/the-plight-of-schools-in-islamabad-it-is-revealed-that-markers-and-dustbins-are-also-being-purchased-with-donations-2851971",
-     "date": "2026-12-31T03:37:35+00:00",
-     "top": "politics"
+     "url": "https://www.express.pk/story/2852000/launch-of-the-banu-shaheen-program-announcement-of-50-billion-rupees-in-scholarships-for-students-in-the-new-year-2852000",
+     "date": "2026-12-31T06:57:40+00:00"
     },
     {
      "cat": "تعلیم",
