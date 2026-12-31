@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-31T14:55:07.501927+00:00",
+ "updated": "2026-12-31T15:50:35.085797+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "China's role in Russia-inflicted chaos in Europe: 4 things to know",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know",
-     "date": "2026-12-31T14:54:31.203113+00:00"
-    },
     {
      "cat": "World",
      "t": "Xi's global summitry and domestic grip: Top stories on China, Taiwan of 2026",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/most-read-in-2026/xi-s-global-summitry-and-domestic-grip-top-stories-on-china-taiwan-of-2026",
-     "date": "2026-12-31T14:54:31.202629+00:00"
+     "date": "2026-12-31T15:49:56.094246+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/travel-leisure/kazakh-winter-tourism-boom-puts-almaty-s-mountains-under-pressure",
-     "date": "2026-12-31T14:54:31.202216+00:00"
+     "date": "2026-12-31T15:49:56.093803+00:00"
     },
     {
      "cat": "World",
@@ -33,87 +25,95 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/north-korea-it-workers-trick-employers-with-ai-crafted-profiles-code",
-     "date": "2026-12-31T14:54:31.201830+00:00"
+     "date": "2026-12-31T15:49:56.093417+00:00"
     },
     {
      "cat": "World",
-     "t": "World ushers in 2027 as celebrations offer brief pause from global crises",
-     "s": "Fireworks lit up the sky early Friday in Australia’s harbour city of Sydney, the self-proclaimed “New Year’s capital of the world” and one of the first major cities to welcome 2027. Pink, purple and red fireworks exploded at the stroke of midnight (6pm PKT) over Sydney Harbour Bridge, where hundreds of thousands watched the festivities. Fireworks light up the Opera House and Harbour Bridge during New Year’s Eve celebrations in Sydney on January 1, 2027. Later, in Dubai, a fireworks display will burst from the Burj Khalifa, the world’s tallest tower. Many will be happy to say goodbye to 2026, a year in which war…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055000/world-ushers-in-2027-as-celebrations-offer-brief-pause-from-global-crises",
-     "date": "2026-12-31T14:52:59+00:00"
+     "t": "BYD offers free AI driver assistance upgrade that replaces lidar",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-offers-free-ai-driver-assistance-upgrade-that-replaces-lidar",
+     "date": "2026-12-31T15:49:56.093000+00:00"
     },
     {
      "cat": "World",
-     "t": "California's Rose Parade postponed for first time ever over relentless storm",
-     "s": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T14:48:18+00:00"
+     "t": "Roma girl, 9, killed in Hungary, probe launched into suspected racist threats",
+     "s": "Fatal shooting renews attention to discrimination, racial violence faced by Hungary’s Roma minority",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/roma-girl-9-killed-in-hungary-probe-launched-into-suspected-racist-threats/4177279",
+     "date": "2026-12-31T15:47:09+00:00"
     },
     {
      "cat": "World",
-     "t": "Pakistan to feature in eight-team Olympic qualifier for men's cricket in February 2028",
+     "t": "Sydney rings in 2027 with record-breaking Harbour Bridge fireworks show",
+     "s": "Watch the live stream of the spectacular fireworks show from Sydney Harbour Bridge, which attracts millions of people from around the world every year.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/sydney-rings-in-2027-with-record-breaking-harbour-bridge-fireworks-show",
+     "date": "2026-12-31T15:45:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Türkiye's Borsa Istanbul closes final trading day of 2026 higher",
+     "s": "Borsa Istanbul earns around 245.5 points",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiyes-borsa-istanbul-closes-final-trading-day-of-2026-higher/4177276",
+     "date": "2026-12-31T15:44:12+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Canada calls for diplomacy, urges against further military action in Cuba",
+     "s": "Foreign Minister Anita Anand urges Washington, Havana to pursue meaningful talks during call with US Secretary of State Marco Rubio",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/canada-calls-for-diplomacy-urges-against-further-military-action-in-cuba/4177275",
+     "date": "2026-12-31T15:42:58+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "No explosives found after bomb threat triggers emergency response at LaGuardia",
+     "s": "No explosives found after bomb threat triggers emergency response at LaGuardia A Frontier Airlines flight from Detroit to NYC was met with emergency vehicles and swept for bombs when there was a report of a bomb threat made to the crew at LaGuardia Airport on Tuesday...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697216-no-explosives-found-after-bomb-threat-triggers-emergency-response-at-laguardia",
+     "date": "2026-12-31T15:41:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UK's landmark 'smoke-free generation' tobacco ban begins with New Year",
+     "s": "Under new rules, retailers are prohibited from selling cigarettes, rolling tobacco, cigars, shisha, heated tobacco, herbal smoking products, and cigarette papers to anyone born in 2009 onward, even after they reach adulthood",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/environment/uks-landmark-smoke-free-generation-tobacco-ban-begins-with-new-year/4177272",
+     "date": "2026-12-31T15:38:20+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Two-thirds of states reporting high flu levels as US heads into winter months",
+     "s": "More than two dozen children have died due to infections",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/health/flu-cases-us-states-cdc-b3110686.html",
+     "date": "2026-12-31T15:37:46+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Ukraine-Russia war latest: Moscow accused of breaking New Year’s ceasefire with strike killing child",
+     "s": "Moscow had said it will observe truce while Kyiv warns public not to ignore air raid alerts even during this period",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-ceasefire-strikes-pow-b3110467.html",
+     "date": "2026-12-31T15:35:26+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Pakistan to feature in eight-team men’s cricket Olympic qualifier in February 2028",
      "s": "Pakistan will get an opportunity to secure a place at the 2028 Los Angeles Olympic Games when they compete in an eight-team qualifying tournament in Bangladesh from Feb 5 to 13, 2028, the International Cricket Council (ICC) announced on Thursday. Pakistan are among seven teams that will join the winners of the Caribbean regional qualifying event in the men’s Olympic qualifier, with the top team earning the final place in the six-team competition at the Games. New Zealand, Bangladesh, Sri Lanka, Afghanistan, Ireland and Zimbabwe are the other six sides that have been named for the qualifying tournament on the…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-olympic-qualifier-for-mens-cricket-in-february-2028",
-     "date": "2026-12-31T14:48:05+00:00"
+     "url": "https://www.dawn.com/news/2054998/pakistan-to-feature-in-eight-team-mens-cricket-olympic-qualifier-in-february-2028",
+     "date": "2026-12-31T15:29:20+00:00"
     },
     {
      "cat": "World",
-     "t": "Most Gulf bourses shrug off jitters as Oman storms ahead in 2026",
-     "s": "Most Middle East markets signed off the year on a high, defying maritime security risks, stalled US-Iran diplomacy and escalating hostilities. The annual scorecard, however, told a tale of sharply divided fortunes. Tensions stayed high into the final session. Iranian state media cited Iran’s army as saying on Thursday that seven tankers had burst into flames after striking naval mines in the Strait of Hormuz since late Wednesday. The Saudi-led coalition battling Yemen’s Houthis said it had shot down a ballistic missile fired by the Iran-aligned group at a commercial tower in Riyadh. Oman’s index edged up 0.2%,…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456197/most-gulf-bourses-shrug-off-jitters-as-oman-storms-ahead-in-2026",
-     "date": "2026-12-31T14:45:22+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Beatrice, Eugenie vacation photo with Sarah Ferguson melts hearts",
-     "s": "Beatrice, Eugenie vacation photo with Sarah Ferguson melts hearts Princess Beatrice and Princess Eugenie's rare vacation photo with mother Sarah Ferguson melted hearts. Amid the family tensions, a photo of young Beatrice and Eugenie with Fergie from old times returned to social...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697205-beatrice-eugenie-vacation-photo-with-sarah-ferguson-melts-hearts",
-     "date": "2026-12-31T14:45:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump’s ‘more than extortion’ Cuba caper looks like a graft-and-distract sandwich — with seconds coming",
-     "s": "The Havana strike knocked the Epstein Files off the front pages for a day and doubled as payback — and it looks as if Trump will want more as the new Congress starts to work, Andrew Feinberg writes",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-cuba-economy-new-congress-analysis-b3110344.html",
-     "date": "2026-12-31T14:44:40+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-     "s": "The key benchmark for U.S. loans is set to end the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-     "date": "2026-12-31T14:42:29+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-     "s": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-     "date": "2026-12-31T14:38:59+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "The year too much happened: The Independent breaks down 2026 in US politics",
-     "s": "One of the darkest, weirdest years in Trump’s America ends where it began, Alex Woodward writes",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/year-review-politics-2026-trump-epstein-cuba-iran-b3110220.html",
-     "date": "2026-12-31T14:38:52+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Türkiye signs deal with Roketsan to expand mass production of Tayfun ballistic missiles",
-     "s": "New contract aims to increase missile production, strengthen Türkiye's deterrence capabilities, says defense industries chief",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/turkiye/turkiye-signs-deal-with-roketsan-to-expand-mass-production-of-tayfun-ballistic-missiles/4177197",
-     "date": "2026-12-31T14:38:28+00:00"
+     "t": "Build back better: The award-winning designs in Europe redefining architecture",
+     "s": "The World Architecture Festival 2026 recognised projects that rethink the relationship between buildings and the people who use them. The awards span a wide range of categories, from creative reuse to civic spaces, offices and transport. Discover the award-winning projects in Europe.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/31/build-back-better-the-award-winning-designs-in-europe-redefining-architecture",
+     "date": "2026-12-31T15:28:59+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,7 @@
      "s": "انڈیا کے زیرِ انتظام کشمیر میں حکام کے مطابق ایک دور افتادہ گاؤں میں برفانی تودے گرنے کے باعث کم از کم 31 افراد ہلاک ہوئے ہیں جبکہ 25 لاپتہ ہیں۔ کشمیر کے وزیرِ اعلیٰ عمر عبداللہ کے مطابق ہلاک ہونے والوں کی حتمی تعداد ابھی معلوم نہیں ہو سکی، تاہم ابتدائی اطلاعات کے مطابق یہ تعداد تقریباً 60 تک ہو سکتی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T14:55:06.036572+00:00"
+     "date": "2026-12-31T15:50:32.135846+00:00"
     },
     {
      "cat": "عالمی",
@@ -148,6 +148,14 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189451",
      "date": "2026-12-31T11:39:39+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ٹائم ٹریول ممکن؟ انوکھی فلائٹ یکم جنوری کو پرواز کرکے 31 دسمبر کو منزل پر پہنچے گی",
+     "s": "مسافر یکم جنوری 2027 کو سفر شروع کرکے مقامی وقت کے مطابق 31 دسمبر 2026 کو اپنی منزل پر اتریں گے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852021/time-travel-unique-flight-will-take-off-on-january-1st-and-arrive-on-december-31st-2852021",
+     "date": "2026-12-31T09:45:04+00:00"
     },
     {
      "cat": "عالمی",
@@ -183,14 +191,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "آسٹریلیا اور نیوزی لینڈ سمیت کئی ممالک سال 2027 میں داخل، شاندار آتشبازی کا مظاہرہ",
-     "s": "ہزاروں لوگوں نے تلخ و شیریں یادوں کے ساتھ 2026 کو الوداع جبکہ نئی امیدوں، حوصلے اور عزم کے ساتھ نئے سال کو خوش آمدید کیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852009/new-year-celebration-world-wide-2852009",
-     "date": "2026-12-31T08:05:56+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "منگولیا کے 11 سالہ روحانی پیشوا کے انتخاب پر چین کو اعتراض کیوں؟",
      "s": "مشرقی ایشیائی ملک منگولیا نے ایک 11 سالہ لڑکے کو صدیوں پرانی ایک رسم کے تحت ملک کے روحانی پیشوا کے طور پر منتخب کیا ہے، جو بیجنگ کے ساتھ کشیدگی کو ہوا دے سکتی ہے۔ سنہری اور سرخ آراستہ چغہ پہنے اور اعلیٰ راہبوں میں گھرے ہوئے اس لڑکے نے منگل کو دارالحکومت اولان باتور میں واقع گاندان تیگ چین لنگ خانقاہ میں ایک تقریب میں شرکت کی، جسے کھچا کھچ بھرے ہجوم نے دیکھا اور ملک بھر میں براہ راست نشر کیا گیا۔ اس لڑکے کو، جس کی شناخت صرف ’اے۔ التانار‘ کے طور پر کی گئی ہے، باضابطہ طور پر جیب تسن دمبا خوتوکتو یا بوگد گیگین کے نام سے جانی جانے والی شخصیت کا دسواں اوتار تسلیم کر لیا گیا ہے۔ یہ 11 سالہ لڑکا امریکہ میں ایک امیر…",
      "src": "انڈپینڈنٹ اردو",
@@ -199,24 +199,32 @@
     },
     {
      "cat": "عالمی",
-     "t": "جب ایئرپورٹ پر اداکار ذیشان ایوب سے پوچھا گیا کہ ’صرف مسلمانوں کے ساتھ کام کرتے ہو یا ہندوؤں کے ساتھ بھی؟‘",
-     "s": "بی بی سی کو دیے گئے ایک انٹرویو میں ذیشان ایوب نے اس واقعے کا ذکر کرتے ہوئے کہا کہ انڈیا میں بعض اوقات کسی شخص کے کام سے پہلے اس کے نام کی بنیاد پر اس کے بارے میں رائے قائم کر لی جاتی ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/c8kggdg4pvkeo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T12:52:34+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "’زندہ بچنے کی امید نہیں تھی‘: کشمیر میں چار دن تک برف میں دبے ڈرائیور کو ریسکیو کر لیا گیا",
      "s": "ہسپتال میں زیرِ علاج فیاض احمد نے بتایا کہ وہ چار دن تک گاڑی میں موجود کمبل کی مدد سے خود کو شدید سردی سے بچانے کی کوشش کرتے رہے تھے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cmy44lxy7922o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-30T11:06:40+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "دبئی: ایرانی میزائلوں سے متاثر ’دنیا کے محفوظ‘ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا",
+     "s": "’دبئی میں سب کچھ پہلے جیسا ہے، سوائے اس احساس کے کہ یہاں کچھ نہیں ہو سکتا۔۔‘ دبئی کے بعض علاقوں میں ہوٹل کے کمروں اور رہائشی مکانات کے کرایوں میں تقریباً 15 سے 20 فیصد کمی آئی ہے، مگر کیا اب بھی دبئی محفوظ ہے؟",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/ck7vvzl2v0vdo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-30T09:50:00+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Russian tourist rescued in GB's Ghanche after being stranded due to heavy snowfall",
+     "s": "GILGIT: A Russian tourist, stranded in Hushy Valley of Ghanche district of Gilgit-Baltistan after heavy snowfall, was rescued by the local administration on Thursday. According to a press release, the Ghanche district administration successfully rescued the Russian woman, Pipiakova Natalia, during a specialised rescue operation. She arrived in the remote, snow-covered Hushe Valley of District Ghanche on Dec 24, with special authorisation from the Home Department, but was stranded there due to heavy snowfall and adverse weather conditions, the statement said. It noted that a joint team comprising Rescue 1122,…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2054985/russian-tourist-rescued-in-gbs-ghanche-after-being-stranded-due-to-heavy-snowfall",
+     "date": "2026-12-31T15:30:02+00:00"
+    },
     {
      "cat": "Politics",
      "t": "PM Shehbaz says Rs50bn to be allocated for merit-based scholarships in next fiscal year",
@@ -237,27 +245,20 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Russian tourist rescued in GB's Ghanche after being stranded due to heavy snowfall",
-     "s": "GILGIT: A Russian tourist, stranded in Hushy Valley of Ghanche district of Gilgit-Baltistan after heavy snowfall, was rescued by the local administration on Thursday. According to a press release, the Ghanche district administration successfully rescued the Russian woman, Pipiakova Natalia, during a specialised rescue operation. She arrived in the remote, snow-covered Hushe Valley of District Ghanche on Dec 24, with special authorisation from the Home Department, but was stranded there due to heavy snowfall and adverse weather conditions, the statement said. It noted that a joint team comprising Rescue 1122,…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2054985/russian-tourist-rescued-in-gbs-ghanche-after-being-stranded-due-to-heavy-snowfall",
-     "date": "2026-12-31T12:19:41+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Rain, snowfall expected in KP, GB, AJK, parts of Punjab: PMD",
-     "s": "The Pakistan Meteorological Department (PMD) has forecast rain and snowfall across several parts of the country on January 2 and 3 as a westerly weather system approaches Pakistan, with the possibility of landslides and road closures in vulnerable areas. In a press release issued on Thursday, the department said the weather system was currently located over Iran and was expected to enter the country’s western regions on Friday night before reaching upper parts on Saturday. It may persist until Monday morning, January 4. Under the influence of the system, rain and snowfall are expected in parts of Azad Jammu and…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456183/rain-snowfall-expected-in-kp-gb-ajk-parts-of-punjab-pmd",
-     "date": "2026-12-31T11:35:34+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "New year brings rain, snowfall forecast for parts of Pakistan under westerly wave",
      "s": "The Pakistan Meteorological Department (PMD) said on Thursday that a westerly wave is likely to bring rain and snowfall to western and upper parts of the country on Jan 2 and 3. The wave, currently located over Iran, is likely to enter western parts of the country on Friday night, grip upper parts on Saturday and persist till Monday morning, according to the PMD. 🌧️ Rain & Snowfall Alert | 02–03 January 2027 A westerly wave is likely to bring rain and snowfall to western and upper parts of Pakistan. Rain is expected in KP, Kashmir, GB, Balochistan and parts of Punjab, including Islamabad. Murree may receive…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2054977/new-year-brings-rain-snowfall-forecast-for-parts-of-pakistan-under-westerly-wave",
      "date": "2026-12-31T10:13:45+00:00"
+    },
+    {
+     "cat": "Security",
+     "t": "Tarar rules out formation of political government in K-P in 'near future', cites PTI's stance on terrorism",
+     "s": "Says no major breach involving data of national security institutions reported, bank deposits remain secure",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648314/tarar-rules-out-formation-of-political-government-in-k-p",
+     "date": "2026-12-31T09:09:47+00:00",
+     "top": "terror"
     },
     {
      "cat": "Health",
@@ -284,14 +285,6 @@
      "url": "https://tribune.com.pk/story/2648301/china-backs-pakistans-counterterrorism-drive-eyes-deeper-cpec-cooperation",
      "date": "2026-12-31T07:16:33+00:00",
      "top": "invest"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Passport, NADRA, visa services to go online via Pak-ID from Jan 1",
-     "s": "Naqvi says paperless processing system will be introduced to provide all services through platform",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648299/passport-nadra-visa-services-to-go-online-via-pak-id-from-jan-1",
-     "date": "2026-12-31T06:49:00+00:00"
     }
    ],
    "ur": [
@@ -322,36 +315,27 @@
     },
     {
      "cat": "پاکستان",
+     "t": "کوہاٹ پولیس کو قتل کیس میں مطلوب تین اشتہاری یو اے ای سے گرفتار، پاکستان منتقل",
+     "s": "باجوڑ پولیس کو 2022ء سے مطلوب اشتہاری چارسدہ سے گرفتار",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852025/three-proclaimed-offenders-wanted-by-kohat-police-in-a-murder-case-arrested-in-the-uae-and-brought-to-pakistan-2852025",
+     "date": "2026-12-31T10:02:19+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سال نو کی آمد، کراچی میں ہوائی فائرنگ اور ون ویلنگ پر پابندی",
+     "s": "کمشنر کراچی نے دفعہ 144 کے نفاذ کا نوٹی فکیشن جاری کردیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852024/section-144-impose-in-karachi-2852024",
+     "date": "2026-12-31T09:58:06+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "ڈیرہ اسماعیل خان کیلئے 2026ء خونی سال بن گیا، 78 افراد شہید، 157 زخمی",
      "s": "شہدا میں 28 عام شہری، 21 پولیس اہلکار، 16 سیکیورٹی اہلکار، 3 کسٹمز اہلکار، 2 ریسکیو اہلکار، 4 ایف بی آر اہلکار، 2 ایکسائز اہلکار اور 2 وائلڈ لائف اہلکار شامل",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852017/2026-has-become-a-bloody-year-for-dera-ismail-khan-78-people-martyred-157-injured-2852017",
      "date": "2026-12-31T09:17:47+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "2026 میں ٹی ٹوئنٹی کے سب سے کامیاب وکٹ ٹیکر، شاداب خان دنیا بھر میں پہلے نمبر پر",
-     "s": "پاکستان ہی کے سفیان مقیم 45 میچز میں 71 وکٹوں کے ساتھ فہرست میں چوتھے نمبر پر موجود ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852006/shadab-khan-is-the-most-successful-t20-wicket-taker-in-the-world-in-2026-2852006",
-     "date": "2026-12-31T07:49:31+00:00"
-    },
-    {
-     "cat": "توانائی",
-     "t": "کوئٹہ: گھر میں گیس لیکج کے سبب دھماکا، میاں بیوی جاں بحق",
-     "s": "واقعہ سریاب، لنک بادینی روڈ پر پیش آیا، گھر کو شدید نقصان پہنچا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852002/quetta-explosion-caused-by-gas-leak-in-a-house-husband-and-wife-killed-2852002",
-     "date": "2026-12-31T07:23:21+00:00",
-     "top": "utility"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "کراچی میں نیو ایئر نائٹ پر 7 ہزار سے زائد پولیس اہلکار تعینات کرنے کا فیصلہ",
-     "s": "سیکیورٹی پلان کے تحت شہر کی اہم شاہراہوں، ساحلی مقامات اور تفریحی مراکز پر خصوصی نفری تعینات ہوگی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851995/karachi-to-deploy-over-7000-police-personnel-on-new-years-eve-2851995",
-     "date": "2026-12-31T06:20:06+00:00"
     },
     {
      "cat": "پاکستان",
@@ -373,6 +357,14 @@
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "SBP-held forex reserves rise $144mn to $22.69bn",
+     "s": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $144 million to $22.69 billion during the week ended December 24, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.77 billion, up from $27.63 billion a week earlier. According to the SBP’s latest data, net foreign reserves held by commercial banks stood at $5.08 billion during the week under review. “During the week ended on 24-Dec-2026, SBP reserves increased by US$ 144 million to US$ 22,694.8 million. The increase in SBP’s Fx reserves is due to receipt of GOP inflows,” the central…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456200/sbp-held-forex-reserves-rise-144mn-to-2269bn",
+     "date": "2026-12-31T15:37:43+00:00"
+    },
     {
      "cat": "Business",
      "t": "European shares end 2026 with fourth straight annual gain",
@@ -405,15 +397,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456193/financial-stocks-lift-sri-lankan-shares-in-2026s-last-session",
      "date": "2026-12-31T12:57:28+00:00"
-    },
-    {
-     "cat": "Prices",
-     "t": "After three years of gains, PSX takes a breather in 2026",
-     "s": "The Pakistan Stock Exchange (PSX) spent much of 2026 consolidating some of the extraordinary gains accumulated over the preceding three years, as geopolitical tensions, rising oil prices, and monetary tightening triggered a sharp correction in equities, while corporate earnings managed to grow. The benchmark KSE-100 Index closed its final trading session of the year at 168,254.75, marking a 3.3% decline from its opening 174,054.32 on January 1, 2026. The index, which surged to an all-time high of 189,167 points in January , subsequently fell to 146,480 points in March before recovering some ground. However, the…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40455800/after-three-years-of-gains-psx-takes-a-breather-in-2026",
-     "date": "2026-12-31T12:56:49+00:00",
-     "top": "prices"
     },
     {
      "cat": "Business",
@@ -482,6 +465,15 @@
    ],
    "ur": [
     {
+     "cat": "سلامتی",
+     "t": "چینی سرمایہ کار کی شہباز شریف سے اپیل: پاکستان سے گدھوں کا گوشت اور کھالیں برآمد کرنے والی کمپنی کے آپریشنز معطل کیوں کیے گئے؟",
+     "s": "گدھوں کا گوشت اور کھالیں چین برآمد کرنے والی اس کمپنی کا دعویٰ ہے کہ اسے پاکستان کی وزارت غذائی تحفظ و تحقیق کی طرف سے رکاوٹوں کا سامنا ہے تاہم وزارت نے اس کی تردید کرتے ہوئے کہا ہے کہ چینی کسٹمز کی جانب سے اٹھائے گئے اعتراضات کے بعد کمپنی کے آپریشنز معطل کیے گئے تھے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cm8xx89g0480o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T14:56:41+00:00",
+     "top": "terror"
+    },
+    {
      "cat": "توانائی",
      "t": "نقد کرنسی نوٹوں سے مکمل چھٹکارا ممکن؟",
      "s": "تصور کیجیے کہ آپ اسلام آباد کے کسی سپر سٹور سے خریداری کرتے ہیں، ریسٹورنٹ میں کھانا کھاتے ہیں، بجلی کا بل ادا کرتے ہیں یا محلے کے کسی چھوٹے دکان دار سے روزمرہ کی چیز خریدتے ہیں، لیکن جیب سے نقد رقم نکالنے کی ضرورت نہیں پڑتی۔ موبائل فون نکالا، کیو آر کوڈ سکین کیا اور ادائیگی مکمل۔ یہ ہی کیش لیس معیشت کا تصور ہے، جس کے تحت حکومت نے آج یعنی 31 دسمبر 2026 تک اسلام آباد کو پاکستان کا پہلا مکمل کیش لیس شہر بنانے کا ارادہ ظاہر کیا تھا۔ لیکن ایک بنیادی سوال اس خواب کے راستے میں اب بھی کھڑا ہے: اگر بینکنگ ایپس، موبائل والٹس یا ڈیجیٹل ادائیگیوں کا نظام ہی اچانک کام کرنا چھوڑ دے تو شہری کیا کریں گے؟ کیا محض نقد رقم سے…",
@@ -492,6 +484,30 @@
     },
     {
      "cat": "کاروبار",
+     "t": "سالانہ بنیادوں پر اسٹاک مارکیٹ میں مندی، آخری سیشن میں 1194 پوائنٹس کا اضافہ",
+     "s": "مجموعی طور پر 2026 اسٹاک مارکیٹ کے لیے مثبت سال ثابت نہ ہوسکا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852030/stock-market-down-on-an-annual-basis-1194-point-gain-in-the-final-session-2852030",
+     "date": "2026-12-31T10:22:22+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "2026 میں پاکستانی روپیہ ڈالر سمیت اہم عالمی کرنسیوں کے مقابلے میں مستحکم رہا",
+     "s": "انٹربینک مارکیٹ میں جمعرات کو بھی روپے کی قدر مستحکم رہی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852028/in-2026-the-pakistani-rupee-remained-stable-against-major-global-currencies-including-the-dollar-2852028",
+     "date": "2026-12-31T10:18:12+00:00"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "بینکنگ ایپس اور ایزی پیسہ سے متعلق سوشل میڈیا پر افواہوں کا بازار گرم",
+     "s": "منظم انداز میں غلط معلومات پر مبنی پوسٹس پھیلائی جا رہی ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852027/rumors-abound-on-social-media-regarding-banking-apps-and-easypaisa-2852027",
+     "date": "2026-12-31T10:08:35+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "2026ء: مہنگائی کی رفتار میں کمی مگر عوام کو ریلیف نہ مل سکا، غربت اور بے روزگاری کمزور ترین پہلو رہے",
      "s": "معاشی نمو میں بہتری، زرمبادلہ کے ذخائر میں اضافہ، روپے کی قدرنسبتاً مستحکم، بجٹ خسارے میں کمی",
      "src": "ایکسپریس اردو",
@@ -499,16 +515,8 @@
      "date": "2026-12-31T09:00:04+00:00"
     },
     {
-     "cat": "کاروبار",
-     "t": "وفاقی سرکاری ملازمین کی فلاحی گرانٹس براہِ راست اکاؤنٹس میں منتقل کرنے کا فیصلہ",
-     "s": "31 دسمبر کے بعد آئی بین اور بینک چیک کی نقل کے بغیر موصولہ کلیمز پر کارروائی نہیں ہوگی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852007/decision-to-transfer-welfare-grants-of-federal-government-employees-directly-to-their-accounts-2852007",
-     "date": "2026-12-31T07:55:19+00:00"
-    },
-    {
      "cat": "سیاست",
-     "t": "پنجاب: پراپرٹی ٹیکس کی مد میں 75 ارب روپے کا مبینہ فراڈ، وزیراعظم کا ریکوری کا حکم",
+     "t": "پنجاب: اربوں روپے کا ٹیکس ’فراڈ‘، وزیراعظم کا ریکوری کا حکم",
      "s": "وزیراعظم شہباز شریف نے پنجاب میں جائیدادوں کی خرید و فروخت پر وصول کیے جانے والے ود ہولڈنگ ٹیکس میں 75 ارب روپے کے مبینہ فراڈ کا نوٹس لیتے ہوئے رقم فوری قومی خزانے میں واپس جمع کروانے کی ہدایت کی ہے۔ وزیراعظم آفس سے جاری اعلامیے کے مطابق بدھ کو فیڈرل بورڈ آف ریونیو (ایف بی آر) میں اصلاحات سے متعلق جائزہ اجلاس میں ایف بی آر اور انٹیلی جنس بیورو (آئی بی) کی مشترکہ تحقیقات کے نتائج پیش کیے گئے، جن میں پنجاب میں جائیدادوں کی خرید و فروخت پر عائد ود ہولڈنگ ٹیکس کی مد میں 75 ارب روپے کے مبینہ فراڈ کا معاملہ سامنے آیا۔ وزیراعظم نے اس موقعے پر ایف بی آر کو ہدایت کی کہ وہ ’پنجاب حکومت کے ساتھ ملک کر تحقیقات کے نتیجے میں…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189446",
@@ -527,6 +535,14 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "US stocks open lower on higher oil prices, AI fears",
+     "s": "NEW YORK: Wall Street stocks opened lower on Thursday, the last trading day of a turbulent year, with equities pushed lower by concerns about higher oil prices and the artificial intelligence boom. About 10 minutes into trading the Dow Jones Industrial Average was down 0.4 percent at 49,760.85 points. The broad-based S&P 500 lost 0.3 percent to 7,306.49 while the tech-heavy Nasdaq Composite Index dipped 0.5 percent to 24,601.21. US stocks have lost ground for the last three sessions, and hopes for a so-called “Santa Claus Rally” in the final trading sessions of the year have all but faded. Trading in the period…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456199/us-stocks-open-lower-on-higher-oil-prices-ai-fears",
+     "date": "2026-12-31T15:18:33+00:00"
+    },
     {
      "cat": "Science",
      "t": "Experiment finds first evidence of solar neutrino absorption on argon",
@@ -630,17 +646,25 @@
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
      "date": "2026-12-30T20:12:33+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Life on Mars could be hiding just millimeters beneath the surface",
-     "s": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
-     "date": "2026-12-30T15:49:22+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "بیرسٹر گوہر کا جے یو آئی کے خلاف کریک ڈاؤن بند کرنے، رہنماؤں و کارکنوں کو رہا کرنے کا مطالبہ",
+     "s": "راستے بند کرنے اور عوام کی آواز دبانے سے مسائل حل نہیں ہوتے، بیرسٹر گوہر",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852023/barrister-gohar-demands-an-end-to-the-crackdown-against-the-jui-and-the-release-of-its-leaders-and-workers-2852023",
+     "date": "2026-12-31T09:54:51+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "سال 2026 میں اسٹریٹ کرائم اور پرتشدد واقعات میں 27 فیصد کمی ہوئی، سندھ پولیس کی کارکردگی رپورٹ",
+     "s": "صوبے بھر میں جرائم پیشہ عناصر کے خلاف کارروائیوں کے دوران 27 ہزار 667 ڈکیت گرفتار ، 368 مارے بھی گئے۔",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852022/sindh-police-performance-report-2026-2852022",
+     "date": "2026-12-31T09:47:10+00:00"
+    },
     {
      "cat": "سائنس",
      "t": "دوست، رشتہ دار اور شریکِ حیات: آپ کے انتہائی قریبی لوگ بھی آپ کو جلد بوڑھا کر سکتے ہیں، تحقیق",
@@ -648,23 +672,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cq8ee76r2x5go?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T09:19:49+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "آسٹریلوی ٹیم کو نیتھن لائن کی یاد ستانے لگی، بھارت کیخلاف سیریز میں واپسی یقینی",
-     "s": "آسٹریلیا کو نیوزی لینڈ کے خلاف سیریز برابر کرنے کے لیے آخری ٹیسٹ میں لازمی فتح درکار ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851996/lyon-in-the-plans-for-india-tour-as-australia-juggle-spin-options-2851996",
-     "date": "2026-12-31T06:21:42+00:00"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "ڈونلڈ ٹرمپ ایران پر نئے حملوں پر غور کر رہے ہیں: رپورٹ",
-     "s": "دو امریکی میڈیا اداروں نے بدھ کو رپورٹ کیا ہے کہ امریکی صدر ڈونلڈ ٹرمپ ایران کے خلاف نئے فوجی حملوں پر غور کر رہے ہیں۔ امریکہ اور اسرائیل نے رواں برس فروری میں ایران پر مشترکہ حملے کیے تھے، جس کے بعد تہران نے جوابی کارروائی کرتے ہوئے تل ابیب سمیت مشرق وسطیٰ میں واقع امریکی تنصیبات اور مفادات کو نقصان پہنچایا اور ساتھ ہی تیل کی ترسیل کی اہم گزرگارہ آبنائے ہرمز کو بھی عملاً بند کر دیا، جس سے یہ تنازع پورے خطے میں پھیل گیا۔ امریکہ اور ایران میں ثالثی کے لیے پاکستان مستقل کوششیں جاری رکھے ہوئے ہے، جس نے اس سے قبل نہ صرف دونوں ملکوں کو مذاکرات کی میز پر لانے کی کوشش کی بلکہ اپریل میں دو ہفتوں کی جنگ بندی ممکن بنانے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189443",
-     "date": "2026-12-31T04:33:04+00:00",
-     "top": "terror"
     }
    ]
   },
@@ -687,10 +694,28 @@
      "date": "2026-12-29T00:50:31+00:00"
     }
    ],
-   "ur": []
+   "ur": [
+    {
+     "cat": "مہنگائی",
+     "t": "کراچی میں سال بھر آٹے کا مستقل بحران برقرار رہا، فی کلو قیمت 220 روپے ہوگئی",
+     "s": "گندم کی مصنوعی قلت، بین الصوبائی ترسیل پر پابندی سے منافع خوروں نے بھرپور استفادہ کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852020/a-persistent-flour-crisis-continued-in-karachi-throughout-the-year-with-the-price-reaching-220-rupees-per-kilogram-2852020",
+     "date": "2026-12-31T09:41:57+00:00",
+     "top": "prices"
+    }
+   ]
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "Artemis III SLS Short Stack Rolls Out",
+     "s": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, […]",
+     "src": "NASA",
+     "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+     "date": "2026-12-31T15:38:20+00:00"
+    },
     {
      "cat": "Politics",
      "t": "Rs50bn merit scholarship fund to feature in next federal budget, says PM",
@@ -723,17 +748,18 @@
      "src": "NASA",
      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
      "date": "2026-12-30T20:20:27+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-     "s": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
-     "src": "NASA",
-     "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-     "date": "2026-12-30T19:21:39+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سیاست",
+     "t": "پاکستان کا اگلے بجٹ میں طلبہ کے لیے 50 ارب روپے کے وظائف کا اعلان",
+     "s": "وزیراعظم شہباز شریف نے جمعرات کو اعلان کیا ہے کہ آئندہ مالی سال کے وفاقی بجٹ میں میرٹ کی بنیاد پر اعلیٰ تعلیم حاصل کرنے والے طلبہ کے وظائف کے لیے 50 ارب روپے مختص کیے جائیں گے۔ اس رقم سے پاکستان اور بیرون ملک جامعات میں تعلیم حاصل کرنے والے طلبہ کی مالی معاونت کی جائے گی۔ یہ اعلان وزیراعظم نے اسلام آباد میں نوجوانوں کے لیے منعقدہ ایک تقریب سے خطاب کرتے ہوئے کیا۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں یہ اقدام ایسے وقت میں سامنے آیا ہے جب پاکستان مالی مشکلات کا شکار طلبہ کے لیے تعلیمی مواقع بڑھانے اور اپنی نوجوان آبادی کو ایسی تکنیکی مہارتیں فراہم کرنے کی کوشش کر رہا ہے جو معاشی ترقی میں معاون ثابت ہوں۔…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189455",
+     "date": "2026-12-31T14:56:01+00:00",
+     "top": "politics"
+    },
     {
      "cat": "تعلیم",
      "t": "چھ ’صحت مند‘ عادتیں جنہیں آپ 2027 میں چھوڑ سکتے ہیں",
@@ -741,14 +767,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189447",
      "date": "2026-12-31T09:30:26+00:00"
-    },
-    {
-     "cat": "تعلیم",
-     "t": "بنو شاہین پروگرام کا اجرا، نئے سال میں طلبا کیلیے 50 ارب کے وظائف کا اعلان",
-     "s": "طلبا کے لیے فنڈ قائم کیا جارہا ہے، بیرون ملک وظائف پر جانے والے طلبا کے اخراجات اس فنڈ سے ادا کیے جائیں گے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852000/launch-of-the-banu-shaheen-program-announcement-of-50-billion-rupees-in-scholarships-for-students-in-the-new-year-2852000",
-     "date": "2026-12-31T06:57:40+00:00"
     }
    ]
   }
