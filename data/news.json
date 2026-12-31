@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:57:46.080967+00:00",
+ "updated": "2026-12-31T02:00:04.265790+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/comment/icj-s-genocide-ruling-pushes-myanmar-away-from-return-to-asean",
-     "date": "2026-12-31T00:57:06.601530+00:00"
+     "date": "2026-12-31T01:59:26.961528+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/investors-turn-selective-on-japan-tech-supply-chain-in-volatile-ai-trading",
-     "date": "2026-12-31T00:57:06.600912+00:00"
+     "date": "2026-12-31T01:59:26.960908+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-and-chinese-ev-stocks-rally-on-beijing-s-new-subsidies",
-     "date": "2026-12-31T00:57:06.600419+00:00"
+     "date": "2026-12-31T01:59:26.960397+00:00"
     },
     {
      "cat": "World",
@@ -33,39 +33,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
-     "date": "2026-12-31T00:57:06.599865+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-     "s": "A New Year ceasefire took effect hours after the two countries exchanged 1,400 prisoners of war and Russian missile and drone attacks disrupted water and power supplies across parts of Ukraine.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-     "date": "2026-12-31T00:56:20+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-     "s": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-     "date": "2026-12-31T00:55:08+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Organisers halt Rose Parade as California pummelled by relentless storm",
-     "s": "It marked the first time the parade, a popular New Year's Day event with flower-covered floats, was cancelled due to weather in it's 137-year history.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T00:51:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Youths post video on social media of allegedly stolen car being rolled",
-     "s": "At least 11 cars have been stolen across the Top End in the past week, with one man \"gutted\" his prized ute was rolled and destroyed.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994",
-     "date": "2026-12-31T00:49:08+00:00"
+     "date": "2026-12-31T01:59:26.959835+00:00"
     },
     {
      "cat": "World",
@@ -73,50 +41,90 @@
      "s": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-     "date": "2026-12-31T00:44:00+00:00"
+     "date": "2026-12-31T01:56:47+00:00"
     },
     {
      "cat": "World",
-     "t": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-     "s": "A federal judge rejected Google, Meta and TikTok’s bid to block a California law limiting social media addiction risks for children under 16.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html",
-     "date": "2026-12-31T00:40:17+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Ukrainian and Russian prisoners of war freed in U.S.-brokered swap",
-     "s": "A New Year's holiday ceasefire between Russia and Ukraine took effect on Wednesday night. Also on Wednesday, another U.S.-brokered prisoner swap sent hundreds more soldiers from each side home. Leigh Kiniry reports.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/video/ukrainian-russian-prisoners-of-war-freed-us-brokered-swap/",
-     "date": "2026-12-31T00:36:15+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "How an internal meeting about Gucci's 'tough time' made things much worse",
-     "s": "Italian fashion brand Gucci and its parent company Kering are fielding a public relations disaster after videos from a closed-door meeting were leaked to the public.",
+     "t": "Rideshare driver charged with sexually assaulting customer",
+     "s": "Police say the woman alleged was using a rideshare service when the driver took her to a remote location and assaulted her.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082",
-     "date": "2026-12-31T00:32:51+00:00"
+     "url": "https://www.abc.net.au/news/2026-12-31/rideshare-driver-court-sexual-assault-canberra/107547168",
+     "date": "2026-12-31T01:54:10+00:00"
     },
     {
      "cat": "World",
-     "t": "California hit with record breaking storm, impacting millions",
-     "s": "A powerful winter storm is battering California, bringing blizzards and flash floods.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
-     "date": "2026-12-31T00:30:02+00:00"
+     "t": "Woolworths reveals $1 billion cost of cyber attack",
+     "s": "The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+     "date": "2026-12-31T01:39:03+00:00"
     },
     {
      "cat": "World",
-     "t": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-     "s": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
+     "t": "China's factory activity contracts for a third straight month",
+     "s": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
      "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-     "date": "2026-12-31T00:24:13+00:00"
+     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+     "date": "2026-12-31T01:38:29+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Revellers flock to secure prime New Year's Eve fireworks spots",
+     "s": "Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+     "date": "2026-12-31T01:36:02+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "California's Rose Parade postponed for first time ever over relentless storm",
+     "s": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T01:34:18+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+     "s": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+     "date": "2026-12-31T01:25:51+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "NT projects that were delivered and delayed in 2026",
+     "s": "The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252",
+     "date": "2026-12-31T01:25:34+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "s": "The latest attacks have drawn condemnation from countries around the world.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T01:16:09+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98",
+     "s": "Fashion mogul and film producer Sidney Kimmel has died at 98",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/los-angeles-hollywood-ceo-california-beverly-hills-b3110447.html",
+     "date": "2026-12-31T00:56:29+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "روس اور یوکرین کے درمیان دوسری مرتبہ 48 گھنٹے کی جنگ بندی نافذ",
+     "s": "بیلاروس میں دونوں ممالک کے درمیان قیدیوں کے تبادلے کا پہلا مرحلہ بھی مکمل ہوگیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851896/russia-and-ukraine-agree-to-a-second-48-hour-ceasefire-2851896",
+     "date": "2026-12-30T19:55:17+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "ہمارے غیرشائستہ رویے",
@@ -140,14 +148,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851881/tera-kya-banega-2851881",
      "date": "2026-12-30T15:55:23+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "سخت سردی اور ریاستی امداد",
-     "s": "میں دیکھ رہا تھا، ایک عمارت کے بڑے احاطے میں رضائیوں کا ڈھیر لگا ہوا تھا۔ ایک فلاحی تنظیم کے کارکن ضرورت مندوں میں رضائی تقسیم کر رہے تھے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851880/sakht-sardi-aur-riyasati-imdad-2851880",
-     "date": "2026-12-30T15:55:22+00:00"
     },
     {
      "cat": "عالمی",
@@ -314,7 +314,7 @@
      "s": "پاکستان کے دفتر خارجہ کے ترجمان نے ایک بیان میں کہا کہ ’ہم اس بات پر پختہ یقین رکھتے ہیں کہ کسی بھی ملک کی سرزمین دوسرے خودمختار ملک کو غیر مستحکم کرنے کی سرگرمیوں کے لیے استعمال نہیں ہونی چاہیے۔‘ ترجمان نے مزید کہا کہ پاکستان بنگلہ دیش کے عوام کی امن، خوشحالی اور علاقائی استحکام کی خواہشات کی حمایت کرتا ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T00:57:43.339181+00:00"
+     "date": "2026-12-31T02:00:01.957705+00:00"
     },
     {
      "cat": "توانائی",
@@ -408,22 +408,22 @@
   "business": {
    "en": [
     {
-     "cat": "Health",
-     "t": "Accountability, out of stock",
-     "s": "EDITORIAL: The most disturbing aspect of the alleged misappropriation of cardiac stents and angioplasty balloons at Lahore’s Mayo Hospital is the apparent failure of oversight over six years. According to official notifications issued by Punjab’s Specialised Healthcare and Medical Education Department following an initial inquiry, 21 serving and retired doctors and officials have been held responsible for negligence involving 2,675 stents and 2,484 balloons between 2020-21 and 2025-26. The estimated loss to the public exchequer is Rs132.5 million. The real indictment lies in how such extensive irregularities…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456065/accountability-out-of-stock",
-     "date": "2026-12-30T23:10:51+00:00",
-     "top": "health"
-    },
-    {
      "cat": "Energy",
      "t": "Power tariff relief, but fiscal discipline first",
      "s": "EDITORIAL: The government’s latest initiative to reduce industrial electricity tariffs is welcome in principle. Pakistan’s industrial sector has been grappling with an uncompetitive cost structure for years, with energy costs among the most significant impediments to investment, production, and exports. Bringing down electricity rates is therefore a necessary step. However, the manner in which the government intends to deliver this relief raises some important questions, not least about the cost of financing, the sustainability of the arrangement, and what it actually achieves in terms of power sector reform.…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456066/power-tariff-relief-but-fiscal-discipline-first",
-     "date": "2026-12-30T23:10:51+00:00",
+     "date": "2026-12-31T01:29:59+00:00",
      "top": "utility"
+    },
+    {
+     "cat": "Health",
+     "t": "Accountability, out of stock",
+     "s": "EDITORIAL: The most disturbing aspect of the alleged misappropriation of cardiac stents and angioplasty balloons at Lahore’s Mayo Hospital is the apparent failure of oversight over six years. According to official notifications issued by Punjab’s Specialised Healthcare and Medical Education Department following an initial inquiry, 21 serving and retired doctors and officials have been held responsible for negligence involving 2,675 stents and 2,484 balloons between 2020-21 and 2025-26. The estimated loss to the public exchequer is Rs132.5 million. The real indictment lies in how such extensive irregularities…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456065/accountability-out-of-stock",
+     "date": "2026-12-31T00:58:25+00:00",
+     "top": "health"
     },
     {
      "cat": "Energy",
@@ -521,6 +521,14 @@
    "ur": [
     {
      "cat": "کاروبار",
+     "t": "حکومتی معاشی اصلاحات کے مثبت نتائج، 2026 پاکستان کی معاشی و صنعتی کامیابیوں کا سال",
+     "s": "ایف بی آر نے جون میں 13 ہزار ارب روپے کی ٹیکس وصولیوں کا ہدف حاصل کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2851897/positive-results-of-government-economic-reforms-2026-will-be-the-year-of-pakistans-economic-and-industrial-achievements-2851897",
+     "date": "2026-12-30T20:14:31+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "کراچی میں متعدد ڈکیتیوں کی وارداتوں میں ملوث ماسٹر مائنڈ گرفتار",
      "s": "پولیس نے ملزم کے قبضے سے 9 ایم ایم پستول، لوڈڈ میگزین اور 3 زندہ گولیاں برآمد کرلیں",
      "src": "ایکسپریس اردو",
@@ -556,6 +564,30 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+     "s": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+     "src": "BBC Technology",
+     "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T01:52:39+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Study identifies invasive plants that can intensify wildfires in Chile",
+     "s": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+     "date": "2026-12-31T01:20:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "World prepares to turn page on turbulent year marked by wars, climate disasters, AI scares",
+     "s": "Revellers around the world will bid farewell to 2026 on Thursday, a turbulent year marked by a widening conflict in the Middle East, upheaval in international politics, growing concerns over artificial intelligence and climate-related disasters that affected millions. Australia's...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697131-world-prepares-to-turn-page-on-year-marked-by-wars-climate-disasters-and-ai-fears",
+     "date": "2026-12-31T00:30:52+00:00"
+    },
     {
      "cat": "Science",
      "t": "England's record-breaking coastal path facing rerouting in battle with sea",
@@ -630,14 +662,6 @@
     },
     {
      "cat": "Science",
-     "t": "How fights over mates may have given walruses their tusks",
-     "s": "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-walruses-tusks.html",
-     "date": "2026-12-30T16:20:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Life on Mars could be hiding just millimeters beneath the surface",
      "s": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
      "src": "ScienceDaily",
@@ -651,22 +675,6 @@
      "src": "ScienceDaily",
      "url": "https://www.sciencedaily.com/releases/2026/12/261229020619.htm",
      "date": "2026-12-30T15:20:12+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Butterfly numbers booming in an 'unlikely spot'",
-     "s": "Butterfly numbers are up 60% in an area monitored by volunteers since 1976.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgg8g8e720o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-30T14:14:11+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Do New Year’s resolutions really work? Scientists have a surprising answer",
-     "s": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
-     "date": "2026-12-30T14:13:57+00:00"
     }
    ],
    "ur": [
@@ -677,14 +685,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2851895/2026-is-the-year-of-space-research-innovation-and-technological-development-for-pakistan-2851895",
      "date": "2026-12-30T19:33:06+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "سال 2026 میں 4 ہزار 813 دہشت گرد ہلاک، افغانستان میں 871 مارے گئے، وزارت اطلاعات",
-     "s": "افغانستان میں دہشت گردوں کے ٹھکانوں کے خلاف بھی 163 انٹیلی جنس بنیادوں پر کارروائیاں کی گئیں، وزارت اطلاعات",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2851875/more-than-77000-anti-terrorism-operations-in-2026-4813-terrorists-killed-2851875",
-     "date": "2026-12-30T14:46:30+00:00"
     },
     {
      "cat": "سائنس",

@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-31T00:57:46.058067+00:00",
+ "updated": "2026-12-31T02:00:04.239852+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Rideshare driver charged with sexually assaulting customer",
+   "s": "Police say the woman alleged was using a rideshare service when the driver took her to a remote location and assaulted her.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/rideshare-driver-court-sexual-assault-canberra/107547168",
+   "date": "2026-12-31T01:54:10+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+   "s": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+   "src": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T01:52:39+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Woolworths reveals $1 billion cost of cyber attack",
+   "s": "The company says it has so far been negatively impacted by about $1 billion due to the attack, in a statement to the ASX.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+   "date": "2026-12-31T01:39:03+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "China's factory activity contracts for a third straight month",
+   "s": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+   "date": "2026-12-31T01:38:29+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Revellers flock to secure prime New Year's Eve fireworks spots",
+   "s": "Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+   "date": "2026-12-31T01:36:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+   "s": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+   "date": "2026-12-31T01:25:51+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "NT projects that were delivered and delayed in 2026",
+   "s": "The NT often has the reputation for taking its time to deliver on what its residents are asking for. So with another year having come and gone, the ABC takes a look at which of the big-ticket items for 2026 were delivered, and which were delayed.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-31/nt-2026-promise-tracker-what-was-delivered-and-delayed/107528252",
+   "date": "2026-12-31T01:25:34+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Study identifies invasive plants that can intensify wildfires in Chile",
+   "s": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+   "src": "Phys.org",
+   "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+   "date": "2026-12-31T01:20:01+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "China's GDP growth to decelerate to 4.4% in 2027, economists say",
@@ -8,6 +88,16 @@
    "src": "Nikkei Asia",
    "url": "https://asia.nikkei.com/economy/china-s-gdp-growth-to-decelerate-to-4.4-in-2027-economists-say",
    "date": "2026-12-31T00:57:06.599865+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98",
+   "s": "Fashion mogul and film producer Sidney Kimmel has died at 98",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/los-angeles-hollywood-ceo-california-beverly-hills-b3110447.html",
+   "date": "2026-12-31T00:56:29+00:00",
    "sec": "world",
    "lang": "en"
   },
@@ -59,6 +149,16 @@
    "url": "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082",
    "date": "2026-12-31T00:32:51+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "World prepares to turn page on turbulent year marked by wars, climate disasters, AI scares",
+   "s": "Revellers around the world will bid farewell to 2026 on Thursday, a turbulent year marked by a widening conflict in the Middle East, upheaval in international politics, growing concerns over artificial intelligence and climate-related disasters that affected millions. Australia's...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697131-world-prepares-to-turn-page-on-year-marked-by-wars-climate-disasters-and-ai-fears",
+   "date": "2026-12-31T00:30:52+00:00",
+   "sec": "science",
    "lang": "en"
   },
   {
@@ -581,6 +681,16 @@
    "lang": "en"
   },
   {
+   "cat": "کاروبار",
+   "t": "حکومتی معاشی اصلاحات کے مثبت نتائج، 2026 پاکستان کی معاشی و صنعتی کامیابیوں کا سال",
+   "s": "ایف بی آر نے جون میں 13 ہزار ارب روپے کی ٹیکس وصولیوں کا ہدف حاصل کیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851897/positive-results-of-government-economic-reforms-2026-will-be-the-year-of-pakistans-economic-and-industrial-achievements-2851897",
+   "date": "2026-12-30T20:14:31+00:00",
+   "sec": "business",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "The Trump Administration doesn't have a science policy; it has four",
    "s": "The administration's approach to science is even more confused than it needs to be.",
@@ -609,6 +719,16 @@
    "date": "2026-12-30T20:00:02+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "روس اور یوکرین کے درمیان دوسری مرتبہ 48 گھنٹے کی جنگ بندی نافذ",
+   "s": "بیلاروس میں دونوں ممالک کے درمیان قیدیوں کے تبادلے کا پہلا مرحلہ بھی مکمل ہوگیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2851896/russia-and-ukraine-agree-to-a-second-48-hour-ceasefire-2851896",
+   "date": "2026-12-30T19:55:17+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
