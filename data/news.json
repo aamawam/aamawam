@@ -1,23 +1,15 @@
 {
- "updated": "2026-12-31T18:48:57.925129+00:00",
+ "updated": "2026-12-31T19:46:05.257147+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "BYD offers free AI driver assistance upgrade that replaces lidar",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-offers-free-ai-driver-assistance-upgrade-that-replaces-lidar",
-     "date": "2026-12-31T18:48:20.995302+00:00"
-    },
     {
      "cat": "World",
      "t": "Japan startup Telexistence opens physical AI data collection hub in Philippines",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-startup-telexistence-opens-physical-ai-data-collection-hub-in-philippines",
-     "date": "2026-12-31T18:48:20.994848+00:00"
+     "date": "2026-12-31T19:45:26.619242+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-very-well-positioned-in-ai-data-center-optical-tech-aws-exec",
-     "date": "2026-12-31T18:48:20.994413+00:00"
+     "date": "2026-12-31T19:45:26.618729+00:00"
     },
     {
      "cat": "World",
@@ -33,90 +25,106 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/business-deals/smfg-s-acquisition-of-india-s-yes-bank-adds-final-piece-of-asia-strategy",
-     "date": "2026-12-31T18:48:20.993987+00:00"
+     "date": "2026-12-31T19:45:26.618277+00:00"
     },
     {
      "cat": "World",
-     "t": "Former number one starting quest for career grand slam in Brisbane",
-     "s": "Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
-     "date": "2026-12-31T18:45:45+00:00"
+     "t": "Fujifilm to deploy real-time AI diagnostics in medical imaging",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/fujifilm-to-deploy-real-time-ai-diagnostics-in-medical-imaging",
+     "date": "2026-12-31T19:45:26.617840+00:00"
     },
     {
      "cat": "World",
-     "t": "Türkiye enacts tariff cuts under Ukraine free trade deal",
-     "s": "Customs duty reductions under free trade deal that took effect Oct. 1, 2026, will apply starting Jan. 1, 2027, Turkish Trade Ministry says",
+     "t": "YEAR-ENDER - Cyberattacks expose vulnerabilities in France's critical infrastructure",
+     "s": "Breaches at tax administration exposed data belonging to more than 1M individuals, professionals, while incident at France Titres potentially affected 11.7M accounts",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/economy/turkiye-enacts-tariff-cuts-under-ukraine-free-trade-deal/4177409",
-     "date": "2026-12-31T18:45:00+00:00"
+     "url": "https://www.aa.com.tr/en/europe/year-ender-cyberattacks-expose-vulnerabilities-in-frances-critical-infrastructure/4177444",
+     "date": "2026-12-31T19:41:51+00:00"
     },
     {
      "cat": "World",
-     "t": "Welcome to the year 2570! Or is it 2019?",
-     "s": "Humans are no strangers to tinkering with time. So what do alternative calendars tell us about power, religion and the future?",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276",
-     "date": "2026-12-31T18:44:03+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Italian banking tech firm halts online services over cyber fears",
-     "s": "Banking infrastructure provider CSE suspends web channels for over three days from Dec. 31 to Jan. 4 for 'extraordinary maintenance' after Christmas cyberattack",
+     "t": "Trump says US working to evacuate Americans stranded in Cuba",
+     "s": "President confirms receiving briefing on potential threat posed by Cuban drones",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/italian-banking-tech-firm-halts-online-services-over-cyber-fears/4177407",
-     "date": "2026-12-31T18:43:30+00:00"
+     "url": "https://www.aa.com.tr/en/americas/trump-says-us-working-to-evacuate-americans-stranded-in-cuba/4177441",
+     "date": "2026-12-31T19:39:11+00:00"
     },
     {
      "cat": "World",
-     "t": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-     "s": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-     "date": "2026-12-31T18:43:02+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Eisenkot faces first test as anti-Arab protests grip Israel",
-     "s": "Violence has spiralled in Israel on Saturday nights over the past three weeks as right-wing supporters protest the new Eisenkot government.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758",
-     "date": "2026-12-31T18:42:58+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Drug kingpin vanishes after court error forces release from prison",
-     "s": "Mouez Kattoursi, 47, had been serving a 12-year prison sentence for drug trafficking.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/drug-trafficker-on-the-run-court-blunder-prison-release-france/",
-     "date": "2026-12-31T18:41:33+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says no decision yet on potential resumption of Iran strikes",
-     "s": "'We haven't made a decision. No decisions yet,' says US President when asked about Wednesday's Iran meeting with top national security advisers",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/trump-says-no-decision-yet-on-potential-resumption-of-iran-strikes/4177403",
-     "date": "2026-12-31T18:41:19+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump bans Chinese cars from US for 15 years: why was Mercedes-Benz spared?",
-     "s": "Trump bans Chinese cars from US for 15 years: why was Mercedes-Benz spared? US President Donald Trump signed a law on Wednesday barring Chinese carmakers from manufacturing or selling passenger cars in the United States for 15 years. The ban takes effect on January 1, 2027, and...",
+     "t": "Why did Rome's Capuchin friars turn human bones into works of art?",
+     "s": "Why did Rome's Capuchin friars turn human bones into works of art? A record 310,000 people visited Rome’s Capuchin crypt this year, where the bones of some 3,700 friars form elaborate patterns on the walls and ceilings beneath the church of Santa Maria della Concezione. Above one...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697248-trump-bans-chinese-cars-from-us-for-15-years-why-was-mercedes-benz-spared",
-     "date": "2026-12-31T18:41:00+00:00"
+     "url": "https://www.geo.tv/latest/697256-why-did-romes-capuchin-friars-turn-human-bones-into-works-of-art",
+     "date": "2026-12-31T19:28:00+00:00"
     },
     {
      "cat": "World",
-     "t": "New Year’s Day: What’s open and closed as US stores adjust hours for federal holiday",
-     "s": "National chains that are closed for New Year's Day include Trader Joe's, Costco and Aldi",
+     "t": "Cuba releases dissident who was detained after US strikes",
+     "s": "His arrest shortly after US military strikes raised concerns of a renewed crackdown on Cuba's dissident community",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/new-year-store-hours-walmart-target-banks-stock-market-b3110799.html",
-     "date": "2026-12-31T18:40:46+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/cuba-dissident-detained-manuel-cuesta-morua-us-strikes-b3110809.html",
+     "date": "2026-12-31T19:27:34+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Post-custody program for women aims to tackle 'dirty little secret'",
+     "s": "Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
+     "date": "2026-12-31T19:26:47+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+     "s": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+     "date": "2026-12-31T19:25:01+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Could the war in Sudan spread beyond its borders?",
+     "s": "Tensions between Khartoum and Addis Ababa are surging.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+     "date": "2026-12-31T19:24:50+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "France's ANTS ID agency hit by cyberattack, services suspended",
+     "s": "France’s ANTS ID agency hit by cyberattack, services suspended The online services of France’s ID agency were suspended on Thursday following a data breach identified later in the day, according to the country’s Interior Ministry. It is the latest in a wave of cyberattacks...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697255-frances-ants-id-agency-hit-by-cyberattack-services-suspended",
+     "date": "2026-12-31T19:21:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Palestinian woman killed, 9 injured in Israeli strike on Gaza displacement camp",
+     "s": "Medical source confirms casualties at Halawa camp in northern Gaza Strip",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/middle-east/palestinian-woman-killed-9-injured-in-israeli-strike-on-gaza-displacement-camp/4177431",
+     "date": "2026-12-31T19:20:32+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "US House speaker to decide early in next Congress on future of China Select Committee",
+     "s": "Incoming Speaker Hakeem Jeffries to make decision about whether to continue Select Committee, 'and, if so, in what form,' says spokesperson",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/americas/us-house-speaker-to-decide-early-in-next-congress-on-future-of-china-select-committee/4177430",
+     "date": "2026-12-31T19:19:09+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "سال 2027 کا پہلا مقدمہ کس پولیس اسٹیشن میں درج ہوا؟",
+     "s": "جرم کرنے والوں کے ساتھ کوئی رعایت نہیں برتی جائے گی، ڈی آئی جی آپریشنز",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852044/in-which-police-station-was-the-first-case-of-the-year-2027-registered-2852044",
+     "date": "2026-12-31T14:38:15+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "ہبت اللہ اخوندزادہ کا ’امیر المومنین‘ سے ’شیخ الاسلام‘ تک کا سفر اور شیعہ علما سے بھی ’وفاداری کا عہد‘",
@@ -159,14 +167,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "ٹائم ٹریول ممکن؟ انوکھی فلائٹ یکم جنوری کو پرواز کرکے 31 دسمبر کو منزل پر پہنچے گی",
-     "s": "مسافر یکم جنوری 2027 کو سفر شروع کرکے مقامی وقت کے مطابق 31 دسمبر 2026 کو اپنی منزل پر اتریں گے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852021/time-travel-unique-flight-will-take-off-on-january-1st-and-arrive-on-december-31st-2852021",
-     "date": "2026-12-31T09:45:04+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "تھائی لینڈ کی شوبز سٹارز کا پاکستان سے کیا تعلق؟",
      "s": "تھائی لینڈ کی شوبز اور فیشن انڈسٹری سے تعلق رکھنے والی کئی معروف سلیبرٹیز کی جڑیں پاکستان سے ملتی ہیں، جن میں ایک ایسی ملکہ حسن بھی شامل ہیں جو کراچی میں پیدا ہوئیں اور اپنی زندگی کے ابتدائی 10 سال پاکستان میں گزارے۔ انڈپینڈنٹ اردو کی تھائی لینڈ سے نمائندہ انعم تنویر کے مطابق پاکستان اور تھائی لینڈ کے درمیان فیشن اور انٹرٹینمنٹ کی دنیا میں بھی ایک دلچسپ ثقافتی تعلق موجود ہے، جس کی مثال تھائی شوبز انڈسٹری کی کئی معروف شخصیات ہیں۔ ان میں تھائی اداکارہ اور ماڈل آمنہ گل بھی شامل ہیں، جنہیں ’آئس‘ کے نام سے جانا جاتا ہے۔ انہوں نے اپنے بچپن کا کچھ عرصہ پاکستان میں گزارا، جس کے بعد وہ واپس تھائی لینڈ چلی گئیں۔ مزید پڑھ…",
      "src": "انڈپینڈنٹ اردو",
@@ -203,20 +203,20 @@
    "en": [
     {
      "cat": "Politics",
-     "t": "FO slams India's 'recurring practice of implicating Pakistan in every incident'",
-     "s": "The Foreign Office (FO) on Thursday rejected “baseless allegations” made by India’s National Investigation Agency (NIA) in its year-end report, slamming its “recurring practice of implicating Pakistan in every incident”. In a press release , the NIA reiterated New Delhi’s allegations regarding the deadly April 2025 Pahalgam attack in occupied Kashmir, recalling it had filed a supplementary chargesheet in July against the attack’s mastermind. Pakistan has consistently denied any involvement in the attack and has repeatedly sought evidence from India regarding its claims. Prime Minister Shehbaz Sharif even offered…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
-     "date": "2026-12-31T18:31:06+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
      "t": "New provinces debate: Sanaullah says PM has devised 'formula' for 'win-win situation' for all",
      "s": "Senator Rana Sanaullah on Thursday said Prime Minister Shehbaz Sharif has devised a “formula” for restructuring governance that is akin to a “middle solution” and would be acceptable to all political stakeholders. The PML-N leader’s latest statement on the possible creation of new administrative units comes as various political circles continue the debate that Interior Minister Mohsin Naqvi sparked in July when he called for forming new provinces to “reset” the current “system” of governance that he said had “collapsed”. Appearing on Hum News programme ‘Faisla Aap Ka’, Sanaullah stressed that the premier was in…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055017/new-provinces-debate-sanaullah-says-pm-has-devised-formula-for-win-win-situation-for-all",
-     "date": "2026-12-31T18:08:13+00:00",
+     "date": "2026-12-31T19:30:43+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Politics",
+     "t": "FO slams India's 'recurring practice of implicating Pakistan in every incident'",
+     "s": "The Foreign Office (FO) on Thursday rejected “baseless allegations” made by India’s National Investigation Agency (NIA) in its year-end report, slamming its “recurring practice of implicating Pakistan in every incident”. In a press release , the NIA reiterated New Delhi’s allegations regarding the deadly April 2025 Pahalgam attack in occupied Kashmir, recalling it had filed a supplementary chargesheet in July against the attack’s alleged mastermind. Pakistan has consistently denied any involvement in the attack and has repeatedly sought evidence from India regarding its claims. Prime Minister Shehbaz Sharif even…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
+     "date": "2026-12-31T19:28:40+00:00",
      "top": "politics"
     },
     {
@@ -253,6 +253,14 @@
     },
     {
      "cat": "Pakistan",
+     "t": "PM Shehbaz reaffirms resolve to strive towards peace in New Year message",
+     "s": "Says Pakistan's diplomatic efforts to promote global peace and stability are a matter of national pride",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648329/pm-shehbaz-reaffirms-resolve-to-strive-towards-peace-in-new-year-message",
+     "date": "2026-12-31T13:45:34+00:00"
+    },
+    {
+     "cat": "Pakistan",
      "t": "Pakistan rejects 'baseless, politically motivated' accusations made in India's NIA report",
      "s": "FO urges India to undertake 'introspection' of its own record, rather than indulging in incessant Pakistan-bashing",
      "src": "The Express Tribune",
@@ -267,14 +275,6 @@
      "url": "https://tribune.com.pk/story/2648314/tarar-rules-out-formation-of-political-government-in-k-p",
      "date": "2026-12-31T09:09:47+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "PM Shehbaz announces Rs50b education fund for talented students in next budget",
-     "s": "Says financial constraints should not prevent deserving children from accessing quality education",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648303/pm-shehbaz-announces-rs50b-education-fund-for-talented-students-in-next-budget",
-     "date": "2026-12-31T07:38:57+00:00"
     }
    ],
    "ur": [
@@ -294,6 +294,14 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cm3667k13dwyo?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T14:19:10+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "الوداع 2026: پاکستان نئی امیدوں اور عزم کے ساتھ سال 2027 میں داخل",
+     "s": "کراچی، لاہور، پشاور، اسلام آباد سمیت دیگر علاقوں میں نئے سال پر شاندار آتشبازی، آسمان رنگ و نور سے جگمگا اٹھا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852042/pakistan-step-forward-and-welcome-new-year-2027-2852042",
+     "date": "2026-12-31T14:10:42+00:00"
     },
     {
      "cat": "پاکستان",
@@ -339,14 +347,6 @@
     },
     {
      "cat": "پاکستان",
-     "t": "کوہاٹ پولیس کو قتل کیس میں مطلوب تین اشتہاری یو اے ای سے گرفتار، پاکستان منتقل",
-     "s": "باجوڑ پولیس کو 2022ء سے مطلوب اشتہاری چارسدہ سے گرفتار",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852025/three-proclaimed-offenders-wanted-by-kohat-police-in-a-murder-case-arrested-in-the-uae-and-brought-to-pakistan-2852025",
-     "date": "2026-12-31T10:02:19+00:00"
-    },
-    {
-     "cat": "پاکستان",
      "t": "عمیرہ احمد کا درِ نجات کی آخری قسط انڈین اور بنگلہ دیشی ناظرین کے نام کرنے کا پیغام اور مداحوں کا گلہ: ’آپ لوگوں کو ڈرامہ ختم کرنے کی اتنی جلدی کیا تھی‘",
      "s": "پاکستانی ڈرامہ ’درِ نجات‘ کی مصنفہ عمیرہ احمد کا جنھوں نے اس کی آخری قسط دنیا بھر کے ناظرین، خصوصاً انڈیا اور بنگلہ دیش کے ناظرین کے نام کر دی ہے۔",
      "src": "بی بی سی اردو",
@@ -365,14 +365,6 @@
   },
   "business": {
    "en": [
-    {
-     "cat": "Business",
-     "t": "Is stock market open on New Year's Day? Holiday schedule for 2027",
-     "s": "Is stock market open on New Year’s Day? Holiday schedule for 2027 US stock markets will have a full regular trading session on Thursday, December 31st , which gives investors one last chance to trade before the calendar changes to 2027. The NYSE and NASDAQ will be open from 9:30...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697232-is-stock-market-open-on-new-years-day-holiday-schedule-for-2027",
-     "date": "2026-12-31T16:43:00+00:00"
-    },
     {
      "cat": "Business",
      "t": "Rupee posts marginal gain against US dollar",
@@ -396,6 +388,15 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain",
      "date": "2026-12-31T14:40:37+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "SBP governor reiterates bank deposits remain safe despite cyberattacks",
+     "s": "Says Pakistan does not need an advisory urging customers to keep cash at hand despite recent disruptions",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648327/sbp-governor-reiterates-bank-deposits-remain-safe-despite-cyberattacks",
+     "date": "2026-12-31T13:09:26+00:00",
+     "top": "politics"
     },
     {
      "cat": "Business",
@@ -460,14 +461,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648187/gdp-grows-384-in-first-quarter",
      "date": "2026-12-30T16:15:35+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Energy shocks jolt economy",
-     "s": "Middle East war sparks surge in oil, gas, electricity prices and inflation rate",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648190/energy-shocks-jolt-economy",
-     "date": "2026-12-30T16:15:35+00:00"
     }
    ],
    "ur": [
@@ -525,6 +518,14 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+     "s": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T19:11:20+00:00"
+    },
     {
      "cat": "Science",
      "t": "Turning plants into efficient biofactories",
@@ -628,17 +629,17 @@
      "src": "Ars Technica",
      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
      "date": "2026-12-31T12:00:03+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Yellow weather warning for icy surfaces across NI on NYE",
-     "s": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T11:20:21+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سائنس",
+     "t": "کراچی: مختلف ٹریفک حادثات میں 2 افراد جاں بحق، 1 زخمی",
+     "s": "متعلقہ تھانوں کی پولیس دونوں ٹریفک حادثات کی مزید تحقیقات کر رہی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852043/karachi-2-people-killed-1-injured-in-separate-traffic-accidents-2852043",
+     "date": "2026-12-31T14:17:36+00:00"
+    },
     {
      "cat": "سائنس",
      "t": "پاکستان نے بھارتی تحقیقاتی ادارے کے الزامات کو مسترد کردیا",
@@ -646,22 +647,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852036/pakistan-reject-nni-2026-report-2852036",
      "date": "2026-12-31T11:17:40+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "بیرسٹر گوہر کا جے یو آئی کے خلاف کریک ڈاؤن بند کرنے، رہنماؤں و کارکنوں کو رہا کرنے کا مطالبہ",
-     "s": "راستے بند کرنے اور عوام کی آواز دبانے سے مسائل حل نہیں ہوتے، بیرسٹر گوہر",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852023/barrister-gohar-demands-an-end-to-the-crackdown-against-the-jui-and-the-release-of-its-leaders-and-workers-2852023",
-     "date": "2026-12-31T09:54:51+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "سال 2026 میں اسٹریٹ کرائم اور پرتشدد واقعات میں 27 فیصد کمی ہوئی، سندھ پولیس کی کارکردگی رپورٹ",
-     "s": "صوبے بھر میں جرائم پیشہ عناصر کے خلاف کارروائیوں کے دوران 27 ہزار 667 ڈکیت گرفتار ، 368 مارے بھی گئے۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852022/sindh-police-performance-report-2026-2852022",
-     "date": "2026-12-31T09:47:10+00:00"
     },
     {
      "cat": "سائنس",
@@ -700,17 +685,7 @@
      "date": "2026-12-29T00:50:31+00:00"
     }
    ],
-   "ur": [
-    {
-     "cat": "مہنگائی",
-     "t": "کراچی میں سال بھر آٹے کا مستقل بحران برقرار رہا، فی کلو قیمت 220 روپے ہوگئی",
-     "s": "گندم کی مصنوعی قلت، بین الصوبائی ترسیل پر پابندی سے منافع خوروں نے بھرپور استفادہ کیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852020/a-persistent-flour-crisis-continued-in-karachi-throughout-the-year-with-the-price-reaching-220-rupees-per-kilogram-2852020",
-     "date": "2026-12-31T09:41:57+00:00",
-     "top": "prices"
-    }
-   ]
+   "ur": []
   },
   "kids": {
    "en": [
