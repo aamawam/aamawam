@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-31T22:40:47.441545+00:00",
+ "updated": "2026-12-31T23:38:18.408815+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Canadian premier says US raising auto tariffs 'entirely unjustified'",
+   "s": "'Canada stands firmly behind its auto workers,' prime minister says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/canadian-premier-says-us-raising-auto-tariffs-entirely-unjustified-/4177590",
+   "date": "2026-12-31T23:32:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump-packed panel greenlights DC golf course overhaul despite unanimous public opposition",
+   "s": "11th-hour meeting of DC planning commission approves president’s plans to turn massive public park into ‘championship-level’ course",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-dc-golf-course-planning-meeting-b3110885.html",
+   "date": "2026-12-31T23:26:36+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "s": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "src": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "date": "2026-12-31T23:26:28+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "New Year's celebrations ring in 2027 around the world. See the photos.",
+   "s": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+   "date": "2026-12-31T23:23:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "1996 cabinet records show NT grappling with same issues as today",
+   "s": "Newly released records from 1996 show the Country Liberal Party cabinet considered mandatory prison sentences for property offences and planned for Darwin to be Australia's Asian gateway.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134",
+   "date": "2026-12-31T23:18:27+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "DR Congo, rebel groups agree to one-month fighting pause",
+   "s": "One-month humanitarian pause starts at 2000GMT",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/africa/dr-congo-rebel-groups-agree-to-one-month-fighting-pause/4177587",
+   "date": "2026-12-31T23:11:22+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "This year, what if I decide not to improve myself?",
+   "s": "While there's nothing wrong with wanting to grow, I've started to wonder why so much of the messaging begins with the assumption that who I already am isn't quite enough.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512",
+   "date": "2026-12-31T23:00:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
+   "s": "Zeldin, a former New York congressman who served on the House Foreign Affairs Committee, has served as EPA administrator since January 2025.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
+   "date": "2026-12-31T22:58:21+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump imposes 35% tariffs on Canadian cars, auto parts",
+   "s": "New tariffs up from current 25% but below 50% that US president threatened in August",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/trump-imposes-35-tariffs-on-canadian-cars-auto-parts/4177574",
+   "date": "2026-12-31T22:55:06+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "2026 Year in Review: How the global AI race transformed economies — and raised questions about humanity’s future",
@@ -534,6 +624,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "کراچی، ڈی ایچ اے فیز 8 میں رہائشی عمارت میں لگی آگ پر قابو پا لیا گیا",
+   "s": "رہائشی عمارت خالی تھی، جس کے باعث کوئی جانی نقصان نہیں ہوا، ریسکیو حکام",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852064/a-fire-that-broke-out-in-a-residential-building-in-dha-phase-8-karachi-has-been-brought-under-control-2852064",
+   "date": "2026-12-31T18:11:37+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Politics",
    "t": "New provinces debate: Sanaullah says PM has devised 'formula' for 'win-win situation' for all",
    "s": "Senator Rana Sanaullah on Thursday said Prime Minister Shehbaz Sharif has devised a “formula” for restructuring governance that is akin to a “middle solution” and would be acceptable to all political stakeholders. The PML-N leader’s latest statement on the possible creation of new administrative units comes as various political circles continue the debate that Interior Minister Mohsin Naqvi sparked in July when he called for forming new provinces to “reset” the current “system” of governance that he said had “collapsed”. Appearing on Hum News programme ‘Faisla Aap Ka’, Sanaullah stressed that the premier was in…",
@@ -553,6 +653,16 @@
    "date": "2026-12-31T18:00:01+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "کراچی، سال نو کے موقع پر ہوائی فائرنگ میں پولیس افسر بھی ملوث نکلا",
+   "s": "پولیس افسر کے قبضے سے 30 بور پستول بھی برآمد کرلیا گیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852062/karachi-police-officer-found-to-be-involved-in-aerial-firing-on-new-years-eve-2852062",
+   "date": "2026-12-31T17:55:36+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "Pakistan",
@@ -583,6 +693,16 @@
    "date": "2026-12-31T17:40:00+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "2026 :پاکستان امن کے علمبردار کے طور پر سامنے آیا",
+   "s": "امریکا،ایران میں بیک چینل رابطوں کا آغاز، شہباز شریف نے جنگ بندی کا اعلان کیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852061/2026-pakistan-emerged-as-a-champion-of-peace-2852061",
+   "date": "2026-12-31T17:38:54+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
