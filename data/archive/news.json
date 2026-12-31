@@ -1,6 +1,127 @@
 {
- "updated": "2026-12-31T20:42:39.520889+00:00",
+ "updated": "2026-12-31T21:39:59.033039+00:00",
  "items": [
+  {
+   "cat": "Business",
+   "t": "Petrol price raised by Rs2 per litre, diesel rate cut by Rs2",
+   "s": "& · ● ●",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055008/petrol-price-raised-by-rs2-per-litre-diesel-rate-cut-by-rs2",
+   "date": "2026-12-31T21:39:36+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "AI's massive funding needs test Japan's penchant for bank deposits",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits",
+   "date": "2026-12-31T21:39:21.229887+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Outgoing Democrat lawmaker Al Green files new articles of impeachment against Trump",
+   "s": "'We cannot allow the president to continue to usurp the power of the Congress of the United States of America,' Green says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/outgoing-democrat-lawmaker-al-green-files-new-articles-of-impeachment-against-trump/4177538",
+   "date": "2026-12-31T21:34:33+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump names EPA chief Lee Zeldin acting US ambassador to UN",
+   "s": "Zeldin will assume role while retaining his current position as Mike Waltz moves to White House as press secretary",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/trump-names-epa-chief-lee-zeldin-acting-us-ambassador-to-un/4177537",
+   "date": "2026-12-31T21:33:07+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "After grim 2026, SA road safety advocates call for strategy rethink",
+   "s": "Ninety-eight people lost their lives on South Australian roads last year, prompting calls for a \"reset\" in road safety strategy.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490",
+   "date": "2026-12-31T21:31:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump chooses a replacement for Mike Waltz as he exits US ambassador to UN role",
+   "s": "The Republican president’s announcement of a replacement for Waltz follows a number of departures and dismissals",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-lee-zeldin-mike-waltz-us-ambassador-to-un-b3110848.html",
+   "date": "2026-12-31T21:29:35+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Fuel",
+   "t": "Petrol up, diesel down Rs2 pe litre",
+   "s": "Pakistan government increased the price of petrol by Rs2 to Rs308 per litre and decreased the diesel rate by Rs2 to Rs309 per litre, effective for Friday, January 1, 2027. The Oil and Gas Regulatory Authority (OGRA) announced the prices in a press release on Thursday, saying they were determined under the petroleum products pricing mechanism approved by the federal government. The prices will remain effective for Friday, January 1, 2027. On Wednesday, the government decreased the price of diesel by Rs2 to Rs311 per litre and kept the petrol rate unchanged at Rs306 per litre. Globally, oil prices rose nearly 7%…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456269/petrol-up-diesel-down-rs2-pe-litre",
+   "date": "2026-12-31T21:26:49+00:00",
+   "top": "fuel",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Howard Lutnick now says TikTok ‘inadvertently’ tried to send cash to his agency after scrutiny into Trump’s DC projects",
+   "s": "Lutnick claimed his department played no part in the murky saga",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/us-politics/lutnick-tiktok-settlement-trump-construction-projects-b3110828.html",
+   "date": "2026-12-31T21:23:25+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sudan envoy urges UN action over alleged attacks from Ethiopia",
+   "s": "Ambassador warns Sudan reserves right to self-defense amid escalating tensions along Ethiopian border",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/africa/sudan-envoy-urges-un-action-over-alleged-attacks-from-ethiopia/4177534",
+   "date": "2026-12-31T21:21:11+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Baz is 'a real data guy' who loves his job as an island 'weather walker'",
+   "s": "Every day, without fail, Baz Brown sets off at 9am and follows a well-trodden path to collect rainfall, temperature and surf data for the Bureau of Meteorology. There are no sleep-ins or holidays, but he wouldn't change a thing.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836",
+   "date": "2026-12-31T21:20:37+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US stocks fall nearly 1% to close out 2026",
+   "s": "Dow falls 444 points, S&P 500 and Nasdaq slide nearly 1% as surging oil prices and hawkish Fed minutes weigh on Wall Street",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/economy/us-stocks-fall-nearly-1-to-close-out-2026/4177531",
+   "date": "2026-12-31T21:20:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The existential challenge facing Perth musicians amid AI, venue closures",
+   "s": "Perth has lost over a third of its live music venues in just 10 years. Despite this — as well as the threat of AI, and rising costs — musicians are refusing to give up.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536",
+   "date": "2026-12-31T21:19:54+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Labubu challenger Yuy gains ground in fierce China character goods market",
@@ -644,6 +765,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "تیل سستا، پبلک ٹرانسپورٹ کرائے مہنگے، رعایتیں کاغذوں تک محدود",
+   "s": "پٹرول اورڈیزل مہنگا ہو توٹرانسپورٹرز فوری کرایہ بڑھا دیتےہیں، سستا ہونے پر خاموش، مسافر پریشان",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852056/fuel-is-cheap-public-transport-fares-are-high-and-concessions-remain-limited-to-paper-2852056",
+   "date": "2026-12-31T16:21:58+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Agriculture",
    "t": "15 Fast-Growing Fruit Trees That Produce Sooner Than You Think",
    "s": "Interested in planting fruit trees but wondering which will bear the fastest? Here are some of our favorites that won’t keep you waiting too long. The post 15 Fast-Growing Fruit Trees That Produce Sooner Than You Think appeared first on Modern Farmer .",
@@ -654,6 +785,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "گزرے سال کا نوحہ",
+   "s": "خدا خدا کرکے 2026 کا سال گزر گیا ۔ نیا سال 2027طلوع ہو چکا ہے ۔آج نئے سال کا اوّلین دن ہے۔ سب اہلِ وطن کو نیا سال مبارک ۔",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852054/guzray-saal-ka-noha-2852054",
+   "date": "2026-12-31T16:09:27+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "Pakistan",
    "t": "Drap cancels registrations of all 109 conventional disposable syringes to prevent reuse",
    "s": "ISLAMABAD: The Drugs Regulatory Authority of Pakistan (Drap) on Thursday announced that the registrations for all 109 conventional disposable syringes (10cc and below, excluding insulin syringes) had been cancelled. Effective from Jan 1, 2027, only reuse-prevention (RUP) safety-engineered syringes would be manufactured, imported, distributed, sold, and used nationwide. The drug regulator had set Dec 31 as the deadline for phasing out commercial syringes to stop syringes from being reused and to lower the risk of HIV spread. Speaking to Dawn , Drap Chief Executive Officer Dr Obaidullah Malik said that all the…",
@@ -662,6 +803,16 @@
    "date": "2026-12-31T16:09:25+00:00",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "2026 ایک جائزہ",
+   "s": "2026 میں روس،یوکرین جنگ جاری رہی۔ روس نیٹو افواج کو اپنی سرحدوں سے دور رکھنے کے لیے یوکرین پر حملہ آور ہوا تھا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852052/2026-ek-jaiza-2852052",
+   "date": "2026-12-31T16:01:02+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Science",
@@ -695,6 +846,27 @@
    "lang": "ur"
   },
   {
+   "cat": "عالمی",
+   "t": "2026 راکھ ملبے اور امید کے درمیان ایک برس",
+   "s": "ہر جنوری ہم ماضی کی تلخیوں کو کسی پرانے کیلنڈر کی طرح دیوار سے اتار کر نئے خوابوں کی چادر اوڑھ لیتے ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852050/2026-rakh-malbe-aur-umeed-ke-darmiyan-ek-baras-2852050",
+   "date": "2026-12-31T15:58:30+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "2026اور2027کے امکانات",
+   "s": "جہاں تک پاکستان کی سیکیورٹی اور اس سے جڑی دہشت گردی کے خاتمہ کا تعلق ہے یہ چیلنج اگلے برس بھی ختم نہیں ہوگا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852051/2026-aur-2027-ke-imkanaat-2852051",
+   "date": "2026-12-31T15:58:30+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "Science",
    "t": "Bitcoin likely to remain subdued next year after a painful 2026",
    "s": "After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world’s most widely held cryptocurrency in 2027. Bitcoin is down roughly 42% in 2026 and on track for its worst annual performance since 2022, hit by rising Federal Reserve interest rates, volatility in the AI trade and mounting fears over quantum computing’s threat to the industry. While several analysts expect bitcoin to recover next year, some have slashed their bullish price targets for 2027 well short of the cryptocurrency’s 2025 record high above $126,000. TD Cowen cut its…",
@@ -723,6 +895,17 @@
    "date": "2026-12-31T15:47:09+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "دفاعِ وطن، قومی یکجہتی اور قومی سلامتی",
+   "s": "پاکستان ایک طویل عرصے سے دہشت گردی کے خلاف بھاری قیمت ادا کرتا آیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852047/difa-e-watan-qaumi-yakjehti-aur-qaumi-salamti-2852047",
+   "date": "2026-12-31T15:46:26+00:00",
+   "top": "terror",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -822,6 +1005,26 @@
    "url": "https://www.euronews.com/2026/12/31/build-back-better-the-award-winning-designs-in-europe-redefining-architecture",
    "date": "2026-12-31T15:28:59+00:00",
    "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "کراچی میں سال نو کی آمد پر ہوائی فائرنگ سے دو بچوں اور خواتین سمیت 23 شہری زخمی",
+   "s": "کراچی کے مختلف علاقوں سے 50 سے زائد ملزمان اسلحے سمیت گرفتار",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852046/20-citizens-including-women-and-two-children-injured-by-aerial-firing-in-karachi-on-the-arrival-of-the-new-year-2852046",
+   "date": "2026-12-31T15:22:15+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "Sanaullah unveils PM's 'Local Governments Plus system' as panacea to provinces dispute",
+   "s": "Says PM Shehbaz has a \"formula\" in mind that would lead to a win-win situation for all stakeholders",
+   "src": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648335/sanaullah-unveils-pms-local-governments-plus-system-as-panacea-to-provinces-dispute",
+   "date": "2026-12-31T15:19:16+00:00",
+   "sec": "pakistan",
    "lang": "en"
   },
   {
