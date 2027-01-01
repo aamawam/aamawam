@@ -1,23 +1,15 @@
 {
- "updated": "2027-01-01T14:52:27.941178+00:00",
+ "updated": "2027-01-01T15:50:39.938456+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Pakistan-China economic links falter as strategic ties flourish in 2026",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026",
-     "date": "2027-01-01T14:51:51.334630+00:00"
-    },
     {
      "cat": "World",
      "t": "Japan job experience game app developer seeks growth in Southeast Asia",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
-     "date": "2027-01-01T14:51:51.334212+00:00"
+     "date": "2027-01-01T15:50:00.550822+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
-     "date": "2027-01-01T14:51:51.333795+00:00"
+     "date": "2027-01-01T15:50:00.550270+00:00"
     },
     {
      "cat": "World",
@@ -33,97 +25,129 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events",
-     "date": "2027-01-01T14:51:51.333333+00:00"
+     "date": "2027-01-01T15:50:00.549679+00:00"
     },
     {
      "cat": "World",
-     "t": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
-     "s": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
-     "date": "2027-01-01T14:39:32+00:00"
+     "t": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs",
+     "date": "2027-01-01T15:50:00.549084+00:00"
     },
     {
      "cat": "World",
-     "t": "Israel’s killing of Gaza paramedic, 6 relatives shows genocide continues: Barghouti",
-     "s": "Palestinian National Initiative leader says Israel has violated ceasefire more than 8,000 times, calls for sanctions and international protection",
+     "t": "UN peacekeeping force in southern Lebanon begins troop drawdown, withdrawal",
+     "s": "Process to be completed by end of 2027, says UN peacekeeping force UNIFIL",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/israel-s-killing-of-gaza-paramedic-6-relatives-shows-genocide-continues-barghouti/4178123",
-     "date": "2027-01-01T14:39:17+00:00"
+     "url": "https://www.aa.com.tr/en/middle-east/un-peacekeeping-force-in-southern-lebanon-begins-troop-drawdown-withdrawal-/4178175",
+     "date": "2027-01-01T15:47:41+00:00"
     },
     {
      "cat": "World",
-     "t": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-     "s": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
-     "date": "2027-01-01T14:35:31+00:00"
+     "t": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
+     "s": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T15:39:51+00:00"
     },
     {
      "cat": "World",
-     "t": "Buckingham Palace reacts to 'discrimination' accusation",
-     "s": "Buckingham Palace reacts to 'discrimination' accusation The royal family has always tried to maintain discipline and treat people around them equally, never indulging in any controversy that could bring a bad name to the Firm. However, some Palace decisions still make...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697323-buckingham-palace-reacts-to-discrimination-accusation",
-     "date": "2027-01-01T14:35:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Just how dangerous is the theft of Google’s most advanced AI models?",
-     "s": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-     "date": "2027-01-01T14:33:31+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Yemeni army says 593 Houthis 'neutralized' in 2,101 military operations",
-     "s": "Army reports destruction or damage of 72 Houthi vehicles and pieces of military equipment, accuses group of attacks on civilian areas",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-593-houthis-neutralized-in-2-101-military-operations/4178118",
-     "date": "2027-01-01T14:32:36+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US-Cuba strikes latest: Trump says Castros could leave and that he is working to get stranded Americans out",
-     "s": "President Donald Trump also threatens ‘all options are open’ if talks with Havana fail following Monday’s attack",
+     "t": "Uber driver scammed 90-year-old woman out of $25K for a short ride to her hair salon, police say",
+     "s": "Daniel Cantu was arrested on a charge of exploitation of an elderly person or disabled adult, a second-degree felony",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/cuba-trump-strikes-havana-live-updates-b3110941.html",
-     "date": "2027-01-01T14:32:30+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/crime/uber-driver-scammed-woman-ride-hair-salon-b3111081.html",
+     "date": "2027-01-01T15:39:48+00:00"
     },
     {
      "cat": "World",
-     "t": "Israelis fear internal violence more than war with Iran: Poll",
-     "s": "Survey shows 70% worry about violence between supporters and opponents of Eisenkot government, while 52% fear war with Iran in near future",
+     "t": "Chris Hemsworth shares powerful new year message with fans",
+     "s": "Chris Hemsworth shares powerful new year message with fans Chris Hemsworth wants people to enter 2027 with a little less self-criticism and a lot more appreciation for who they already are. The Avengers: Doomsday star shared a refreshing message on Instagram on December 31,...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697331-chris-hemsworth-shares-powerful-new-year-message-with-fans",
+     "date": "2027-01-01T15:39:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
+     "s": "U.S. intel agencies have briefed Congress on Cuba’s drone program but didn't assess an imminent threat before President Donald Trump's strike",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-congress-intel-washington-b3111106.html",
+     "date": "2027-01-01T15:39:19+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
+     "s": "Palestinians inspect the site of an Israeli strike targeting a vehicle, according to the Civil Defence, in Nuseirat, in the central Gaza Strip, January 1, 2027. — Reuters Eisenkot signals further military action in Gaza, Lebanon.Over 1,800 killed since ceasefire took effect in October...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697326-israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
+     "date": "2027-01-01T15:38:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "A solar storm could bring dazzling northern lights to this US state",
+     "s": "The storm is tied to a burst of energy from the sun’s coronal hole",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/northern-lights-solar-storm-nasa-us-states-b3111069.html",
+     "date": "2027-01-01T15:34:42+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UN force says begins 'orderly' withdrawal from Lebanon",
+     "s": "BEIRUT, LEBANON: The United Nations Interim Force in Lebanon (UNIFIL) said on Friday that it has begun its phased withdrawal from the south of the country, which is set to be completed by the end of the year. Despite the end of their mission, the peacekeepers – deployed since 1978 to act as a buffer between Israel and Lebanon – have been authorised by the UN to continue certain operations until the end of 2027 to avoid an abrupt withdrawal that could lead to new security risks. “Following yesterday’s conclusion of UNIFIL’s mandate, today it began the process of safe and orderly drawdown and withdrawal, to be…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456358/un-force-says-begins-orderly-withdrawal-from-lebanon",
+     "date": "2027-01-01T15:28:01+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Turkmenistan sends humanitarian aid to Ukraine ahead of New Year celebrations",
+     "s": "Shipment includes generators, medicines, medical supplies, food and textile products to support war-affected children and families",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/israelis-fear-internal-violence-more-than-war-with-iran-poll/4178116",
-     "date": "2027-01-01T14:30:58+00:00"
+     "url": "https://www.aa.com.tr/en/eurasia/turkmenistan-sends-humanitarian-aid-to-ukraine-ahead-of-new-year-celebrations/4178164",
+     "date": "2027-01-01T15:27:55+00:00"
     },
     {
      "cat": "World",
-     "t": "Israeli strike kills 7 members of Gaza family, leaves 14-year-old boy without immediate family",
-     "s": "Omar loses his parents, 2 brothers, grandfather and 2 uncles in attack on family home in Gaza City",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/israeli-strike-kills-7-members-of-gaza-family-leaves-14-year-old-boy-without-immediate-family/4178115",
-     "date": "2027-01-01T14:29:08+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Four people, 60 days: Could this new AI model challenge the tech giants?",
-     "s": "A US start-up has developed a new artificial intelligence model in around two months. Could its approach make advanced AI development cheaper and reduce dependence on the world's largest technology companies?",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
-     "date": "2027-01-01T14:27:43+00:00"
+     "t": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
+     "s": "‘They copied my term,’ Trump complained about an idiom that dates back to the late 1700s",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html",
+     "date": "2027-01-01T15:27:11+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "چیف آف اتمان خیل وزیر ملک عبداللہ نامعلوم افراد کی فائرنگ سے جاں بحق",
-     "s": "ملک عبداللہ اپنے ساتھی کے ہمراہ ایک جنازے میں شرکت کے بعد گھر واپس جا رہے تھے کہ راستے میں نامعلوم افراد نے ان کی گاڑی پر فائرنگ کر دی",
+     "t": "بونیر میں گاڑی پر فائرنگ سے چار افراد جاں بحق",
+     "s": "جاں بحق افراد میں سے دو کا تعلق گاؤں ہل جبکہ دو افراد کا تعلق گاؤں چنگلی سے ہے، پولیس",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852172/chief-of-the-utman-khel-wazir-malik-abdullah-killed-by-gunfire-from-unknown-individuals-2852172",
-     "date": "2027-01-01T09:43:14+00:00"
+     "url": "https://www.express.pk/story/2852178/four-people-killed-in-firing-on-a-vehicle-in-buner-2852178",
+     "date": "2027-01-01T10:30:02+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "نئے سال پر سلمان خان کی گرل فرینڈ کے ساتھ رومانوی تصویر وائرل، شادی کی قیاس آرائیاں",
+     "s": "سلمان خان نے خود یہ تصویر شیئر کی، جس میں وہ یولیا وانتور کے ساتھ انتہائی قریبی انداز میں دکھائی دے رہے ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852177/romantic-photo-of-salman-khan-with-his-girlfriend-goes-viral-on-new-year-2852177",
+     "date": "2027-01-01T10:22:12+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "نوشہرہ: کچرے میں ملنے والا گولہ صفائی کے دوران پھٹںے سے کباڑیہ جاں بحق",
+     "s": "کباڑیے کو انفٹرل رینج ایریا میں ایک گولہ ملا جس وہ کباڑ سمجھ کر لے گیا، صفائی کے دوران اسے زمین پر مارا تو وہ پھٹ گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852176/local-scrap-dealer-killed-in-nowshera-following-explosion-of-a-suspicious-shell-2852176",
+     "date": "2027-01-01T10:20:33+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "چین: ’کیمل فلو‘ کا چوتھا کیس سامنے آگیا",
+     "s": "صحت کے حکام نے وائرس کے ممکنہ پھیلاؤ اور اس کے اصل منبع کی تلاش تیز کردی ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852175/coronavirus-camel-flu-2852175",
+     "date": "2027-01-01T10:13:32+00:00"
     },
     {
      "cat": "عالمی",
@@ -143,35 +167,11 @@
     },
     {
      "cat": "عالمی",
-     "t": "سروا اسلامک سیونگز اکاوٴنٹ کی شرح منافع میں تبدیلی",
-     "s": "پانچ سالہ اکاوٴنٹ پر متوقع شرح 12 فیصد، تین سالہ اکاوٴنٹ پر 11.95 فیصد، ایک سالہ اکاوٴنٹ پر 11.92 فیصد جبکہ رننگ اکاوٴنٹ پر شرح 11.92 فیصد مقرر",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852168/change-in-the-profit-rate-for-the-sarwa-islamic-savings-account-2852168",
-     "date": "2027-01-01T08:34:12+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "فٹ بال کا نیا دور 2027 میں کس طرح ہلچل مچائے گا؟",
      "s": "اگر 2026 فٹ بال میں بڑی تبدیلیوں کا سال تھا تو 2027 اہم نتائج اور دور رس اثرات کا سال ثابت ہو سکتا ہے۔ اس بات کا واضح امکان موجود ہے کہ آئندہ چند ماہ کے دوران مانچسٹر کے دونوں کلب نچلے درجے کی لیگ میں جا سکتے ہیں۔ مانچسٹر یونائیٹڈ کے لیے ایسا ہونا طویل عرصے سے جاری زوال اور بدانتظامی کا نتیجہ ہوگا۔ کلب سے اتنی زیادہ دولت نکالی جا چکی ہے کہ اس کے ساتھ اس کی روح بھی نکل گئی ہے۔ مانچسٹر سٹی کے لیے یہ طویل عرصے سے جاری دھوکہ دہی کا نتیجہ ہوگا، کیونکہ کھیلوں کی تاریخ کے سب سے بڑے تنازعات میں سے ایک بالآخر کسی نتیجے پر پہنچنے کا امکان ہے۔ اس کے نتائج محض نچلے درجے کی لیگ میں تنزلی تک محدود نہیں رہیں گے بلکہ ممکن ہے کہ…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189464",
      "date": "2027-01-01T08:00:00+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایف بی آر میں غیر ملکی شہریت کے ڈیکلریشن جمع نہ کرانے والے 337 افسران کی فہرست جاری",
-     "s": "غیر ملکی شہریت کی اصل حیثیت ڈیکلریشن اور سرکاری تصدیق کے بعد سامنے آئے گی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852160/list-of-337-officers-who-failed-to-submit-declarations-of-foreign-citizenship-to-the-fbr-has-been-released-2852160",
-     "date": "2027-01-01T07:25:51+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ون ڈے ورلڈ کپ: مضبوط قومی ٹیم کی تشکیل کیلیے کوششیں تیز کردی گئیں",
-     "s": "آئی سی سی ون ڈے کپ رواں سال اکتوبر میں جنوبی افریقا، زمبابوے اور نمیبیا میں کھیلا جائے گا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852156/odi-world-cup-pakistan-steps-up-efforts-to-build-a-strong-national-team-2852156",
-     "date": "2027-01-01T06:44:45+00:00"
     },
     {
      "cat": "عالمی",
@@ -207,7 +207,7 @@
      "s": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”. The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL), triggering a strong reaction in India and threats of sanctions from the Board of Control for Cricket in India (BCCI). Addressing his weekly press briefing, FO spokesperson Sajjad Haider Khan said that professional crickets were free to choose where they play and regretted that India…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
-     "date": "2027-01-01T14:41:42+00:00"
+     "date": "2027-01-01T14:52:15+00:00"
     },
     {
      "cat": "Politics",
@@ -339,6 +339,24 @@
     },
     {
      "cat": "سیاست",
+     "t": "2027 خیبر پختونخوا میں امن، ترقی اور خوشحالی کا سال ہوگا، ثمر بلور",
+     "s": "فیلڈ مارشل، شہباز شریف اور وفاقی کابینہ نے خیبر پختونخوا کے معاملات میں خصوصی دلچسپی لی، وزیراعظم مسلسل رابطے میں ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852173/2027-will-be-a-year-of-peace-development-and-prosperity-in-khyber-pakhtunkhwa-says-samar-bilour-2852173",
+     "date": "2027-01-01T10:00:58+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "توانائی",
+     "t": "کراچی کے مختلف علاقوں میں 3 جنوری کو پانی کی فراہمی جزوی معطل ہونے کا امکان",
+     "s": "کے الیکٹرک نے سالانہ منٹیننس کیلیے صبح 10 بجے سے رات 8 بجے تک سالانہ منٹیننس کیلیے بجلی معطل کرنے کا اعلان کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852171/karachi-might-be-faces-water-shortage-2852171",
+     "date": "2027-01-01T09:28:47+00:00",
+     "top": "utility"
+    },
+    {
+     "cat": "سیاست",
      "t": "خیبرپختونخوا میں گورنر راج پر پی پی کارکنان کے تحفظات، بلاول کی تشکیل کردہ کمیٹی نے کام شروع کردیا",
      "s": "تینوں اراکین چھ جنوری کو پشارو کا دورہ کر کے کارکنان کی رائے لیں گے اور تحفظات پر کو سنیں گے",
      "src": "ایکسپریس اردو",
@@ -354,22 +372,6 @@
      "url": "https://www.express.pk/story/2852164/cyber-attacks-prime-minister-directs-to-secure-data-of-citizens-and-financial-institutions-at-all-times-2852164",
      "date": "2027-01-01T07:54:19+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "پوڈ کاسٹ میں غیر اخلاقی گفتگو، علی گل پیر سمیت 3 میزبانوں کو عارضی ریلیف",
-     "s": "سندھ ہائی کورٹ نے این سی سی آئی اے کو پوڈکاسٹ میزبانوں کو حراست میں لینے اور ہراساں کرنے سے روک دیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852159/immoral-conversation-in-podcast-temporary-relief-for-3-hosts-including-ali-gul-pir-2852159",
-     "date": "2027-01-01T07:23:42+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "پاکستان کا چین پر مالیاتی انحصار میں تبدیلی کا تاثر بے بنیاد ہے، وزارت خزانہ",
-     "s": "ایک تجارتی مالیاتی فیصلے کو پاک چین تعلقات میں تبدیلی سے جوڑنا حقائق کے منافی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852158/the-impression-of-a-shift-in-pakistans-financial-reliance-on-china-is-baseless-says-the-ministry-of-finance-2852158",
-     "date": "2027-01-01T07:02:02+00:00"
     },
     {
      "cat": "پاکستان",
@@ -564,6 +566,38 @@
    "en": [
     {
      "cat": "Science",
+     "t": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+     "s": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T15:42:07+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "s": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T15:17:33+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "China unveils draft AI law targeting ‘extreme risks'",
+     "s": "China unveils draft AI law targeting ‘extreme risks’ China published a draft of its first comprehensive artificial intelligence law on Friday, January 1, 2027, requiring developers to keep AI systems under human control and authorizing Beijing to counter “discriminatory” foreign...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697330-china-unveils-draft-ai-law-targeting-extreme-risks",
+     "date": "2027-01-01T15:16:00+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+     "s": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
+     "date": "2027-01-01T15:00:01+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Anthropic to audit data practices, vendor ties after privacy incidents",
      "s": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday. In a post on the company’s X account, Patil said Anthropic had found mistakes while reviewing its user privacy practices and anti-fraud systems, without specifying their nature. In a separate notice from December 31, the Claude maker said it had inadvertently shared chat, project and artifact titles from its Claude AI service with Sift, a third-party fraud prevention vendor, along with mobile location data in limited…",
      "src": "Business Recorder",
@@ -628,22 +662,6 @@
     },
     {
      "cat": "Science",
-     "t": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
-     "s": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T09:03:55+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Trust hopes to return wild beavers to county in 2027",
-     "s": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T07:14:50+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Turning plants into efficient biofactories",
      "s": "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
      "src": "Phys.org",
@@ -657,22 +675,6 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html",
      "date": "2026-12-31T17:40:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
-     "s": "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html",
-     "date": "2026-12-31T17:20:03+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "AI-powered approach could unlock more powerful magnets for fusion energy",
-     "s": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
-     "src": "MIT News",
-     "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
-     "date": "2026-12-31T16:00:00+00:00"
     }
    ],
    "ur": [
@@ -784,14 +786,6 @@
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697320-piers-morgan-breaks-silence-with-new-shock-title-for-harry-meghan",
      "date": "2027-01-01T13:42:00+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "WashU coach Lisa Stone hospitalised after being struck by car while jogging in Las Vegas",
-     "s": "WashU coach Lisa Stone hospitalised after being struck by car while jogging in Las Vegas Washington University women’s basketball coach Lisa Stone was taken to hospital with after sustaining \"potentially life-threatening injuries” after being hit by a car while jogging Wednesday...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697307-washu-coach-lisa-stone-hospitalised-after-hit-struck-by-car-while-jogging-in-las-vegas",
-     "date": "2027-01-01T11:54:00+00:00"
     },
     {
      "cat": "Education",
