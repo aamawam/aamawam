@@ -1,31 +1,15 @@
 {
- "updated": "2027-01-01T01:03:54.081737+00:00",
+ "updated": "2027-01-01T02:08:20.331538+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Labubu challenger Yuy gains ground in fierce China character goods market",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/media-entertainment/labubu-challenger-yuy-gains-ground-in-fierce-china-character-goods-market",
-     "date": "2027-01-01T01:03:17.750930+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "South Korean investors strap in for AI's wild ride",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/opinion/south-korean-investors-strap-in-for-ai-s-wild-ride",
-     "date": "2027-01-01T01:03:17.750609+00:00"
-    },
     {
      "cat": "World",
      "t": "Fujitsu plans $1.8bn quantum computing build-up in Japan",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan",
-     "date": "2027-01-01T01:03:17.750230+00:00"
+     "date": "2027-01-01T02:07:41.317659+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +17,95 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits",
-     "date": "2027-01-01T01:03:17.749808+00:00"
+     "date": "2027-01-01T02:07:41.317196+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Indonesia imposes new mining levies and export controls: 5 things to know",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know",
+     "date": "2027-01-01T02:07:41.316684+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Pakistan-China economic links falter as strategic ties flourish in 2026",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026",
+     "date": "2027-01-01T02:07:41.316312+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "'Sorcery' of working dogs makes life easier for this Queensland cattlewoman",
+     "s": "Meet Amanda Loader, the Central Queensland cattlewoman who is taking her passion for working dogs from the paddock to the TV screen as one of the contestants in the fifth season of ABC's Muster Dogs.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/rural/2027-01-01/what-is-this-sorcery-the-working-dogs-making-life-easier/107522632",
+     "date": "2027-01-01T02:00:09+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "At least 60 dead after avalanche buries Kashmir village",
+     "s": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T01:43:18+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump announces 15 percent tariff on copper imports to US",
+     "s": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+     "date": "2027-01-01T01:41:26+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Nigeria recalls UN ambassador over Cuba remarks",
+     "s": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+     "date": "2027-01-01T01:34:18+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Police renew plea for information over suspected 1990 gay hate murder",
+     "s": "It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
+     "date": "2027-01-01T01:23:38+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "New Year's celebrations ring in 2027 around the world. See the photos.",
+     "s": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+     "date": "2027-01-01T01:12:52+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+     "s": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T01:08:55+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "European leaders address war, economic challenges in New Year messages",
+     "s": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+     "date": "2027-01-01T01:05:39+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Betting on the Cuba strike: What we know",
+     "s": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+     "date": "2027-01-01T00:58:06+00:00"
     },
     {
      "cat": "World",
@@ -42,81 +114,17 @@
      "src": "Anadolu Agency",
      "url": "https://www.aa.com.tr/en/middle-east/gaza-families-plead-for-crossings-to-reopen-as-5-200-sick-children-await-treatment-abroad/4177603",
      "date": "2027-01-01T00:53:39+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "New Year's celebrations ring in 2027 around the world. See the photos.",
-     "s": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-     "date": "2027-01-01T00:52:53+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Hundreds of millions worldwide ring in 2027 as clocks hit midnight around globe",
-     "s": "Stunning fireworks displays usher in New Year across Europe, Africa, Asia and Australia",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/new-year-world-celebration-2027-kiribati-island-b3110525.html",
-     "date": "2027-01-01T00:39:47+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Hyderabad Press Club’s new office-bearers felicitated",
-     "s": "HYDERABAD: The President of Hyderabad Chamber of Small Traders & Small Industry, Nadeem Ahmed Siddiqui, Senior Vice President Muhammad Fahad Mian and Vice President Irfan Aribani have extended their heartfelt congratulations to Khalid Essa Khokhar on his election as President of the Hyderabad Press Club for the year 2027, Ali Naeem as General Secretary, Javed Ali Khan as Vice President, Mujahid Aziz as Joint Secretary and Jai Parkash as Treasurer. In their joint statement, they said that Hyderabad Press Club has always played an important role in highlighting the issues of the city, particularly those concerning…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456238/hyderabad-press-clubs-new-office-bearers-felicitated",
-     "date": "2027-01-01T00:38:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "DGPR Sindh conducts surprise visits to various directorates",
-     "s": "KARACHI: Director General Public Relations Sindh, Muhammad Yousif Kabooro, conducted surprise visits to various directorates of the Information Department, Sindh, Thursday morning to check attendance and review administrative and official affairs. During the visit, he inspected the Directorates of Administration & Accounts, Advertisement, Legal, Press, Film, Press Information and Publication, along with other offices. The Director General took serious notice of the absence of officers and employees and directed the concerned authorities to initiate departmental proceedings against those found absent in…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456239/dgpr-sindh-conducts-surprise-visits-to-various-directorates",
-     "date": "2027-01-01T00:38:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran denies reports of strikes on Bandar Abbas Airport, other areas in south",
-     "s": "Hormozgan Governor’s Office says airport undamaged, dismissing reports of attacks in Bandar Abbas, Sirik and Qeshm",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/iran-denies-reports-of-strikes-on-bandar-abbas-airport-other-areas-in-south/4177602",
-     "date": "2027-01-01T00:37:32+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
-     "s": "For Cuba's ruling elite, Dec. 31 is a night to celebrate the revolution that ended 68 years ago. But for the large majority of the island, there are more meager and humble observances for surviving another year under a communist dictatorship. BBC correspondent Will Grant reports from the island nation.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/",
-     "date": "2027-01-01T00:35:10+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
-     "s": "As the year ends, President Trump is focused on multiple foreign policy challenges. The war in Ukraine rages on, Iran warns it is ready for fresh attacks and Cuba put on a notable display of military presence. Ed O'Keefe has more.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/",
-     "date": "2027-01-01T00:32:42+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Kenya aid cuts deepen refugee hunger",
-     "s": "More than 625,000 refugees risk losing food assistance as funding runs short.",
-     "src": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-     "date": "2027-01-01T00:32:37+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-     "s": "Wall Street set to wrap up a winning 2026 despite heading for a four-day losing streak in the final week of the year.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-     "date": "2027-01-01T00:28:12+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "امریکا کے ممکنہ حملے پر ایرانی وزیر خارجہ کا دو ٹوک جواب",
+     "s": "ہماری مسلح افواج مکمل طور پر تیار اور ہائی الرٹ ہیں، عباس عراقچی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852068/iranian-foreign-ministers-blunt-response-to-possible-us-attack-2852068",
+     "date": "2026-12-31T20:39:03+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "غیرقانونی برطرفی پر ملازمین ریلیف کے حقدار ہیں، سپریم کورٹ",
@@ -140,14 +148,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852056/fuel-is-cheap-public-transport-fares-are-high-and-concessions-remain-limited-to-paper-2852056",
      "date": "2026-12-31T16:21:58+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "گزرے سال کا نوحہ",
-     "s": "خدا خدا کرکے 2026 کا سال گزر گیا ۔ نیا سال 2027طلوع ہو چکا ہے ۔آج نئے سال کا اوّلین دن ہے۔ سب اہلِ وطن کو نیا سال مبارک ۔",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852054/guzray-saal-ka-noha-2852054",
-     "date": "2026-12-31T16:09:27+00:00"
     },
     {
      "cat": "عالمی",
@@ -210,6 +210,24 @@
   "pakistan": {
    "en": [
     {
+     "cat": "Water",
+     "t": "KWSC records 30pc revenue increase in 2026",
+     "s": "KARACHI: The Karachi Water and Sewerage Corporation recorded a 30 percent revenue increase in 2026, achieving its highest-ever collections following a series of financial, administrative and digital reforms. KWSC’s Chief Executive Officer Ahmed Ali Siddiqui said improving financial stability, digitalising operations and strengthening institutional transparency were key priorities to upgrade water supply and sewerage services. Chief Commercial Officer Haris Sarfaraz attributed the revenue growth to promoting digital payments, improvements in bill collection and commercial reforms. The corporation has set a…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456293/kwsc-records-30pc-revenue-increase-in-2026",
+     "date": "2027-01-01T02:05:57+00:00",
+     "top": "water"
+    },
+    {
+     "cat": "Prices",
+     "t": "Daily flour quota for Lahore division increased",
+     "s": "LAHORE: The Punjab food department has increased the daily official flour quota for Lahore division from 3,200 to 4,141 metric tonnes to ensure uninterrupted supplies of flour to consumers at officially notified prices. Director General Food Punjab Muhammad Saif Anwar Jappa announced the increase during a visit to various markets and bazaars in Lahore to review flour availability, prices and quality. He said the additional allocation would significantly improve supplies across the division, enabling the distribution of approximately 310,000 flour bags daily against the previous supply of 200,000 bags. He added…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456290/daily-flour-quota-for-lahore-division-increased",
+     "date": "2027-01-01T02:02:29+00:00",
+     "top": "prices"
+    },
+    {
      "cat": "Fuel",
      "t": "Petrol price up by Rs2, HSD’s down by Rs2",
      "s": "KARACHI: The federal government on Friday increased the price of petrol by Rs2 per litre while reducing the price of high-speed diesel (HSD) by the same amount, effective from January 1. According to a notification issued by the Oil and Gas Regulatory Authority (OGRA), the price of petrol has been increased to Rs308 per litre, while the price of HSD has been reduced to Rs309 per litre. Copyright Business Recorder, 2027",
@@ -217,15 +235,6 @@
      "url": "https://www.brecorder.com/news/40456304/petrol-price-up-by-rs2-hsds-down-by-rs2",
      "date": "2027-01-01T00:43:48+00:00",
      "top": "fuel"
-    },
-    {
-     "cat": "Health",
-     "t": "Martin Dow organises nationwide ‘constipation awareness’ walks",
-     "s": "KARACHI: In a significant step toward promoting gut and digestive health awareness, Martin Dow organized Constipation Awareness Walks at various hospitals across Pakistan as part of its nationwide Constipation Awareness Month initiative in December. Under its Green Signal campaign, the walks aimed to highlight constipation as a common yet often overlooked health concern, encouraging people to recognize its symptoms, understand its impact on quality of life, and seek timely medical advice. Healthcare professionals, hospital staff, and members of the community participated in these awareness walks, demonstrating…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456236/martin-dow-organises-nationwide-constipation-awareness-walks",
-     "date": "2027-01-01T00:38:51+00:00",
-     "top": "health"
     },
     {
      "cat": "Politics",
@@ -237,18 +246,9 @@
      "top": "politics"
     },
     {
-     "cat": "Investment",
-     "t": "SECP warns against investment in Neuron Markets",
-     "s": "ISLAMABAD: The Securities and Exchange Commission of Pakistan (SECP) has warned the general public against investing in Neuron Markets, an unauthorised online platform offering foreign exchange (forex) and Contracts for Difference (CFD) trading services. The SECP has clarified that no company under the name of Neuron Markets is registered with the Commission. Furthermore, the platform has not been granted any licence or regulatory approval by the SECP to offer investment or trading services in Pakistan. The Commission has stated that offering such services without the requisite regulatory authorisation is…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456247/secp-warns-against-investment-in-neuron-markets",
-     "date": "2027-01-01T00:38:51+00:00",
-     "top": "invest"
-    },
-    {
      "cat": "Pakistan",
-     "t": "Two children killed, 23 injured in Karachi aerial firing; over 60 arrested",
-     "s": "Fireworks at the Numaish Chowrangi to welome the new year. — The News/File Injured include two girls and eight women, says Rescue 1122.First attempted murder case of 2027 registered at Defence police station.Malir police recover weapons and register cases against 13...",
+     "t": "Two killed, 23 injured in Karachi aerial firing; 111 arrested",
+     "s": "Fireworks at the Numaish Chowrangi to welome the new year. — The News/File Injured include two girls and eight women, says Rescue 1122.First attempted murder case of 2027 registered at Defence police station.Malir police recover weapons and register...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697257-nine-injured-11-arrested-over-aerial-firing-during-karachi-new-year-celebrations",
      "date": "2026-12-31T19:33:44+00:00"
@@ -322,6 +322,15 @@
    ],
    "ur": [
     {
+     "cat": "صحت",
+     "t": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 ملزمان زخمی حالت میں گرفتار",
+     "s": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852069/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2852069",
+     "date": "2026-12-31T20:51:10+00:00",
+     "top": "health"
+    },
+    {
      "cat": "پاکستان",
      "t": "قطب شمالی کی سرد ہواؤں کا پاکستان پر وار، کراچی میں بھی شدید سردی کا امکان",
      "s": "نیا سلسلہ کراچی سمیت دیہی سندھ میں سرما کی بارشوں کا سبب بن سکتا ہے",
@@ -344,14 +353,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852061/2026-pakistan-emerged-as-a-champion-of-peace-2852061",
      "date": "2026-12-31T17:38:54+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "اتحادیوں کا دباؤ، پنجاب کے سیاسی منظر نامے میں دراڑیں واضح",
-     "s": "مریم پر طیارے پر تنقید، بیٹی کو مہنگی مرسڈیز کا تحفہ، حمزہ کی فعال سیاست میں واپسی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852059/pressure-from-allies-cracks-in-punjabs-political-landscape-become-clear-2852059",
-     "date": "2026-12-31T17:17:57+00:00"
     },
     {
      "cat": "سلامتی",
@@ -408,12 +409,13 @@
   "business": {
    "en": [
     {
-     "cat": "Business",
-     "t": "Pharma industry: Pak-Afghan border closure has made 2026 a challenging year",
-     "s": "KARACHI: Pakistan’s pharmaceutical industry bids farewell to a challenging 2026, a year that proved difficult for the sector from the outset. The closure of the Pakistan-Afghanistan border by Islamabad in October 2025, amid heightened security concerns, severely disrupted medicine exports to Afghanistan, the industry’s largest export market. The prolonged border closure significantly affected export volumes, weighing on the sector’s overall growth throughout the year. The border closure, which began in October 2025, has remained in place because Pakistan says it has not received satisfactory assurances from…",
+     "cat": "Jobs",
+     "t": "foodpanda hosts annual ‘Har Delivery Ka Hero!’ rider festival",
+     "s": "LAHORE: foodpanda, Pakistan’s leading delivery platform, hosted its flagship annual rider family festival in Lahore under the banner of ‘Har Delivery Ka Hero’ bringing together more than 500 riders alongside their families and children to recognise and honour the dedication, resilience, and hard work of the fleet that ‘helps feed’ the city and keeps it moving. Khwaja Mansha Ullah Butt, Provincial Minister of Labour Punjab, was the chief guest. Addressing the riders and their families, he commended their invaluable contributions to the local economy and shared words of deep appreciation to boost the morale of the…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456240/pharma-industry-pak-afghan-border-closure-has-made-2026-a-challenging-year",
-     "date": "2027-01-01T00:38:51+00:00"
+     "url": "https://www.brecorder.com/news/40456291/foodpanda-hosts-annual-har-delivery-ka-hero-rider-festival",
+     "date": "2027-01-01T02:03:58+00:00",
+     "top": "jobs"
     },
     {
      "cat": "Business",
@@ -421,6 +423,14 @@
      "s": "EDITORIAL: The disruption of banking services across Pakistan this week amid fears of cyber attacks is a wake-up call for the government and the country’s financial sector. Customers faced difficulties accessing bank accounts, transferring funds, paying bills and using digital wallets. Several banking applications were also temporarily taken offline as a precaution against potential cyber threats. While government officials have reassured depositors that their money remains safe, the episode has exposed the fragility of systems on which an increasing number of Pakistanis depend for everyday financial…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456243/cybersecurity-cannot-be-an-afterthought",
+     "date": "2027-01-01T01:08:05+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Pharma industry: Pak-Afghan border closure has made 2026 a challenging year",
+     "s": "KARACHI: Pakistan’s pharmaceutical industry bids farewell to a challenging 2026, a year that proved difficult for the sector from the outset. The closure of the Pakistan-Afghanistan border by Islamabad in October 2025, amid heightened security concerns, severely disrupted medicine exports to Afghanistan, the industry’s largest export market. The prolonged border closure significantly affected export volumes, weighing on the sector’s overall growth throughout the year. The border closure, which began in October 2025, has remained in place because Pakistan says it has not received satisfactory assurances from…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456240/pharma-industry-pak-afghan-border-closure-has-made-2026-a-challenging-year",
      "date": "2027-01-01T00:38:51+00:00"
     },
     {
@@ -523,13 +533,12 @@
      "date": "2026-12-31T17:55:36+00:00"
     },
     {
-     "cat": "سلامتی",
-     "t": "دفاعِ وطن، قومی یکجہتی اور قومی سلامتی",
-     "s": "پاکستان ایک طویل عرصے سے دہشت گردی کے خلاف بھاری قیمت ادا کرتا آیا ہے",
+     "cat": "کاروبار",
+     "t": "آئی ایم ایف کی ٹیکس وصولیوں کی شرط پوری نہ ہوسکی، 490 ارب کی کمی",
+     "s": "دوسری آخری قرض قسط کے لیے ایگزیکٹو بورڈ سے چھوٹ لینا ہوگی، منی بجٹ کا خدشہ",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852047/difa-e-watan-qaumi-yakjehti-aur-qaumi-salamti-2852047",
-     "date": "2026-12-31T15:46:26+00:00",
-     "top": "terror"
+     "url": "https://www.express.pk/story/2852058/imf-condition-for-tax-collection-could-not-be-met-a-shortfall-of-490-billion-2852058",
+     "date": "2026-12-31T17:12:08+00:00"
     },
     {
      "cat": "سلامتی",
@@ -563,11 +572,19 @@
    "en": [
     {
      "cat": "Science",
+     "t": "CBD completes testing of Dubai-style dancing fountains",
+     "s": "LAHORE: The Central Business District Punjab (CBD Punjab) has completed testing of its Dubai-style dancing fountains at CBD Lake, preparing a new recreational attraction for Lahore residents ahead of the New Year. The fountain show features synchronised water displays, colourful lighting, music and laser technology, designed to provide an international-standard entertainment experience inspired by the world-famous Dubai Fountain. CEO CBD Punjab Imran Amin visited CBD Lake to review the testing and assess progress on the project. Senior Director Architecture and Planning Sameer Aftab Sial, Director Engineering…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456289/cbd-completes-testing-of-dubai-style-dancing-fountains",
+     "date": "2027-01-01T02:01:39+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "The next chapter: sustainable scale",
      "s": "EDITORIAL: The conversation is shifting from creating new provinces to having existing ones assume greater fiscal responsibility. This is the right approach for fiscal sustainability, while governance can be improved through legislation that defines the rights and obligations of effective local governments. Federal fiscal space is completely consumed by debt servicing—mainly domestic debt. It is difficult to exit stabilization mode without reducing the fiscal burden. Since the 7th NFC Award, the provinces’ share of resources has increased significantly; however, their share of responsibilities has not kept pace.…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456242/the-next-chapter-sustainable-scale",
-     "date": "2027-01-01T00:38:51+00:00"
+     "date": "2027-01-01T01:07:19+00:00"
     },
     {
      "cat": "Science",
@@ -592,6 +609,14 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-efficient-biofactories.html",
      "date": "2026-12-31T18:00:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+     "s": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T17:53:40+00:00"
     },
     {
      "cat": "Science",
@@ -651,38 +676,14 @@
     },
     {
      "cat": "Science",
-     "t": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-     "s": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T12:34:04+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "The best cars Ars Technica drove in 2026",
      "s": "Here are the vehicles that pushed our buttons this year—in a good way.",
      "src": "Ars Technica",
      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
      "date": "2026-12-31T12:00:03+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
-     "s": "Australasia was once dominated by a bizarre family of crocodilians that included giant aquatic predators, dwarf island species, and formidable hunters that stalked prey on land. Fossil and archaeological evidence suggests humans may have played a role in wiping out some of the last survivors of this ancient lineage.",
-     "src": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
-     "date": "2026-12-31T09:07:41+00:00"
     }
    ],
    "ur": [
-    {
-     "cat": "سائنس",
-     "t": "لاہور میں سال 2026 کا آخری اور 2027 کا پہلا مقدمہ کس کے خلاف کیوں درج ہوا؟",
-     "s": "پولیس نے ملزمان کو گرفتار کرکے حوالات میں بند کر دیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852045/against-whom-and-for-what-reason-was-the-last-case-of-2026-and-the-first-case-of-2027-registered-in-lahore-2852045",
-     "date": "2026-12-31T14:58:25+00:00"
-    },
     {
      "cat": "سائنس",
      "t": "دوست، رشتہ دار اور شریکِ حیات: آپ کے انتہائی قریبی لوگ بھی آپ کو جلد بوڑھا کر سکتے ہیں، تحقیق",
@@ -695,14 +696,6 @@
   },
   "agri": {
    "en": [
-    {
-     "cat": "Agriculture",
-     "t": "Webinar told: Tobacco consumption causes 194,000 deaths",
-     "s": "ISLAMABAD: Tobacco consumption annually causes 194,000 deaths in the country, while treating tobacco-consumption-related diseases costs Rs1.832 trillion in Pakistan. This was the crux of a webinar, “Examining Tobacco Control in Pakistan: A Deeper Look at Tobacco Tax Freeze, Farmer Vulnerability and Regulatory Challenges,” organised by the Sustainable Development Policy Institute (SDPI) here on Thursday. Speakers highlighted the tobacco industry’s growing influence on policymaking and agriculture. Speaking on the occasion,Dr. WaseemJanjua, Senior Researcher, SDPI, called for stronger tobacco control regulations,…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456256/webinar-told-tobacco-consumption-causes-194000-deaths",
-     "date": "2027-01-01T00:38:51+00:00"
-    },
     {
      "cat": "Agriculture",
      "t": "15 Fast-Growing Fruit Trees That Produce Sooner Than You Think",
@@ -732,6 +725,14 @@
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "JI chief calls for uniform education system",
+     "s": "LAHORE: The Chief of Jamaat-e-Islami Hafiz Naeem ur Rehman has said the absence of a uniform education system is one of the country’s major problems, stressing that religious seminaries must equip their students with a comprehensive understanding of contemporary issues and recent political and social movements. Addressing a Dastar-e-Fazilat (graduation) ceremony at Jamia Markaz Uloom-e-Islamia, Mansoorah, he said religious scholars could play the most effective role in the struggle for the establishment of an Islamic system and should actively contribute to preparing people for this mission. JI vice-emirs…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456292/ji-chief-calls-for-uniform-education-system",
+     "date": "2027-01-01T02:05:23+00:00"
+    },
     {
      "cat": "Politics",
      "t": "Sindh govt to back SMIU expansion: minister",
