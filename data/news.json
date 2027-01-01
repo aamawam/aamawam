@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:54:51.636475+00:00",
+ "updated": "2027-01-01T13:58:00.546871+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026",
-     "date": "2027-01-01T12:54:15.615626+00:00"
+     "date": "2027-01-01T13:57:20.110780+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
-     "date": "2027-01-01T12:54:15.615212+00:00"
+     "date": "2027-01-01T13:57:20.110208+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
-     "date": "2027-01-01T12:54:15.614775+00:00"
+     "date": "2027-01-01T13:57:20.109640+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,39 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events",
-     "date": "2027-01-01T12:54:15.614315+00:00"
+     "date": "2027-01-01T13:57:20.109008+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Prince William, Princess Kate give King Charles final answer on Harry",
+     "s": "Prince William, Princess Kate give King Charles final answer on Harry Prince William and Princess Catherine made a final call on their way forward in dealing with Prince Harry and Meghan Markle. The 2027 motto of the future King and Queen is to focus on their work and protect their...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697322-prince-william-princess-kate-give-king-charles-final-answer-on-harry",
+     "date": "2027-01-01T13:54:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+     "s": "Powerful winter storms slam California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns under heavy snow.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
+     "date": "2027-01-01T13:50:42+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Switzerland marks one year since New Year's bar fire that killed 41",
+     "s": "As survivors and bereaved families gather in the Crans-Montana ski resort, fears grow that the investigation into the tragic fire could drag on for years. Swiss President Ignazio Cassis said those affected had 'a right to truth' and 'justice.'",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2027/01/01/switzerland-marks-one-year-since-new-year-s-bar-fire-that-killed-41_6816844_5.html",
+     "date": "2027-01-01T13:49:26+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+     "s": "Rescuers are searching through snow in Indian-controlled Kashmir for survivors and bodies after a massive avalanche buried a remote Himalayan village",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/rescuers-search-survivors-after-avalanche-buries-village-kashmir-139295534",
+     "date": "2027-01-01T13:38:21+00:00"
     },
     {
      "cat": "World",
@@ -41,79 +73,47 @@
      "s": "Storm Éric has swept into France, disrupting New Year’s Day travel with strong winds, heavy rain, and snow",
      "src": "ABC News (US)",
      "url": "https://abcnews.com/International/wireStory/storm-ric-slams-france-snarling-new-year-travel-139296783",
-     "date": "2027-01-01T12:53:58+00:00"
+     "date": "2027-01-01T13:38:19+00:00"
     },
     {
      "cat": "World",
-     "t": "Deep snow, bad weather hamper rescue efforts at avalanche site in occupied Kashmir",
-     "s": "Deep snow and freezing temperatures are hampering rescue efforts in a remote avalanche-hit village in India-occupied Kashmir, an Indian army official said on Friday, as more bodies were recovered and people from nearby areas were evacuated. At least 65 people were killed by the massive avalanche that buried GG Sheikh village in the Himalayan Gurez Valley, federal minister Jitendra Singh said on Thursday, when the disaster was first reported three days after it occurred as survivors managed to reach a network signal and call for help. Teams of rescuers had to cross areas of 14-foot-deep snow, slowing access to…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055228/deep-snow-bad-weather-hamper-rescue-efforts-at-avalanche-site-in-occupied-kashmir",
-     "date": "2027-01-01T12:52:30+00:00"
+     "t": "Mourners gather at Swiss Alpine ski resort to mark anniversary of deadly nightclub fire",
+     "s": "Families, friends and authorities are marking the anniversary of a deadly nightclub fire in a Swiss Alpine resort",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/mourners-gather-swiss-alpine-ski-resort-mark-anniversary-139295723",
+     "date": "2027-01-01T13:38:17+00:00"
     },
     {
      "cat": "World",
-     "t": "Uzbekistan assumes Commonwealth of Independent States’ chairmanship for 2027",
-     "s": "President Mirziyoyev had outlined economic cooperation, transport connectivity and regional security as key priorities",
+     "t": "Shipwreck found off Turkish coast tops BBC's list of major scientific discoveries of 2026",
+     "s": "World's oldest known shipwreck, dating back up to 4,700 years, sheds new light on history of maritime trade",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/eurasia/uzbekistan-assumes-commonwealth-of-independent-states-chairmanship-for-2027/4178037",
-     "date": "2027-01-01T12:51:54+00:00"
+     "url": "https://www.aa.com.tr/en/turkiye/shipwreck-found-off-turkish-coast-tops-bbcs-list-of-major-scientific-discoveries-of-2026/4178079",
+     "date": "2027-01-01T13:35:18+00:00"
     },
     {
      "cat": "World",
-     "t": "Tom Brady defends Nick Sirianni over Zach Ertz record snub, cites Gronkowski story",
-     "s": "Tom Brady defends Nick Sirianni over Zach Ertz record snub, cites Gronkowski story A missed milestone has put the Philadelphia Eagles head coach Nick Sirianni in hot waters after a disappointing home outing against the Houston Texans. Brady recalled his own experience with Rob...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697312-tom-brady-defends-nick-siranni-over-zach-ertz-record-snub-cites-gronkowski-story",
-     "date": "2027-01-01T12:50:00+00:00"
+     "t": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+     "s": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+     "date": "2027-01-01T13:34:34+00:00"
     },
     {
      "cat": "World",
-     "t": "New Year’s Day 2027: Store hours and closures in the US",
-     "s": "National chains that are closed for New Year's Day include Trader Joe's, Costco and Aldi",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/what-open-new-years-day-stores-walmart-hours-b3111046.html",
-     "date": "2027-01-01T12:34:55+00:00"
+     "t": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
+     "s": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
+     "date": "2027-01-01T13:30:24+00:00"
     },
     {
      "cat": "World",
-     "t": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
-     "s": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries.\"",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
-     "date": "2027-01-01T12:30:23+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Hundreds of new state laws take effect for pet owners, travelers and more",
-     "s": "The new laws cover everything from pet custody disputes to hotel mini bottles",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/new-state-laws-california-2027-pets-balloons-b3111042.html",
-     "date": "2027-01-01T12:29:46+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Louis Tomlinson reveals 2027 plans: New album, TV appearance, and more",
-     "s": "Louis Tomlinson reveals 2027 plans: New album, TV appearance, and more Louis Tomlinson’s 2027 is already packed with multiple exciting projects, including concerts, a surprise TV appearance that ties back to his One Direction roots, and getting started on a new album. The...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697315-louis-tomlinson-reveals-2027-plans-new-album-tv-appearance-and-more",
-     "date": "2027-01-01T12:27:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Ukraine accuses Russia of killing 6 people during New Year truce",
-     "s": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
-     "date": "2027-01-01T12:26:21+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Lebanese army says 24 security personnel injured during protests in Beirut",
-     "s": "2 soldiers in critical condition, 2 people arrested in connection with protests on New Year’s Eve",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/lebanese-army-says-24-security-personnel-injured-during-protests-in-beirut/4178020",
-     "date": "2027-01-01T12:24:49+00:00"
+     "t": "Pope Leo warns against ‘worship of power’ in New Year address",
+     "s": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+     "date": "2027-01-01T13:25:57+00:00"
     }
    ],
    "ur": [
@@ -132,6 +132,14 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c9n77xl34n08o?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T08:53:03+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "سروا اسلامک سیونگز اکاوٴنٹ کی شرح منافع میں تبدیلی",
+     "s": "پانچ سالہ اکاوٴنٹ پر متوقع شرح 12 فیصد، تین سالہ اکاوٴنٹ پر 11.95 فیصد، ایک سالہ اکاوٴنٹ پر 11.92 فیصد جبکہ رننگ اکاوٴنٹ پر شرح 11.92 فیصد مقرر",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852168/change-in-the-profit-rate-for-the-sarwa-islamic-savings-account-2852168",
+     "date": "2027-01-01T08:34:12+00:00"
     },
     {
      "cat": "عالمی",
@@ -167,14 +175,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "سپریم کورٹ: جعلی مچلکہ جمع کروانے والے ملزم کی ضمانت قبل از گرفتاری مسترد",
-     "s": "عدالتوں کو اتنا ہلکا مت لیں، ملزم نے جان بوجھ کر عدالت کو غلط گارنٹی دی، جسٹس شہزاد ملک",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852154/supreme-court-pre-arrest-bail-rejected-for-accused-who-submitted-a-forged-surety-bond-2852154",
-     "date": "2027-01-01T06:35:39+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "انڈیا کے زیرانتظام کشمیر کا گاؤں تودے تلے دفن، 65 اموات",
      "s": "انڈین حکام نے بتایا ہے کہ انڈیا کے زیر انتظام کشمیر کے ایک دور دراز گاؤں میں رواں ہفتے بڑا برفانی تودہ گرنے سے کم از کم 65 افراد جان سے جا چکے ہیں۔ اس حادثے کی اطلاع جمعرات (31 دسمبر) کو اس وقت ملی تھی، جب بچ جانے والے افراد نیٹ ورک سگنل تک پہنچنے اور مدد مانگنے میں کامیاب ہوئے۔ وفاقی وزیر جتندر سنگھ نے بتایا کہ یہ برفانی تودہ، جس نے ہمالیہ کی وادی گریز میں جی جی شیخ گاؤں کو دفن کر دیا، ممکنہ طور پر دو یا تین دن پہلے گرا تھا اور بہت سے افراد اب بھی لاپتہ ہیں۔ دہائیوں کی شدید ترین برف باری کے بعد یہ گاؤں پہلے ہی ایک ہفتے سے مکمل طور پر اردگرد کے علاقوں سے کٹا ہوا تھا۔ یہ برفانی تودہ کئی برسوں میں ملک کی اس نوعیت…",
      "src": "انڈپینڈنٹ اردو",
@@ -201,6 +201,32 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Islamabad MoU not dead, remains key to future Mideast peace talks, says FO",
+     "s": "Foreign Office Spokesperson Sajjad Haider Khan is addressing the media at his weekly press briefing at the Ministry of Foreign Affairs in Islamabad, January 1, 2027. — Screengrab via X/@ForeignOfficePkFO spokesperson says important meeting due in Tehran. Sajjad Haider...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697317-islamabad-mou-not-dead-remains-key-to-future-mideast-peace-talks-pakistan",
+     "date": "2027-01-01T13:43:00+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
+     "s": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats. The premier made the remarks while chairing an important meeting on cybersecurity, according to a statement by the Prime Minister’s Office (PMO). A briefing also took place on measures put in place by the newly-created Cybersecurity Task Force to strengthen institutional preparedness against these threats. “National cybersecurity capabilities must be aligned with modern requirements to protect national digital assets and critical information systems…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
+     "date": "2027-01-01T13:31:01+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Politics",
+     "t": "PM Shehbaz orders twice-monthly reviews of national cybersecurity measures",
+     "s": "Prime Minister Shehbaz Sharif on Friday directed all ministries to submit reports on their cybersecurity measures and ordered regular security assessments of critical digital infrastructure to identify and address vulnerabilities in a timely manner. Chairing a high-level meeting on cybersecurity in Lahore, the prime minister stressed the need to ensure the protection of citizens’ personal information, financial institutions, and data relating to logistics and supply chains amid emerging cyber threats, the PM Office said in a press release. He directed relevant authorities to strengthen national cybersecurity…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456352/pm-shehbaz-orders-twice-monthly-reviews-of-national-cybersecurity-measures",
+     "date": "2027-01-01T13:00:26+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Pakistan",
      "t": "Finance ministry rejects report suggesting shift in Pakistan-China financial ties",
@@ -261,28 +287,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Pakistan, India exchange lists of 739 prisoners in each other’s custody",
-     "s": "Pakistan and India on Friday exchanged lists of prisoners in each other’s custody through diplomatic channels in Islamabad and New Delhi, the Foreign Office said. The exchange was carried out under the bilateral Agreement on Consular Access, signed on May 21, 2008, which requires both countries to exchange lists of prisoners in their custody on January 1 and July 1 every year. According to the Foreign Office, Pakistan handed over a list of 252 Indian prisoners held in the country, including 55 civilian prisoners and 197 fishermen, to a representative of the Indian High Commission in Islamabad. 🔊PR…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456336/pakistan-india-exchange-lists-of-739-prisoners-in-each-others-custody",
-     "date": "2027-01-01T10:09:04+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "President, PM call for national unity, peace, and economic progress in 2027",
-     "s": "President Asif Ali Zardari and Prime Minister Muhammad Shehbaz Sharif. — Facebook/@Bilawalhouse/Radio PakistanPresident Zardari calls for strengthening democracy, social justice.PM Shehbaz highlights economic stabilisation, industrial growth.Leaders reaffirm support for...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697294-president-zardari-pm-shehbaz-call-for-national-unity-peace-and-economic-progress-in-2027",
-     "date": "2027-01-01T09:45:00+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "IT minister reaffirms need for 'urgent and coordinated' action against cybersecurity threats",
-     "s": "Minis­ter for Information Technology and Telecom­munication Shaza Fatima Khawaja has reaffirmed the need for “urgent and coordinated” actions against cybersecurity threats. She made the remarks while presiding over a meeting of a task force formed to tackle rising cyber threats. The committee’s formation was announced after the country’s banking sector faced serious cyberattack threats earlier this week, leading to partial or complete shutdowns of digital services and causing inconvenience to customers. The task force held its inaugural meeting on Dec 30. A statement issued by the ministry said the Cybersecurity…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055209/it-minister-reaffirms-need-for-urgent-and-coordinated-action-against-cybersecurity-threats",
-     "date": "2027-01-01T09:31:06+00:00"
+     "t": "PM orders regular security audits to protect Pakistan's critical digital infrastructure",
+     "s": "Shehbaz says he will personally review cybersecurity measures twice a month amid emerging threats",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648446/pm-orders-regular-security-audits-to-protect-pakistans-critical-digital-infrastructure",
+     "date": "2027-01-01T07:31:44+00:00"
     },
     {
      "cat": "Pakistan",
@@ -294,14 +303,6 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Pakistan, India exchange lists of nuclear installations, facilities: MoFA",
-     "s": "Ministry says Islamabad, New Delhi also exchange prisoners' lists; Pakistan seeks release of 85 nationals",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648420/pakistan-india-exchange-lists-of-nuclear-installations-facilities-mofa",
-     "date": "2027-01-01T03:13:42+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "President Zardari, PM Shehbaz call for national unity, peace and prosperity in New Year messages",
      "s": "Both highlight Pakistan's diplomatic achievements, reaffirm solidarity with Kashmiris, Palestinians",
      "src": "The Express Tribune",
@@ -310,6 +311,15 @@
     }
    ],
    "ur": [
+    {
+     "cat": "سلامتی",
+     "t": "سائبر خطرات: وزیراعظم کی قومی ڈیجیٹل اثاثوں کے تحفظ کی ہدایت",
+     "s": "وزیراعظم شہباز شریف نے سائبر حملوں کے بڑھتے ہوئے خطرات کے پیش نظر جمعے کو شہریوں کے ڈیٹا، مالیاتی اداروں، ٹیلی کمیونیکیشن، توانائی اور ہوا بازی سمیت اہم شعبوں کے ڈیجیٹل نظاموں کا تحفظ یقینی بنانے کی ہدایت کی ہے۔ وزیراعظم شہباز شریف نے اسلام آباد میں سائبر سیکیورٹی کے حوالے سے ایک اہم اجلاس کی صدارت کرتے ہوئے ہدایت کی کہ شہریوں کی ذاتی معلومات، مالیاتی اداروں، لاجسٹکس اور سپلائی چین سے متعلق ڈیٹا کو سائبر خطرات سے ہر حال میں محفوظ بنایا جائے۔ وزیراعظم آفس سے جاری بیان کے مطابق ’اجلاس میں وزیراعظم نے قومی ڈیجیٹل اثاثوں اور اہم معلوماتی نظام کے تحفظ کے لیے سائبر سیکیورٹی کی صلاحیت کو جدید تقاضوں سے ہم آہنگ کرنے…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189471",
+     "date": "2027-01-01T13:00:30+00:00",
+     "top": "terror"
+    },
     {
      "cat": "سلامتی",
      "t": "پاکستان کا افغانستان میں 163 حملوں کا دعویٰ، بڑھتی شدت پسندی اور حکومتی حکمت عملی پر اٹھتے سوال: کیا اسلام آباد کو ’کابل پالیسی‘ بدلنا ہو گی؟",
@@ -326,6 +336,15 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189467",
      "date": "2027-01-01T10:42:49+00:00"
+    },
+    {
+     "cat": "سلامتی",
+     "t": "سائبر حملے: وزیراعظم کی شہریوں اور مالیاتی اداروں کا ڈیٹا ہر حال میں محفوظ بنانے کی ہدایت",
+     "s": "سائبر سیکیورٹی کے قومی اقدامات میں تمام صوبائی حکومتوں کو بھی اعتماد میں لیا جائے، شہباز شریف، سائبر سیکیورٹی کے اہم اجلاس کی صدارت",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852164/cyber-attacks-prime-minister-directs-to-secure-data-of-citizens-and-financial-institutions-at-all-times-2852164",
+     "date": "2027-01-01T07:54:19+00:00",
+     "top": "terror"
     },
     {
      "cat": "پاکستان",
@@ -360,26 +379,43 @@
      "date": "2026-12-31T14:19:10+00:00"
     },
     {
-     "cat": "سیاست",
-     "t": "’ہمارا صوبہ ایک تجربہ گاہ ہے‘: خیبر پختونخوا میں گورنر راج اور بدامنی کے خوف نے نوجوان خواتین کو کیسے متاثر کیا؟",
-     "s": "تعلیم میں رکاوٹیں، بدامنی کا خوف، سیاسی بے یقینی اور ملک چھوڑنے کی خواہش: بی بی سی اُردو کی اس خصوصی رپورٹ میں پڑھیے کہ پشاور، سوات اور لنڈی کوتل کی نوجوان خواتین کیا سوچ رہی ہیں۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cqlyy2dxvmnmo?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T11:57:09+00:00",
-     "top": "politics"
-    },
-    {
      "cat": "پاکستان",
      "t": "بڑھتی ہوئی فوجی طاقت، پاکستان کی حمایت اور انڈیا سے تعلقات: پنٹاگون کی چین پر رپورٹ میں کیا انکشافات کیے گئے ہیں؟",
      "s": "پاکستان اور انڈیا کے بارے میں امریکی رپورٹ میں کیا کہا گیا ہے اور چین نے کون سی نئی فوجی صلاحیتیں حاصل کی ہیں؟",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/ckzdd3v25jn1o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T04:49:59+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سرگودھا: پانچ سالہ اکلوتے بیٹے کے قتل اور نازک اعضا زخمی کرنے کے الزام میں ماں گرفتار، ’ملزمہ کو ڈارک ویب گیم پر ہدایات مل رہی تھیں‘",
+     "s": "پولیس کا دعویٰ ہے کہ خاتون کو ڈارک ویب گیم پر ہدایات ملتی تھیں اور انھوں نے مبینہ طور پر اپنے پانچ سالہ اکلوتے بیٹے کے ساتھ جو کچھ کیا، اسے لائیو نشر بھی کیا اور اپلوڈ بھی۔۔۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c5djjl3ex3r8o?at_medium=RSS&at_campaign=rss",
+     "date": "2026-12-31T04:06:41+00:00"
     }
    ]
   },
   "business": {
    "en": [
+    {
+     "cat": "Fuel",
+     "t": "Inflation rises to 10pc in December on costly food, energy",
+     "s": "ISLAMABAD: Inflation rose to 10 per cent in December from 9.7pc a month earlier , as a sharp increase in wheat flour prices and higher electricity charges outweighed the impact of falling petroleum and vegetable prices, the Pakistan Bureau of Statistics said on Friday. The increase in inflation for the second consecutive month pushed the annual rate back into double digits after remaining below 10pc in October and November. Inflation, measured by the Consumer Price Index (CPI), stood at 5.6pc in December 2025. The increase was more pronounced in rural areas, where inflation accelerated to 10.9pc in December from…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
+     "date": "2027-01-01T13:49:04+00:00",
+     "top": "fuel"
+    },
+    {
+     "cat": "Jobs",
+     "t": "Pakistan economy fails to take off amid Mideast war, energy shocks in 2026",
+     "s": "Pakistan economy faced external shocks amid the outbreak of the Middle East geopolitical crisis in 2026. International oil prices climbed to a four-year high, putting the brakes on economic activities to take off from the stabilisation phase prolonged into the fourth straight year, according to economic analysts. The strong inflows of workers’ remittances from overseas Pakistanis provided a vital cushion to the economy, helping it absorb, withstand and offset external shocks, and keeping macroeconomic stability intact successfully, they said. The war-driven price of energy [international benchmark Brent crude…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456353/pakistan-economy-fails-to-take-off-amid-mideast-war-energy-shocks-in-2026",
+     "date": "2027-01-01T13:41:25+00:00",
+     "top": "jobs"
+    },
     {
      "cat": "Fuel",
      "t": "Govt extends petrol pricing arrangement to Jan 7, refineries' burden cut to Rs10.95",
@@ -415,11 +451,19 @@
     },
     {
      "cat": "Business",
-     "t": "Indian rupee starts 2027 on the defensive, slips on oil and dollar worries",
-     "s": "The Indian rupee closed slightly weaker on Friday, the first day of 2027, with traders pointing to higher oil prices and a broadly stronger dollar amid trading thinned out by holidays in most global markets. The Indian rupee closed at 93.55 per dollar, down 0.1% from its previous closing level. Oil prices had jumped 7% on Thursday after US President Donald Trump’s top security officials met to discuss next steps in the Iran war. The dollar index climbed to a 22-month high and logged its best annual performance in over a decade as traders evaluated the extent of the Federal Reserve’s policy tightening cycle.…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456342/indian-rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries",
-     "date": "2027-01-01T10:36:11+00:00"
+     "t": "PSX begins new year on positive note, rallies 558 points",
+     "s": "KSE-100 Index climbs towards 169,000 mark amid selective buying in heavyweight stocks",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648448/psx-begins-new-year-on-positive-note-rallies-558-points",
+     "date": "2027-01-01T08:06:25+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Dar directs ministries to meet commitments to retain Pakistan’s GSP+ status",
+     "s": "FM stresses timely compliance and calls for technical experts to help sustain the trade framework",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648447/dar-directs-ministries-to-meet-commitments-to-retain-pakistans-gsp-status",
+     "date": "2027-01-01T07:34:14+00:00"
     },
     {
      "cat": "Business",
@@ -439,14 +483,6 @@
     },
     {
      "cat": "Business",
-     "t": "Cabinet committee approves pension fund board, PIA entities’ renaming",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055182/cabinet-committee-approves-pension-fund-board-pia-entities-renaming",
-     "date": "2027-01-01T02:29:33+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "FBR misses tax target by Rs487b",
      "s": "Collects Rs6.535tr in July-December with December shortfall at Rs258b",
      "src": "The Express Tribune",
@@ -460,22 +496,6 @@
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648349/govt-plans-lpg-producer-price-differential-fund",
      "date": "2026-12-31T16:31:32+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Managed rupee, rising reserves define 2026",
-     "s": "Policy challenges free-float argument; gold posts worst annual fall since 2013 despite central bank buying",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648350/managed-rupee-rising-reserves-define-2026",
-     "date": "2026-12-31T16:31:32+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Exports rise, SMEs under strain",
-     "s": "Repeated disruptions, high living costs dent ambitions of small textile units",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648351/exports-rise-smes-under-strain",
-     "date": "2026-12-31T16:31:32+00:00"
     }
    ],
    "ur": [
@@ -487,6 +507,14 @@
      "url": "https://www.independenturdu.com/node/189470",
      "date": "2027-01-01T12:32:14+00:00",
      "top": "terror"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "پمپ مالکان کا وزیراعظم کو خط، پیٹرول کی یومیہ قیمتوں کا نظام ختم کرنے کا مطالبہ",
+     "s": "پرانا نظام بحال کیا جائے، قیمتوں میں روزانہ تبدیلی سے مسلسل نقصان ہورہا ہے، زیادہ داموں خریدا گیا پیٹرول کم قیمت پر بیچنا پڑتا ہے، مالکان",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852166/pump-owners-write-to-the-prime-minister-demanding-the-abolition-of-the-daily-petrol-pricing-system-2852166",
+     "date": "2027-01-01T08:07:59+00:00"
     },
     {
      "cat": "کاروبار",
@@ -544,6 +572,22 @@
    "en": [
     {
      "cat": "Science",
+     "t": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+     "s": "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has attracted attention for its potential to control chemical reactions more precisely.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html",
+     "date": "2027-01-01T13:20:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Strange prehistoric squid was the chunkiest of its kind",
+     "s": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+     "date": "2027-01-01T13:00:00+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Storm Eric brings snow and ice warnings for parts of UK",
      "s": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
      "src": "BBC Science",
@@ -568,6 +612,14 @@
     },
     {
      "cat": "Science",
+     "t": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+     "s": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T11:53:42+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
      "s": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
      "src": "BBC Science",
@@ -581,14 +633,6 @@
      "src": "BBC Science",
      "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T07:14:50+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Meteor shower to light up sky",
-     "s": "Meteor shower lights up sky",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T06:39:03+00:00"
     },
     {
      "cat": "Science",
@@ -616,14 +660,6 @@
     },
     {
      "cat": "Science",
-     "t": "A cry of anger can sound like fear from one culture to another",
-     "s": "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-cry-anger-culture.html",
-     "date": "2026-12-31T16:40:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "AI-powered approach could unlock more powerful magnets for fusion energy",
      "s": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
      "src": "MIT News",
@@ -645,14 +681,6 @@
      "src": "Ars Technica",
      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
      "date": "2026-12-31T13:00:55+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "The best cars Ars Technica drove in 2026",
-     "s": "Here are the vehicles that pushed our buttons this year—in a good way.",
-     "src": "Ars Technica",
-     "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
-     "date": "2026-12-31T12:00:03+00:00"
     }
    ],
    "ur": [
@@ -672,6 +700,15 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189468",
      "date": "2027-01-01T11:15:14+00:00"
+    },
+    {
+     "cat": "سیاست",
+     "t": "صوبوں، ریفرنڈم کے معاملے پر مختلف آرا ہیں، عمران خان سے ملاقات کروائی جائے، سلمان اکرم راجا",
+     "s": "کے پی کے کی اسمبلی بحال ہے وہ آج بھی معطل نہیں ہوئی، جبر اور ظلم کے خلاف ہم آواز اٹھا رہے ہیں۔",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852162/there-are-different-opinions-on-the-issue-of-provinces-and-referendum-a-meeting-should-be-arranged-with-imran-khan-salman-akram-raja-2852162",
+     "date": "2027-01-01T07:26:42+00:00",
+     "top": "politics"
     },
     {
      "cat": "سائنس",
@@ -696,15 +733,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189461",
      "date": "2027-01-01T05:15:21+00:00"
-    },
-    {
-     "cat": "صحت",
-     "t": "اشاروں کی زبان استعمال کرنے والوں کے لیے ’کنیکٹ ہیئر‘ نے کیا بدلا؟",
-     "s": "ایک لمحے کے لیے تصور کیجیے کہ آپ کسی دفتر کے میٹنگ روم میں بیٹھے ہیں، کسی ہسپتال میں ڈاکٹر کو اپنی تکلیف بتانا چاہتے ہیں یا بازار میں کسی دکاندار سے بات کر رہے ہیں۔ آپ کے ذہن میں سب واضح ہے، لیکن جب آپ بولنے کی کوشش کرتے ہیں تو سامنے والے کی آنکھوں میں صرف الجھن نظر آتی ہے۔ آپ ہاتھوں کے اشاروں سے سمجھاتے ہیں، کاغذ پر لکھتے ہیں، لیکن بات پھر بھی ادھوری رہ جاتی ہے۔ پاکستان میں قوتِ سماعت اور گویائی سے محروم متعدد افراد کے لیے یہ محض ایک فرضی منظرنامہ نہیں بلکہ روزمرہ کی حقیقت رہا ہے۔ ایک ایسی حقیقت جس میں انہیں ہر چھوٹے بڑے کام کے لیے خاندان کے کسی فرد پر انحصار کرنا پڑتا تھا، تاہم، اب ٹیکنالوجی اس صورت حال کو بدل…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189459",
-     "date": "2027-01-01T04:13:48+00:00",
-     "top": "health"
     },
     {
      "cat": "سلامتی",
@@ -767,19 +795,19 @@
    "en": [
     {
      "cat": "Education",
+     "t": "Piers Morgan breaks silence with new 'shock title' for Harry, Meghan",
+     "s": "Piers Morgan breaks silence with new 'shock title' for Harry, Meghan Piers Morgan has no intention to show mercy to Harry and Meghan even in 2027 as it seems to be one of the crucial points of his resolve to school the couple on what he thinks they fail to understand. <p...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697320-piers-morgan-breaks-silence-with-new-shock-title-for-harry-meghan",
+     "date": "2027-01-01T13:42:00+00:00"
+    },
+    {
+     "cat": "Education",
      "t": "WashU coach Lisa Stone hospitalised after being struck by car while jogging in Las Vegas",
      "s": "WashU coach Lisa Stone hospitalised after being struck by car while jogging in Las Vegas Washington University women’s basketball coach Lisa Stone was taken to hospital with after sustaining \"potentially life-threatening injuries” after being hit by a car while jogging Wednesday...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697307-washu-coach-lisa-stone-hospitalised-after-hit-struck-by-car-while-jogging-in-las-vegas",
      "date": "2027-01-01T11:54:00+00:00"
-    },
-    {
-     "cat": "Education",
-     "t": "King Charles makes heartbreaking admission after soaring rejections",
-     "s": "King Chalres has received a shock update on New Year's royal honours as numbers of people, refusing to accept, have alarmingly increased. The 78-year-old British monarch has reportedly admitted the heartbreaking truth, but allegedly turned a deaf ear to cope with...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697295-king-charles-makes-heartbreaking-admission-after-soaring-rejections",
-     "date": "2027-01-01T09:42:00+00:00"
     },
     {
      "cat": "Education",
@@ -815,6 +843,15 @@
     }
    ],
    "ur": [
+    {
+     "cat": "سیاست",
+     "t": "’ایسی بیان بازی سے انڈیا، افغانستان یا کسی دوسرے دشمن کو فائدہ پہنچ سکتا ہے‘: امت شاہ کے بیان پر خواجہ آصف اور پیپلز پارٹی آمنے سامنے",
+     "s": "انڈیا کے وزیرِ داخلہ امت شاہ کے پاکستان کی تقسیم سے متعلق بیان پر پاکستان کے وزیرِ دفاع خواجہ آصف کے ردعمل نے حکمران اتحاد میں ایک نیا سیاسی تنازع کھڑا کر دیا ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cw3dd4vgjnrxo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T13:08:59+00:00",
+     "top": "politics"
+    },
     {
      "cat": "سیاست",
      "t": "صدر، وزیراعظم کا نئے سال پر پیغام: عالمی امن میں پاکستان کی سفارتی کوششوں کا ذکر",
