@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:00:50.718249+00:00",
+ "updated": "2027-01-01T05:58:57.184455+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/ai-s-massive-funding-needs-test-japan-s-penchant-for-bank-deposits",
-     "date": "2027-01-01T05:00:12.685854+00:00"
+     "date": "2027-01-01T05:58:18.451302+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/commodities/indonesia-imposes-new-mining-levies-and-export-controls-5-things-to-know",
-     "date": "2027-01-01T05:00:12.685249+00:00"
+     "date": "2027-01-01T05:58:18.450943+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/belt-and-road/pakistan-china-economic-links-falter-as-strategic-ties-flourish-in-2026",
-     "date": "2027-01-01T05:00:12.684807+00:00"
+     "date": "2027-01-01T05:58:18.450677+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,55 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
-     "date": "2027-01-01T05:00:12.684237+00:00"
+     "date": "2027-01-01T05:58:18.450318+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says no Iran strikes are imminent as Tehran warns it is ready for renewed war",
+     "s": "US President Donald Trump speaks to the media as he arrives to attend a New Year's Eve party at Mar-a-Lago in Palm Beach, Florida, US, December 31, 2026. — ReutersIran says it plans to host meeting with regional countries.Qatar's emir spoke with Trump about ways to ease tensions:...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697270-trump-says-no-iran-strikes-are-imminent-as-tehran-warns-it-is-ready-for-renewed-war",
+     "date": "2027-01-01T05:56:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Tens of thousands march toward Istanbul's Galata Bridge in support of Palestine",
+     "s": "Demonstrators offer morning prayers at mosques before marching to bridge, demanding end to massacres in Palestine",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/tens-of-thousands-march-toward-istanbuls-galata-bridge-in-support-of-palestine/4177644",
+     "date": "2027-01-01T05:54:52+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "World welcomes 2027 with fireworks and hopes for peace",
+     "s": "Revelers around the globe bid adieu, sayonara, adios and goodbye to 2026 and welcomed in what they hope will be a peaceful and prosperous 2027. January 1 dawned first on Kiritimati (Christmas Island) and neighboring Pacific islands just west of the International Date Line, followed by Samoa, Tonga and New Zealand. In Sydney on the east coast of Australia, crowds enjoyed what organizers said was the city’s largest-ever fireworks and music extravaganza over the Sydney Harbour Bridge and Opera House. In Beijing, musicians welcomed 2027 with a traditional drum blessing at the Great Wall and shoppers snapped up…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456306/world-welcomes-2027-with-fireworks-and-hopes-for-peace",
+     "date": "2027-01-01T05:54:11+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UN peacekeepers' nearly 50-year mandate in Lebanon is ending, and other Mideast news",
+     "s": "The nearly 50-year mandate of the U.N. peacekeeping force in southern Lebanon is ending with the last day of the year",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/peacekeepers-50-year-mandate-lebanon-ending-mideast-news-139278281",
+     "date": "2027-01-01T05:50:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Breaking: Major police response to unfolding 'serious incident' in WA town",
+     "s": "Significant police resources are being sent to a \"serious incident\" in the Western Australian towns of Wagin and Dumbleyung, 230 kilometres south-east of Perth.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-01/police-respond-to-serious-incident-wagin-dumbleyung-/107550250",
+     "date": "2027-01-01T05:49:12+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Christine McGuinness vows to stay true to herself with powerful New year message",
+     "s": "Christine McGuinness vows to stay true to herself with powerful New year message Christine McGuinness has vowed to stay true to herself and remain positive ahead of the New Year. The mother-of-three has shared a post declaring that she does not owe anyone an explanation as she...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697271-m",
+     "date": "2027-01-01T05:44:00+00:00"
     },
     {
      "cat": "World",
@@ -41,89 +89,41 @@
      "s": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-     "date": "2027-01-01T04:55:50+00:00"
+     "date": "2027-01-01T05:32:58+00:00"
     },
     {
      "cat": "World",
-     "t": "Ukraine-Russia war latest: Putin made ‘almost no progress’ on frontline in 2026 as Kyiv touts biggest territorial gain",
-     "s": "Russia made smallest advance in 2026 than in any year since its full-scale invasion began in 2022",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-frontline-gains-ceasefire-b3110927.html",
-     "date": "2027-01-01T04:47:53+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Man killed by suspected homemade firework on NYE",
-     "s": "Police are investigating whether homemade fireworks caused the man's death.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/investigation-after-man-killed-by-suspected-homemade-firework/107549770",
-     "date": "2027-01-01T04:43:53+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Perth's hottest day this summer forecast as West Aussies welcome 2027",
-     "s": "Perth is in for its hottest day of this summer so far with a scorching 42 degrees Celsius forecast tomorrow, as a heatwave continues to sweep over the north of the state.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/perth-weather-wa-faces-hot-start-to-the-new-year/107549594",
-     "date": "2027-01-01T04:42:15+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Aussie cricketers confirm spot in LA 2028 Olympic Games",
-     "s": "There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078",
-     "date": "2027-01-01T04:36:02+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Olivia Rodrigo fans notice peculiar detail in 2026 recap: 'Is that Louis?'",
-     "s": "Olivia Rodrigo looks back at 2026 highlights on New Year's Eve Olivia Rodrigo had an eventful year with her album rollout, the release of you seem pretty sad for a girl so in love, to the Unraveled tour, as well as the Daisy Chain Fields festival, and she glanced back at it in a...",
+     "t": "Sabrina Carpenter shares glimpse into Jack Antonoff collab amid SC8 buzz",
+     "s": "Sabrina Carpenter shares glimpse into Jack Antonoff collab amid SC8 buzz Sabrina Carpenter is seemingly revealing layers upon layers of her project in works, the eighth album, which she confirmed in her email to fans. The 27-year-old pop superstar took to Instagram...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697265-olivia-rodrigo-fans-notice-peculiar-detail-in-2026-recap-is-that-louis",
-     "date": "2027-01-01T04:30:00+00:00"
+     "url": "https://www.geo.tv/latest/697268-sabrina-carpenter-shares-glimpse-into-jack-antonoff-collab-amid-sc8-buzz",
+     "date": "2027-01-01T05:31:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Death-in-custody arrest footage 'confronting', SA premier says",
-     "s": "Footage of an arrest in Adelaide's west in which an Aboriginal man died in custody on Saturday has been described by the SA premier as \"confronting\", with Peter Malinauskas saying the incident has to be the subject of a \"completely independent examination\".",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548",
-     "date": "2027-01-01T04:25:17+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-     "s": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T04:10:27+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "World welcomes 2027 with hopes and reflection",
-     "s": "Fireworks explode at the Arc de Triomphe during the New Year's celebrations on the Champs Elysees avenue in Paris, France, January 1, 2027. — Reuters The world ushered in 2027 with fireworks and parties into the early hours of Friday, leaving behind a year of conflict, energy price...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697264-world-welcomes-2027-with-hopes-and-reflection",
-     "date": "2027-01-01T04:02:22+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Macron calls for continued military support for Ukraine in final New Year's address",
-     "s": "'We cannot support Ukraine without providing it with the military equipment and funding it needs to resist Russia,' says French president",
+     "t": "Iran to host 6-nation meeting of foreign ministers on regional security",
+     "s": "Foreign ministers of Türkiye, Pakistan, Egypt, Saudi Arabia and Qatar expected to attend talks in Tehran, says Foreign Ministry spokesperson",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/macron-calls-for-continued-military-support-for-ukraine-in-final-new-years-address/4177626",
-     "date": "2027-01-01T04:01:07+00:00"
+     "url": "https://www.aa.com.tr/en/middle-east/iran-to-host-6-nation-meeting-of-foreign-ministers-on-regional-security/4177635",
+     "date": "2027-01-01T05:24:36+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cold war 2.0",
+     "s": "The People's Republic of China flag and the US Stars and Stripes fly on a lamp post along Pennsylvania Avenue near the U.S. Capitol in Washington during Chinese President Hu Jintao's state visit, January 18, 2011. As rivalry between the US and China deepens, a question may arise whether...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697267-cold-war-20",
+     "date": "2027-01-01T05:24:00+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "اسرائیل نے کیوبا سے میری رہائش گاہ پر ممکنہ ڈرون حملے کی معلومات دی تھیں: ڈونلڈ ٹرمپ",
-     "s": "امریکی صدر ڈونلڈ ٹرمپ نے جمعرات کو این بی سی سے گفتگو میں تصدیق کی کہ انھیں اسرائیلی انٹیلیجنس کی جانب سے فلوریڈا میں ان کی رہائش گاہ پر کیوبا سے ممکنہ ڈرون حملے کے بارے میں معلومات فراہم کی گئی تھیں۔",
+     "t": "ایران پر فوری حملے کا کوئی منصوبہ نہیں، لیکن ایران کا رویہ اچھا نہیں: ڈونلڈ ٹرمپ",
+     "s": "امریکی صدر ڈونلڈ ٹرمپ نے ایران پر دوبارہ فوجی حملوں کے امکان سے متعلق صحافیوں کے سوالات کے جواب میں کہا ہے کہ فی الحال کسی فوری حملے کا کوئی منصوبہ نہیں ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T05:00:48.567788+00:00"
+     "date": "2027-01-01T05:58:53.814017+00:00"
     },
     {
      "cat": "عالمی",
@@ -143,35 +143,35 @@
     },
     {
      "cat": "عالمی",
-     "t": "ایران سے متعلق فوری امریکی کارروائی کا کوئی منصوبہ نہیں ہے، ڈونلڈ ٹرمپ",
-     "s": "ٹرمپ کے ایرانی قیادت سے متعلق سخت ریمارکس کے باعث دونوں ممالک کے درمیان کشیدگی برقرار رہنے کا امکان ہے",
+     "t": "ٹرمپ نے چاند پر مستقل اڈہ بنانے اور انسانی مشن بھیجنے کے مسودے پر دستخط کردیے",
+     "s": "ناسا کو چاند کی سطح پر امریکی قمری اڈہ قائم کرنے کی ہدایت دی گئی ہے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852071/trump-says-no-immediate-action-planned-on-iran-accuses-tehran-of-misbehaving-2852071",
-     "date": "2026-12-31T23:36:10+00:00"
+     "url": "https://www.express.pk/story/2852085/nasa-to-build-a-moon-base-and-prepare-a-manned-mission-to-mars-2852085",
+     "date": "2027-01-01T00:33:05+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "امریکا کے ممکنہ حملے پر ایرانی وزیر خارجہ کا دو ٹوک جواب",
-     "s": "ہماری مسلح افواج مکمل طور پر تیار اور ہائی الرٹ ہیں، عباس عراقچی",
+     "t": "فیکٹری میں ہیومنائیڈ روبوٹس آپس میں لڑ پڑے، وائرل ویڈیو کی حقیقت جانیے",
+     "s": "وائرل ویڈیو میں دعویٰ کیا گیا ہے کہ فیکٹری میں کام کرنے والے روبوٹس پہلے آپس میں الجھے اور پھر باقاعدہ لڑ پڑے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852068/iranian-foreign-ministers-blunt-response-to-possible-us-attack-2852068",
-     "date": "2026-12-31T20:39:03+00:00"
+     "url": "https://www.express.pk/story/2852082/humanoid-robots-fought-each-other-in-a-factory-truth-behind-the-viral-video-2852082",
+     "date": "2027-01-01T00:15:26+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "غیرقانونی برطرفی پر ملازمین ریلیف کے حقدار ہیں، سپریم کورٹ",
-     "s": "تکنیکی بنیادوں پر کسی کو انصاف سے محروم نہیں کیا جا سکتا، بلدیاتی ملازمین کی اپیلوں پر فیصلہ",
+     "t": "ایران پر دوبارہ بمباری امریکا کے لیے تباہ کن ہوگی، امریکی سینیٹر نے ٹرمپ کو خبردار کردیا",
+     "s": "امریکی سینیٹر کرس مرفی کے مطابق اس بحران سے نکلنے کی واحد امید کشیدگی میں کمی لانا ہے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852060/employees-are-entitled-to-relief-in-cases-of-unlawful-dismissal-supreme-court-2852060",
-     "date": "2026-12-31T17:30:03+00:00"
+     "url": "https://www.express.pk/story/2852080/more-bombing-of-iran-would-fuel-dangerous-escalation-says-us-senator-2852080",
+     "date": "2027-01-01T00:12:22+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "ای اسکوٹی سروس کی کامیابی پر سوال اٹھنے لگے",
-     "s": "شہری اسکوٹی پر ٹریفک میں پھنس جائیں تو سفری اخراجات میں اضافہ ہو سکتا ہے",
+     "t": "شیخ حسینہ کی حوالگی سے گریز، بھارت پر بنگلہ دیش کے اندرونی معاملات میں مداخلت کے الزامات",
+     "s": "بنگلہ دیش کی جانب سے باضابطہ مطالبے کے باوجود بھارت شیخ حسینہ کو حوالے کرنے سے مسلسل گریزاں رہا",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852057/questions-have-begun-to-arise-regarding-the-success-of-the-e-scooter-service-2852057",
-     "date": "2026-12-31T16:46:32+00:00"
+     "url": "https://www.express.pk/story/2852079/india-faces-interference-allegations-over-sheikh-hasina-extradition-dispute-2852079",
+     "date": "2027-01-01T00:12:19+00:00"
     },
     {
      "cat": "عالمی",
@@ -188,19 +188,19 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189453",
      "date": "2026-12-31T12:17:42+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "فیشن ڈیزائننگ، اداکاری اور ماڈلنگ: چائلڈ سٹار تحریم کا خواب",
-     "s": "نیٹ فلکس کی پہلی پاکستانی آفیشل سیریز ’جو بچے ہیں سنگ سمیٹ لو‘ میں فواد خان اور صنم سعید کی بیٹی لیزا کا کردار ادا کرنے والی چائلڈ سٹار تحریم علی حمید کہتی ہیں کہ وہ بڑی ہو کر فیشن ڈیزائنر، اداکار اور ماڈل بننا چاہتی ہیں۔ 13 سالہ تحریم نے انڈپینڈنٹ اردو سے خصوصی گفتگو میں نیٹ فلکس سیریز کے لیے اپنے آڈیشن، اداکاری کے تجربات، اٹلی اور پاکستان میں چائلڈ آرٹسٹس کے لیے کام کے ماحول کے فرق اور اپنے مستقبل کے بارے میں بات کی ہے۔ تحریم جب نیٹ فلکس کے اس پروجیکٹ کے لیے آڈیشن دینے پہنچی تھیں تو ان کی عمر محض 10 سال تھی۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں وہ بتاتی ہیں کہ انہیں اس وقت اندازہ بھی نہیں تھا کہ ان…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189451",
-     "date": "2026-12-31T11:39:39+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "2 killed, 24 injured by aerial firing during New Year's Eve in Karachi",
+     "s": "KARACHI: At least two people were killed and 24 were injured in aerial firing incidents during New Year’s Eve celebrations in the metropolis, police said on Friday. Incidents of aerial firing are a routine occurrence on occasions such as Independence Day and New Year’s Eve. Last year, 28 people were wounded in celebratory firing on New Year’s Eve. The year before that, over two dozen citizens were wounded in aerial firing. According to information shared by Karachi Additional Inspector General Azad Khan with Dawn , the two people who died were from East District and Central District. Police had also arrested 116…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055201/2-killed-24-injured-by-aerial-firing-during-new-years-eve-in-karachi",
+     "date": "2027-01-01T05:37:51+00:00"
+    },
     {
      "cat": "Politics",
      "t": "KP governor wants KP to capitalise on $2bn cannabis potential in Tirah",
@@ -226,15 +226,6 @@
      "url": "https://www.dawn.com/news/2055047/flour-prices-continue-to-surge-in-kp",
      "date": "2027-01-01T04:38:25+00:00",
      "top": "prices"
-    },
-    {
-     "cat": "Politics",
-     "t": "Ex-president Alvi’s son moves SHC for implementation of its earlier orders against travel restrictions",
-     "s": "KARACHI: A son of former president Arif Alvi has asked the Sindh High Court to issue directives to the authorities concerned for effective implementation of its earlier order since he was again prevented from travelling abroad. The ministry of interior, Federal Investigation Agency and other respondents submitted that Awab Alvi’s name was placed on the Passport Control List (PCL) on Nov 23, on the recommendation of the Punjab police in connection with a case registered at the Wah Cantt police station, Rawalpindi in 2024. Initially, the petitioner had approached the SHC in November 2025 against placing his name…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055098/ex-president-alvis-son-moves-shc-for-implementation-of-its-earlier-orders-against-travel-restrictions",
-     "date": "2027-01-01T04:29:50+00:00",
-     "top": "politics"
     },
     {
      "cat": "Pakistan",
@@ -281,6 +272,22 @@
     },
     {
      "cat": "Pakistan",
+     "t": "Pakistan punches above weight amid crisis",
+     "s": "Global peacemaker role contrasts sharply with regional tensions",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648392/pakistan-punches-above-weight-amid-crisis",
+     "date": "2026-12-31T20:54:32+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "All is not well in Punjab power camp",
+     "s": "Internal disagreements and coalition strains expose fault lines",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648394/all-is-not-well-in-punjab-power-camp",
+     "date": "2026-12-31T20:54:32+00:00"
+    },
+    {
+     "cat": "Pakistan",
      "t": "Aerial firing on New Year night claims two lives, injures 23 in Karachi; 111 arrested",
      "s": "Fireworks at the Numaish Chowrangi to welome the new year. — The News/File Injured include two girls and eight women, says Rescue 1122.First attempted murder case of 2027 registered at Defence police station.Malir police recover weapons and register cases against...",
      "src": "Geo News",
@@ -289,27 +296,20 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Sanaullah unveils PM's 'Local Governments Plus system' as panacea to provinces dispute",
-     "s": "Says PM Shehbaz has a \"formula\" in mind that would lead to a win-win situation for all stakeholders",
+     "t": "SC orders fresh inquiry into staff dismissal",
+     "s": "Says 17 LG workers were denied right to defend",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648335/sanaullah-unveils-pms-local-governments-plus-system-as-panacea-to-provinces-dispute",
-     "date": "2026-12-31T15:19:16+00:00"
+     "url": "https://tribune.com.pk/story/2648381/sc-orders-fresh-inquiry-into-staff-dismissal",
+     "date": "2026-12-31T18:58:09+00:00"
     },
     {
-     "cat": "Pakistan",
-     "t": "PM Shehbaz reaffirms resolve to strive towards peace in New Year message",
-     "s": "Says Pakistan's diplomatic efforts to promote global peace and stability are a matter of national pride",
+     "cat": "Investment",
+     "t": "China pledges deeper Pakistan security ties",
+     "s": "Vows CPEC expansion and counterterrorism support",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648329/pm-shehbaz-reaffirms-resolve-to-strive-towards-peace-in-new-year-message",
-     "date": "2026-12-31T13:45:34+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan rejects 'baseless, politically motivated' accusations made in India's NIA report",
-     "s": "FO urges India to undertake 'introspection' of its own record, rather than indulging in incessant Pakistan-bashing",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648324/pakistan-rejects-baseless-politically-motivated-accusations-made-in-indias-nia-report",
-     "date": "2026-12-31T11:42:45+00:00"
+     "url": "https://tribune.com.pk/story/2648385/china-pledges-deeper-pakistan-security-ties",
+     "date": "2026-12-31T18:58:09+00:00",
+     "top": "invest"
     }
    ],
    "ur": [
@@ -332,6 +332,14 @@
     },
     {
      "cat": "پاکستان",
+     "t": "لاہور ہائیکورٹ نے سال 2026 کی کارکردگی رپورٹ جاری کردی",
+     "s": "چیف جسٹس عالیہ نیلم کی قیادت میں 2026 کے دوران ایک لاکھ 81 ہزار سے زائد مقدمات نمٹائے گئے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852072/lahore-high-court-performance-report-2026-2852072",
+     "date": "2026-12-31T23:43:27+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "خوش آمدید 2027؛ کراچی، لاہور، اسلام آباد تک نئے سال کا پہلا سورج نئی امیدوں اور دعاؤں کے ساتھ طلوع",
      "s": "مساجد میں ملکی سلامتی، ترقی، خوشحالی اور امن کے لیے خصوصی دعائیں کی گئیں",
      "src": "ایکسپریس اردو",
@@ -346,14 +354,6 @@
      "url": "https://www.express.pk/story/2852069/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2852069",
      "date": "2026-12-31T20:51:10+00:00",
      "top": "health"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "قطب شمالی کی سرد ہواؤں کا پاکستان پر وار، کراچی میں بھی شدید سردی کا امکان",
-     "s": "نیا سلسلہ کراچی سمیت دیہی سندھ میں سرما کی بارشوں کا سبب بن سکتا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852065/cold-winds-from-the-north-pole-hit-pakistan-severe-cold-likely-in-karachi-too-2852065",
-     "date": "2026-12-31T18:38:59+00:00"
     },
     {
      "cat": "سلامتی",
@@ -411,6 +411,14 @@
    "en": [
     {
      "cat": "Business",
+     "t": "PSX: equities start 2027 on positive note, KSE-100 gains nearly 300 points",
+     "s": "The Pakistan Stock Exchange (PSX) commenced its first trading session of the year on a positive note, with the benchmark KSE-100 Index gaining nearly 300 points during the opening minutes of trading on Friday. At 9:50am, the benchmark index hovered at 168,548.27, up 293.53 points or 0.17%. Buying was observed in key sectors, including automobile assemblers, commercial banks, oil and gas exploration companies, OMCs and power generation. Index-heavy stocks, including HUBCO, MARI, OGDC, PPL, PSO, MCB, MEBL, NBP and UBL, traded in the green. On Thursday, PSX closed the final trading session of calendar year 2026 in…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456305/psx-equities-start-2027-on-positive-note-kse-100-gains-nearly-300-points",
+     "date": "2027-01-01T05:07:40+00:00"
+    },
+    {
+     "cat": "Business",
      "t": "Revenue collection target for first half of FY27 missed by Rs486bn: FBR",
      "s": "",
      "src": "Dawn",
@@ -461,44 +469,35 @@
     },
     {
      "cat": "Business",
-     "t": "Pharma industry: Pak-Afghan border closure has made 2026 a challenging year",
-     "s": "KARACHI: Pakistan’s pharmaceutical industry bids farewell to a challenging 2026, a year that proved difficult for the sector from the outset. The closure of the Pakistan-Afghanistan border by Islamabad in October 2025, amid heightened security concerns, severely disrupted medicine exports to Afghanistan, the industry’s largest export market. The prolonged border closure significantly affected export volumes, weighing on the sector’s overall growth throughout the year. The border closure, which began in October 2025, has remained in place because Pakistan says it has not received satisfactory assurances from…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456240/pharma-industry-pak-afghan-border-closure-has-made-2026-a-challenging-year",
-     "date": "2027-01-01T00:38:51+00:00"
+     "t": "FBR misses tax target by Rs487b",
+     "s": "Collects Rs6.535tr in July-December with December shortfall at Rs258b",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648348/fbr-misses-tax-target-by-rs487b",
+     "date": "2026-12-31T16:31:32+00:00"
     },
     {
      "cat": "Business",
-     "t": "Chinese company writes to PM Shehbaz about bureaucratic obstacles to Gwadar exports",
-     "s": "Says it is willing to address any shortcomings, calls for fairness, transparency and evidence-based regulation",
+     "t": "Managed rupee, rising reserves define 2026",
+     "s": "Policy challenges free-float argument; gold posts worst annual fall since 2013 despite central bank buying",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648331/chinese-company-writes-to-pm-shehbaz-about-bureaucratic-obstacles-to-gwadar-exports",
-     "date": "2026-12-31T14:06:51+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "SBP governor reiterates bank deposits remain safe despite cyberattacks",
-     "s": "Says Pakistan does not need an advisory urging customers to keep cash at hand despite recent disruptions",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648327/sbp-governor-reiterates-bank-deposits-remain-safe-despite-cyberattacks",
-     "date": "2026-12-31T13:09:26+00:00",
-     "top": "politics"
+     "url": "https://tribune.com.pk/story/2648350/managed-rupee-rising-reserves-define-2026",
+     "date": "2026-12-31T16:31:32+00:00"
     },
     {
      "cat": "Business",
-     "t": "PSX gains 1,192 points, ends 2026 down 3.3%",
-     "s": "Late rally fails to rescue KSE-100 from annual loss",
+     "t": "Govt plans LPG producer price differential fund",
+     "s": "Will issue guidelines in a month, provide targeted subsidy to vulnerable consumers",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648300/psx-gains-1192-points-ends-2026-down-33",
-     "date": "2026-12-31T07:02:29+00:00"
+     "url": "https://tribune.com.pk/story/2648349/govt-plans-lpg-producer-price-differential-fund",
+     "date": "2026-12-31T16:31:32+00:00"
     },
     {
      "cat": "Business",
-     "t": "Oil prices up 5% after report that US is weighing new Iran strikes",
-     "s": "Brent crude futures rise $4.48, or 5.3%, to $88.80 a barrel",
+     "t": "Exports rise, SMEs under strain",
+     "s": "Repeated disruptions, high living costs dent ambitions of small textile units",
      "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648273/oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes",
-     "date": "2026-12-31T02:29:06+00:00"
+     "url": "https://tribune.com.pk/story/2648351/exports-rise-smes-under-strain",
+     "date": "2026-12-31T16:31:32+00:00"
     }
    ],
    "ur": [
@@ -509,6 +508,23 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/ckdddeqzlr7go?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T04:54:06+00:00"
+    },
+    {
+     "cat": "پانی",
+     "t": "پاکستان میں گدھے کا گوشت برآمد کرنے والی چینی کمپنی کے آپریشنز دوبارہ کیوں بند ہوئے؟",
+     "s": "بلوچستان کے گوادر زون میں کام کرنے والی چینی کمپنی ہان گینگ نے کہا ہے کہ اسے پاکستان سے گدھے کا گوشت برآمد کرنے کی اجازت ملی تھی لیکن وفاقی وزارت نیشنل فوڈ سکیورٹی کی جانب سے اس کے آپریشنز کو دوبارہ معطل کر دیا گیا ہے۔ وفاقی وزارت نیشنل فوڈ کی جانب سے کمپنی کو 23 دسمبر 2026 کو لکھے گئے خط کے ذریعے کمپنی کو آگاہ کیا گیا کہ چین کے محکمہ کسٹمز کی جانب سے شکایت ملی ہے کہ اس کمپنی کی جانب سے گدھے کے گوشت کی برآمدگی میں چین کے فوڈ سیفٹی قوانین کی خلاف ورزی کی شکایت ملی ہے۔ اس خط کے مطابق چین کے محکمہ کسٹمز نے پاکستان کو آگاہ کیا ہے کہ انہیں کمپنی کے ماحول، پانی کی سپلائی، اور لیبارٹری ٹیسٹنگ پر اعتراضات ہیں اور ان…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189458",
+     "date": "2027-01-01T03:31:50+00:00",
+     "top": "water"
+    },
+    {
+     "cat": "کاروبار",
+     "t": "امریکا کا کینیڈین گاڑیوں اور آٹو پارٹس پر 35 فیصد ٹیکس عائد کرنے کا اعلان",
+     "s": "دونوں پڑوسی ممالک کے درمیان تجارتی کشیدگی میں مزید اضافہ ہوگیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852087/us-trump-tariffs-canadian-vehicles-35-percent-trade-2852087",
+     "date": "2027-01-01T00:48:32+00:00"
     },
     {
      "cat": "کاروبار",
@@ -525,22 +541,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852066/announcement-regarding-the-determination-of-petroleum-product-prices-notification-issued-2852066",
      "date": "2026-12-31T18:48:20+00:00"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "کراچی، سال نو کے موقع پر ہوائی فائرنگ میں پولیس افسر بھی ملوث نکلا",
-     "s": "پولیس افسر کے قبضے سے 30 بور پستول بھی برآمد کرلیا گیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852062/karachi-police-officer-found-to-be-involved-in-aerial-firing-on-new-years-eve-2852062",
-     "date": "2026-12-31T17:55:36+00:00"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "آئی ایم ایف کی ٹیکس وصولیوں کی شرط پوری نہ ہوسکی، 490 ارب کی کمی",
-     "s": "دوسری آخری قرض قسط کے لیے ایگزیکٹو بورڈ سے چھوٹ لینا ہوگی، منی بجٹ کا خدشہ",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852058/imf-condition-for-tax-collection-could-not-be-met-a-shortfall-of-490-billion-2852058",
-     "date": "2026-12-31T17:12:08+00:00"
     },
     {
      "cat": "سلامتی",
@@ -704,6 +704,14 @@
      "url": "https://www.independenturdu.com/node/189457",
      "date": "2027-01-01T03:30:49+00:00",
      "top": "terror"
+    },
+    {
+     "cat": "سائنس",
+     "t": "پنجاب حکومت کی آتش بازی اور تشہیری مہم کے خلاف لاہور ہائیکورٹ میں آئینی درخواست دائر",
+     "s": "سال 2027 کی پہلی آئینی درخواست جوڈیشل ایکٹوازم پینل کی جانب سے دائر کی گئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852077/constitutional-petition-filed-in-lahore-high-court-against-punjab-governments-fireworks-and-publicity-campaign-2852077",
+     "date": "2027-01-01T00:08:08+00:00"
     },
     {
      "cat": "سائنس",
