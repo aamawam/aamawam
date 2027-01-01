@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:50:39.938456+00:00",
+ "updated": "2027-01-01T16:47:59.701604+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/education/japan-job-experience-game-app-developer-seeks-growth-in-southeast-asia",
-     "date": "2027-01-01T15:50:00.550822+00:00"
+     "date": "2027-01-01T16:47:21.325810+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
-     "date": "2027-01-01T15:50:00.550270+00:00"
+     "date": "2027-01-01T16:47:21.325234+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events",
-     "date": "2027-01-01T15:50:00.549679+00:00"
+     "date": "2027-01-01T16:47:21.324615+00:00"
     },
     {
      "cat": "World",
@@ -33,90 +33,114 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs",
-     "date": "2027-01-01T15:50:00.549084+00:00"
+     "date": "2027-01-01T16:47:21.324016+00:00"
     },
     {
      "cat": "World",
-     "t": "UN peacekeeping force in southern Lebanon begins troop drawdown, withdrawal",
-     "s": "Process to be completed by end of 2027, says UN peacekeeping force UNIFIL",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/un-peacekeeping-force-in-southern-lebanon-begins-troop-drawdown-withdrawal-/4178175",
-     "date": "2027-01-01T15:47:41+00:00"
+     "t": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+     "s": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "date": "2027-01-01T16:45:03+00:00"
     },
     {
      "cat": "World",
-     "t": "Israeli attacks kill 14 Palestinians in Gaza, medics and witnesses say",
-     "s": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "t": "Powerful storm threatens second tornado near Los Angeles",
+     "s": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
      "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T15:39:51+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T16:37:30+00:00"
     },
     {
      "cat": "World",
-     "t": "Uber driver scammed 90-year-old woman out of $25K for a short ride to her hair salon, police say",
-     "s": "Daniel Cantu was arrested on a charge of exploitation of an elderly person or disabled adult, a second-degree felony",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/crime/uber-driver-scammed-woman-ride-hair-salon-b3111081.html",
-     "date": "2027-01-01T15:39:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Chris Hemsworth shares powerful new year message with fans",
-     "s": "Chris Hemsworth shares powerful new year message with fans Chris Hemsworth wants people to enter 2027 with a little less self-criticism and a lot more appreciation for who they already are. The Avengers: Doomsday star shared a refreshing message on Instagram on December 31,...",
+     "t": "Is the Rose Parade postponed? Here's latest update",
+     "s": "Is the Rose Parade postponed? Here’s latest update The 138th annual Rose Parade has been postponed for the first time in its history due to a powerful atmospheric river storm battering Southern California. The update has been confirmed by the organizers. The parade...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697331-chris-hemsworth-shares-powerful-new-year-message-with-fans",
-     "date": "2027-01-01T15:39:31+00:00"
+     "url": "https://www.geo.tv/latest/697339-is-the-rose-parade-postponed-heres-latest-update",
+     "date": "2027-01-01T16:35:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-     "s": "U.S. intel agencies have briefed Congress on Cuba’s drone program but didn't assess an imminent threat before President Donald Trump's strike",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-cuba-congress-intel-washington-b3111106.html",
-     "date": "2027-01-01T15:39:19+00:00"
+     "t": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+     "s": "Cuba said on Friday that drones manufactured at a military-industrial complex struck by US bombs were intended strictly for defensive purposes.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+     "date": "2027-01-01T16:33:22+00:00"
     },
     {
      "cat": "World",
-     "t": "Israeli strikes kill at least 18 in Gaza, highest daily toll under Eisenkot",
-     "s": "Palestinians inspect the site of an Israeli strike targeting a vehicle, according to the Civil Defence, in Nuseirat, in the central Gaza Strip, January 1, 2027. — Reuters Eisenkot signals further military action in Gaza, Lebanon.Over 1,800 killed since ceasefire took effect in October...",
+     "t": "King in tears as he admits 'distance' from loved ones cannot be tolerated",
+     "s": "King in tears as he admits 'distance' from loved ones cannot be tolerated King Frederik opened up about losing of loved ones as he delivered emotional speech, mentioning his father-in-law's passing for the first time during New Year's Eve address from the Amalienborg Palace in...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697326-israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot",
-     "date": "2027-01-01T15:38:00+00:00"
+     "url": "https://www.geo.tv/latest/697332-king-in-tears-as-he-admits-distance-from-loved-ones-cannot-be-tolerated",
+     "date": "2027-01-01T16:31:00+00:00"
     },
     {
      "cat": "World",
-     "t": "A solar storm could bring dazzling northern lights to this US state",
-     "s": "The storm is tied to a burst of energy from the sun’s coronal hole",
+     "t": "Chinese astronauts ring in 2027 from orbit",
+     "s": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
+     "date": "2027-01-01T16:30:47+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba says drones built at military site bombed by US were strictly for defence",
+     "s": "Cuba said on Friday that ​drones manufactured at a military-industrial complex struck by US ‌bombs were intended strictly for defensive purposes, as officials confirmed that at least one of the buildings destroyed in the attack had ​housed a drone manufacturing facility. US President Donald Trump said ​ the strikes were meant to eliminate Cuba’s “offensive drone ⁠and missile programme” and that the site was building and ​testing attack drones. Cuban authorities led journalists through bombed-out military buildings ​near Havana’s port, giving international media their first look at the targets of US strikes days…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055239/cuba-says-drones-built-at-military-site-bombed-by-us-were-strictly-for-defence",
+     "date": "2027-01-01T16:29:12+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Nick Jonas looks back at 2026 with heartwarming photo dump",
+     "s": "Nick Jonas looks back at 2026 with heartwarming photo dump Nick Jonas is closing out 2026 with plenty of reasons to smile — and his latest Instagram post makes it clear that family was right at the heart of it. The singer shared a year-end photo dump on December 31, giving...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697338-nick-jonas-looks-back-at-2026-with-heartwarming-photo-dump",
+     "date": "2027-01-01T16:28:27+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "California man gets caught in tornado after losing home in Eaton Fire",
+     "s": "Neil Smith was inside his trailer when a twister with 75 mph (120 kph) winds tore through Altadena",
      "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/northern-lights-solar-storm-nasa-us-states-b3111069.html",
-     "date": "2027-01-01T15:34:42+00:00"
+     "url": "https://www.independent.co.uk/news/world/americas/altadena-tornado-neil-smith-california-weather-storm-b3111115.html",
+     "date": "2027-01-01T16:23:43+00:00"
     },
     {
      "cat": "World",
-     "t": "UN force says begins 'orderly' withdrawal from Lebanon",
-     "s": "BEIRUT, LEBANON: The United Nations Interim Force in Lebanon (UNIFIL) said on Friday that it has begun its phased withdrawal from the south of the country, which is set to be completed by the end of the year. Despite the end of their mission, the peacekeepers – deployed since 1978 to act as a buffer between Israel and Lebanon – have been authorised by the UN to continue certain operations until the end of 2027 to avoid an abrupt withdrawal that could lead to new security risks. “Following yesterday’s conclusion of UNIFIL’s mandate, today it began the process of safe and orderly drawdown and withdrawal, to be…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456358/un-force-says-begins-orderly-withdrawal-from-lebanon",
-     "date": "2027-01-01T15:28:01+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Turkmenistan sends humanitarian aid to Ukraine ahead of New Year celebrations",
-     "s": "Shipment includes generators, medicines, medical supplies, food and textile products to support war-affected children and families",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/eurasia/turkmenistan-sends-humanitarian-aid-to-ukraine-ahead-of-new-year-celebrations/4178164",
-     "date": "2027-01-01T15:27:55+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump celebrates New Year at Mar-a-Lago by complaining Iran military official stole his war term",
-     "s": "‘They copied my term,’ Trump complained about an idiom that dates back to the late 1700s",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-new-year-mar-a-lago-iran-b3111075.html",
-     "date": "2027-01-01T15:27:11+00:00"
+     "t": "Anthropic apologizes for sending user data to fraud detection vendor for 2.5 years",
+     "s": "Anthropic apologizes for sending user data to fraud detection vendor for 2.5 years Anthropic is auditing its data collection practices and vendor relationships after admitting it “unintentionally” transmitted Claude users’ chat, project, and artifact titles to fraud-prevention...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697336-anthropic-apologizes-for-sending-user-data-to-fraud-detection-vendor-for-25-years",
+     "date": "2027-01-01T16:23:00+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "گریز کے ایک اور گاؤں میں برفانی تودہ گرنے کی تصدیق، ہلاکتوں کی تعداد 67 ہو گئی",
+     "s": "ہمالیہ کی اس دور افتادہ وادی میں امدادی کارکنوں کو انتہائی دشوار حالات کا سامنا ہے، جہاں سڑکیں بند ہیں، مواصلاتی رابطے ناقص ہیں اور شدید برف باری کے باعث ہیلی کاپٹروں کا اترنا ممکن نہیں ہو پا رہا۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c3j4457wn17lo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T16:21:52+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "چوہے کے کاٹنے سے مشہور سابق فٹبالر کی ٹانگ کاٹ دی گئی",
+     "s": "88 سالہ فٹبالر نے سوئیڈن کی جانب سے 12 بین الاقوامی میچز کھیلے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852181/star-forced-to-have-goal-scoring-leg-amputated-2852181",
+     "date": "2027-01-01T10:54:42+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "معروف کامیڈین نے اسٹول کا وار کرکے ساتھی اداکار کا بازو توڑ ڈالا، ویڈیو وائرل",
+     "s": "حادثہ نیٹ فلکس کے نئے کامیڈی شو کی ریکارڈنگ کے دوران پیش آیا جب نسل پرستانہ جملوں پر کامیڈین جذباتی ہوگئے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852179/famous-comedian-breaks-fellow-actor-arm-by-hitting-him-with-a-stool-video-goes-viral-2852179",
+     "date": "2027-01-01T10:30:22+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "بونیر میں گاڑی پر فائرنگ سے چار افراد جاں بحق",
@@ -132,22 +156,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852177/romantic-photo-of-salman-khan-with-his-girlfriend-goes-viral-on-new-year-2852177",
      "date": "2027-01-01T10:22:12+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "نوشہرہ: کچرے میں ملنے والا گولہ صفائی کے دوران پھٹںے سے کباڑیہ جاں بحق",
-     "s": "کباڑیے کو انفٹرل رینج ایریا میں ایک گولہ ملا جس وہ کباڑ سمجھ کر لے گیا، صفائی کے دوران اسے زمین پر مارا تو وہ پھٹ گیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852176/local-scrap-dealer-killed-in-nowshera-following-explosion-of-a-suspicious-shell-2852176",
-     "date": "2027-01-01T10:20:33+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "چین: ’کیمل فلو‘ کا چوتھا کیس سامنے آگیا",
-     "s": "صحت کے حکام نے وائرس کے ممکنہ پھیلاؤ اور اس کے اصل منبع کی تلاش تیز کردی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852175/coronavirus-camel-flu-2852175",
-     "date": "2027-01-01T10:13:32+00:00"
     },
     {
      "cat": "عالمی",
@@ -183,14 +191,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "انڈیا کے زیرِ انتظام کشمیر میں برفانی تودہ گرنے سے تباہی: 30 لاشیں نکال لی گئیں، مزید ہلاکتوں کا خدشہ",
-     "s": "ہمالیہ کی اس دور افتادہ وادی میں امدادی کارکنوں کو انتہائی دشوار حالات کا سامنا ہے، جہاں سڑکیں بند ہیں، مواصلاتی رابطے ناقص ہیں اور شدید برف باری کے باعث ہیلی کاپٹروں کا اترنا ممکن نہیں ہو پا رہا۔ جموں و کشمیر کے محکمہ اطلاعات نے بی بی سی کو بتایا کہ ضلع بانڈی پورہ اور قریبی دیہات سے کچھ امدادی ٹیمیں زندہ بچ جانے والے افراد تک پہنچ گئی ہیں۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/c3j4457wn17lo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T02:37:29+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "ہبت اللہ اخوندزادہ کا ’امیر المومنین‘ سے ’شیخ الاسلام‘ تک کا سفر اور شیعہ علما سے بھی ’وفاداری کا عہد‘",
      "s": "افغانستان میں طالبان نے اپنے سربراہ ہبت اللہ اخوندزادہ کو ’شیخ الاسلام‘ کا نیا مذہبی لقب دیے جانے کے بعد ملک کے مختلف صوبوں میں گذشتہ ڈیڑھ ماہ کے دوران اجتماعات منعقد کیے ہیں، جن میں مذہبی علما، قبائلی عمائدین اور عام شہریوں سے اس لقب کی حمایت اور اخوندزادہ سے وفاداری کے عہد کی تجدید کرنے پر زور دیا گیا ہے۔",
      "src": "بی بی سی اردو",
@@ -201,6 +201,15 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Politics",
+     "t": "GB govt, AKF join hands to support disaster-hit communities in Astore",
+     "s": "A helicopter provided by the Aga Khan Foundation lands in snow-covered Astore to facilitate relief operations for disaster-affected communities. — Reporter Gilgit-Baltistan Chief Minister Advocate Amjad Hussain Azar, accompanied by Home Secretary Faisal Ahsan Peerzada and other...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697333-gb-govt-akf-join-hands-to-support-disaster-hit-communities-in-astore",
+     "date": "2027-01-01T16:13:00+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Pakistan",
      "t": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
@@ -287,19 +296,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "PM orders regular security audits to protect Pakistan's critical digital infrastructure",
-     "s": "Shehbaz says he will personally review cybersecurity measures twice a month amid emerging threats",
+     "t": "PM Shehbaz orders protection of citizens' personal data, critical digital infrastructure",
+     "s": "Premier says he will personally review cybersecurity measures twice a month amid emerging threats",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648446/pm-orders-regular-security-audits-to-protect-pakistans-critical-digital-infrastructure",
      "date": "2027-01-01T07:31:44+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan rejects India's criticism of Afghanistan strikes, questions silence on Reko Diq attack",
-     "s": "FO questions India's silence on Reko Diq attack that killed Pakistani and foreign nationals",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648445/pakistan-rejects-indias-criticism-of-afghanistan-strikes-questions-silence-on-reko-diq-attack",
-     "date": "2027-01-01T06:58:12+00:00"
     },
     {
      "cat": "Pakistan",
@@ -311,6 +312,14 @@
     }
    ],
    "ur": [
+    {
+     "cat": "پاکستان",
+     "t": "انڈیا کا پاکستان سے ملحقہ سرحد پر زیرِ زمین پناہ گاہیں بنانے کا 3500 کروڑ روپے کا منصوبہ کیا ہے؟",
+     "s": "انڈیا نے پاکستان سے ملحقہ سرحد پر زیرِ زمین فوجی پناہ گاہوں کے لیے 3500 کروڑ روپے کی منظوری دی ہے۔ انڈین وزارتِ دفاع کی سالانہ رپورٹ میں اضافی فوجی تعیناتی، گولہ بارود کی زیرِ زمین تنصیبات، جدید ہتھیاروں کی خریداری اور میزائل تجربات کا ذکر ہے۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/c65yyq9jxe9qo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-01T15:55:26+00:00"
+    },
     {
      "cat": "سلامتی",
      "t": "سائبر خطرات: وزیراعظم کی قومی ڈیجیٹل اثاثوں کے تحفظ کی ہدایت",
@@ -388,19 +397,19 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/ckzdd3v25jn1o?at_medium=RSS&at_campaign=rss",
      "date": "2026-12-31T04:49:59+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "سرگودھا: پانچ سالہ اکلوتے بیٹے کے قتل اور نازک اعضا زخمی کرنے کے الزام میں ماں گرفتار، ’ملزمہ کو ڈارک ویب گیم پر ہدایات مل رہی تھیں‘",
-     "s": "پولیس کا دعویٰ ہے کہ خاتون کو ڈارک ویب گیم پر ہدایات ملتی تھیں اور انھوں نے مبینہ طور پر اپنے پانچ سالہ اکلوتے بیٹے کے ساتھ جو کچھ کیا، اسے لائیو نشر بھی کیا اور اپلوڈ بھی۔۔۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/c5djjl3ex3r8o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T04:06:41+00:00"
     }
    ]
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+     "s": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday. The plan comes as attacks by Yemen’s Houthis put further pressure on the world’s top oil exporter’s economy, increasing security concerns. The financing is intended to cover a projected budget deficit of around 191 billion riyals and principal repayments on debt maturing in 2027 of about 62 billion riyals, the agency said. The kingdom’s original borrowing plan for 2026 projected financing needs of around 217 billion riyals. Saudi…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456361/saudi-arabia-approves-67-billion-borrowing-plan-for-2027-as-economy-comes-under-pressure",
+     "date": "2027-01-01T16:10:09+00:00"
+    },
     {
      "cat": "Business",
      "t": "US chip curbs on China set to become law, risking renewed trade tensions",
@@ -443,14 +452,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456351/india-cuts-windfall-tax-on-diesel-exports-to-zero",
      "date": "2027-01-01T12:05:25+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "India's forex reserves rise to $702.43 billion as of December 25",
-     "s": "BENGALURU: India’s foreign exchange reserves rose to $702.43 billion as of December 25, compared with $700.87 billion a week earlier, the Reserve Bank of India said on Friday. Changes in foreign currency assets, expressed in dollar terms, include the effect of appreciation or depreciation of other currencies held in its reserves. Foreign exchange reserves include India’s Reserve Tranche position in the International Monetary Fund. India RBI receives $166.88 billion under concessional forex swap schemes Foreign exchange reserves (in million US dollars) Dec 25, 2026 Dec 18, 2026 Foreign currency assets 588,250…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456350/indias-forex-reserves-rise-to-70243-billion-as-of-december-25",
-     "date": "2027-01-01T12:02:01+00:00"
     },
     {
      "cat": "Business",
@@ -513,6 +514,14 @@
     },
     {
      "cat": "کاروبار",
+     "t": "پیٹرول کی قیمت کا یومیہ تعین؛ وزیراعظم نے جائزہ کمیٹی تشکیل دےدی",
+     "s": "کمیٹی دو روز میں سفارشات پیش کرے گی، موجودہ طریقہ کار میں 7 جنوری تک توسیع، پمپ مالکان نے قیمتوں کا یومیہ طریقہ کار ختم کرنے کا مطالبہ کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852183/daily-determination-of-petrol-prices-prime-minister-forms-review-committee-2852183",
+     "date": "2027-01-01T11:12:10+00:00"
+    },
+    {
+     "cat": "کاروبار",
      "t": "مہنگائی میں مسلسل اضافہ، دسمبر میں سالانہ شرح بڑھ کر 10 فیصد تک پہنچ گئی",
      "s": "یہ شرح نومبر میں 9.7 فیصد تھی جب کہ دسمبر 2025ء میں یہ شرح 5.61 فیصد ریکارڈ کی گئی تھی",
      "src": "ایکسپریس اردو",
@@ -526,14 +535,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852166/pump-owners-write-to-the-prime-minister-demanding-the-abolition-of-the-daily-petrol-pricing-system-2852166",
      "date": "2027-01-01T08:07:59+00:00"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "ڈیجیٹل لین دین میں تعطل پر ون لنک کا ردعمل، ادائیگی کا نظام محفوظ اور مکمل فعال قرار",
-     "s": "بعض بینکوں اور فن ٹیکس نے اپنے طور پر عارضی پابندیاں لگائی ہیں جس کا مقصد سخت سیکیورٹی یا سسٹم اَپ گریڈیشن تھا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852157/1link-responds-to-digital-payment-disruptions-says-payment-system-is-secure-and-fully-operational-2852157",
-     "date": "2027-01-01T06:59:25+00:00"
     },
     {
      "cat": "کاروبار",
@@ -564,6 +565,14 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "s": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+     "date": "2027-01-01T16:21:15+00:00"
+    },
     {
      "cat": "Science",
      "t": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
@@ -635,14 +644,6 @@
      "src": "BBC Science",
      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T12:47:33+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "IT minister seeks urgent action against AI-enabled cybersecurity threats",
-     "s": "Federal Minister for Information Technology and Telecommunication Shaza Fatima Khawaja speaks during a session in Abu Dhabi. — PIDShaza Fatima chairs second meeting of PM-formed task force.Public and expert consultation platform to be established.National Cyber Security Policy 2021 review...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697310-minister-seeks-urgent-action-against-ai-enabled-cybersecurity-threats",
-     "date": "2027-01-01T12:16:00+00:00"
     },
     {
      "cat": "Science",
@@ -737,14 +738,6 @@
      "url": "https://www.bbc.com/urdu/articles/cmx2206e5777o?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T03:38:56+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "سائنس",
-     "t": "دوست، رشتہ دار اور شریکِ حیات: آپ کے انتہائی قریبی لوگ بھی آپ کو جلد بوڑھا کر سکتے ہیں، تحقیق",
-     "s": "کیا آپ کی زندگی میں بھی کوئی ایسا شخص ہے جس سے آپ محبت تو کرتے ہیں، لیکن اُس کی باتیں اور رویہ اکثر آپ کو پریشان بھی کر دیتا ہے۔ ایک نئی تحقیق میں محبت اور تکلیف پر مبنی ایسے رشتے اور ہماری جسمانی عمر کے درمیان ایک حیران کن تعلق سامنے آیا ہے۔ تو ایسے رشتوں سے نمٹنے کا بہتر طریقہ کیا ہے؟",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cq8ee76r2x5go?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T09:19:49+00:00"
     }
    ]
   },
