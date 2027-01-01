@@ -1,6 +1,169 @@
 {
- "updated": "2027-01-01T13:58:00.517584+00:00",
+ "updated": "2027-01-01T14:52:27.918619+00:00",
  "items": [
+  {
+   "cat": "Pakistan",
+   "t": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
+   "s": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”. The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL), triggering a strong reaction in India and threats of sanctions from the Board of Control for Cricket in India (BCCI). Addressing his weekly press briefing, FO spokesperson Sajjad Haider Khan said that professional crickets were free to choose where they play and regretted that India…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "date": "2027-01-01T14:41:42+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
+   "s": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+   "date": "2027-01-01T14:39:32+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israel’s killing of Gaza paramedic, 6 relatives shows genocide continues: Barghouti",
+   "s": "Palestinian National Initiative leader says Israel has violated ceasefire more than 8,000 times, calls for sanctions and international protection",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israel-s-killing-of-gaza-paramedic-6-relatives-shows-genocide-continues-barghouti/4178123",
+   "date": "2027-01-01T14:39:17+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "US chip curbs on China set to become law, risking renewed trade tensions",
+   "s": "Sweeping new restrictions on Chinese access to sensitive American computer chip technology are likely to become law if President Donald Trump sticks to a pledge not to veto the measure, risking renewed trade tensions between the world’s two biggest economies. Trump has criticized the legislation, which would strengthen US export controls on advanced chips and chipmaking equipment, but he said he will allow it to come into force without his approval. Congress unanimously passed the bill in December. If Trump does not veto the bill, it will become law on Friday without his signature. The restrictions gained broad…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456357/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions",
+   "date": "2027-01-01T14:38:58+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+   "s": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+   "date": "2027-01-01T14:35:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Buckingham Palace reacts to 'discrimination' accusation",
+   "s": "Buckingham Palace reacts to 'discrimination' accusation The royal family has always tried to maintain discipline and treat people around them equally, never indulging in any controversy that could bring a bad name to the Firm. However, some Palace decisions still make...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697323-buckingham-palace-reacts-to-discrimination-accusation",
+   "date": "2027-01-01T14:35:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Just how dangerous is the theft of Google’s most advanced AI models?",
+   "s": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises thorny questions over the scale of the theft and its potential security consequences.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+   "date": "2027-01-01T14:33:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Yemeni army says 593 Houthis 'neutralized' in 2,101 military operations",
+   "s": "Army reports destruction or damage of 72 Houthi vehicles and pieces of military equipment, accuses group of attacks on civilian areas",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/yemeni-army-says-593-houthis-neutralized-in-2-101-military-operations/4178118",
+   "date": "2027-01-01T14:32:36+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israelis fear internal violence more than war with Iran: Poll",
+   "s": "Survey shows 70% worry about violence between supporters and opponents of Eisenkot government, while 52% fear war with Iran in near future",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israelis-fear-internal-violence-more-than-war-with-iran-poll/4178116",
+   "date": "2027-01-01T14:30:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israeli strike kills 7 members of Gaza family, leaves 14-year-old boy without immediate family",
+   "s": "Omar loses his parents, 2 brothers, grandfather and 2 uncles in attack on family home in Gaza City",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israeli-strike-kills-7-members-of-gaza-family-leaves-14-year-old-boy-without-immediate-family/4178115",
+   "date": "2027-01-01T14:29:08+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Four people, 60 days: Could this new AI model challenge the tech giants?",
+   "s": "A US start-up has developed a new artificial intelligence model in around two months. Could its approach make advanced AI development cheaper and reduce dependence on the world's largest technology companies?",
+   "src": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/four-people-60-days-could-this-new-ai-model-challenge-the-tech-giants",
+   "date": "2027-01-01T14:27:43+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "s": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday. In a post on the company’s X account, Patil said Anthropic had found mistakes while reviewing its user privacy practices and anti-fraud systems, without specifying their nature. In a separate notice from December 31, the Claude maker said it had inadvertently shared chat, project and artifact titles from its Claude AI service with Sift, a third-party fraud prevention vendor, along with mobile location data in limited…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456355/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
+   "date": "2027-01-01T14:15:51+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Disney rings in the new year with full trailer for Ahsoka S2",
+   "s": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+   "src": "Ars Technica",
+   "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+   "date": "2027-01-01T14:11:07+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
+   "s": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP). As a result, the electoral watchdog issued a final warning that their membership would be suspended on Jan 16 if they did not comply by Jan 15. According to a list issued by the ECP, the defaulters include 24 senators, 100 members of the National Assembly, 192 members of the Punjab Assembly, 50 members of the Sindh Assembly, 52 members of the Khyber Pakhtunkhwa…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
+   "date": "2027-01-01T14:02:26+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "پاکستان فوج کا افغانستان میں عسکریت پسندوں پر حملے جاری رکھنے کا اعلان",
+   "s": "پاکستان فوج کے ترجمان لیفٹیننٹ جنرل احمد شریف چوہدری نے افغانستان میں عسکریت پسندوں کے ٹھکانوں کے خلاف سرحد پار حملے جاری رکھنے کا عزم ظاہر کرتے ہوئے کہا کہ عالمی قوانین کے تحت پاکستان کو اپنے دفاع کا حق حاصل ہے۔ 2021 میں طالبان کے کابل میں اقتدار میں آنے کے بعد سے پاکستان اور افغانستان کے تعلقات میں کشیدگی بڑھ گئی ہے۔ اسلام آباد کا الزام ہے کہ افغان حکام پاکستان کی سرزمین پر حملوں میں ملوث عسکریت پسندوں کو پناہ دیتے ہیں۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں کابل ان الزامات کی تردید کرتا رہا ہے جبکہ علاقائی ممالک کی کوششوں سے ہونے والی سفارتی بات چیت بھی اس تنازعے کو حل کرنے میں ناکام رہی ہے۔ امریکی…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189472",
+   "date": "2027-01-01T13:57:43+00:00",
+   "top": "terror",
+   "sec": "science",
+   "lang": "ur"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM Shehbaz orders stronger cybersecurity measures to protect critical digital infrastructure",
+   "s": "Prime Minister Shehbaz Sharif chairs a meeting on cybersecurity in Lahore on January 1, 2027. — Screengrab X/PMOMinistries asked to submit cybersecurity measures reports.Provincial govts to be included in national cybersecurity initiativesCybersecurity capabilities be upgraded in...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697325-pm-shehbaz-orders-stronger-cybersecurity-measures-to-protect-critical-digital-infrastructure",
+   "date": "2027-01-01T13:57:00+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Prince William, Princess Kate give King Charles final answer on Harry",
@@ -698,6 +861,16 @@
   },
   {
    "cat": "عالمی",
+   "t": "چیف آف اتمان خیل وزیر ملک عبداللہ نامعلوم افراد کی فائرنگ سے جاں بحق",
+   "s": "ملک عبداللہ اپنے ساتھی کے ہمراہ ایک جنازے میں شرکت کے بعد گھر واپس جا رہے تھے کہ راستے میں نامعلوم افراد نے ان کی گاڑی پر فائرنگ کر دی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852172/chief-of-the-utman-khel-wazir-malik-abdullah-killed-by-gunfire-from-unknown-individuals-2852172",
+   "date": "2027-01-01T09:43:14+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
    "t": "کیا آپ کی خوراک آپ کا موڈ بدل سکتی ہے؟ آنتوں اور دماغ کے حیرت انگیز تعلق کی کہانی",
    "s": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
    "src": "بی بی سی اردو",
@@ -857,6 +1030,27 @@
    "top": "prices",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "سیاست",
+   "t": "خیبرپختونخوا میں گورنر راج پر پی پی کارکنان کے تحفظات، بلاول کی تشکیل کردہ کمیٹی نے کام شروع کردیا",
+   "s": "تینوں اراکین چھ جنوری کو پشارو کا دورہ کر کے کارکنان کی رائے لیں گے اور تحفظات پر کو سنیں گے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852170/ppp-workers-express-concerns-regarding-governors-rule-in-khyber-pakhtunkhwa-committee-formed-by-bilawal-begins-its-work-2852170",
+   "date": "2027-01-01T09:12:00+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "مہنگائی میں مسلسل اضافہ، دسمبر میں سالانہ شرح بڑھ کر 10 فیصد تک پہنچ گئی",
+   "s": "یہ شرح نومبر میں 9.7 فیصد تھی جب کہ دسمبر 2025ء میں یہ شرح 5.61 فیصد ریکارڈ کی گئی تھی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852169/continuous-rise-in-inflation-annual-rate-reached-10-percent-in-december-2852169",
+   "date": "2027-01-01T08:57:42+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "عالمی",
@@ -1171,6 +1365,16 @@
    "date": "2027-01-01T07:02:06+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "پاکستان کا چین پر مالیاتی انحصار میں تبدیلی کا تاثر بے بنیاد ہے، وزارت خزانہ",
+   "s": "ایک تجارتی مالیاتی فیصلے کو پاک چین تعلقات میں تبدیلی سے جوڑنا حقائق کے منافی ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852158/the-impression-of-a-shift-in-pakistans-financial-reliance-on-china-is-baseless-says-the-ministry-of-finance-2852158",
+   "date": "2027-01-01T07:02:02+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "World",
