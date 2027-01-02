@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:35:36.905339+00:00",
+ "updated": "2027-01-02T12:48:19.962628+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-     "date": "2027-01-02T11:35:00.293818+00:00"
+     "date": "2027-01-02T12:47:43.044712+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-     "date": "2027-01-02T11:35:00.293162+00:00"
+     "date": "2027-01-02T12:47:43.044065+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
-     "date": "2027-01-02T11:35:00.292667+00:00"
+     "date": "2027-01-02T12:47:43.043573+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
-     "date": "2027-01-02T11:35:00.292155+00:00"
+     "date": "2027-01-02T12:47:43.043103+00:00"
     },
     {
      "cat": "World",
@@ -41,47 +41,39 @@
      "s": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-02T11:33:44+00:00"
+     "date": "2027-01-02T12:47:14+00:00"
     },
     {
      "cat": "World",
-     "t": "Britons give surprising verdict on Prince Harry's return to royal duties",
-     "s": "Britons give surprising verdict on Prince Harry’s return to royal duties Prince Harry, who quit his senior royal position in 2020 with his wife Meghan Markle, has return to Britain with a mission to focus on his charitable work. The Duke of Sussex has been dedicated to working on...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697416-britons-give-surprising-verdict-on-prince-harrys-return-to-royal-duties",
-     "date": "2027-01-02T11:29:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump is setting fire to the Middle East with the sweaty delight of an arsonist",
-     "s": "Trump is a lame duck president from next week and he’s making sure that Congress is too busy trying to control his conflicts than impeach him Sam Kiley, World affairs editor, explains",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/trump-iran-war-israel-congress-senate-b3111280.html",
-     "date": "2027-01-02T11:27:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump strikes Iran: Three scenarios for what happens next",
-     "s": "Donald Trump’s latest strikes marked a major escalation in the conflict after months of stalemate",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/trump-iran-strikes-regime-change-war-b3111276.html",
-     "date": "2027-01-02T11:25:57+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Mavericks reserves power 114-104 win over Rockets as Dallas win streak hits six",
-     "s": "Mavericks reserves power 114-104 win over Rockets as Dallas win streak hits six Santi Aldama came off the bench for 23 points as Dallas beat Houston 114-104 on Friday night despite missing its entire usual starting lineup. Amrcus Sasser chipped in with 20 points as a reserve and...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697412-mavericks-reserves-power-114-104-win-over-rockets-as-win-streak-hits-six",
-     "date": "2027-01-02T11:24:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Air travel chaos spreads in Middle East after renewed US-Iran hostilities",
-     "s": "Air travel across the Middle East was thrown into fresh turmoil on Saturday as renewed US-Israeli strikes on Iran triggered flight cancellations and airspace closures, dealing another blow to airlines still recovering from months of disruption. The US and Israel launched the airstrikes on Iran on Friday, marking a major resumption of military hostilities in the 10-month war after months of deadlocked talks over Iran’s nuclear program and the Strait of Hormuz, and sparking a wave of Iranian air attacks across the region. Skies over Iran, Iraq, Israel, Jordan, Lebanon and Syria were empty, maps by flight-tracking…",
+     "t": "US, Israel strike Iran in major escalation of 10-month-old war",
+     "s": "WASHINGTON/JERUSALEM: The US and Israel launched airstrikes across Iran, including attacks on its supreme leader and the use of Washington’s biggest non-nuclear bomb, sparking a wave of Iranian air attacks across the region in a major escalation of the 10-month-old war. The renewed strikes, which Israel’s prime minister said could be “prolonged,” follow months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear program. The attacks hit some 30 cities in various provinces across the country the Tehran-based news website Didban Iran reported. In response, Iran targeted 30 strategic US and Israeli…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456468/air-travel-chaos-spreads-in-middle-east-after-renewed-us-iran-hostilities",
-     "date": "2027-01-02T11:23:59+00:00"
+     "url": "https://www.brecorder.com/news/40456455/us-israel-strike-iran-in-major-escalation-of-10-month-old-war",
+     "date": "2027-01-02T12:43:49+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "'Hugely exciting': Travis Head opens up on reported PSL offer",
+     "s": "Australia's Travis Head celebrates after reaching his century.— Reuters/File Australia's Travis Head has described a reported multi-million-dollar offer from a Pakistan Super League franchise as a \"hugely exciting\" opportunity, while stressing that international...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697417-hugely-exciting-travis-head-opens-up-on-reported-psl-offer",
+     "date": "2027-01-02T12:42:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Financial Times columnist Edward Luce on the global fallout from U.S. strike on Cuba",
+     "s": "NPR's Emily Feng talks to Edward Luce, a columnist at the Financial Times, about the global repercussions of the U.S. strike on Cuba.",
+     "src": "NPR World",
+     "url": "https://www.npr.org/2027/01/02/nx-s1-6097331/financial-times-columnist-edward-luce-on-the-global-fallout-from-u-s-strike-on-cuba",
+     "date": "2027-01-02T12:40:31+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Türkiye ready to support diplomatic process, Foreign Minister Fidan tells Iranian counterpart",
+     "s": "Turkish Foreign Minister Hakan Fidan, Iranian counterpart Abbas Araghchi discuss developments in phone call",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-ready-to-support-diplomatic-process-foreign-minister-fidan-tells-iranian-counterpart/4180023",
+     "date": "2027-01-02T12:38:31+00:00"
     },
     {
      "cat": "World",
@@ -89,41 +81,57 @@
      "s": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
      "src": "CNBC",
      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-     "date": "2027-01-02T11:23:56+00:00"
+     "date": "2027-01-02T12:38:25+00:00"
     },
     {
      "cat": "World",
-     "t": "World calls for restraint, de-escalation as US-Israeli strikes on Iran unleash fresh hostilities",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/world-calls-for-restraint-de-escalation-as-us-israeli-strikes-on-iran-unleash-fresh-hostilities",
-     "date": "2027-01-02T11:23:24+00:00"
+     "t": "Who is Mahhi Vij? A look at her career from 'Nach Baliye' to 'Big Boss 20'",
+     "s": "Who is Mahhi Vij? A look at her career from 'Nach Baliye' to 'Big Boss 20' Following the heartbreaking death of her father on January 1, 2027, television actress Mahhi Vij has been receiving an outpouring of support from fans and members of the entertainment industry. While the...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697422-who-is-mahhi-vij-a-look-at-her-career-from-nach-baliye-to-big-boss-20",
+     "date": "2027-01-02T12:38:00+00:00"
     },
     {
      "cat": "World",
-     "t": "US releases footage of 'mother of all bombs' strike on Iranian island",
-     "s": "US Central Command released footage of a GBU-43 bomb, known as the \"mother of all bombs\", being dropped on an Iranian island it said was used by the Revolutionary Guards.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/video/2027/01/02/us-releases-footage-of-mother-of-all-bombs-strike-on-iranian-island",
-     "date": "2027-01-02T11:22:35+00:00"
+     "t": "Iran says 97 killed, 389 injured in renewed US-Israeli attacks",
+     "s": "215 injured people remain hospitalized, youngest fatality was 18-month-old child, says Health Ministry spokesperson",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-97-killed-389-injured-in-renewed-us-israeli-attacks/4180019",
+     "date": "2027-01-02T12:36:42+00:00"
     },
     {
      "cat": "World",
-     "t": "European leaders call for 'maximum restraint' as US and Israel resume strikes on Iran",
-     "s": "Brussels warned of serious consequences for global energy security and European industry, while the UK revealed that London had urged Donald Trump to consider alternatives to military action. Major European airlines have suspended flights across the Middle East.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2027/01/02/european-leaders-call-for-maximum-restraint-as-us-and-israel-resume-strikes-on-iran",
-     "date": "2027-01-02T11:21:41+00:00"
+     "t": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+     "s": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389 injured, adding that the casualties included women and children.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+     "date": "2027-01-02T12:34:56+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
+     "s": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
+     "date": "2027-01-02T12:32:21+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "ایران پر امریکہ اور اسرائیل کے حملے: ٹرمپ کا ایران میں 159 مقامات کو نشانہ بنانے کا دعویٰ",
-     "s": "امریکی صدر ڈونلڈ ٹرمپ نے اپنے سوشل میڈیا پلیٹ فارم ٹروتھ سوشل پر ایک نقشہ جاری کیا ہے جس میں ایران کے مختلف علاقوں میں حملوں اور دھماکوں کے مقامات کی نشاندہی کی گئی ہے۔ یکم جنوری 2027 کی تاریخ والے اس نقشے میں ایران کے 27 صوبوں میں مجموعی طور پر 159 ایسے مقامات دکھائے گئے ہیں جہاں دھماکے ہوئے۔",
+     "t": "ایران پر امریکی اور اسرائیلی حملوں میں 97 افراد ہلاک، اسرائیلی فوج کا مجتبیٰ خامنہ ای کو مشہد میں نشانے بنانے کا دعویٰ",
+     "s": "اسرائیلی فوج نے ایران کے سپریم لیڈر کو مشہد میں نشانہ بنانے کا دعویٰ کیا ہے۔ ایران کی وزارتِ صحت کے مطابق ملک پر امریکہ اور اسرائیل کے تازہ فضائی حملوں میں اب تک 97 افراد ہلاک اور 389 زخمی ہوئے ہیں۔ اُدھر عراقی حکام کے مطابق جمعے اور سنیچر کی درمیانی شب سے ملک کے مختلف علاقوں میں ہونے والے حملوں میں کم از کم 28 افراد ہلاک اور 120 زخمی ہوئے ہیں۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T11:35:34.896590+00:00"
+     "date": "2027-01-02T12:48:17.857773+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "امریکی و اسرائیلی حملوں میں سعید جلیلی اور علی باقری کنی ہلاک: خامنہ ای کے یہ قریبی ساتھی کون تھے؟",
+     "s": "جمعے اور سنیچر کی درمیانی شب امریکہ اور اسرائیل نے ایران پر ایک بار پھر بڑے پیمانے پر حملے کیے ہیں، جن میں ایران کے سپریم لیڈر کے سینیئر مشیر سعید جلیلی اور ملک کے سابق عبوری وزیر خارجہ اور اعلیٰ جوہری مذاکرات کار علی باقری کنی ہلاک ہو گئے ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cm8xxg9y52xpo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T11:40:45+00:00"
     },
     {
      "cat": "عالمی",
@@ -143,11 +151,35 @@
     },
     {
      "cat": "عالمی",
-     "t": "پی آئی اے کی جانب سے متحدہ عرب امارات، دمام اور ریاض کے لیے پروازیں عارضی طور پر معطل",
-     "s": "ایئرپورٹ روانہ ہونے سے قبل پی آئی اے کال سینٹر 786-786-111 پر رابطہ کر کے اپنی پرواز کی تازہ ترین صورتحال معلوم کر لیں",
+     "t": "سپریم لیڈر مجتبیٰ خامنہ ای زندہ ہیں، ایرانی وزیر خارجہ",
+     "s": "حملہ اس وقت ہوا جب پانچ علاقائی وزرائے خارجہ امن مذاکرات کے لیے تہران کا دورہ کرنے کی تیاری کر رہے تھے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852295/pia-temporarily-suspends-flights-to-uae-dammam-and-riyadh-2852295",
-     "date": "2027-01-02T06:10:52+00:00"
+     "url": "https://www.express.pk/story/2852304/khamenei-alive-irans-araghchi-tells-regional-leaders-after-us-israeli-strikes-report-2852304",
+     "date": "2027-01-02T07:04:05+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "محسن نقوی پی ایس ایل میں مزید بڑے انٹرنیشنل اسٹارز لائیں گے، شعیب اختر",
+     "s": "مزید انتظار کریں آپ کو پہلے سے بڑے نام نظر آئیں گے، چیئرمین پاکستان کرکٹ بورڈ",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852302/mohsin-naqvi-will-bring-more-big-international-stars-to-the-psl-says-shoaib-akhtar-2852302",
+     "date": "2027-01-02T06:44:48+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "کنسرٹ میں بچی ماں سے بچھڑ گئی، علی ظفر نے اسٹیج پر بلا کر والدہ سے ملوا دیا",
+     "s": "سوشل میڈیا پر وائرل ہونے والی ویڈیو میں علی ظفر کو اسٹیج پر ایک روتی ہوئی ننھی بچی کے ساتھ دیکھا جا سکتا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852301/ali-zafar-brought-lost-girl-onto-the-stage-and-reunited-her-with-mother-2852301",
+     "date": "2027-01-02T06:32:16+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "دبئی، ریاض اور قطر میں ایرانی میزائل اور ڈرون حملوں کی اطلاعات",
+     "s": "امارات کے حکام کے مطابق فضائی دفاعی نظام نے ایرانی میزائل خطرے کا مقابلہ کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852300/iran-strikes-reported-in-dubai-riyadh-and-qatar-2852300",
+     "date": "2027-01-02T06:27:22+00:00"
     },
     {
      "cat": "عالمی",
@@ -156,38 +188,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189441",
      "date": "2027-01-02T06:00:53+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "امریکی فوج کی ایران کے جزیرے پر ’مدر آف آل بومبز‘ استعمال کرنے کی تصدیق: یہ غیر جوہری بم آخر کتنا تباہ کن ہے؟",
-     "s": "امریکہ اور اسرائیل نے سنیچر دو جنوری کی علی الصبح ایران پر فضائی حملے اور ڈرونز کے ذریعے نئی کارروائی کا آغاز کر دیا۔ امریکی فوج نے تصدیق کی ہے کہ اس نے ایران کے ایک جزیرے پر حملے میں ’مدر آف آل بومبز‘ کے نام سے مشہور انتہائی طاقتور غیر جوہری بم استعمال کیا ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/ckreyvgwxx0wo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T05:50:48+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "سری لنکا کا نیوزی لینڈ کیخلاف ٹی ٹوئنٹی سیریز کیلیے اسکواڈ کا اعلان، نئے کپتان کا تقرر",
-     "s": "سری لنکن سلیکٹرز کا مقصد نئے کھلاڑیوں کو آزمانے اور مختصر فارمیٹ میں متبادل کھلاڑیوں کی مضبوط ٹیم تیار کرنا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852291/pathirana-named-in-sri-lankas-t20i-squad-for-the-first-time-since-february-2026-2852291",
-     "date": "2027-01-02T05:34:16+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "قطر ایئرویز نے مشرقِ وسطیٰ کے 6 مقامات کے لیے پروازیں منسوخ کردیں",
-     "s": "متاثرہ مسافر 14 دن کے اندر بکنگ تبدیل یا غیر استعمال شدہ ٹکٹ کی رقم واپس لینے کی درخواست کرسکتے ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852288/qatar-airways-cancels-flights-to-six-middle-eastern-destinations-amid-regional-tensions-2852288",
-     "date": "2027-01-02T05:21:01+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ویرات کوہلی سے ملنے کی کوشش میں خاتون شائق نے پولیس اہلکار کو کاٹ لیا",
-     "s": "اس واقعے نے کھلاڑیوں کی نجی زندگی اور سیکیورٹی سے متعلق خدشات کو دوبارہ اجاگر کردیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852286/fan-allegedly-bites-police-officer-for-not-letting-her-near-virat-kohli-2852286",
-     "date": "2027-01-02T05:19:23+00:00"
     },
     {
      "cat": "پانی",
@@ -212,19 +212,27 @@
    "en": [
     {
      "cat": "Pakistan",
+     "t": "Pakistan condemns fresh escalation in Mideast, urges return to diplomacy",
+     "s": "US Navy destroyers launch Tomahawk Land Attack Missiles at an undisclosed location, as US launch new wave of strikes against Iran, January 1, 2027, in this screengrab from a handout video. — ReutersPakistan calls for immediate de-escalation and restraint.DPM Dar discusses regional...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697420-pakistan-condemns-fresh-middle-east-escalation-urges-return-to-diplomacy",
+     "date": "2027-01-02T12:17:00+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "As city takes to running, Karachi Marathon set for record turnout",
+     "s": "KARACHI: The AK Khan Park was a busy place as the cold January breeze swept across it on Friday evening. The park, situated by the sea, was coloured teal and black. Music played loudly on huge speakers installed at one of the many stalls set up for visitors. There were a good number of people present — much more than the venue hosted at the same time last year — queuing for their turns to collect their race bibs for the 2027 BYD Karachi Marathon. Some of them were seasoned runners, whose passion for the sport has taken them places and brought them fame and recognition. Others were like Hamza Khan, who will…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055309/as-city-takes-to-running-karachi-marathon-set-for-record-turnout",
+     "date": "2027-01-02T12:12:39+00:00"
+    },
+    {
+     "cat": "Pakistan",
      "t": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
      "s": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy. The Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf states and Israel. In a statement, the Foreign Office (FO) said, “Pakistan deeply regrets the renewed hostilities in the Middle East, which are a setback to diplomacy and peaceful settlement of disputes.” It condemned the attacks against Iran, noting that they…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
      "date": "2027-01-02T11:35:15+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan condemns fresh escalation in Middle East, urges all sides to resume diplomacy",
-     "s": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy. In a statement, the Foreign Office (FO) said, “Pakistan deeply regrets the renewed hostilities in the Middle East, which are a setback to diplomacy and peaceful settlement of disputes.” It condemned the attacks against Iran, noting that they “undermine ongoing diplomatic efforts for peace and stability in the region and will further exacerbate the situation in the region with far-reaching consequences”. At the same time, FO said Pakistan…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-urges-all-sides-to-resume-diplomacy",
-     "date": "2027-01-02T11:22:21+00:00"
     },
     {
      "cat": "Pakistan",
@@ -270,11 +278,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "2027’s first new vehicle: The JAECOO J6T REEV arrives in Pakistan",
-     "s": "NexGen Auto has officially launched the JAECOO J6T REEV in Pakistan. Bold in design and electric at heart, it is built for the driver who wants the freedom of an adventure SUV without giving up the smooth, silent feel of electric driving. The pricing has been revealed today: • JAECOO J6T REEV Premium: PKR 9,999,000 • JAECOO J6T REEV Premium Plus: PKR 11,249,000 The booking amount for both variants is PKR 2,000,000/- A Head-Turner Design The J6T REEV does not try to blend in. A boxy silhouette, muscular contours, squared-off windows and a commanding front fascia give it the presence of a true adventure machine.…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456451/2027s-first-new-vehicle-the-jaecoo-j6t-reev-arrives-in-pakistan",
-     "date": "2027-01-02T08:38:39+00:00"
+     "t": "Pakistan condemns renewed Middle East hostilities, urges restraint and diplomacy",
+     "s": "Dar urges 'immediate de-escalation' in calls with Saudi, Iranian FMs after US strikes",
+     "src": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2648564/dar-urges-immediate-de-escalation-in-calls-with-saudi-iranian-fms-after-us-strikes",
+     "date": "2027-01-02T05:16:20+00:00"
     },
     {
      "cat": "Pakistan",
@@ -296,6 +304,14 @@
    ],
    "ur": [
     {
+     "cat": "پاکستان",
+     "t": "دبئی: فضائی دفاع کے دوران ملبہ گرنے سے ایک موت، 12 زخمی",
+     "s": "متحدہ عرب امارات کے فضائی دفاعی نظام کی جانب سے فضائی خطرے کو روکنے کے بعد گرنے والے ملبے سے ایک انڈین شہری جان سے گیا جبکہ 12 افراد زخمی ہو گئے، جن میں پاکستانی شہری بھی شامل ہیں۔ دبئی میڈیا آفس کے مطابق یہ واقعہ ہفتے کو دبئی کے علاقے ند الشبا میں پیش آیا، جہاں فضائی خطرے کو روکنے کے بعد ملبہ ایک عمارت پر گرا۔ زخمی ہونے والوں میں انڈین، نیپالی اور پاکستانی شہری شامل ہیں۔ تاہم حکام نے یہ نہیں بتایا کہ زخمی پاکستانیوں کی تعداد کتنی ہے۔ دبئی میڈیا آفس نے اپنے بیان میں کہا کہ ’واقعے سے نمٹنے کے لیے اعلیٰ ترین حفاظتی معیار اپنائے گئے اور زخمیوں کو ضروری طبی امداد فراہم کی گئی۔‘ ہفتے کی صبح دبئی کے مختلف علاقوں میں…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189480",
+     "date": "2027-01-02T11:48:55+00:00"
+    },
+    {
      "cat": "سلامتی",
      "t": "مشرق وسطی کشیدگی: پی آئی اے کی یو اے ای، ریاض اور دمام کے لیے پروازیں معطل",
      "s": "پاکستان انٹرنیشنل ایئرلائنز (پی آئی اے) نے ہفتے کو اعلان کیا ہے کہ اس نے مشرق وسطیٰ میں فضائی حدود پر عائد پابندیوں کے باعث متحدہ عرب امارات (یو اے ای) اور سعودی عرب کے شہروں دمام اور ریاض کے لیے اپنی پروازیں عارضی طور پر معطل کر دی ہیں۔ امریکہ اور اسرائیل کے ایران پر مشترکہ فضائی حملوں کے بعد خطے میں بڑھتی کشیدگی کے باعث فضائی سفر متاثر ہو رہا ہے۔ پاکستان کی سابق قومی فضائی کمپنی پی آئی اے نے ایک پریس ریلیز میں بتایا کہ یو اے ای اور سعودی عرب کے مذکورہ شہروں کے لیے پروازوں کی معطلی اتوار کی رات 12 بجے تک برقرار رہے گی۔ انڈپینڈنٹ اردو کا واٹس ایپ گروپ یہاں جوائن کریں پی آئی اے نے اپنے بیان میں کہا ’مشرق وسطیٰ…",
@@ -311,6 +327,14 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189478",
      "date": "2027-01-02T10:00:41+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سندھ میں پیٹ کے کیڑوں کے خاتمے کی پانچویں سالانہ مہم کا آغاز",
+     "s": "کراچی ڈویژن کے 60 لاکھ بچوں اور نوعمر لڑکیوں کو مہم میں ہدف بنایا گیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852305/sindh-deworming-campaign-2027-2852305",
+     "date": "2027-01-02T07:07:33+00:00"
     },
     {
      "cat": "سلامتی",
@@ -332,28 +356,11 @@
     },
     {
      "cat": "پاکستان",
-     "t": "پیپلز پارٹی کے وفد کی اے این پی سندھ کے صدر شاہی سید سے اہم ملاقات",
-     "s": "ملاقات میں لوکل گورنمنٹ نظام کو مستحکم کرنے کے حوالے سے تبادلہ خیال کیا گیا",
+     "t": "لاہور: شادی کا جھانسہ دے کر مسلسل جنسی زیادتی، 21 سالہ لڑکی حاملہ ہوگئی",
+     "s": "21 سالہ لڑکی نے حبیب کو حاملہ کا بتایا اور شادی کرنے کے لئے کہا جس پر حبیب دھمکیاں دینے لگا",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852287/ppp-anp-meeting-on-local-bodies-system-2852287",
-     "date": "2027-01-02T05:20:24+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "پاکستان اور ایران کے وزرائے خارجہ کے درمیان ٹیلی فونک رابطہ، خطے کی تازہ صورتحال پر تبادلہ خیال",
-     "s": "ایران کل تہران میں پاکستان، سعودی عرب، ترکیہ، مصر اور قطر کے وزرائے خارجہ اجلاس کی میزبانی کرنے والا تھا، عباس عراقچی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852277/pakistan-iran-foreign-ministers-hold-telephone-conversation-discuss-latest-regional-situation-2852277",
-     "date": "2027-01-02T03:25:05+00:00"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "پاکستان، افغانستان کے تعلقات میں پانچ اہم موڑ",
-     "s": "افغانستان میں طالبان کے دوبارہ اقتدار میں آنے کے بعد سے افغانستان اور پاکستان کے تعلقات کئی نشیب و فراز سے گزرے ہیں۔ مجموعی طور پر سرحد پار دہشت گردی پر ناقابل حلِ اختلافات کی وجہ سے یہ تعلقات کشیدہ ہیں۔ پاکستان کے سکیورٹی خدشات کو دور کرنے کی بجائے، طالبان حکومت تحریک طالبان پاکستان (ٹی ٹی پی)، اتحاد المجاہدین پاکستان (آئی ایم پی) اور بلوچ لبریشن آرمی (بی ایل اے) جیسے گروہوں کو جنہیں اسلام آباد کالعدم قرار دیتا ہے، پناہ دیتی رہی ہے، نتیجتاً دوطرفہ تعلقات بتدریج بگڑتے چلے گئے ہیں اور اس حوالے سے سب سے بڑے دھچکے گذشتہ چند سالوں میں دیکھنے میں آئے ہیں۔ پہلا بڑا موڑ اگست 2021 میں طالبان کے اقتدار سنبھالنے کے فوراً…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189434",
-     "date": "2027-01-02T03:00:37+00:00",
-     "top": "terror"
+     "url": "https://www.express.pk/story/2852293/lahore-man-arrested-for-raping-a-21-year-old-woman-who-had-arrived-from-sargodha-2852293",
+     "date": "2027-01-02T05:50:05+00:00"
     },
     {
      "cat": "پاکستان",
@@ -393,6 +400,15 @@
   "business": {
    "en": [
     {
+     "cat": "Energy",
+     "t": "Govt decides to keep electricity tariff unchanged for next year",
+     "s": "IESCO staffers repair electricity wires on a pole to restore power in an affected area in Islamabad, on January 21, 2026. — APPPower Division submits application to Nepra.Protected consumers' rates to remain unchanged.Lifeline users to retain existing electricity rates.<p...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697421-govt-decides-to-keep-electricity-tariff-unchanged-for-next-year",
+     "date": "2027-01-02T12:24:00+00:00",
+     "top": "utility"
+    },
+    {
      "cat": "Business",
      "t": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
      "s": "WASHINGTON: Renewed US attacks on Iran intensified Democrats’ calls to limit President Donald Trump’s ability to carry out further military operations against Iran and Cuba without consulting Congress. Democrats, who take control of both houses of Congress from Trump’s Republicans on Sunday, argue his actions go far beyond those of past presidents. They hope to show the American public they are keeping their winning 2026 campaign promise to stop Trump’s “forever wars,” including in Iran, that have fueled inflation and stretched the US military. Representative Hakeem Jeffries, the New York Democrat expected to be…",
@@ -417,15 +433,6 @@
      "url": "https://www.brecorder.com/news/40456461/sbp-orders-banks-to-immediately-compensate-customers-for-cyberattack-losses",
      "date": "2027-01-02T10:37:28+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Prices",
-     "t": "Gold, silver prices remain unchanged in Pakistan",
-     "s": "Gold prices in Pakistan remained unchanged on Saturday in line with stability in the international market. In the local market, gold price per tola held steady at Rs380,136 during the day. Similarly, 10-gram gold was sold at Rs325,905 as it remained unchanged, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). On Friday, gold price per tola reached Rs380,136 after a gain of Rs1,600 during the day. The international rate of gold remained stable at $3,576 per ounce. Meanwhile, the price of silver also remained unchanged at Rs4,702 per tola.",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456453/gold-price-drops-by-rs2700-per-tola-in-pakistan",
-     "date": "2027-01-02T09:08:46+00:00",
-     "top": "prices"
     },
     {
      "cat": "Business",
@@ -496,15 +503,6 @@
      "top": "terror"
     },
     {
-     "cat": "سرمایہ کاری",
-     "t": "2026: پراپرٹی کا کاروبار زیادہ منافع بخش رہا، سونا اور سٹاک مارکیٹ پیچھے",
-     "s": "پاکستان کی بڑی سرمایہ کاری اور ہولڈنگ کمپنی عارف حبیب لمیٹڈ نے 2026 میں ملک میں کاروباری سرگرمیوں کے حوالے سے حال ہی میں ایک جامع رپورٹ جاری کی ہے، جس کے مطابق پراپرٹی کا کاروبار سب سے زیادہ منافع بخش رہا جبکہ سونا، چاندی اور شیئرز کی خریدوفروخت پیچھے رہ گئے۔ عارف حبیب لمیٹڈ کے شعبہ تحقیق (اے ایچ ایل ریسرچ) کی 24 دسمبر 2026 کو جاری ہونے والی رپورٹ ’کے ایس ای 100 بمقابلہ دیگر سرمایہ کاری کے شعبے: 2026 کا جائزہ اور 2027 کا منظرنامہ‘ کے مطابق گذشتہ برس رہائشی جائیداد نے 21.8 فیصد منافع دیا، جو سرمایہ کاری کے مختلف شعبوں میں سب سے زیادہ تھا۔ ماہرین کا کہنا ہے کہ عالمی کشیدگی، سرمایہ کاری کے رجحان اور مقامی پالیسیاں…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189475",
-     "date": "2027-01-02T06:45:22+00:00",
-     "top": "invest"
-    },
-    {
      "cat": "کاروبار",
      "t": "لیور پول چھوڑنے کے بعد محمد صلاح کی مارکیٹ ویلیو میں ریکارڈ کمی",
      "s": "لیورپول کے ساتھ نو سالہ کامیاب سفر ختم کرنے کے بعد مصری اسٹار نے ترکی کے کلب ٹرابزون اسپور سے دو سالہ معاہدہ کیا ہے",
@@ -519,14 +517,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852290/customs-tax-collection-2026-2027-2852290",
      "date": "2027-01-02T05:33:29+00:00"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "دسمبر 2026 میں سیمنٹ کی مجموعی فروخت میں 2.68 فیصد اضافہ، برآمدات 16.86 فیصد بڑھ گئیں",
-     "s": "رواں مالی سال کی پہلی ششماہی میں مقامی فروخت 5.65 فیصد بڑھی، برآمدات میں 4.86 فیصد کمی ریکارڈ",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852284/cement-sale-rise-in-december-2026-2852284",
-     "date": "2027-01-02T05:09:20+00:00"
     },
     {
      "cat": "کاروبار",
@@ -672,13 +662,13 @@
      "date": "2027-01-02T08:29:33+00:00"
     },
     {
-     "cat": "سلامتی",
-     "t": "امریکہ و اسرائیل کے حملے میں سعید جلیلی ہلاک: اسلام آباد مفاہمتی یادداشت کے خلاف ووٹ دینے والے سخت گیر ایرانی رہنما کون تھے؟",
-     "s": "ایران کے سرکاری خبر رساں اداروں نے امریکہ و اسرائیل کے حملوں میں سپریم نیشنل سکیورٹی کونسل میں مجتبیٰ خامنہ ای کے نمائندے سعید جلیلی کی ہلاکت کی تصدیق کی ہے۔ سعید جلیلی سپریم نیشنل سکیورٹی کونسل کے 13 ارکان میں واحد رکن تھے جنھوں نے ’اسلام آباد مفاہمتی یادداشت‘ کے خلاف ووٹ دیا تھا۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cm8xxg9y52xpo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T08:07:03+00:00",
-     "top": "terror"
+     "cat": "سرمایہ کاری",
+     "t": "2026: پراپرٹی کا کاروبار سونے، سٹاکس سے زیادہ منافع بخش رہا",
+     "s": "پاکستان کی بڑی سرمایہ کاری اور ہولڈنگ کمپنی عارف حبیب لمیٹڈ نے 2026 میں ملک میں کاروباری سرگرمیوں کے حوالے سے حال ہی میں ایک جامع رپورٹ جاری کی ہے، جس کے مطابق پراپرٹی کا کاروبار سب سے زیادہ منافع بخش رہا جبکہ سونا، چاندی اور شیئرز کی خریدوفروخت پیچھے رہ گئے۔ عارف حبیب لمیٹڈ کے شعبہ تحقیق (اے ایچ ایل ریسرچ) کی 24 دسمبر 2026 کو جاری ہونے والی رپورٹ ’کے ایس ای 100 بمقابلہ دیگر سرمایہ کاری کے شعبے: 2026 کا جائزہ اور 2027 کا منظرنامہ‘ کے مطابق گذشتہ برس رہائشی جائیداد نے 21.8 فیصد منافع دیا، جو سرمایہ کاری کے مختلف شعبوں میں سب سے زیادہ تھا۔ ماہرین کا کہنا ہے کہ عالمی کشیدگی، سرمایہ کاری کے رجحان اور مقامی پالیسیاں…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189475",
+     "date": "2027-01-02T06:45:22+00:00",
+     "top": "invest"
     },
     {
      "cat": "سائنس",
@@ -687,14 +677,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189476",
      "date": "2027-01-02T06:30:52+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "پنجاب: سال 2026 کے دوران آلودگی پھیلانے والے اینٹوں کے 1607 بھٹے مسمار",
-     "s": "ماحولیاتی قوانین کی خلاف ورزی پر بھاری جرمانے عائد، متعدد مقامات سیل اور مقدمات درج",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852280/1607-bricks-manufacturing-points-sealed-in-punjab-2852280",
-     "date": "2027-01-02T04:15:34+00:00"
     },
     {
      "cat": "سلامتی",
