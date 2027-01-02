@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:37:24.820730+00:00",
+ "updated": "2027-01-02T16:39:40.136220+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-     "date": "2027-01-02T15:36:47.887979+00:00"
+     "date": "2027-01-02T16:39:00.577958+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-     "date": "2027-01-02T15:36:47.887474+00:00"
+     "date": "2027-01-02T16:39:00.577314+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
-     "date": "2027-01-02T15:36:47.887092+00:00"
+     "date": "2027-01-02T16:39:00.576815+00:00"
     },
     {
      "cat": "World",
@@ -33,87 +33,87 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
-     "date": "2027-01-02T15:36:47.886720+00:00"
+     "date": "2027-01-02T16:39:00.576325+00:00"
     },
     {
      "cat": "World",
-     "t": "CIA director says Iran leadership authorized use of chemical agents to attack the US",
-     "s": "CIA director says Iran leadership authorized use of chemical, biological agents to attack US military assets in Mideast.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/cia-director-says-iran-leadership-authorized-use-of-chemical-agents-to-attack-the-us",
-     "date": "2027-01-02T15:34:33+00:00"
+     "t": "JetBlue flight lands without nose gears at Fort Lauderdale, injuring five passengers",
+     "s": "JetBlue flight lands without nose gears at Fort Lauderdale, injuring five passengers A JetBlue Airbus A320 landed without its front landing gear at Fort Lauderdale-Hollywood International Airport on Friday evening, forcing an emergency evacuation and temporarily halting operations at one...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697451-jetblue-flight-lands-without-nose-gears-at-fort-lauderdale-injuring-five-passengers",
+     "date": "2027-01-02T16:39:00+00:00"
     },
     {
      "cat": "World",
-     "t": "Cyprus evacuates Akrotiri area after blasts near RAF base, possible missile interception",
-     "s": "Residents were ordered to leave the Akrotiri area after explosions were heard near the British RAF base, with officials saying a ballistic missile may have been intercepted. No injuries or damage were reported.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2027/01/02/cyprus-evacuates-akrotiri-area-after-blasts-near-raf-base-possible-missile-interception",
-     "date": "2027-01-02T15:33:26+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "UK says it was ‘not involved’ in US, Israeli strikes on Iran, does not support them",
-     "s": "British Premier Andy Burnham calls for sustained economic pressure instead of military action, warns of worsening cost-of-living crisis",
+     "t": "Canada calls for immediate ceasefire amid renewed Middle East hostilities",
+     "s": "Prime Minister Mark Carney urges all parties to exercise restraint, respect international law and return to negotiations",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/uk-says-it-was-not-involved-in-us-israeli-strikes-on-iran-does-not-support-them/4180430",
-     "date": "2027-01-02T15:29:30+00:00"
+     "url": "https://www.aa.com.tr/en/world/canada-calls-for-immediate-ceasefire-amid-renewed-middle-east-hostilities/4180544",
+     "date": "2027-01-02T16:35:41+00:00"
     },
     {
      "cat": "World",
-     "t": "Watch Live: Trump gives update as U.S. and Israel resume strikes on Iran",
-     "s": "President Trump said declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
+     "t": "Middle East conflict could tip world closer to recession, economist warns",
+     "s": "The escalating conflict between the US , Israel , and Iran threatens to intensify cost-of-living pressures and edge the global economy closer to a recession, a leading economist has warned.",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/trump-us-iran-war-economy-global-recession-b3111350.html",
+     "date": "2027-01-02T16:35:10+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran-US war latest: Trump says Tehran regime is ‘evil’ in rambling speech to justify new strikes",
+     "s": "Trump holding press conference after US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
+     "date": "2027-01-02T16:35:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Mary Beth Barone, Joe Alwyn hit by new blow as Taylor Swift jab resurfaces",
+     "s": "Mary Beth Barone, Joe Alwyn hit by new blow as Taylor Swift jab resurfaces Mary Beth Barone and Joe Alwyn just confirmed their new relationship, and his ex-girlfriend Taylor Swift's fans are fuming on social media, as the comedian's recent joke about the pop superstar seems to...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697450-mary-beth-barone-joe-alwyn-hit-by-new-blow-as-taylor-swift-jab-resurfaces",
+     "date": "2027-01-02T16:33:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says war only ends when US has 'destroyed Iran's war machine'",
+     "s": "David Smith gives us his analysis.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/trump-says-war-only-ends-when-us-has-destroyed-iran-s-war-machine-1",
+     "date": "2027-01-02T16:31:46+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran: Trump vows to continue Iran war despite Democrats’ gains",
+     "s": "During a press conference at Palm Beach in Florida, US President Donald Trump vowed not to \"abandon any war\" following the resumption of strikes on Iran, ahead of the inauguration of the new Democrat-controlled US Congress, scheduled for Sunday, January 3. Trump said the US and Israel will continue strikes on Iran until they achieve “total victory”. Iran’s health ministry says more than 160 people have been killed and hundreds wounded in Saturday’s attacks.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/video/20270102-iran-trump-vows-to-continue-iran-war-despite-democrats-gains",
+     "date": "2027-01-02T16:31:16+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "‘Go have fun, Mike’: Trump abruptly leaves Iran questions to his new press secretary",
+     "s": "President abandons his own press conference in favor of newly-demoted ex-ambassador",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-press-conference-questions-waltz-b3111357.html",
+     "date": "2027-01-02T16:29:47+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says strikes in Iran will continue until \"total victory\"",
+     "s": "President Trump said declassified intelligence shows he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit across Iran.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-02T15:29:18+00:00"
+     "date": "2027-01-02T16:24:35+00:00"
     },
     {
      "cat": "World",
-     "t": "Zelenskyy thanks Trump for mediating prisoner swaps, holiday ceasefires with Russia",
-     "s": "Ukrainian president discusses preparations for Orthodox Christmas truce, air defense needs with US counterpart",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/zelenskyy-thanks-trump-for-mediating-prisoner-swaps-holiday-ceasefires-with-russia/4180429",
-     "date": "2027-01-02T15:29:16+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Joe Alwyn, Mary Beth Barone shock onlookers with relationship update",
-     "s": "Joe Alwyn and Mary Beth Barone send the internet spiralling with new pictures Joe Alwyn and Mary Beth Barone went from co-stars to a couple in the span of a few months after insisting on the professional nature of their relationship, and the internet is finding it hard to...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697436-joe-alwyn-mary-beth-barone-shock-onlookers-with-relationship-update",
-     "date": "2027-01-02T15:28:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "JD Vance skewered for ‘pathetic’ response to Trump’s Iran strikes",
-     "s": "Vance, who was previously taking the lead on the Iranian negotiations, was no-show again on Saturday morning",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-trump-iran-strikes-b3111322.html",
-     "date": "2027-01-02T15:27:34+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says huge new attacks aim to destroy Iran's military",
-     "s": "Iran's health ministry said 161 people have been killed and more than 700 others wounded across the country.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/international/article/2027/01/02/trump-says-huge-new-attacks-aim-to-destroy-iran-s-military_6816899_5.html",
-     "date": "2027-01-02T15:26:07+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war",
-     "s": "Pentagon chief Pete Hegseth said the U.S. military will now \"negotiate with bombs\" as the Trump administration looks to bring finality to the 10-month war with Iran.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/hegseth-says-us-will-negotiate-with-bombs-as-it-seeks-to-end-iran-war",
-     "date": "2027-01-02T15:26:03+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Spanish politicians condemn renewed US-Israeli strikes on Iran, urge respect for int'l law",
-     "s": "Socialist Party warns military escalation will have 'catastrophic consequences' for global economy",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/europe/spanish-politicians-condemn-renewed-us-israeli-strikes-on-iran-urge-respect-for-intl-law/4180420",
-     "date": "2027-01-02T15:24:05+00:00"
+     "t": "Tesla says sold record number of vehicles worldwide in 2026",
+     "s": "NEW YORK: Tesla said Saturday it produced and sold a record number of vehicles around the globe in 2026, after two consecutive years of decline for Elon Musk’s electric auto manufacturer. Over the course of the year, 1,835,718 electric vehicles were delivered, the Austin, Texas-based company announced, topping the previous record of 1.81 million vehicles delivered in 2023. Tesla delivered 511,000 vehicles, the vast majority of them Model 3 and Model Y units, in the fourth quarter, topping analyst expectations. The figure was substantially higher than the 418,000 autos sold in Q4 of 2025. In a statement, Tesla…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456485/tesla-says-sold-record-number-of-vehicles-worldwide-in-2026",
+     "date": "2027-01-02T16:23:34+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,15 @@
      "s": "امریکہ کے صدر ڈونلڈ ٹرمپ نے ایران پر حملوں کے بعد میڈیا سے اپنے پہلے خطاب کا آغاز یہ کہتے ہوئے کیا کہ ایران پر گذشتہ رات کے حملے گذشتہ برس کے ’آپریشن ایپک فیوری‘ کے سابقہ حملوں کے مقابلے میں کہیں زیادہ بڑے تھے۔ ٹرمپ کا کہنا تھا کہ ایرانی حکومت نے ’پورے مشرقِ وسطیٰ اور دنیا بھر میں تباہی مچائی ہے‘، اور ساتھ ہی انھوں نے الزام لگایا کہ ایران ’مسلسل جوہری ہتھیاروں کے حصول کی کوشش کر رہا ہے‘۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T15:37:23.143753+00:00"
+     "date": "2027-01-02T16:39:36.576023+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "نئے حملوں کا مقصد ایران کی فوج کو تباہ کرنا ہے: ٹرمپ",
+     "s": "صدر ڈونلڈ ٹرمپ نے ہفتے کو کہا کہ امریکہ اور اسرائیل کے ایران پر تازہ فضائی حملے گذشتہ سال فروری میں شروع ہونے والی کارروائی کے ابتدائی حملوں سے کہیں بڑے ہیں اور یہ سلسلہ ایران کی فوجی صلاحیت ختم ہونے تک جاری رہے گا۔ جمعے کو رات گئے ہونے والے ان حملوں کے ساتھ ہی مشرق وسطیٰ میں جنگ دوبارہ شروع ہو گئی ہے۔ امریکہ اس کارروائی کو ’آپریشن ایپک فیوری‘ کا نام دے رہا ہے۔ ٹرمپ نے فلوریڈا میں اپنی رہائش گاہ مار-اے-لاگو میں پریس کانفرنس کی، جس میں وزیر جنگ پیٹ ہیگستھ، وزیر خارجہ مارکو روبیو اور دیگر اعلیٰ حکام ان کے ساتھ موجود تھے۔ ٹرمپ نے کارروائی کے دائرے اور دورانیے پر بات کرتے ہوئے کہا کہ امریکی فوج اس وقت تک کارروائی…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189483",
+     "date": "2027-01-02T16:02:27+00:00"
     },
     {
      "cat": "عالمی",
@@ -159,6 +167,14 @@
     },
     {
      "cat": "عالمی",
+     "t": "امریکا نے ایران پر حملے کی ویڈیو جاری کردی؛ ٹام ہاک میزائل داغنے کے مناظر بھی وائرل",
+     "s": "سال نو کے آغاز پر امریکا اسرائیل نے ایران پر نئے مشترکہ حملے کیے جن میں نئے سپریم کمانڈر کی شکادت کا دعویٰ بھی کیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852327/us-releases-video-fresh-strikes-iran-epic-fury-2852327",
+     "date": "2027-01-02T10:42:27+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "اسحاق ڈار، سعودی عرب، ترکیہ، مصر کے وزرائے خارجہ کا ورچوئل اجلاس، خطے کی صورتحال پر تبادلہ خیال",
      "s": "آر-4 وزرائے خارجہ نے خطے میں فوری طور پر کشیدگی کم کرنے کی ضرورت پر زور دیا",
      "src": "ایکسپریس اردو",
@@ -180,31 +196,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852317/iran-claims-destruction-us-thaad-systems-radars-2852317",
      "date": "2027-01-02T09:36:42+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "سابق عالمی نمبر ایک کھلاڑی مدتوں بعد پھر منظر عام پر آگئیں",
-     "s": "انہوں نے اپنی پوسٹ کے کیپشن میں لکھا ’2026 کی سب سے بڑی نعمت‘",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852315/former-world-no1-2852315",
-     "date": "2027-01-02T09:07:52+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "فوجیں جنگیں شروع تو کر دیتی ہیں، لیکن ختم کیوں نہیں کر پاتیں؟",
-     "s": "افغانستان، عراق، یوکرین، غزہ اور ایران کی جنگوں نے ایک بنیادی سوال کھڑا کر دیا ہے: کیا جدید دور میں طاقتور ترین فوج بھی فیصلہ کن فتح حاصل کر سکتی ہے یا جنگ جیتنے کے لیے اب فوجی طاقت سے کہیں زیادہ کچھ اور درکار ہے؟ 2027 کا آغاز ہو چکا ہے لیکن کئی ممالک میں جاری جنگوں کے خاتمے کے آثار دکھائی نہیں دے رہے۔ کہیں طاقتور فوجیں برسوں سے لڑ رہی ہیں، کہیں حکومتیں تبدیل ہو چکی ہیں اور کہیں فوجی کارروائیوں میں بڑی کامیابیوں کے باوجود سیاسی مقاصد حاصل نہیں ہو سکے۔ افغانستان میں امریکہ کی 20 سالہ جنگ، عراق پر حملے کے بعد پیدا ہونے والی صورت حال، یوکرین میں روس کی طویل فوجی مہم اور مشرق وسطیٰ کے تنازعات ایک ہی سوال کو جنم دیتے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189441",
-     "date": "2027-01-02T06:00:53+00:00"
-    },
-    {
-     "cat": "پانی",
-     "t": "کیا 2027 میں پاکستانی کرکٹ کامیابی کی راہ پر چل سکے گی؟",
-     "s": "گذشتہ سال کے آخر میں پاکستان کرکٹ سنسنی خیز خبروں کی زد میں رہی۔ کچھ سچ اور کچھ جھوٹ پر مبنی یہ خبریں سوشل میڈیا پر اس طرح بڑھا چڑھا کر پیش کی جاتی رہیں کہ جیسے پاکستان دنیا کا سب سے امیر ترین ملک بن گیا ہو۔ پاکستان سپر لیگ (پی ایس ایل) کی کچھ فرنچائزز کے مالکان کی جانب سے ایسے بیانات سوشل میڈیا پر گردش کر رہے ہیں، جن کا خود انہیں بھی پوری طرح ادراک نہیں۔ حیدرآباد کنگز مین کے مالک نے اچانک پانی میں پتھر پھینکا اور اس سے اٹھنے والے بلبلوں نے مزید فرنچائزز کو اپنی لپیٹ میں لے لیا۔ راتوں رات وہ سپر لیگ، جو چند مہینے قبل تک انتظامی اور مالی مشکلات کا شکار تھی، اچانک ایک مالدار لیگ کے روپ میں سامنے آگئی۔ سپر لیگ کے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189466",
-     "date": "2027-01-02T05:00:23+00:00",
-     "top": "water"
     }
    ]
   },
@@ -212,11 +203,19 @@
    "en": [
     {
      "cat": "Pakistan",
-     "t": "Trump says Islamabad MoU was ‘fine', showed how 'dishonest’ Iranian leaders are",
-     "s": "",
+     "t": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+     "s": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy. The Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf states and Israel. In a statement, the Foreign Office (FO) said, “Pakistan deeply regrets the renewed hostilities in the Middle East, which are a setback to diplomacy and peaceful settlement of disputes.” It condemned the attacks against Iran, noting that they…",
      "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/trump-says-islamabad-mou-was-fine-showed-how-dishonest-iranian-leaders-are",
-     "date": "2027-01-02T15:14:59+00:00"
+     "url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+     "date": "2027-01-02T16:27:11+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Pakistan T20I captain Sahibzada Farhan blessed with baby girl",
+     "s": "Pakistan's T20I captain Sahibzada Farhan and a tiny hand of his daughter . — PCB/ Instagram @sahibzadafarhanofficial Pakistan’s T20I captain Sahibzada Farhan welcomed a baby girl on Saturday, describing her arrival as the \"greatest blessing\" of his life. Farhan shared a...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697429-pakistan-t20i-captain-sahibzada-farhan-blessed-with-baby-girl",
+     "date": "2027-01-02T15:40:00+00:00"
     },
     {
      "cat": "Pakistan",
@@ -228,27 +227,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Pakistan condemns fresh escalation in Mideast, urges return to diplomacy",
-     "s": "US Navy destroyers launch Tomahawk Land Attack Missiles at an undisclosed location, as US launch new wave of strikes against Iran, January 1, 2027, in this screengrab from a handout video. — ReutersPakistan calls for immediate de-escalation and restraint.DPM Dar discusses regional...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697420-pakistan-condemns-fresh-middle-east-escalation-urges-return-to-diplomacy",
-     "date": "2027-01-02T12:17:00+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "As city takes to running, Karachi Marathon set for record turnout",
      "s": "KARACHI: The AK Khan Park was a busy place as the cold January breeze swept across it on Friday evening. The park, situated by the sea, was coloured teal and black. Music played loudly on huge speakers installed at one of the many stalls set up for visitors. There were a good number of people present — much more than the venue hosted at the same time last year — queuing for their turns to collect their race bibs for the 2027 BYD Karachi Marathon. Some of them were seasoned runners, whose passion for the sport has taken them places and brought them fame and recognition. Others were like Hamza Khan, who will…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055309/as-city-takes-to-running-karachi-marathon-set-for-record-turnout",
      "date": "2027-01-02T12:12:39+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
-     "s": "Pakistan on Saturday condemned the fresh US-Israeli strikes on Iran, as well as Tehran’s retaliatory attacks targeting Gulf countries, and urged all sides to resume diplomacy. The Middle East war roared back to life as the United States and Israel launched a wave of strikes across Iran that targeted top leaders and drew retaliatory barrages aimed at Gulf states and Israel. In a statement, the Foreign Office (FO) said, “Pakistan deeply regrets the renewed hostilities in the Middle East, which are a setback to diplomacy and peaceful settlement of disputes.” It condemned the attacks against Iran, noting that they…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
-     "date": "2027-01-02T11:35:15+00:00"
     },
     {
      "cat": "Pakistan",
@@ -265,6 +248,15 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
      "date": "2027-01-02T10:36:08+00:00"
+    },
+    {
+     "cat": "Security",
+     "t": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
+     "s": "President Asif Ali Zardari on Saturday approved eight ordinances to reform various sectors of Khyber Pakhtunkhwa, including those aimed at improving on law and order in the province. The province has been under governor’s rule and emergency since Oct 11, with Governor Faisal Karim Kundi vowing reforms to strengthen security and anti-terrorism measures and improve the law and order situation in the province amid increasing terrorist attacks. According to a statement by the President’s Office on X, the president approved eight ordinances to introduce reforms across various sectors in the province as well as…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+     "date": "2027-01-02T09:23:40+00:00",
+     "top": "terror"
     },
     {
      "cat": "Pakistan",
@@ -312,6 +304,14 @@
     },
     {
      "cat": "پاکستان",
+     "t": "رواں سال پاکستان میں دو چاند اور ایک سورج گرہن نظر آئے گا",
+     "s": "محکمہ موسمیات کے مطابق سال کا پہلا سورج گرہن 6 فروری 2027 کو حلقہ نما سورج گرہن ہوگا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852328/pakistan-will-witness-two-lunar-eclipses-and-one-solar-eclipse-this-year-2852328",
+     "date": "2027-01-02T10:52:33+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "ماضی میں 13 ایف آئی آرز کا سامنا، پنجاب میں پتلے بھی جلائے گئے، فرح خان کا انکشاف",
      "s": "فرح خان کے بقول معاملہ اس حد تک بڑھا کہ پنجاب میں ان کے پتلے تک نذرِ آتش کیے گئے",
      "src": "ایکسپریس اردو",
@@ -349,15 +349,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189473",
      "date": "2027-01-02T09:00:45+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "ایران پر حملے کے بعد ممکنہ احتجاج کے پیش نظر راستوں کی بندش، کراچی میں ٹریفک کا نظام درہم برہم",
-     "s": "ٹریفک پولیس کے افسران و جوان موقع پر موجود ہیں اور ٹریفک کی روانی برقرار رکھنے کے لیے فرائض انجام دے رہے ہیں، ترجمان",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852310/road-closures-in-anticipation-of-potential-protests-following-an-attack-on-iran-traffic-system-in-karachi-thrown-into-disarray-2852310",
-     "date": "2027-01-02T08:18:43+00:00",
      "top": "terror"
     },
     {
@@ -404,23 +395,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
      "date": "2027-01-02T13:00:25+00:00"
-    },
-    {
-     "cat": "Energy",
-     "t": "Govt decides to keep electricity tariff unchanged for next year",
-     "s": "IESCO staffers repair electricity wires on a pole to restore power in an affected area in Islamabad, on January 21, 2026. — APPPower Division submits application to Nepra.Protected consumers' rates to remain unchanged.Lifeline users to retain existing electricity rates.<p...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697421-govt-decides-to-keep-electricity-tariff-unchanged-for-next-year",
-     "date": "2027-01-02T12:24:00+00:00",
-     "top": "utility"
-    },
-    {
-     "cat": "Business",
-     "t": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions",
-     "s": "WASHINGTON: Renewed US attacks on Iran intensified Democrats’ calls to limit President Donald Trump’s ability to carry out further military operations against Iran and Cuba without consulting Congress. Democrats, who take control of both houses of Congress from Trump’s Republicans on Sunday, argue his actions go far beyond those of past presidents. They hope to show the American public they are keeping their winning 2026 campaign promise to stop Trump’s “forever wars,” including in Iran, that have fueled inflation and stretched the US military. Representative Hakeem Jeffries, the New York Democrat expected to be…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456465/trumps-new-iran-strikes-test-democrats-power-to-rein-in-his-military-ambitions",
-     "date": "2027-01-02T11:09:13+00:00"
     },
     {
      "cat": "Energy",
@@ -493,6 +467,14 @@
   },
   "science": {
    "en": [
+    {
+     "cat": "Science",
+     "t": "Atom-scale maps reveal how electrons pair up in a superconductor",
+     "s": "An ordinary power cable loses some of the electricity it carries as heat. Superconductors carry current without that loss because their electrons move in pairs, but they work only when kept very cold. Some can work at higher temperatures, and physicists still debate how the electrons in them pair up.",
+     "src": "Phys.org",
+     "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+     "date": "2027-01-02T15:40:01+00:00"
+    },
     {
      "cat": "Science",
      "t": "Storm Eric brings snow and ice for parts of the UK",
@@ -575,14 +557,6 @@
     },
     {
      "cat": "Science",
-     "t": "Early farmers in Spain baked stone to make blades 7,400 years ago",
-     "s": "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
-     "src": "Phys.org",
-     "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
-     "date": "2027-01-01T15:00:01+00:00"
-    },
-    {
-     "cat": "Science",
      "t": "Disney rings in the new year with full trailer for Ahsoka S2",
      "s": "\"I had a vision. I saw gods, wars, and the dark side.\"",
      "src": "Ars Technica",
@@ -613,7 +587,15 @@
      "s": "امریکہ کے نیشنل کاؤنٹر ٹیررازم سینٹر رپورٹ میں دعویٰ کیا گیا ہے کہ ایرانی سکیورٹی ادارے دنیا بھر میں یہودیوں، اسرائیلی شہریوں، ایرانی حکومت کے مخالفین اور ناقدین کو نشانہ بنانے کی مسلسل منصوبہ بندی کر رہے ہیں۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/ckgeegvp3np2o?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T14:49:21+00:00"
+     "date": "2027-01-02T16:04:32+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "ٹرمپ کا امریکہ میں فینٹانل گیس پھیلانے کی ایرانی دھمکی کا دعوی غلط: ماہرین",
+     "s": "امریکی صدر ڈونلڈ ٹرمپ نے ایران پر تازہ حملوں کا جواز پیش کرتے ہوئے الزام عائد کیا ہے کہ تہران امریکہ کے مختلف شہروں میں فینٹانل نامی نشہ آور کیمیائی مادے کو باریک ذرات کی شکل میں ہوا میں پھیلانے کی منصوبہ بندی کر رہا تھا۔ تاہم کیمیائی ہتھیاروں کے ماہرین نے اس دعوے کو ’بے بنیاد‘ قرار دیا ہے۔ اگرچہ امریکی خفیہ ادارے سی آئی اے کے ڈائریکٹر جان ریٹکلف کا کہنا ہے کہ ایران کیمیائی ہتھیاروں سے لیس وارہیڈز کی تیاری تیز کر رہا ہے، تاہم ماہرین کے مطابق کھلی فضا میں فینٹانل بڑے پیمانے پر جانی نقصان پہنچانے والے ہتھیار کے طور پر موثر نہیں ہے۔ صدر ڈونلڈ ٹرمپ نے ایران پر نئے حملوں کا جواز پیش کرتے ہوئے دعویٰ کیا کہ تہران…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189482",
+     "date": "2027-01-02T15:55:10+00:00"
     },
     {
      "cat": "سلامتی",
@@ -699,6 +681,14 @@
   },
   "kids": {
    "en": [
+    {
+     "cat": "Education",
+     "t": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+     "s": "Key developments: Trump says meeting involving Iran supreme leader targeted; Israel says assessing whether he was killed Tehran says [two former negotiators died]( https://two former negotiators dead) in strikes; death toll at 97 Iran says nuclear sites in Fordow, Isfahan, Natanz hit; Minab school targeted again 12 killed in Saudi Arabia , 3 in Kuwait, 1 in Dubai as Tehran retaliates; sirens sound in Israel Tehran claims to have attacked oil refineries in Saudi Arabia, UAE The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+     "date": "2027-01-02T16:36:42+00:00"
+    },
     {
      "cat": "Education",
      "t": "6 dead in Bangladesh clashes in ex-PM Sheikh Hasina's home district",
