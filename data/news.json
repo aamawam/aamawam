@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:37:22.753827+00:00",
+ "updated": "2027-01-02T00:57:51.816655+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/kora-systems-bets-on-ai-native-os-for-programmers-content-creators",
-     "date": "2027-01-01T23:36:44.794020+00:00"
+     "date": "2027-01-02T00:57:15.044236+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/xi-charts-grand-blueprint-in-2027-as-china-cancels-new-year-s-eve-events",
-     "date": "2027-01-01T23:36:44.793501+00:00"
+     "date": "2027-01-02T00:57:15.043604+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs",
-     "date": "2027-01-01T23:36:44.792986+00:00"
+     "date": "2027-01-02T00:57:15.042993+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,23 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers",
-     "date": "2027-01-01T23:36:44.792549+00:00"
+     "date": "2027-01-02T00:57:15.042470+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "s": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "date": "2027-01-02T00:51:09+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Israel tried to kill Iran’s supreme leader in major new wave of strikes: report",
+     "s": "The strike is said to have targeted Mojtaba Khamenei in the city of Mashhad",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/israel-iran-war-supreme-leader-trump-b3111223.html",
+     "date": "2027-01-02T00:45:55+00:00"
     },
     {
      "cat": "World",
@@ -41,79 +57,63 @@
      "s": "Trump had originally told reporters at a New Year celebration that there was ‘nothing imminent’ planned against the country",
      "src": "The Independent",
      "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-trump-israel-live-updates-strikes-middle-east-b3111181.html",
-     "date": "2027-01-01T23:30:13+00:00"
+     "date": "2027-01-02T00:43:16+00:00"
     },
     {
      "cat": "World",
-     "t": "U.S. launches renewed airstrikes on Iran, President Trump confirms",
-     "s": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-01T23:28:50+00:00"
+     "t": "FO dismisses Indian criticism over PSL",
+     "s": "ISLAMABAD: Pakistan on Friday dismissed India’s criticism of the Pakistan Super League’s (PSL) ability to attract international cricketers by offering higher fees than the Indian Premier League (IPL), saying professional players were free to choose where they wished to play. Responding to a question during the weekly press briefing, Foreign Office Spokesperson Sajjad Haider Khan described the criticism as misplaced and unwarranted, maintaining that the PSL’s growing ability to attract international talent reflected its rising stature, competitiveness and global appeal. He said India’s increasing tendency to…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456387/fo-dismisses-indian-criticism-over-psl",
+     "date": "2027-01-02T00:37:10+00:00"
     },
     {
      "cat": "World",
-     "t": "US, Israel launch new strikes against Iran, restarting conflict after months-long lull",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/1976395/us-israel-launch-new-strikes-against-iran-restarting-conflict-after-months-long-lull",
-     "date": "2027-01-01T23:26:33+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Los Lobos co-founder Louie Perez dead at 73",
-     "s": "Perez was one of the band's main songwriters. Los Lobos are best known for 'La Bamba,' a version of a Mexican folk song, which topped charts in the late 1980s and earned the band international stardom.",
+     "t": "The failures of Emmanuel Macron's presidency",
+     "s": "During his final New Year's address from the Elysée Palace, the French president defended his record. His decisive responses to the Covid-19 pandemic and the war in Ukraine cannot hide his many setbacks, such as the deterioration of public finances, his retreat on environmental issues and the rise of the far right.",
      "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/culture/article/2027/01/02/los-lobos-co-founder-louie-perez-dead-at-73_6816898_30.html",
-     "date": "2027-01-01T23:17:58+00:00"
+     "url": "https://www.lemonde.fr/en/opinion/article/2027/01/02/the-failures-of-emmanuel-macron-s-presidency_6816900_23.html",
+     "date": "2027-01-02T00:36:22+00:00"
     },
     {
      "cat": "World",
-     "t": "US, Israel launch new wave of airstrikes on Iran",
-     "s": "Operation follows US President Donald Trump's decision to resume fighting, US media reports",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/live-blog/us-israel-launch-new-wave-of-airstrikes-on-iran/7651",
-     "date": "2027-01-01T23:14:12+00:00"
+     "t": "Trump says the U.S. has launched airstrikes against Iran",
+     "s": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "date": "2027-01-02T00:36:02+00:00"
     },
     {
      "cat": "World",
-     "t": "Avalanches kill dozens in the Indian Himalayas",
-     "s": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
-     "date": "2027-01-01T23:13:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Live: US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
-     "s": "Iranian news sources say explosions have been heard in Iran's capital, Tehran, and in Mashhad.",
+     "t": "Police at scene of incident in Adelaide's north-east",
+     "s": "Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-     "date": "2027-01-01T23:08:27+00:00"
+     "url": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+     "date": "2027-01-02T00:27:18+00:00"
     },
     {
      "cat": "World",
-     "t": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-     "s": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T23:06:33+00:00"
+     "t": "Explosions reported in Tel Aviv and Jerusalem",
+     "s": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+     "date": "2027-01-02T00:24:43+00:00"
     },
     {
      "cat": "World",
-     "t": "These kelpies and their owners are training for success",
-     "s": "On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.",
+     "t": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
+     "s": "Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.",
      "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604",
-     "date": "2027-01-01T23:00:32+00:00"
+     "url": "https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252",
+     "date": "2027-01-02T00:17:33+00:00"
     },
     {
      "cat": "World",
-     "t": "Fake reviews can sound more human than human. Here's how to spot them",
-     "s": "Generative AI models can produce persuasive reviews in seconds. They can add enthusiasm, everyday language and even spelling mistakes. The familiar signs of a human voice no longer guarantee that it is based on a human experience.",
-     "src": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
-     "date": "2027-01-01T23:00:00+00:00"
+     "t": "President Trump says US and Israel have launched joint campaign against Iran",
+     "s": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+     "src": "ABC News (US)",
+     "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+     "date": "2027-01-02T00:08:13+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,23 @@
      "s": "فلسطینی حکام کا دعویٰ ہے کہ غزہ کی پٹی میں اسرائیلی گولہ باری سے کم از کم 18 افراد ہلاک ہو گئے ہیں، جن میں ایک ہی خاندان کے آٹھ افراد بھی شامل ہیں۔ گادی آئزن کوٹ کی قیادت میں اسرائیل کی نئی حکومت کے اقتدار میں آنے کے بعد سے غزہ پر تقریباً روزانہ کی بنیاد پر حملے جاری ہیں۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T23:37:20.477568+00:00"
+     "date": "2027-01-02T00:57:49.589240+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "جنگ آپ نے شروع کی اختتام کا فیصلہ ہم کریں گے، ایران کی امریکا، اسرائیل کو بڑی دھمکی",
+     "s": "ابراہیم عزیزی نے کہا کہ امریکا اور اسرائیل نے یہ آگ بھڑکائی ہے جس کے شعلے کسی سرحد کے پابند نہیں ہوں گے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852217/you-started-the-war-we-will-decide-how-it-endsiran-issues-a-major-threat-to-the-us-and-israel-2852217",
+     "date": "2027-01-01T19:41:00+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران نے اسرائیل پر جوابی حملہ کر دیا، بیلسٹک میزائلوں کی بارش کر دی",
+     "s": "ٹرمپ نے ایران پر حملوں کی تصدیق کرتے ہوئے کہا تھا کہ امریکا اور اسرائیل نے ایران پر میزائل، فضائی اور ڈرون حملہ کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852215/iran-retaliates-against-israel-rains-down-ballistic-missiles-2852215",
+     "date": "2027-01-01T18:46:14+00:00"
     },
     {
      "cat": "عالمی",
@@ -143,27 +159,11 @@
     },
     {
      "cat": "عالمی",
-     "t": "کیلیفورنیا میں شدید طوفان، 62 ہزار گھر بجلی سے محروم",
-     "s": "امریکی ریاست کیلیفورنیا میں شدید بارشوں، برفباری اور تیز ہواؤں کے باعث نظامِ زندگی متاثر ہوگیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852212/severe-storm-in-california-62000-homes-left-without-power-2852212",
-     "date": "2027-01-01T17:02:03+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "گریز کے ایک اور گاؤں میں برفانی تودہ گرنے کی تصدیق، ہلاکتوں کی تعداد 67 ہو گئی",
      "s": "ہمالیہ کی اس دور افتادہ وادی میں امدادی کارکنوں کو انتہائی دشوار حالات کا سامنا ہے، جہاں سڑکیں بند ہیں، مواصلاتی رابطے ناقص ہیں اور شدید برف باری کے باعث ہیلی کاپٹروں کا اترنا ممکن نہیں ہو پا رہا۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c3j4457wn17lo?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T16:21:52+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "صنعتوں کے لیے سستی بجلی اور معاشی ترقی",
-     "s": "حکومت نے صنعتکاروں کے دیرینہ مطالبے کو تسلیم کر لیا ہے، اب صنعت کار بھی اپنی صلاحیتوں کا مظاہرہ کریں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852208/sanaton-ke-liye-sasti-bijli-aur-maashi-taraqqi-2852208",
-     "date": "2027-01-01T16:00:58+00:00"
     },
     {
      "cat": "عالمی",
@@ -202,30 +202,46 @@
   "pakistan": {
    "en": [
     {
+     "cat": "Security",
+     "t": "PTI demands review of counterterrorism strategy",
+     "s": "ISLAMABAD: The Pakistan Tehreek-e-Insaf (PTI) on Friday called for a review of the government’s counterterrorism strategy following the martyrdom of 18 soldiers in Noshki and five in South Waziristan, expressing concern over the deteriorating security situation. In a statement, the party said the increase in terrorist attacks during 2026 and the latest incidents at the start of 2027 highlighted the need for a comprehensive response to the security challenges facing the country. It said military operations and intelligence-based actions alone could not effectively address terrorism, urging the government to build…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456373/pti-demands-review-of-counterterrorism-strategy",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "terror"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "New digital tools introduced to support family planning drive",
+     "s": "KARACHI: SOC Films, helmed by two-time Academy Award-winning filmmaker Sharmeen Obaid-Chinoy, and the Population Welfare Department (PWD), Government of Sindh, have introduced new digital tools to support Faaslay ka Faisla, a two-year campaign bringing family planning information to married men and women across 13 districts of Sindh. The launch took place at the office of Hafeezullah Abbasi, Secretary, Population Welfare Department, Sindh, with Sharmeen Obaid-Chinoy in attendance. Developed by PWD within its existing PIMS Sindh application, the tools will help teams record community sessions, track…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456384/new-digital-tools-introduced-to-support-family-planning-drive",
+     "date": "2027-01-02T00:37:10+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "PTA proposes sharing of in-building mobile coverage systems",
+     "s": "ISLAMABAD: The Pakistan Telecommunication Authority (PTA) has proposed mandatory sharing of in-building mobile coverage systems among cellular operators to address poor indoor connectivity and improve network coverage in commercial and residential buildings across the country. Under the draft In-Building Solutions (IBS) Regulations, 2027, cellular mobile operators (CMOs) installing indoor coverage systems would be required to share these facilities with competing operators on fair, reasonable, and non-discriminatory (FRAND) commercial terms, while requests from operators seeking access after installation could…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456385/pta-proposes-sharing-of-in-building-mobile-coverage-systems",
+     "date": "2027-01-02T00:37:10+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "LHC recognises SECP’s role in addressing corporate irregularities",
+     "s": "ISLAMABAD: In a significant judgment reinforcing the regulatory role of the Securities and Exchange Commission of Pakistan (SECP), the Lahore High Court (LHC), Multan Bench, has reaffirmed the Commission’s powers to scrutinise corporate records, examine irregularities in share transfers and ensure compliance with the Companies Act, 2017. The Court emphasised the importance of availing statutory remedies available under the Companies Act before approaching the High Courts, recognising the SECP’s role in addressing corporate irregularities and protecting shareholders’ rights. The judgment, authored by Justice…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456386/lhc-recognises-secps-role-in-addressing-corporate-irregularities",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "politics"
+    },
+    {
      "cat": "Pakistan",
      "t": "Exports rise, but imports widen Pakistan's trade deficit to $22.84bn in H1 FY27",
      "s": "hipping containers stacked at Karachi Port or a cargo vessel being unloaded.— Reuters/FileMonthly imports climb to $7.08bn, up 16.48% from December 2025.November trade gap had stood at $4.07bn, before yawning further in Dec.Merchandise trade deficit had already surged 21.57% to $39.47bn...",
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697381-pakistans-trade-deficit-widens-1827-to-2284bn-in-first-half-of-fy27",
      "date": "2027-01-01T21:02:56+00:00"
-    },
-    {
-     "cat": "Fuel",
-     "t": "Petrol, diesel prices to remain unchanged for next three days",
-     "s": "Petrol and diesel prices in Pakistan will remain unchanged from Saturday through Monday, as the Oil and Gas Regulatory Authority (OGRA) did not announce a revised price schedule on Friday. On Thursday, the government increased the price of petrol by Rs2 to Rs308 per litre and decreased the diesel rate by Rs2 to Rs309 per litre, effective for Friday, January 1, 2027. The same rates will remain effective from Saturday, January 2, till Monday, January 4, 2027. “No price today. Holiday in Singapore,” the OGRA spokesperson said in a short statement on Friday.",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456363/petrol-diesel-prices-to-remain-unchanged-for-next-three-days",
-     "date": "2027-01-01T17:39:01+00:00",
-     "top": "fuel"
-    },
-    {
-     "cat": "Politics",
-     "t": "Pakistan says Islamabad MoU ‘can never be dead’",
-     "s": "Pakistan Foreign Ministry spokesperson Ambassador Sajjad Haider Khan said on Friday the Islamabad MoU remained the only document providing a future course for negotiations towards regional peace. The Islamabad Memorandum of Understanding (Islamabad MoU) is an interim agreement between the United States and Iran, facilitated by Pakistan, aimed at ending the 2026 Middle East conflict and establishing a framework for diplomatic negotiations. The agreement was announced on June 18, 2026, with US President Donald Trump and Iranian President Masoud Pezeshkian signing it electronically. Pakistan’s Prime Minister…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456362/pakistan-says-islamabad-mou-can-never-be-dead",
-     "date": "2027-01-01T16:56:38+00:00",
-     "top": "politics"
     },
     {
      "cat": "Pakistan",
@@ -252,23 +268,6 @@
      "url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
      "date": "2027-01-01T14:02:26+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Politics",
-     "t": "PM Shehbaz orders twice-monthly reviews of national cybersecurity measures",
-     "s": "Prime Minister Shehbaz Sharif on Friday directed all ministries to submit reports on their cybersecurity measures and ordered regular security assessments of critical digital infrastructure to identify and address vulnerabilities in a timely manner. Chairing a high-level meeting on cybersecurity in Lahore, the prime minister stressed the need to ensure the protection of citizens’ personal information, financial institutions, and data relating to logistics and supply chains amid emerging cyber threats, the PM Office said in a press release. He directed relevant authorities to strengthen national cybersecurity…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456352/pm-shehbaz-orders-twice-monthly-reviews-of-national-cybersecurity-measures",
-     "date": "2027-01-01T13:00:26+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Finance ministry rejects report suggesting shift in Pakistan-China financial ties",
-     "s": "The Ministry of Finance has rejected a report published by The Diplomat, an international media outlet, suggesting Pakistan may be rethinking its financial dependence on China, saying its external borrowing decisions are based on commercial considerations and prudent debt management, not geopolitical realignment. “With reference to an article titled ‘Is Pakistan Rethinking its Financial Dependence on China?’ published in The Diplomat on December 22, 2026, the Ministry of Finance categorically rejects the misleading and entirely unfounded interpretation of an individual commercial financing decision as indicative…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456348/finance-ministry-rejects-report-suggesting-shift-in-pakistan-china-financial-ties",
-     "date": "2027-01-01T11:51:32+00:00"
     },
     {
      "cat": "Pakistan",
@@ -311,14 +310,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852202/karachi-footage-has-emerged-of-the-robbers-who-opened-fire-on-a-young-man-returning-from-australia-after-7-years-2852202",
      "date": "2027-01-01T15:45:43+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "بلوچستان کے ضلع خاران اور گردونواح میں 4.3 شدت کا زلزلہ، شہریوں میں خوف و ہراس",
-     "s": "زلزلے کا مرکز خاران شہر سے 63 کلومیٹر شمال کی جانب تھا جبکہ زیر زمین گہرائی 25 کلومیٹر تھا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852197/balochistan-district-kharan-earth-quake-2852197",
-     "date": "2027-01-01T14:03:10+00:00"
     },
     {
      "cat": "سلامتی",
@@ -368,19 +359,37 @@
    "en": [
     {
      "cat": "Business",
-     "t": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
-     "s": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday. The plan comes as attacks by Yemen’s Houthis put further pressure on the world’s top oil exporter’s economy, increasing security concerns. The financing is intended to cover a projected budget deficit of around 191 billion riyals and principal repayments on debt maturing in 2027 of about 62 billion riyals, the agency said. The kingdom’s original borrowing plan for 2026 projected financing needs of around 217 billion riyals. Saudi…",
+     "t": "Chinese optical equipment maker Laser X seeks USD307m in Shanghai IPO",
+     "s": "HONG KONG: Chinese optical equipment maker Laser X Technology (Shenzhen) Co has filed for a Shanghai STAR Market initial public offering to raise 2.05 billion yuan (USD307 million). The company plans to sell up to 10.5 million new shares, representing at least 25 percent of its enlarged share capital, according to a stock exchange filing dated December 30. Founded in 2017, Laser X makes equipment that helps assemble and test optical components and modules that carry data using light.",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456361/saudi-arabia-approves-67-billion-borrowing-plan-for-2027-as-economy-comes-under-pressure",
-     "date": "2027-01-01T16:10:09+00:00"
+     "url": "https://www.brecorder.com/news/40456374/chinese-optical-equipment-maker-laser-x-seeks-usd307m-in-shanghai-ipo",
+     "date": "2027-01-02T00:48:10+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Business leader welcomes national cybersecurity task force",
+     "s": "KARACHI: Business leader Mian Zahid Hussain has welcomed the formation of a National Cybersecurity Task Force and urged the government and financial regulators to strengthen safeguards against cyber attacks and protect Pakistan’s rapidly expanding digital payment system. Prime Minister Muhammad Shehbaz Sharif formed the task force on December 30, led by IT Minister Shaza Fatima Khawaja, with representation from the State Bank of Pakistan (SBP), Pakistan Telecommunication Authority, Pakistan Virtual Assets Regulatory Authority, National CERT and the Ministry of Defence. Zahid Hussain said the country’s digital…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456375/business-leader-welcomes-national-cybersecurity-task-force",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "politics"
     },
     {
      "cat": "Business",
-     "t": "US chip curbs on China set to become law, risking renewed trade tensions",
-     "s": "Sweeping new restrictions on Chinese access to sensitive American computer chip technology are likely to become law if President Donald Trump sticks to a pledge not to veto the measure, risking renewed trade tensions between the world’s two biggest economies. Trump has criticized the legislation, which would strengthen US export controls on advanced chips and chipmaking equipment, but he said he will allow it to come into force without his approval. Congress unanimously passed the bill in December. If Trump does not veto the bill, it will become law on Friday without his signature. The restrictions gained broad…",
+     "t": "Benchmark US 10-year yield closes 2026 above 5pc for the first time in 25 years",
+     "s": "NEW YORK: Yields on benchmark US 10-year Treasury notes were on pace to close out the year with a 104-basis-point rise, the largest yearly gain since 2022, as investors dealt with persistent inflation, higher oil prices and consequences of the conflict in the Middle East. The 10-year yields, which influence financing costs around the world, were poised to end 2026 above the 5 percent threshold for the first time since 2001. Amid light trading volume, the last trading session of the year saw a spike in yields after reports that President Donald Trump is considering a new strike on Iran pushed oil prices higher.…",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456357/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions",
-     "date": "2027-01-01T14:38:58+00:00"
+     "url": "https://www.brecorder.com/news/40456380/benchmark-us-10-year-yield-closes-2026-above-5pc-for-the-first-time-in-25-years",
+     "date": "2027-01-02T00:37:10+00:00"
+    },
+    {
+     "cat": "Prices",
+     "t": "Customs’ values of several imported chocolates revised",
+     "s": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised Customs values of 104 varieties of imported chocolates, including internationally recognised brands such as Mars, Snickers, Bounty, Twix, Cadbury, Galaxy, Ferrero Rocher, Lindt, Godiva and Toblerone, to align import valuations with prevailing international and domestic market prices. In this regard, the directorate issued a Valuation Ruling No 2151/2026 on Friday to supersede its earlier Valuation Ruling No 1980/2025 issued on March 7, 2025. The revised Customs values range from USD 2.05 to USD 103.55 per kilogram, depending on the…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456388/customs-values-of-several-imported-chocolates-revised",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "prices"
     },
     {
      "cat": "Fuel",
@@ -390,15 +399,6 @@
      "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
      "date": "2027-01-01T13:49:04+00:00",
      "top": "fuel"
-    },
-    {
-     "cat": "Jobs",
-     "t": "Pakistan economy fails to take off amid Mideast war, energy shocks in 2026",
-     "s": "Pakistan economy faced external shocks amid the outbreak of the Middle East geopolitical crisis in 2026. International oil prices climbed to a four-year high, putting the brakes on economic activities to take off from the stabilisation phase prolonged into the fourth straight year, according to economic analysts. The strong inflows of workers’ remittances from overseas Pakistanis provided a vital cushion to the economy, helping it absorb, withstand and offset external shocks, and keeping macroeconomic stability intact successfully, they said. The war-driven price of energy [international benchmark Brent crude…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456353/pakistan-economy-fails-to-take-off-amid-mideast-war-energy-shocks-in-2026",
-     "date": "2027-01-01T13:41:25+00:00",
-     "top": "jobs"
     },
     {
      "cat": "Business",
@@ -416,14 +416,6 @@
      "url": "https://www.dawn.com/news/2055227/govt-extends-petrol-pricing-arrangement-to-jan-7-refineries-burden-cut-to-rs1095",
      "date": "2027-01-01T12:40:00+00:00",
      "top": "fuel"
-    },
-    {
-     "cat": "Business",
-     "t": "India cuts windfall tax on diesel exports to zero",
-     "s": "NEW DELHI: India on Friday cut a windfall tax on diesel exports to zero from 0.5 rupees ($0.0053) a litre effective immediately, a government order said. India reviews its fuel export duties every fortnight and adjusts them in line with changes in global crude oil and petroleum product prices. In mid-December the windfall tax on diesel exports was cut to 0.5 rupees a litre from 8 rupees. India first imposed windfall taxes on fuel exports in July 2022 and withdrew them two years later. Russian oil exports beyond China, India remain limited in 2026 The government reintroduced the taxes in March 2026 after a surge…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456351/india-cuts-windfall-tax-on-diesel-exports-to-zero",
-     "date": "2027-01-01T12:05:25+00:00"
     },
     {
      "cat": "Business",
@@ -467,6 +459,14 @@
     }
    ],
    "ur": [
+    {
+     "cat": "کاروبار",
+     "t": "ایران نے توانائی تنصیبات پر حملہ کیا تو ایرانی انفرااسٹرکچر اور معیشت تباہ کر دیں گے، ٹرمپ",
+     "s": "صدر ٹرمپ نے کہا کہ امریکا نے آج شام میزائلوں، فضائی حملوں اور ڈرونز کے ذریعے ایران کو نشانہ بنایا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852216/if-iran-attacks-energy-installations-we-will-destroy-iranian-infrastructure-and-its-economy-says-trump-2852216",
+     "date": "2027-01-01T19:15:54+00:00"
+    },
     {
      "cat": "کاروبار",
      "t": "کارپوریٹ سامراج",
@@ -514,6 +514,23 @@
   "science": {
    "en": [
     {
+     "cat": "Politics",
+     "t": "Punjab CM declares 2027 the year of AI",
+     "s": "LAHORE: Chief Minister Punjab Marya m Naw az Sharif has dedicated 2027 to the achievements of the sons and daughters of Punjab and declared the New Year as the Year of Artificial Intelligence (AI) in the province. In her special message marking the beginning of New Year 2027, the Chief Minister reaffirmed her commitment to public service and provincial development. She said that Punjab had made remarkable progress across all sectors of life in 2026. Expressing gratitude for the achievements made during the outgoing year, CM Maryam Nawaz Sharif said that she dedicated every success of 2026 to the people of…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456379/punjab-cm-declares-2027-the-year-of-ai",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Science",
+     "t": "Storm Eric brings snow and ice for parts of the UK",
+     "s": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T00:36:58+00:00"
+    },
+    {
      "cat": "Science",
      "t": "Kashmir's locals become lifeline for tourists stranded in snowfall",
      "s": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
@@ -528,14 +545,6 @@
      "src": "Geo News",
      "url": "https://www.geo.tv/latest/697371-five-states-declare-cyber-emergencies-as-ai-powered-attacks-surge",
      "date": "2027-01-01T19:37:00+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Storm Eric brings snow and ice for parts of the UK",
-     "s": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-01T19:31:21+00:00"
     },
     {
      "cat": "Science",
@@ -608,14 +617,6 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
      "date": "2027-01-01T15:00:01+00:00"
-    },
-    {
-     "cat": "Science",
-     "t": "Anthropic to audit data practices, vendor ties after privacy incidents",
-     "s": "Anthropic will audit its data collection practices and vendor relationships after disclosing two privacy incidents over the past week, its chief technology officer, Rahul Patil, said on Thursday. In a post on the company’s X account, Patil said Anthropic had found mistakes while reviewing its user privacy practices and anti-fraud systems, without specifying their nature. In a separate notice from December 31, the Claude maker said it had inadvertently shared chat, project and artifact titles from its Claude AI service with Sift, a third-party fraud prevention vendor, along with mobile location data in limited…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456355/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents",
-     "date": "2027-01-01T14:15:51+00:00"
     },
     {
      "cat": "Science",
@@ -701,6 +702,14 @@
    "en": [
     {
      "cat": "Agriculture",
+     "t": "Drier, warmer January may put Rabi crops at risk in southern parts of country",
+     "s": "KARACHI: Lower rainfall with higher temperatures are likely to increase moisture stress and irrigation demand for Rabi crops in southern parts of the country, particularly in rain-fed areas, during January, according to the Pakistan Meteorological Department (PMD). In its monthly outlook for January 2027, the PMD has forecast slightly below-normal rainfall in Sindh, southern Punjab and Balochistan, while temperatures are expected to remain above normal across the country. The outlook, based on the ensemble mean of 10 selected global seasonal prediction models, indicates that positive El Niño Southern Oscillation…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456383/drier-warmer-january-may-put-rabi-crops-at-risk-in-southern-parts-of-country",
+     "date": "2027-01-02T00:37:10+00:00"
+    },
+    {
+     "cat": "Agriculture",
      "t": "21 Beautiful Winter Flowers That Bloom in the Cold",
      "s": "Looking for some winter-blooming flowers to liven up the colder, snowier times of year? There are a number of different flowers that will bloom during the colder months, depending on your local climate. Below are some of our favorites. The post 21 Beautiful Winter Flowers That Bloom in the Cold appeared first on Modern Farmer .",
      "src": "Modern Farmer",
@@ -736,6 +745,24 @@
   },
   "kids": {
    "en": [
+    {
+     "cat": "Politics",
+     "t": "PM vows promotion of quality education",
+     "s": "LAHORE: Prime Minister Shehbaz Sharif has reaffirmed that promoting quality education across the country remains the government’s top priority. While talking to Principal Daanish School Dera Ghazi Khan Afsar Shah, who called on him here on Friday, the premier appreciated the efforts of the school principal, administration and teachers, noting that thirty-five out of fifty-four students selected in the entry test for Daanish University’s Virtual School belong to Daanish School Dera Ghazi Khan. He commended the performance of Daanish School Dera Ghazi Khan, saying its success reflects the transformative vision of…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456372/pm-vows-promotion-of-quality-education",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Politics",
+     "t": "CM meets legislators",
+     "s": "LAHORE: Member of the National Assembly from Okara, Riaz-ul-Haq, and Member of the Provincial Assembly from Murree, Muhammad Bilal Yamin, called on Chief Minister Punjab Maryam Nawaz Sharif and discussed matters of public interest and ongoing development projects. The legislators appreciated Chief Minister Maryam Nawaz Sharif’s efforts to improve law and order in the province. They also paid tribute to her for providing 100,000 electric bikes to students across Punjab. The legislators said that a significant reduction in crime, achieved through the tireless efforts of the Chief Minister and her team, was…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456376/cm-meets-legislators",
+     "date": "2027-01-02T00:37:10+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Education",
      "t": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",

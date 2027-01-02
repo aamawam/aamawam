@@ -1,6 +1,213 @@
 {
- "updated": "2027-01-01T23:37:22.727904+00:00",
+ "updated": "2027-01-02T00:57:51.783237+00:00",
  "items": [
+  {
+   "cat": "Business",
+   "t": "Chinese optical equipment maker Laser X seeks USD307m in Shanghai IPO",
+   "s": "HONG KONG: Chinese optical equipment maker Laser X Technology (Shenzhen) Co has filed for a Shanghai STAR Market initial public offering to raise 2.05 billion yuan (USD307 million). The company plans to sell up to 10.5 million new shares, representing at least 25 percent of its enlarged share capital, according to a stock exchange filing dated December 30. Founded in 2017, Laser X makes equipment that helps assemble and test optical components and modules that carry data using light.",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456374/chinese-optical-equipment-maker-laser-x-seeks-usd307m-in-shanghai-ipo",
+   "date": "2027-01-02T00:48:10+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israel tried to kill Iran’s supreme leader in major new wave of strikes: report",
+   "s": "The strike is said to have targeted Mojtaba Khamenei in the city of Mashhad",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/middle-east/israel-iran-war-supreme-leader-trump-b3111223.html",
+   "date": "2027-01-02T00:45:55+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "FO dismisses Indian criticism over PSL",
+   "s": "ISLAMABAD: Pakistan on Friday dismissed India’s criticism of the Pakistan Super League’s (PSL) ability to attract international cricketers by offering higher fees than the Indian Premier League (IPL), saying professional players were free to choose where they wished to play. Responding to a question during the weekly press briefing, Foreign Office Spokesperson Sajjad Haider Khan described the criticism as misplaced and unwarranted, maintaining that the PSL’s growing ability to attract international talent reflected its rising stature, competitiveness and global appeal. He said India’s increasing tendency to…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456387/fo-dismisses-indian-criticism-over-psl",
+   "date": "2027-01-02T00:37:10+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Security",
+   "t": "PTI demands review of counterterrorism strategy",
+   "s": "ISLAMABAD: The Pakistan Tehreek-e-Insaf (PTI) on Friday called for a review of the government’s counterterrorism strategy following the martyrdom of 18 soldiers in Noshki and five in South Waziristan, expressing concern over the deteriorating security situation. In a statement, the party said the increase in terrorist attacks during 2026 and the latest incidents at the start of 2027 highlighted the need for a comprehensive response to the security challenges facing the country. It said military operations and intelligence-based actions alone could not effectively address terrorism, urging the government to build…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456373/pti-demands-review-of-counterterrorism-strategy",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "New digital tools introduced to support family planning drive",
+   "s": "KARACHI: SOC Films, helmed by two-time Academy Award-winning filmmaker Sharmeen Obaid-Chinoy, and the Population Welfare Department (PWD), Government of Sindh, have introduced new digital tools to support Faaslay ka Faisla, a two-year campaign bringing family planning information to married men and women across 13 districts of Sindh. The launch took place at the office of Hafeezullah Abbasi, Secretary, Population Welfare Department, Sindh, with Sharmeen Obaid-Chinoy in attendance. Developed by PWD within its existing PIMS Sindh application, the tools will help teams record community sessions, track…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456384/new-digital-tools-introduced-to-support-family-planning-drive",
+   "date": "2027-01-02T00:37:10+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "PTA proposes sharing of in-building mobile coverage systems",
+   "s": "ISLAMABAD: The Pakistan Telecommunication Authority (PTA) has proposed mandatory sharing of in-building mobile coverage systems among cellular operators to address poor indoor connectivity and improve network coverage in commercial and residential buildings across the country. Under the draft In-Building Solutions (IBS) Regulations, 2027, cellular mobile operators (CMOs) installing indoor coverage systems would be required to share these facilities with competing operators on fair, reasonable, and non-discriminatory (FRAND) commercial terms, while requests from operators seeking access after installation could…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456385/pta-proposes-sharing-of-in-building-mobile-coverage-systems",
+   "date": "2027-01-02T00:37:10+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "LHC recognises SECP’s role in addressing corporate irregularities",
+   "s": "ISLAMABAD: In a significant judgment reinforcing the regulatory role of the Securities and Exchange Commission of Pakistan (SECP), the Lahore High Court (LHC), Multan Bench, has reaffirmed the Commission’s powers to scrutinise corporate records, examine irregularities in share transfers and ensure compliance with the Companies Act, 2017. The Court emphasised the importance of availing statutory remedies available under the Companies Act before approaching the High Courts, recognising the SECP’s role in addressing corporate irregularities and protecting shareholders’ rights. The judgment, authored by Justice…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456386/lhc-recognises-secps-role-in-addressing-corporate-irregularities",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "politics",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Business leader welcomes national cybersecurity task force",
+   "s": "KARACHI: Business leader Mian Zahid Hussain has welcomed the formation of a National Cybersecurity Task Force and urged the government and financial regulators to strengthen safeguards against cyber attacks and protect Pakistan’s rapidly expanding digital payment system. Prime Minister Muhammad Shehbaz Sharif formed the task force on December 30, led by IT Minister Shaza Fatima Khawaja, with representation from the State Bank of Pakistan (SBP), Pakistan Telecommunication Authority, Pakistan Virtual Assets Regulatory Authority, National CERT and the Ministry of Defence. Zahid Hussain said the country’s digital…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456375/business-leader-welcomes-national-cybersecurity-task-force",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "politics",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Benchmark US 10-year yield closes 2026 above 5pc for the first time in 25 years",
+   "s": "NEW YORK: Yields on benchmark US 10-year Treasury notes were on pace to close out the year with a 104-basis-point rise, the largest yearly gain since 2022, as investors dealt with persistent inflation, higher oil prices and consequences of the conflict in the Middle East. The 10-year yields, which influence financing costs around the world, were poised to end 2026 above the 5 percent threshold for the first time since 2001. Amid light trading volume, the last trading session of the year saw a spike in yields after reports that President Donald Trump is considering a new strike on Iran pushed oil prices higher.…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456380/benchmark-us-10-year-yield-closes-2026-above-5pc-for-the-first-time-in-25-years",
+   "date": "2027-01-02T00:37:10+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Prices",
+   "t": "Customs’ values of several imported chocolates revised",
+   "s": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised Customs values of 104 varieties of imported chocolates, including internationally recognised brands such as Mars, Snickers, Bounty, Twix, Cadbury, Galaxy, Ferrero Rocher, Lindt, Godiva and Toblerone, to align import valuations with prevailing international and domestic market prices. In this regard, the directorate issued a Valuation Ruling No 2151/2026 on Friday to supersede its earlier Valuation Ruling No 1980/2025 issued on March 7, 2025. The revised Customs values range from USD 2.05 to USD 103.55 per kilogram, depending on the…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456388/customs-values-of-several-imported-chocolates-revised",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "prices",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "Punjab CM declares 2027 the year of AI",
+   "s": "LAHORE: Chief Minister Punjab Marya m Naw az Sharif has dedicated 2027 to the achievements of the sons and daughters of Punjab and declared the New Year as the Year of Artificial Intelligence (AI) in the province. In her special message marking the beginning of New Year 2027, the Chief Minister reaffirmed her commitment to public service and provincial development. She said that Punjab had made remarkable progress across all sectors of life in 2026. Expressing gratitude for the achievements made during the outgoing year, CM Maryam Nawaz Sharif said that she dedicated every success of 2026 to the people of…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456379/punjab-cm-declares-2027-the-year-of-ai",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "politics",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "Agriculture",
+   "t": "Drier, warmer January may put Rabi crops at risk in southern parts of country",
+   "s": "KARACHI: Lower rainfall with higher temperatures are likely to increase moisture stress and irrigation demand for Rabi crops in southern parts of the country, particularly in rain-fed areas, during January, according to the Pakistan Meteorological Department (PMD). In its monthly outlook for January 2027, the PMD has forecast slightly below-normal rainfall in Sindh, southern Punjab and Balochistan, while temperatures are expected to remain above normal across the country. The outlook, based on the ensemble mean of 10 selected global seasonal prediction models, indicates that positive El Niño Southern Oscillation…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456383/drier-warmer-january-may-put-rabi-crops-at-risk-in-southern-parts-of-country",
+   "date": "2027-01-02T00:37:10+00:00",
+   "sec": "agri",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "PM vows promotion of quality education",
+   "s": "LAHORE: Prime Minister Shehbaz Sharif has reaffirmed that promoting quality education across the country remains the government’s top priority. While talking to Principal Daanish School Dera Ghazi Khan Afsar Shah, who called on him here on Friday, the premier appreciated the efforts of the school principal, administration and teachers, noting that thirty-five out of fifty-four students selected in the entry test for Daanish University’s Virtual School belong to Daanish School Dera Ghazi Khan. He commended the performance of Daanish School Dera Ghazi Khan, saying its success reflects the transformative vision of…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456372/pm-vows-promotion-of-quality-education",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "politics",
+   "sec": "kids",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "CM meets legislators",
+   "s": "LAHORE: Member of the National Assembly from Okara, Riaz-ul-Haq, and Member of the Provincial Assembly from Murree, Muhammad Bilal Yamin, called on Chief Minister Punjab Maryam Nawaz Sharif and discussed matters of public interest and ongoing development projects. The legislators appreciated Chief Minister Maryam Nawaz Sharif’s efforts to improve law and order in the province. They also paid tribute to her for providing 100,000 electric bikes to students across Punjab. The legislators said that a significant reduction in crime, achieved through the tireless efforts of the Chief Minister and her team, was…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456376/cm-meets-legislators",
+   "date": "2027-01-02T00:37:10+00:00",
+   "top": "politics",
+   "sec": "kids",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The failures of Emmanuel Macron's presidency",
+   "s": "During his final New Year's address from the Elysée Palace, the French president defended his record. His decisive responses to the Covid-19 pandemic and the war in Ukraine cannot hide his many setbacks, such as the deterioration of public finances, his retreat on environmental issues and the rise of the far right.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/opinion/article/2027/01/02/the-failures-of-emmanuel-macron-s-presidency_6816900_23.html",
+   "date": "2027-01-02T00:36:22+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump says the U.S. has launched airstrikes against Iran",
+   "s": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "date": "2027-01-02T00:36:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Police at scene of incident in Adelaide's north-east",
+   "s": "Police say emergency services were called to reports of a domestic incident in the early hours of Saturday morning.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+   "date": "2027-01-02T00:27:18+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Explosions reported in Tel Aviv and Jerusalem",
+   "s": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
+   "date": "2027-01-02T00:24:43+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
+   "s": "Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252",
+   "date": "2027-01-02T00:17:33+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "President Trump says US and Israel have launched joint campaign against Iran",
+   "s": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+   "src": "ABC News (US)",
+   "url": "https://abcnews.com/International/wireStory/president-trump-us-israel-launched-joint-campaign-iran-139302281",
+   "date": "2027-01-02T00:08:13+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Iran-US war latest: Trump begins wave of major strikes with Israel after months of stalemate",
@@ -392,6 +599,16 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "جنگ آپ نے شروع کی اختتام کا فیصلہ ہم کریں گے، ایران کی امریکا، اسرائیل کو بڑی دھمکی",
+   "s": "ابراہیم عزیزی نے کہا کہ امریکا اور اسرائیل نے یہ آگ بھڑکائی ہے جس کے شعلے کسی سرحد کے پابند نہیں ہوں گے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852217/you-started-the-war-we-will-decide-how-it-endsiran-issues-a-major-threat-to-the-us-and-israel-2852217",
+   "date": "2027-01-01T19:41:00+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Tom Cruise reportedly 'uneasy' by Nicole Kidman's attendance at Golden Globes",
    "s": "Tom Cruise reportedly 'uneasy' by Nicole Kidman's attendance at Golden Globes Tom Cruise may have another reason to feel nervous about the 2027 Golden Globes, and it has nothing to do with losing an award. The Mission: Impossible star is reportedly uneasy about the possibility of...",
@@ -462,6 +679,16 @@
    "lang": "en"
   },
   {
+   "cat": "کاروبار",
+   "t": "ایران نے توانائی تنصیبات پر حملہ کیا تو ایرانی انفرااسٹرکچر اور معیشت تباہ کر دیں گے، ٹرمپ",
+   "s": "صدر ٹرمپ نے کہا کہ امریکا نے آج شام میزائلوں، فضائی حملوں اور ڈرونز کے ذریعے ایران کو نشانہ بنایا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852216/if-iran-attacks-energy-installations-we-will-destroy-iranian-infrastructure-and-its-economy-says-trump-2852216",
+   "date": "2027-01-01T19:15:54+00:00",
+   "sec": "business",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Venezuelan opposition leader Machado calls for protests demanding elections",
    "s": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
@@ -530,6 +757,16 @@
    "date": "2027-01-01T19:00:04+00:00",
    "sec": "science",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایران نے اسرائیل پر جوابی حملہ کر دیا، بیلسٹک میزائلوں کی بارش کر دی",
+   "s": "ٹرمپ نے ایران پر حملوں کی تصدیق کرتے ہوئے کہا تھا کہ امریکا اور اسرائیل نے ایران پر میزائل، فضائی اور ڈرون حملہ کیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852215/iran-retaliates-against-israel-rains-down-ballistic-missiles-2852215",
+   "date": "2027-01-01T18:46:14+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
