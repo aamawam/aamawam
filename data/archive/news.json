@@ -1,6 +1,96 @@
 {
- "updated": "2027-01-02T01:57:25.927899+00:00",
+ "updated": "2027-01-02T02:49:31.220549+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Takaichi's reelection bid tested by inflation, local elections, scandals",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
+   "date": "2027-01-02T02:48:53.164664+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US-Israel attacks raise question over fate of Iran’s new supreme leader",
+   "s": "The fate and whereabouts of Iran’s new supreme leader Mojtaba Khamenei were in question on Saturday as three sources said renewed US and Israeli strikes had targeted senior leadership. Appointed 10 months ago when his father and predecessor Ali Khamenei was killed by a missile on the first day of the war, Khamenei has not appeared in public since, even in a photograph or audio recording. Severely wounded in the same strike that killed his father, Khamenei, 57, suffered facial disfigurement, according to senior sources, and has communicated with Iranians only through written messages. READ ALSO: US, Israel launch…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456441/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader",
+   "date": "2027-01-02T02:40:20+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Israel assessing whether Iran’s Supreme Leader Mojtaba Khamenei was killed in strikes: Reports",
+   "s": "Israel informs Washington of ‘strong indications’ Khamenei was inside targeted compound in Mashhad, according to Axios",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/israel-assessing-whether-iran-s-supreme-leader-mojtaba-khamenei-was-killed-in-strikes-reports/4178859",
+   "date": "2027-01-02T02:32:51+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "'Father Frost,' Russia's Santa Claus, tours Africa for the first time",
+   "s": "From Congo to Madagascar, the character traveled to Russian Houses across the continent and met with Africa Corps soldiers. The charm offensive targeted not only troops but also the populations of African countries where Moscow is seeking to boost its influence.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/le-monde-africa/article/2027/01/02/father-frost-russia-s-santa-claus-tours-africa-for-the-first-time_6816902_124.html",
+   "date": "2027-01-02T02:30:06+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US and Israel launch strikes on Iran",
+   "s": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
+   "date": "2027-01-02T02:29:23+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "s": "The US and Israel struck targets in Iran on Friday, a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear program. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” US President Donald Trump announced in a social media post. Trump has demanded Iran return to negotiations that have been stalled for months over Tehran’s refusal to heed American demands that Iran not attempt to develop a nuclear weapon and that it…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456440/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
+   "date": "2027-01-02T02:25:22+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Trump says strikes on Iran ‘not finished by a long shot,’ vows to continue for ‘whatever it takes’",
+   "s": "US president says attack on underground facility near Natanz ‘highly likely’ before operation ends",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/americas/trump-says-strikes-on-iran-not-finished-by-a-long-shot-vows-to-continue-for-whatever-it-takes-/4178842",
+   "date": "2027-01-02T02:19:48+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "The Latest: US and Israel have launched joint campaign against Iran",
+   "s": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
+   "src": "The Independent",
+   "url": "https://www.independent.co.uk/news/world/americas/donald-trump-iran-israel-president-iraq-b3111226.html",
+   "date": "2027-01-02T02:18:54+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "New Year's storm batters California with flash floods and tornadoes",
+   "s": "About 18,000 homes and businesses remained without power while more than 10,000 people were under evacuation warnings across Los Angeles County. This year’s especially strong El Niño is contributing to stormy weather across the country, experts say.",
+   "src": "Le Monde (English)",
+   "url": "https://www.lemonde.fr/en/environment/article/2027/01/02/new-year-s-storm-batters-california-with-flash-floods-and-tornadoes_6816901_114.html",
+   "date": "2027-01-02T02:07:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
@@ -70,6 +160,16 @@
    "date": "2027-01-02T01:07:09+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "سائنس",
+   "t": "امریکہ اور اسرائیل کا ایران پر پھر حملہ، تہران اور دیگر شہروں میں دھماکے",
+   "s": "امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ایران کے خلاف شدید فضائی حملوں کا اعلان کیا ہے۔ ایرانی دارالحکومت تہران اور دیگر شہر دھماکوں سے لرز اٹھے۔ ٹرمپ نے اپنے پلیٹ فارم ٹروتھ سوشل پر پوسٹ کیا کہ ایران کو، ان کے بقول: ’ایک ایسے میزائل، فضائی اور ڈرون حملے کا نشانہ بنایا جا رہا ہے جس کی مثال جدید عسکری دور میں کم ہی دیکھی گئی ہے‘۔ ایران کے خلاف پہلے حملوں کے چند گھنٹوں کے اندر تل ابیب میں اے ایف پی کے نمائندوں اور دبئی میں عینی شاہدین نے دھماکوں کی آوازیں سنیں، جب کہ اردن نے کہا کہ اس کی فضائی حدود میں میزائلوں کی نشاندہی ہوئی ہے۔ ایران کی فوجی قیادت نے خبردار کیا کہ ’جارحیت کرنے والوں کو سنگین نتائج…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189473",
+   "date": "2027-01-02T01:00:45+00:00",
+   "sec": "science",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -559,6 +659,16 @@
    "lang": "en"
   },
   {
+   "cat": "پاکستان",
+   "t": "رات کو آسمان پر ستاروں کے بجائے اب مصنوعی سیّاروں کا راج",
+   "s": "پوری رات کراچی یا لاہور جیسے شہروں کے آسمان سے 13 ہزار ایسے سیّارے گزرتے ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852221/instead-of-stars-the-night-sky-is-now-dominated-by-artificial-planets-2852221",
+   "date": "2027-01-01T21:07:37+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Brisbane International to carry on during Olympic redevelopment",
    "s": "The Queensland Tennis Centre is set for a significant transformation ahead of Brisbane 2032, including a new 3,000-seat show court arena and another 12 match courts.",
@@ -577,6 +687,16 @@
    "date": "2027-01-01T21:02:56+00:00",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ڈیموکریٹ ارکان کا ایران جنگ کے معاملے پر ٹرمپ کے مواخذے کی قرارداد 3 جنوری کو پیش کرنے کا اعلان",
+   "s": "کانگریس کا کنٹرول سنبھالنے کے بعد جنگ ختم کرنے کے لیے فوری قانون سازی کریں گے، ڈیموکریٹ ارکان",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852220/1-2852220",
+   "date": "2027-01-01T21:02:16+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
