@@ -1,23 +1,15 @@
 {
- "updated": "2027-01-02T02:49:31.255059+00:00",
+ "updated": "2027-01-02T03:48:09.087871+00:00",
  "sections": {
   "world": {
    "en": [
-    {
-     "cat": "World",
-     "t": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
-     "s": "",
-     "src": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs",
-     "date": "2027-01-02T02:48:53.165968+00:00"
-    },
     {
      "cat": "World",
      "t": "Cassettes, CDs and vinyl gain fans among Japanese music lovers",
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/consumer/cassettes-cds-and-vinyl-gain-fans-among-japanese-music-lovers",
-     "date": "2027-01-02T02:48:53.165525+00:00"
+     "date": "2027-01-02T03:47:31.314495+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco",
-     "date": "2027-01-02T02:48:53.165110+00:00"
+     "date": "2027-01-02T03:47:31.314000+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +25,87 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-     "date": "2027-01-02T02:48:53.164664+00:00"
+     "date": "2027-01-02T03:47:31.313466+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
+     "s": "",
+     "src": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
+     "date": "2027-01-02T03:47:31.312817+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Data centre satellites are shaping up to be the next space race",
+     "s": "As tech companies face increasing pushback on building data centres on land, they are looking to space for the solution: orbital data centres.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488",
+     "date": "2027-01-02T03:40:27+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "WRAP-UP - US, Israel launch new wave of strikes on Iran as Trump vows prolonged military campaign",
+     "s": "'As long as it takes. There's no time limit. As long as it takes to get what we need,' Trump says",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/life/wrap-up-us-israel-launch-new-wave-of-strikes-on-iran-as-trump-vows-prolonged-military-campaign/4178944",
+     "date": "2027-01-02T03:39:36+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "s": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+     "src": "NPR World",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+     "date": "2027-01-02T03:38:24+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran-US war latest: Tehran threatens ‘crushing response’ after Trump and Israel launch major wave of new strikes",
+     "s": "US military launches ‘missile, aerial and drone attack’ reportedly targeting Iranian Supreme Leader Mojtaba Khamenei",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-trump-israel-live-updates-strikes-middle-east-b3111181.html",
+     "date": "2027-01-02T03:28:38+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87",
+     "s": "Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
+     "date": "2027-01-02T03:08:19+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "s": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "date": "2027-01-02T03:07:01+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "What we know about the latest US-Israel strikes against Iran",
+     "s": "The US and Israel have launched fresh strikes against Iran in a major resumption of hostilities, following months of deadlocked talks and a lull in fighting.",
+     "src": "ABC News Australia",
+     "url": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+     "date": "2027-01-02T02:50:49+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+     "s": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+     "date": "2027-01-02T02:47:19+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+     "s": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+     "src": "Al Jazeera",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+     "date": "2027-01-02T02:43:38+00:00"
     },
     {
      "cat": "World",
@@ -42,81 +114,41 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456441/us-israel-attacks-raise-question-over-fate-of-irans-new-supreme-leader",
      "date": "2027-01-02T02:40:20+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-     "s": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-02T02:35:02+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Israel assessing whether Iran’s Supreme Leader Mojtaba Khamenei was killed in strikes: Reports",
-     "s": "Israel informs Washington of ‘strong indications’ Khamenei was inside targeted compound in Mashhad, according to Axios",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/israel-assessing-whether-iran-s-supreme-leader-mojtaba-khamenei-was-killed-in-strikes-reports/4178859",
-     "date": "2027-01-02T02:32:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "'Father Frost,' Russia's Santa Claus, tours Africa for the first time",
-     "s": "From Congo to Madagascar, the character traveled to Russian Houses across the continent and met with Africa Corps soldiers. The charm offensive targeted not only troops but also the populations of African countries where Moscow is seeking to boost its influence.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/le-monde-africa/article/2027/01/02/father-frost-russia-s-santa-claus-tours-africa-for-the-first-time_6816902_124.html",
-     "date": "2027-01-02T02:30:06+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US and Israel launch strikes on Iran",
-     "s": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-     "date": "2027-01-02T02:29:23+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-     "s": "The US and Israel struck targets in Iran on Friday, a major resumption of military hostilities after months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear program. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” US President Donald Trump announced in a social media post. Trump has demanded Iran return to negotiations that have been stalled for months over Tehran’s refusal to heed American demands that Iran not attempt to develop a nuclear weapon and that it…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456440/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
-     "date": "2027-01-02T02:25:22+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says strikes on Iran ‘not finished by a long shot,’ vows to continue for ‘whatever it takes’",
-     "s": "US president says attack on underground facility near Natanz ‘highly likely’ before operation ends",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/americas/trump-says-strikes-on-iran-not-finished-by-a-long-shot-vows-to-continue-for-whatever-it-takes-/4178842",
-     "date": "2027-01-02T02:19:48+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran-US war latest: Tehran threatens ‘crushing response’ after Trump and Israel launch major wave of new strikes",
-     "s": "US military launches ‘missile, aerial and drone attack’ reportedly targeting Iranian Supreme Leader Mojtaba Khamenei",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-trump-israel-live-updates-strikes-middle-east-b3111181.html",
-     "date": "2027-01-02T02:19:45+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "The Latest: US and Israel have launched joint campaign against Iran",
-     "s": "President Donald Trump says the U.S. and Israel have launched new joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old conflict",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/donald-trump-iran-israel-president-iraq-b3111226.html",
-     "date": "2027-01-02T02:18:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "New Year's storm batters California with flash floods and tornadoes",
-     "s": "About 18,000 homes and businesses remained without power while more than 10,000 people were under evacuation warnings across Los Angeles County. This year’s especially strong El Niño is contributing to stormy weather across the country, experts say.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/environment/article/2027/01/02/new-year-s-storm-batters-california-with-flash-floods-and-tornadoes_6816901_114.html",
-     "date": "2027-01-02T02:07:31+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "عالمی",
+     "t": "دنیا کی طاقتور ترین حکومتیں بھی اچانک کیوں گِر جاتی ہیں؟",
+     "s": "بی بی سی کے لیے گذشتہ 60 برسوں سے بین الاقوامی امور کی رپورٹنگ کرتے ہوئے، اگر میں نے کوئی ایک سب سے اہم سبق سیکھا ہے تو وہ یہ ہے کہ ہمیں کبھی یہ فرض نہیں کر لینا چاہیے کہ آنے والا کل بھی گزرے ہوئے کل جیسا ہی ہو گا۔ دنیا کسی بھی پیشگی انتباہ کے بغیر یکسر بدل سکتی ہے: جان سمپسن کا تجزیہ",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/cr0jjz527q2po?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T03:45:07+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران کے سعودی عرب، کویت اور اسرائیل پر میزائل حملے، یو اے ای میں ہنگامی الرٹس جاری",
+     "s": "سعودی وزارت دفاع کے مطابق دفاعی نظام نے الخرج کو نشانہ بنانے والے ایران کے پانچ بیلسٹک میزائلوں کو روک کر تباہ کردیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852224/iran-launches-missile-attacks-on-saudi-arabia-kuwait-and-israel-2852224",
+     "date": "2027-01-01T22:30:41+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایرانی سپریم لیڈر کے سینئر مشیر اور سابق جوہری مذاکرات کار سعید جلیلی اہلِخانہ سمیت شہید",
+     "s": "ایران نے امریکی واسرائیلی حملوں کا جواب دینا شروع کر دیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852223/saeed-jalili-senior-advisor-to-the-iranian-supreme-leader-and-former-nuclear-negotiator-was-martyred-along-with-his-family-2852223",
+     "date": "2027-01-01T21:48:32+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران پر تازہ حملوں میں’مدر آف آل بمز‘ استعمال کیا گیا",
+     "s": "اسرائیلی میڈیا کے مطابق امریکا نے تقریباً ایک دہائی بعد پہلی بار یہ بم استعمال کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852222/the-mother-of-all-bombs-was-used-in-recent-attacks-on-iran-2852222",
+     "date": "2027-01-01T21:36:00+00:00"
+    },
     {
      "cat": "عالمی",
      "t": "ڈیموکریٹ ارکان کا ایران جنگ کے معاملے پر ٹرمپ کے مواخذے کی قرارداد 3 جنوری کو پیش کرنے کا اعلان",
@@ -124,30 +156,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852220/1-2852220",
      "date": "2027-01-01T21:02:16+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایران میں فوجی کارروائی طویل ہوسکتی ہے، آنے والا وقت مشکل ہوگا؛ اسرائیلی وزیراعظم",
-     "s": "اپنے بیان میں اسرائیلی وزیراعظم نے کہا کہ حملوں کے حوالے سے امریکی صدر ٹرمپ سے کئی مرتبہ گفتگو کی ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852219/military-action-in-iran-could-be-prolonged-the-coming-days-will-be-difficult-says-israeli-prime-minister-2852219",
-     "date": "2027-01-01T20:38:26+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "جنگ آپ نے شروع کی اختتام کا فیصلہ ہم کریں گے، ایران کی امریکا، اسرائیل کو بڑی دھمکی",
-     "s": "ابراہیم عزیزی نے کہا کہ امریکا اور اسرائیل نے یہ آگ بھڑکائی ہے جس کے شعلے کسی سرحد کے پابند نہیں ہوں گے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852217/you-started-the-war-we-will-decide-how-it-endsiran-issues-a-major-threat-to-the-us-and-israel-2852217",
-     "date": "2027-01-01T19:41:00+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایران نے اسرائیل پر جوابی حملہ کر دیا، بیلسٹک میزائلوں کی بارش کر دی",
-     "s": "ٹرمپ نے ایران پر حملوں کی تصدیق کرتے ہوئے کہا تھا کہ امریکا اور اسرائیل نے ایران پر میزائل، فضائی اور ڈرون حملہ کیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852215/iran-retaliates-against-israel-rains-down-ballistic-missiles-2852215",
-     "date": "2027-01-01T18:46:14+00:00"
     },
     {
      "cat": "عالمی",
@@ -180,27 +188,45 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189464",
      "date": "2027-01-01T08:00:00+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "انڈیا کے زیرانتظام کشمیر کا گاؤں تودے تلے دفن، 65 اموات",
-     "s": "انڈین حکام نے بتایا ہے کہ انڈیا کے زیر انتظام کشمیر کے ایک دور دراز گاؤں میں رواں ہفتے بڑا برفانی تودہ گرنے سے کم از کم 65 افراد جان سے جا چکے ہیں۔ اس حادثے کی اطلاع جمعرات (31 دسمبر) کو اس وقت ملی تھی، جب بچ جانے والے افراد نیٹ ورک سگنل تک پہنچنے اور مدد مانگنے میں کامیاب ہوئے۔ وفاقی وزیر جتندر سنگھ نے بتایا کہ یہ برفانی تودہ، جس نے ہمالیہ کی وادی گریز میں جی جی شیخ گاؤں کو دفن کر دیا، ممکنہ طور پر دو یا تین دن پہلے گرا تھا اور بہت سے افراد اب بھی لاپتہ ہیں۔ دہائیوں کی شدید ترین برف باری کے بعد یہ گاؤں پہلے ہی ایک ہفتے سے مکمل طور پر اردگرد کے علاقوں سے کٹا ہوا تھا۔ یہ برفانی تودہ کئی برسوں میں ملک کی اس نوعیت…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189462",
-     "date": "2027-01-01T05:43:44+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ہبت اللہ اخوندزادہ کا ’امیر المومنین‘ سے ’شیخ الاسلام‘ تک کا سفر اور شیعہ علما سے بھی ’وفاداری کا عہد‘",
-     "s": "افغانستان میں طالبان نے اپنے سربراہ ہبت اللہ اخوندزادہ کو ’شیخ الاسلام‘ کا نیا مذہبی لقب دیے جانے کے بعد ملک کے مختلف صوبوں میں گذشتہ ڈیڑھ ماہ کے دوران اجتماعات منعقد کیے ہیں، جن میں مذہبی علما، قبائلی عمائدین اور عام شہریوں سے اس لقب کی حمایت اور اخوندزادہ سے وفاداری کے عہد کی تجدید کرنے پر زور دیا گیا ہے۔",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/articles/cr0qq0d4v8w9o?at_medium=RSS&at_campaign=rss",
-     "date": "2026-12-31T13:17:26+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Water",
+     "t": "Minister says new canals ‘remain in consideration’",
+     "s": "LAHORE: With the proposal to create new provinces already divi­ding opinion across the political spectrum, Minister for Water Res­ources Moeen Wattoo has revived another contentious issue: the proposed construction of new canals. In an interview with DawnNewsTV, Mr Wattoo said the canal project remained on the table. He said the earlier decision of the Indus River System Authority (Irsa) on the availability of water for the proposed Cholistan canal had been referred back to the authority by the Council of Common Interests (CCI) after it became controversial. The project had not been abandoned, and the matter was…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055353/minister-says-new-canals-remain-in-consideration",
+     "date": "2027-01-02T03:38:47+00:00",
+     "top": "water"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Tourists stuck, KKH blocked again as more snow forecast for GB, AJK",
+     "s": "GILGIT/MUZAF­F­ARABAD: Landslides and avalanches blocked the Karakoram Highway (KKH) again on Friday, leaving large numbers of tourists and local passengers stranded in Gilgit-Baltistan, as authorities there and in Azad Jammu and Kashmir (AJK) war­ned against unnecessary travel ahead of more snowfall. GB police said the KKH, which had reopened on Thursday, was blocked at Tatapani in Diamer and near Hassanabad in Hunza. Travellers, including women, children and elderly people, were stuck in Chilas, Hunza and along the Baltistan road in freezing temperatures. The Baltistan, Astore Valley and Kargil-Skardu roads…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055358/tourists-stuck-kkh-blocked-again-as-more-snow-forecast-for-gb-ajk",
+     "date": "2027-01-02T03:17:25+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "Regional FMs to meet Iranian leaders tomorrow",
+     "s": "• Talks to focus on diplomatic efforts to end Iran conflict • Pakistan, India exchange prisoner and nuclear facility lists ISLAMABAD: Foreign ministers of five regional countries will meet the Iranian leadership in Tehran on Sunday (tomorrow) to advance diplomatic efforts to end the conflict involving the US, Israel and Iran, as regional tensions mount amid the possibility of renewed American military action. The Foreign Office spokesman confirmed the planned meeting at his weekly media briefing on Friday but declined to disclose its date, saying an announcement would be made later. “I am not in a position to…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055357/regional-fms-to-meet-iranian-leaders-tomorrow",
+     "date": "2027-01-02T03:13:13+00:00"
+    },
+    {
+     "cat": "Politics",
+     "t": "Maryam declares 2027 ‘Year of AI’ in Punjab",
+     "s": "DRONES form an image of Punjab CM Maryam Nawaz during New Year celebrations in Lahore.—Murtaza Ali LAHORE: Chief Minister Maryam Nawaz has declared 2027 as the “year of Artificial Intelligence (AI)” in the province. In a statement, the CM said on Friday that Punjab had made remarkable progress across all sectors of life in 2026. She said the province would surpass its own records in 2027 and set new benchmarks in public service and development. She said that national and international recognition of the decline in crime and corruption during 2026 was a major achievement of her government. CM Maryam said that the…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055337/maryam-declares-2027-year-of-ai-in-punjab",
+     "date": "2027-01-02T02:59:27+00:00",
+     "top": "politics"
+    },
     {
      "cat": "Security",
      "t": "PTI demands review of counterterrorism strategy",
@@ -245,40 +271,6 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
-     "s": "The Foreign Office (FO) on Friday rejected Indian criticisms of the Pakistan Super League’s (PSL) decision to offer lucrative contracts to overseas players as “misplaced and unwarranted”. The PSL has shaken up franchise cricket with a spending spree that has lured leading overseas players away from the Indian Premier League (IPL), triggering a strong reaction in India and threats of sanctions from the Board of Control for Cricket in India (BCCI). Addressing his weekly press briefing, FO spokesperson Sajjad Haider Khan said that professional crickets were free to choose where they play and regretted that India…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
-     "date": "2027-01-01T14:52:15+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "National cybersecurity capabilities must be aligned with modern requirements, PM says",
-     "s": "Prime Minister Shehbaz Sharif on Friday called for national cybersecurity capabilities to be brought in line with modern requirements amid emerging digital threats. The premier made the remarks while chairing an important meeting on cybersecurity, according to a statement by the Prime Minister’s Office (PMO). A briefing also took place on measures put in place by the newly-created Cybersecurity Task Force to strengthen institutional preparedness against these threats. “National cybersecurity capabilities must be aligned with modern requirements to protect national digital assets and critical information systems…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055209/national-cybersecurity-capabilities-must-be-aligned-with-modern-requirements-pm-says",
-     "date": "2027-01-01T14:17:29+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
-     "t": "ECP issues final warning after 437 lawmakers, including ministers, miss deadline to file asset statements",
-     "s": "ISLAMABAD: As many as 437 lawmakers, including federal and provincial ministers and prominent political leaders, missed the Dec 31, 2026 deadline to submit their annual statements of assets and liabilities to the Election Commission of Pakistan (ECP). As a result, the electoral watchdog issued a final warning that their membership would be suspended on Jan 16 if they did not comply by Jan 15. According to a list issued by the ECP, the defaulters include 24 senators, 100 members of the National Assembly, 192 members of the Punjab Assembly, 50 members of the Sindh Assembly, 52 members of the Khyber Pakhtunkhwa…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements",
-     "date": "2027-01-01T14:02:26+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "HEC makes aptitude test mandatory for admission to postgraduate, doctoral programmes",
-     "s": "Higher Education Commission (HEC) Chairman Dr Niaz Ahmad on Friday announced that the Higher Education Aptitude Test (HAT) would be mandatory for candidates seeking to pursue postgraduate programmes. According to a post on the HEC’s Facebook page from last May, the test comprises 100 multiple-choice questions and is applicable for private and public sector institutions nationwide. There are two tests: HAT General for admission to MS and MPhil programmes and HAT Subject for admission to PhD courses. In a post on X, he wrote that these would be conducted by the Education Testing Council for level 7 (MS/MPhil) and…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055223/hec-makes-aptitude-test-mandatory-for-admission-to-postgraduate-doctoral-programmes",
-     "date": "2027-01-01T11:41:00+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "New provinces debate should be about better governance, not political confrontation: Tariq Fazal",
      "s": "Chaudhry says discussion should focus on improving security, boosting industry and addressing regional grievances",
      "src": "The Express Tribune",
@@ -296,6 +288,15 @@
    ],
    "ur": [
     {
+     "cat": "سلامتی",
+     "t": "پاکستان، افغانستان کے تعلقات میں پانچ اہم موڑ",
+     "s": "افغانستان میں طالبان کے دوبارہ اقتدار میں آنے کے بعد سے افغانستان اور پاکستان کے تعلقات کئی نشیب و فراز سے گزرے ہیں۔ مجموعی طور پر سرحد پار دہشت گردی پر ناقابل حلِ اختلافات کی وجہ سے یہ تعلقات کشیدہ ہیں۔ پاکستان کے سکیورٹی خدشات کو دور کرنے کی بجائے، طالبان حکومت تحریک طالبان پاکستان (ٹی ٹی پی)، اتحاد المجاہدین پاکستان (آئی ایم پی) اور بلوچ لبریشن آرمی (بی ایل اے) جیسے گروہوں کو جنہیں اسلام آباد کالعدم قرار دیتا ہے، پناہ دیتی رہی ہے، نتیجتاً دوطرفہ تعلقات بتدریج بگڑتے چلے گئے ہیں اور اس حوالے سے سب سے بڑے دھچکے گذشتہ چند سالوں میں دیکھنے میں آئے ہیں۔ پہلا بڑا موڑ اگست 2021 میں طالبان کے اقتدار سنبھالنے کے فوراً…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189434",
+     "date": "2027-01-02T03:00:37+00:00",
+     "top": "terror"
+    },
+    {
      "cat": "پاکستان",
      "t": "رات کو آسمان پر ستاروں کے بجائے اب مصنوعی سیّاروں کا راج",
      "s": "پوری رات کراچی یا لاہور جیسے شہروں کے آسمان سے 13 ہزار ایسے سیّارے گزرتے ہیں",
@@ -310,14 +311,6 @@
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/c65yyq9jxe9qo?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-01T15:55:26+00:00"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "کراچی: آسٹریلیا سے 7 سال بعد آنے والے نوجوان پر فائرنگ کرنیوالے ڈاکوؤں کی فوٹیج منظر عام پر آگئی",
-     "s": "ڈاکوؤں کی فائرنگ سے 19 سالہ موسیٰ اور 17 سالہ شادان زخمی ہوا جس کے سر پر گولی لگی تھی",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852202/karachi-footage-has-emerged-of-the-robbers-who-opened-fire-on-a-young-man-returning-from-australia-after-7-years-2852202",
-     "date": "2027-01-01T15:45:43+00:00"
     },
     {
      "cat": "سلامتی",
@@ -365,6 +358,22 @@
   },
   "business": {
    "en": [
+    {
+     "cat": "Business",
+     "t": "Situationer: Why cybersecurity is critical for you",
+     "s": "NEARLY everyone with a smartphone and a bank account has received awareness messages, either from banks or telecom companies, warning consumers to be wary of possible digital fraud and cyber threats. Recent cyberattacks on the banking sector have brought the issue of cybersecurity — which was not taken very seriously until quite recently — to the forefront of public consciousness. Such issues have also come as a temporary blow to the government’s efforts to shift towards a cashless economy — with at least two leading digital wallets being rendered inoperative for more than two days. As a result, urban consumers…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055355/situationer-why-cybersecurity-is-critical-for-you",
+     "date": "2027-01-02T03:28:42+00:00"
+    },
+    {
+     "cat": "Business",
+     "t": "Govt leaves petrol, diesel prices unchanged",
+     "s": "& · ● ●",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055238/govt-leaves-petrol-diesel-prices-unchanged",
+     "date": "2027-01-02T03:03:07+00:00"
+    },
     {
      "cat": "Business",
      "t": "Chinese optical equipment maker Laser X seeks USD307m in Shanghai IPO",
@@ -443,22 +452,6 @@
     },
     {
      "cat": "Business",
-     "t": "Revenue collection target for first half of FY27 missed by Rs486bn: FBR",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055185/revenue-collection-target-for-first-half-of-fy27-missed-by-rs486bn-fbr",
-     "date": "2027-01-01T02:39:42+00:00"
-    },
-    {
-     "cat": "Business",
-     "t": "Govt considers feeder shipping service between Karachi and Gwadar",
-     "s": "",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055183/govt-considers-feeder-shipping-service-between-karachi-and-gwadar",
-     "date": "2027-01-01T02:36:08+00:00"
-    },
-    {
-     "cat": "Business",
      "t": "FBR misses tax target by Rs487b",
      "s": "Collects Rs6.535tr in July-December with December shortfall at Rs258b",
      "src": "The Express Tribune",
@@ -523,6 +516,14 @@
    "en": [
     {
      "cat": "Science",
+     "t": "Storm Eric brings snow and ice for parts of the UK",
+     "s": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+     "src": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T03:28:08+00:00"
+    },
+    {
+     "cat": "Science",
      "t": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
      "s": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
      "src": "BBC Science",
@@ -537,14 +538,6 @@
      "url": "https://www.brecorder.com/news/40456379/punjab-cm-declares-2027-the-year-of-ai",
      "date": "2027-01-02T00:37:10+00:00",
      "top": "politics"
-    },
-    {
-     "cat": "Science",
-     "t": "Storm Eric brings snow and ice for parts of the UK",
-     "s": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
-     "src": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T00:36:58+00:00"
     },
     {
      "cat": "Science",
@@ -642,24 +635,15 @@
      "s": "امریکی صدر ڈونلڈ ٹرمپ نے تصدیق کی کہ امریکہ نے ایران کے خلاف میزائلوں، فضائی حملوں اور ڈرونز کے ذریعے کارروائی کی ہے۔ امریکی ذرائع ابلاغ کی رپورٹس کے مطابق امریکی فوج نے ایران پر ’مدر آف آل بومبز‘ کے نام سے مشہور انتہائی طاقتور بم بھی استعمال کیا ہے۔ ایران کے پریس ٹی وی نے ان حملوں میں رہبرِ اعلیٰ کے سینیئر مشیر سعید جلیلی کی اہلِ خانہ سمیت ہلاکت کی تصدیق کی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T02:49:28.949058+00:00"
+     "date": "2027-01-02T03:48:06.644819+00:00"
     },
     {
      "cat": "سائنس",
-     "t": "امریکہ اور اسرائیل کا ایران پر پھر حملہ، تہران اور دیگر شہروں میں دھماکے",
-     "s": "امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ایران کے خلاف شدید فضائی حملوں کا اعلان کیا ہے۔ ایرانی دارالحکومت تہران اور دیگر شہر دھماکوں سے لرز اٹھے۔ ٹرمپ نے اپنے پلیٹ فارم ٹروتھ سوشل پر پوسٹ کیا کہ ایران کو، ان کے بقول: ’ایک ایسے میزائل، فضائی اور ڈرون حملے کا نشانہ بنایا جا رہا ہے جس کی مثال جدید عسکری دور میں کم ہی دیکھی گئی ہے‘۔ ایران کے خلاف پہلے حملوں کے چند گھنٹوں کے اندر تل ابیب میں اے ایف پی کے نمائندوں اور دبئی میں عینی شاہدین نے دھماکوں کی آوازیں سنیں، جب کہ اردن نے کہا کہ اس کی فضائی حدود میں میزائلوں کی نشاندہی ہوئی ہے۔ ایران کی فوجی قیادت نے خبردار کیا کہ ’جارحیت کرنے والوں کو سنگین نتائج…",
+     "t": "امریکہ اور اسرائیل کے ایران پر پھر حملے: ’مدر آف آل بمز‘ کا استعمال",
+     "s": "امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ایران کے خلاف شدید فضائی حملے کیے، جن کے دوران سب سے طاقتور ’مدر آف آل بمز‘ کا بھی استعمال کیا گیا۔ ان حملوں کے نتیجے میں ایرانی دارالحکومت تہران اور دیگر شہر دھماکوں سے لرز اٹھے اور ایرانی سپریم لیڈر کے اعلیٰ مشیر اور سابق ایٹمی مذاکرات کار سعید جلیلی کی اپنے اہل خانہ سمیت جان سے جانے کی اطلاعات ہیں۔ ٹرمپ نے اپنے پلیٹ فارم ٹروتھ سوشل پر پوسٹ کیا کہ ایران کو: ’ایک ایسے میزائل، فضائی اور ڈرون حملے کا نشانہ بنایا جا رہا ہے جس کی مثال جدید عسکری دور میں کم ہی دیکھی گئی ہے۔‘ دوسری جانب ایران نے ان تازہ حملوں کے بعد سنگین نتائج کی دھمکی دی ہے۔ ایران کی فوجی قیادت نے…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189473",
-     "date": "2027-01-02T01:00:45+00:00"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "شہادتوں سے روشن قومی استقامت",
-     "s": "دہشت گردی کے خلاف پاکستان کی جدوجہد ایک طویل قومی عزم کا نام ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852203/shahadaton-se-roshan-qaumi-isteqamat-2852203",
-     "date": "2027-01-01T15:55:09+00:00",
-     "top": "terror"
+     "date": "2027-01-02T03:00:45+00:00"
     },
     {
      "cat": "سلامتی",
