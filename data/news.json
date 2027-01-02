@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:38:23.892341+00:00",
+ "updated": "2027-01-02T15:37:24.820730+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-     "date": "2027-01-02T14:37:46.246043+00:00"
+     "date": "2027-01-02T15:36:47.887979+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-     "date": "2027-01-02T14:37:46.245612+00:00"
+     "date": "2027-01-02T15:36:47.887474+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
-     "date": "2027-01-02T14:37:46.245313+00:00"
+     "date": "2027-01-02T15:36:47.887092+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,31 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
-     "date": "2027-01-02T14:37:46.245015+00:00"
+     "date": "2027-01-02T15:36:47.886720+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "CIA director says Iran leadership authorized use of chemical agents to attack the US",
+     "s": "CIA director says Iran leadership authorized use of chemical, biological agents to attack US military assets in Mideast.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/cia-director-says-iran-leadership-authorized-use-of-chemical-agents-to-attack-the-us",
+     "date": "2027-01-02T15:34:33+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Cyprus evacuates Akrotiri area after blasts near RAF base, possible missile interception",
+     "s": "Residents were ordered to leave the Akrotiri area after explosions were heard near the British RAF base, with officials saying a ballistic missile may have been intercepted. No injuries or damage were reported.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2027/01/02/cyprus-evacuates-akrotiri-area-after-blasts-near-raf-base-possible-missile-interception",
+     "date": "2027-01-02T15:33:26+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "UK says it was ‘not involved’ in US, Israeli strikes on Iran, does not support them",
+     "s": "British Premier Andy Burnham calls for sustained economic pressure instead of military action, warns of worsening cost-of-living crisis",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/uk-says-it-was-not-involved-in-us-israeli-strikes-on-iran-does-not-support-them/4180430",
+     "date": "2027-01-02T15:29:30+00:00"
     },
     {
      "cat": "World",
@@ -41,89 +65,65 @@
      "s": "President Trump said declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-02T14:36:08+00:00"
+     "date": "2027-01-02T15:29:18+00:00"
     },
     {
      "cat": "World",
-     "t": "Meghan still carries 'Duchess and Markle' even after split from both families",
-     "s": "Meghan still carries 'Duchess and Markle' even after split from both families Meghan, now a lifestyle celebrity, still carries her royal title Duchess and surname \"Markle\" even after her split from both families over her differences. Thomas Markle's estranged daughter became Duchess...",
+     "t": "Zelenskyy thanks Trump for mediating prisoner swaps, holiday ceasefires with Russia",
+     "s": "Ukrainian president discusses preparations for Orthodox Christmas truce, air defense needs with US counterpart",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/world/zelenskyy-thanks-trump-for-mediating-prisoner-swaps-holiday-ceasefires-with-russia/4180429",
+     "date": "2027-01-02T15:29:16+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Joe Alwyn, Mary Beth Barone shock onlookers with relationship update",
+     "s": "Joe Alwyn and Mary Beth Barone send the internet spiralling with new pictures Joe Alwyn and Mary Beth Barone went from co-stars to a couple in the span of a few months after insisting on the professional nature of their relationship, and the internet is finding it hard to...",
      "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697435-meghan-still-carries-duchess-and-markle-even-after-split-from-both-families",
-     "date": "2027-01-02T14:36:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
-     "s": "Qatar condemned “in strongest terms” an Iranian drone attack on a school in Doha, calling the targeting of civilian infrastructure as “a dangerous pattern.” Iran also attacked a logistics facility and the US embassy in Doha on Saturday, after Qatar acted as the main mediator of US-Iran peace talks.",
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
-     "date": "2027-01-02T14:34:51+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
-     "s": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
-     "src": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T14:34:29+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "U.S. releases reports on Iran's \"efforts to target US officials\"",
-     "s": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
-     "date": "2027-01-02T14:33:16+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Trump says latest Iran strikes 'dwarfed' attacks last year",
-     "s": "PALM BEACH: President Donald Trump said Saturday that the latest US attack on Iran eclipsed its strikes on the country starting last February, speaking a day after Washington reignited the conflict with Tehran. Friday evening’s attack “dwarfed our opening strikes” in what Washington has dubbed Operation Epic Fury, Trump told a press conference at his Mar-a-Lago estate in Florida.",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456479/trump-says-latest-iran-strikes-dwarfed-attacks-last-year",
-     "date": "2027-01-02T14:33:12+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "What is ‘4023'? Number behind SpaceX's $2.84bn no-bid Pentagon deal",
-     "s": "What is ‘4023’? Number behind SpaceX’s $2.84bn no-bid Pentagon deal The Pentagon used a law that allows it to skip competitive bidding for experiments to award Elon Musk’s SpaceX a deal worth up to $2.84 billion. Its public description of the purchase runs to just three words and...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697434-what-is-4023-number-behind-spacexs-284bn-no-bid-pentagon-deal",
-     "date": "2027-01-02T14:29:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’",
-     "s": "Trump to hold press conference after US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
-     "date": "2027-01-02T14:28:41+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US Senate oath-of-office ceremonies to include historic Quran and an Ojibwe Bible",
-     "s": "‘There is a lot of symbolism there,’ El-Sayed said",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/americas/us-politics/congress-swearing-in-quran-ojibwe-el-sayed-flanagan-b3111327.html",
-     "date": "2027-01-02T14:27:35+00:00"
+     "url": "https://www.geo.tv/latest/697436-joe-alwyn-mary-beth-barone-shock-onlookers-with-relationship-update",
+     "date": "2027-01-02T15:28:00+00:00"
     },
     {
      "cat": "World",
      "t": "JD Vance skewered for ‘pathetic’ response to Trump’s Iran strikes",
-     "s": "Vance was previously taking the lead on the Iranian negotiations, the administration said",
+     "s": "Vance, who was previously taking the lead on the Iranian negotiations, was no-show again on Saturday morning",
      "src": "The Independent",
      "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-trump-iran-strikes-b3111322.html",
-     "date": "2027-01-02T14:25:36+00:00"
+     "date": "2027-01-02T15:27:34+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Trump says huge new attacks aim to destroy Iran's military",
+     "s": "Iran's health ministry said 161 people have been killed and more than 700 others wounded across the country.",
+     "src": "Le Monde (English)",
+     "url": "https://www.lemonde.fr/en/international/article/2027/01/02/trump-says-huge-new-attacks-aim-to-destroy-iran-s-military_6816899_5.html",
+     "date": "2027-01-02T15:26:07+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Hegseth says US will ‘negotiate with bombs’ as it seeks to end Iran war",
+     "s": "Pentagon chief Pete Hegseth said the U.S. military will now \"negotiate with bombs\" as the Trump administration looks to bring finality to the 10-month war with Iran.",
+     "src": "France 24",
+     "url": "https://www.france24.com/en/hegseth-says-us-will-negotiate-with-bombs-as-it-seeks-to-end-iran-war",
+     "date": "2027-01-02T15:26:03+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Spanish politicians condemn renewed US-Israeli strikes on Iran, urge respect for int'l law",
+     "s": "Socialist Party warns military escalation will have 'catastrophic consequences' for global economy",
+     "src": "Anadolu Agency",
+     "url": "https://www.aa.com.tr/en/europe/spanish-politicians-condemn-renewed-us-israeli-strikes-on-iran-urge-respect-for-intl-law/4180420",
+     "date": "2027-01-02T15:24:05+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "ایران میں ہلاکتوں کی تعداد 161 تک پہنچ گئی، پاسدارانِ انقلاب کا سعودی عرب اور یو اے ای میں تیل کی تنصیبات پر حملوں کا اعلان",
-     "s": "ایران کی وزارتِ صحت کے مطابق ملک پر امریکہ اور اسرائیل کے تازہ فضائی حملوں میں اب تک 161 افراد ہلاک اور 765 زخمی ہوئے ہیں۔ اُدھر عراقی حکام کے مطابق جمعے اور سنیچر کی درمیانی شب سے ملک کے مختلف علاقوں میں ہونے والے حملوں میں کم از کم 28 افراد ہلاک اور 120 زخمی ہوئے ہیں۔ سعودی عرب نے 12 ہلاکتوں کی تصدیق کی ہے۔ اسرائیلی حکومت کے ترجمان نے کہا کہ ابھی ایرانی رہبر اعلیٰ کی ہلاکت کی تصدیق نہیں کر سکتے۔",
+     "t": "ایران میں ہلاکتوں کی تعداد 161 ہو گئی، ’میری قیادت میں امریکہ بالآخر بڑی جوابی کارروائی کر رہا ہے جو مکمل فتح تک جاری رہے گی‘: ٹرمپ",
+     "s": "امریکہ کے صدر ڈونلڈ ٹرمپ نے ایران پر حملوں کے بعد میڈیا سے اپنے پہلے خطاب کا آغاز یہ کہتے ہوئے کیا کہ ایران پر گذشتہ رات کے حملے گذشتہ برس کے ’آپریشن ایپک فیوری‘ کے سابقہ حملوں کے مقابلے میں کہیں زیادہ بڑے تھے۔ ٹرمپ کا کہنا تھا کہ ایرانی حکومت نے ’پورے مشرقِ وسطیٰ اور دنیا بھر میں تباہی مچائی ہے‘، اور ساتھ ہی انھوں نے الزام لگایا کہ ایران ’مسلسل جوہری ہتھیاروں کے حصول کی کوشش کر رہا ہے‘۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T14:38:21.441984+00:00"
+     "date": "2027-01-02T15:37:23.143753+00:00"
     },
     {
      "cat": "عالمی",
@@ -159,35 +159,35 @@
     },
     {
      "cat": "عالمی",
+     "t": "اسحاق ڈار، سعودی عرب، ترکیہ، مصر کے وزرائے خارجہ کا ورچوئل اجلاس، خطے کی صورتحال پر تبادلہ خیال",
+     "s": "آر-4 وزرائے خارجہ نے خطے میں فوری طور پر کشیدگی کم کرنے کی ضرورت پر زور دیا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852322/ishaq-dar-saudi-arabia-turkiye-egypt-foreign-ministers-virtual-meeting-regions-situation-discussed-2852322",
+     "date": "2027-01-02T10:10:31+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران پر تازہ حملے گزشتہ کارروائی سے کہیں زیادہ شدید تھے؛ ٹرمپ کا بڑا دعویٰ",
+     "s": "سال نو پر امریکا اور اسرائیل نے ایران پر مشترکہ حملہ کیا ہے جس میں نئے سپریم لیڈر کی شہادت کا دعویٰ بھی کیا ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852319/trump-says-latest-iran-strikes-dwarfed-epic-fury-2852319",
+     "date": "2027-01-02T09:57:52+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ایران کا آپریشن فتح المبین؛ امریکا کے جدید ڈیفنس سسٹمز سمیت 6 دفاعی تنصیبات تباہ",
+     "s": "فتح المبین آپریشن کے پہلے مرحلے میں امریکا کے 3 تھاڈ میزائل دفاعی نظاموں سمیت 6 فوجی تنصیبات تباہ کردی گئیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852317/iran-claims-destruction-us-thaad-systems-radars-2852317",
+     "date": "2027-01-02T09:36:42+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "سابق عالمی نمبر ایک کھلاڑی مدتوں بعد پھر منظر عام پر آگئیں",
      "s": "انہوں نے اپنی پوسٹ کے کیپشن میں لکھا ’2026 کی سب سے بڑی نعمت‘",
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852315/former-world-no1-2852315",
      "date": "2027-01-02T09:07:52+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایران کے پانچ عرب ممالک میں قائم امریکی سفارت اور قونصل خانوں پر تابڑ توڑ حملے",
-     "s": "سال نو پر امریکا اور اسرائیل نے ایران میں مشترکہ حملوں میں سپریم لیڈر مجتبیٰ خامنہ ای کی شہادت کا دعویٰ کیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852314/five-us-embassies-targeted-middle-east-iran-retaliation-2852314",
-     "date": "2027-01-02T09:03:04+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایران نے سعودی عرب کے کئی مقامات پر میزائل برسا دیئے؛ 12 افراد جاں بحق، 13 زخمی",
-     "s": "سعودی عرب کا ایران کو بھرپور جواب دینے کے عزم کا اظہار",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852311/iranian-missile-debris-kills-12-in-saudi-arabia-2852311",
-     "date": "2027-01-02T08:25:23+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "محمد عامر افغانستان پریمیئر لیگ سے باہر، برطانوی بورڈ کا 5 کرکٹرز کو این او سی دینے سے انکار",
-     "s": "محمد عامر نے بطور برطانوی کھلاڑی افغانستان پریمیئر لیگ کے ڈرافٹ میں اپنا نام درج کروایا تھا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852308/mohammad-amir-out-of-afghanistan-premier-league-british-board-refuses-to-grant-nocs-to-5-cricketers-2852308",
-     "date": "2027-01-02T08:10:54+00:00"
     },
     {
      "cat": "عالمی",
@@ -210,6 +210,22 @@
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Pakistan",
+     "t": "Trump says Islamabad MoU was ‘fine', showed how 'dishonest’ Iranian leaders are",
+     "s": "",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/1976395/trump-says-islamabad-mou-was-fine-showed-how-dishonest-iranian-leaders-are",
+     "date": "2027-01-02T15:14:59+00:00"
+    },
+    {
+     "cat": "Pakistan",
+     "t": "PIA temporarily suspends flights to UAE, Dammam and Riyadh amid Mideast tensions",
+     "s": "An image of a Pakistan International Airlines plane. — APP/FilePIA advises passengers to check flight status.Says it is continuously monitoring regional situation.Tehran targets US assets in six Gulf countries. Pakistan International Airlines has temporarily suspended all...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697433-pia-temporarily-suspends-flights-to-uae-dammam-and-riyadh-amid-mideast-tensions",
+     "date": "2027-01-02T14:42:00+00:00"
+    },
     {
      "cat": "Pakistan",
      "t": "Pakistan condemns fresh escalation in Mideast, urges return to diplomacy",
@@ -243,30 +259,12 @@
      "date": "2027-01-02T11:12:34+00:00"
     },
     {
-     "cat": "Security",
-     "t": "President approves ordinances to address administrative, legal and security affairs in KP",
-     "s": "This file photo shows President Asif Ali Zardari addressing an event. — Facebook/@BilawalhouseEight ordinances approved for KP reforms.Executive magistracy restoration, police reforms included.Drones and unmanned vehicles brought under anti-terrorism law. President Asif Ali Zardari on...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697408-president-approves-ordinances-to-address-administrative-legal-and-security-affairs-in-kp",
-     "date": "2027-01-02T11:01:00+00:00",
-     "top": "terror"
-    },
-    {
      "cat": "Pakistan",
      "t": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
      "s": "Pakistan International Airlines (PIA) said on Saturday that it had decided to temporarily suspend all flight operations to the United Arab Emirates (UAE) and Saudi Arabia’s Dammam and Riyadh. In a statement, a spokesperson for the airline said that the decision was taken due to “airspace restrictions in the Middle East”, adding that the suspension would remain in place until 12am on Jan 3 (Sunday). “The airline is continuously monitoring the regional situation in coordination with relevant aviation authorities and will issue updates regarding future operations,” it said. PIA Temporarily Suspends Flights to UAE,…",
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
      "date": "2027-01-02T10:36:08+00:00"
-    },
-    {
-     "cat": "Security",
-     "t": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
-     "s": "President Asif Ali Zardari on Saturday approved eight ordinances to reform various sectors of Khyber Pakhtunkhwa, including those aimed at improving on law and order in the province. The province has been under governor’s rule and emergency since Oct 11, with Governor Faisal Karim Kundi vowing reforms to strengthen security and anti-terrorism measures and improve the law and order situation in the province amid increasing terrorist attacks. According to a statement by the President’s Office on X, the president approved eight ordinances to introduce reforms across various sectors in the province as well as…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
-     "date": "2027-01-02T09:23:40+00:00",
-     "top": "terror"
     },
     {
      "cat": "Pakistan",
@@ -314,11 +312,44 @@
     },
     {
      "cat": "پاکستان",
+     "t": "ماضی میں 13 ایف آئی آرز کا سامنا، پنجاب میں پتلے بھی جلائے گئے، فرح خان کا انکشاف",
+     "s": "فرح خان کے بقول معاملہ اس حد تک بڑھا کہ پنجاب میں ان کے پتلے تک نذرِ آتش کیے گئے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852324/faced-13-firs-in-the-past-effigy-was-also-burned-in-punjab-farah-khan-reveals-2852324",
+     "date": "2027-01-02T10:24:30+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "راولپنڈی؛ پریپ کلاس کے بچے سے زیادتی، نئے سال کی پہلی ایف آئی آر درج",
+     "s": "پولیس نے ایک ملزم کو گرفتار کرلیا اور دیگر دو ملزمان کی گرفتاری کی کوشش جاری ہے، پولیس ذرائع",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852321/rawalpindi-first-fir-of-the-new-year-registered-over-sexual-abuse-of-prep-class-student-2852321",
+     "date": "2027-01-02T10:01:10+00:00"
+    },
+    {
+     "cat": "پاکستان",
      "t": "کیا آپ کو بھی اپنے ابو بکر کا انتظار ہے؟",
      "s": "پاکستانی ڈراما ’درنجات‘ جو گذشتہ روز اپنے اختتام کو پہنچا، اس وقت کسی ’کیس سٹڈی‘ سے کم نہیں۔ ایک ایسا ڈراما جس نے سرحد پار بھی مقبولیت کے جھنڈے گاڑے اور ناظرین کے دلوں سے پاکستان اور انڈیا کے درمیان فرق ختم ہوگیا۔ اور اس سب کا ذمہ دار کوئی اور نہیں ابو بکر ہے۔ ڈرامے کا مرکزی کردار ابو بکر ایک ایسا مرد ہے، جو شاید برصغیر کی کسی عورت کے حصے میں نہیں آیا۔ اپنی زندگی میں نہ سہی، ڈرامے کا کردار ہی سہی جسے دیکھنے کے بعد ہر ماں اس جیسا بیٹا اور ہر بیوی اس جیسا شوہر چاہتی ہے۔ شہریار منور نے اتنی خوبصورتی سے اس کردار کو پیش کیا کہ وہ پاکستان سمیت دنیا بھر کے لوگوں کے دلوں میں اتر گیا۔ ابو بکر کی خصوصیات اس قدر عمدہ اور…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189478",
      "date": "2027-01-02T10:00:41+00:00"
+    },
+    {
+     "cat": "پاکستان",
+     "t": "سندھ گیمز اختتام پذیر: کراچی 123 گولڈ میڈلز کیساتھ مسلسل 19ویں مرتبہ چیمپین بن گیا",
+     "s": "گیمز کے 47 کھیلوں میں 5 ہزار سے زائد مرد و خواتین کھلاڑیوں نے شرکت کی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852318/sindh-games-conclude-karachi-becomes-champion-for-the-19th-consecutive-time-with-123-gold-medals-2852318",
+     "date": "2027-01-02T09:55:32+00:00"
+    },
+    {
+     "cat": "سلامتی",
+     "t": "سعودی عرب میں پاکستانی سفارت خانے کی اپنے شہریوں کو محتاط رہنے کی ہدایت",
+     "s": "ریاض میں پاکستانی سفارت خانے نے ہفتے کو ایران پر امریکہ اور اسرائیل کے حملوں کے بعد مشرق وسطیٰ کی کشیدہ صورت حال کے پیش نظر سعودی عرب میں موجود پاکستانی شہریوں کو محتاط رہنے، حفاظتی ہدایات پر عمل کرنے اور غیر مصدقہ اطلاعات پھیلانے سے گریز کرنے کی ہدایت کی ہے۔ پاکستانی سفارت خانے نے ایک جاری بیان میں کہا کہ سعودی عرب میں مقیم یا وہاں کا دورہ کرنے والے تمام پاکستانی شہری اپنی حفاظت اور سلامتی یقینی بنانے کے لیے ضروری احتیاطی تدابیر اختیار کریں۔ بیان میں پاکستانی شہریوں کو ہدایت کی گئی ہے کہ وہ مستعد رہیں، گھبرائیں نہیں اور سعودی حکومت اور متعلقہ حکام کی جانب سے جاری کردہ ہدایات اور حفاظتی مشوروں پر سختی سے عمل…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189473",
+     "date": "2027-01-02T09:00:45+00:00",
+     "top": "terror"
     },
     {
      "cat": "سلامتی",
@@ -328,32 +359,6 @@
      "url": "https://www.express.pk/story/2852310/road-closures-in-anticipation-of-potential-protests-following-an-attack-on-iran-traffic-system-in-karachi-thrown-into-disarray-2852310",
      "date": "2027-01-02T08:18:43+00:00",
      "top": "terror"
-    },
-    {
-     "cat": "پاکستان",
-     "t": "سندھ میں پیٹ کے کیڑوں کے خاتمے کی پانچویں سالانہ مہم کا آغاز",
-     "s": "کراچی ڈویژن کے 60 لاکھ بچوں اور نوعمر لڑکیوں کو مہم میں ہدف بنایا گیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852305/sindh-deworming-campaign-2027-2852305",
-     "date": "2027-01-02T07:07:33+00:00"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "پاکستان کی ایران پر حملوں اور ایران کی جانب سے برادر خلیجی ممالک کو نشانہ بنانے کی شدید مذمت",
-     "s": "ترجان دفتر خارجہ کا مشرق وسطیٰ میں دوبارہ شروع ہونے والی کشیدگی پر گہری تشویش کا اظہار",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852299/pakistan-foreign-office-statement-on-current-middle-east-esclation-2852299",
-     "date": "2027-01-02T06:14:24+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "سیاست",
-     "t": "وی آئی پی پروٹوکول کے باعث شہریوں کی اموات کیخلاف سندھ ہائیکورٹ میں آئینی درخواست دائر",
-     "s": "درخواست میں گزشتہ 16 برس کے دوران ملک بھر میں پیش آنے والے پروٹوکول سے متعلق 12 واقعات کی تفصیلات عدالت کے سامنے پیش",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852294/petition-filed-against-vip-protocol-in-sindh-highcourt-2852294",
-     "date": "2027-01-02T06:00:38+00:00",
-     "top": "politics"
     },
     {
      "cat": "پاکستان",
@@ -427,15 +432,6 @@
      "top": "utility"
     },
     {
-     "cat": "Politics",
-     "t": "SBP orders banks to ‘immediately compensate’ customers for cyberattack losses",
-     "s": "The State Bank of Pakistan (SBP) has directed banks to immediately compensate customers for financial losses resulting from cyberattacks, provided there is no negligence on the customers’ part and they have taken the precautionary measures provided by the central bank. “If there is an incident involving a customer’s funds, we have instructed the banks’ chief executives that they have to immediately compensate the customers,” SBP Governor Jameel Ahmad said during a television interview on Friday. “If the customer has not shared information, i.e. passwords, PINs and other details, and there is no fault at the…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456461/sbp-orders-banks-to-immediately-compensate-customers-for-cyberattack-losses",
-     "date": "2027-01-02T10:37:28+00:00",
-     "top": "politics"
-    },
-    {
      "cat": "Business",
      "t": "Record Rs1.069tr dividends despite market fall",
      "s": "KARACHI: Companies listed on the Pakistan Stock Exchange (PSX) distributed a record Rs1.069 trillion in cash dividends to their shareholders in calendar year 2026, the highest annual payout in at least a decade, according to data compiled by Zakheera.com . Replying to a query from Dawn about record cash dividends despite the PSX witnessing a 3.3pc contraction in the outgoing calendar year, which ended its three-year winning streak, Topline Securities Ltd Chief Executive Mohammed Sohail said higher cash payouts were due to rising corporate profits despite the economic slowdown and Middle East conflicts. On…",
@@ -485,23 +481,6 @@
     }
    ],
    "ur": [
-    {
-     "cat": "سلامتی",
-     "t": "امریکہ اور اسرائیل کے ایران پر حملے، پاکستان کو علاقائی صورت حال پر تشویش",
-     "s": "حکومت پاکستان نے ہفتے کو ایک بیان میں کہا کہ اسے مشرق وسطیٰ میں دوبارہ شروع ہونے والی کشیدگی پر گہری تشویش ہے اور موجودہ صورت حال سفارت کاری اور تنازعات کے پرامن حل کی کوششوں کے لیے دھچکا ہے۔ اسلام آباد میں دفتر خارجہ سے جاری بیان کے مطابق ’پاکستان اسلامی جمہوریہ ایران پر حملوں کی مذمت کرتا ہے کیونکہ ان سے خطے میں امن و استحکام کے لیے جاری سفارتی کوششیں متاثر ہوتی ہیں اور صورت حال مزید خراب ہونے کا خدشہ ہے، جس کے دور رس نتائج برآمد ہو سکتے ہیں۔‘ بیان میں مزید کہا گیا ’پاکستان ایران کی جانب سے برادر ممالک بحرین، مملکت سعودی عرب، کویت، اردن، قطر اور متحدہ عرب امارات پر حملوں کی شدید مذمت کرتا ہے اور ان تمام برادر…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189473",
-     "date": "2027-01-02T09:00:45+00:00",
-     "top": "terror"
-    },
-    {
-     "cat": "کاروبار",
-     "t": "لیور پول چھوڑنے کے بعد محمد صلاح کی مارکیٹ ویلیو میں ریکارڈ کمی",
-     "s": "لیورپول کے ساتھ نو سالہ کامیاب سفر ختم کرنے کے بعد مصری اسٹار نے ترکی کے کلب ٹرابزون اسپور سے دو سالہ معاہدہ کیا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852298/mohamed-salah-loses-144-million-in-valuation-after-leaving-liverpool-2852298",
-     "date": "2027-01-02T06:12:47+00:00"
-    },
     {
      "cat": "کاروبار",
      "t": "اگر بینک کسی سائبر اٹیک میں ہیک ہو جائے تو آپ کے ممکنہ مالی نقصان کا ذمہ دار کون ہو گا؟",
@@ -629,6 +608,14 @@
    ],
    "ur": [
     {
+     "cat": "سائنس",
+     "t": "’خفیہ امریکی دستاویز‘ میں ایران کے کیمیائی ہتھیاروں اور دنیا بھر میں حملوں کی منصوبہ بندی کا دعویٰ: کیا یہی ایران پر نئے حملوں کی وجہ بنی؟",
+     "s": "امریکہ کے نیشنل کاؤنٹر ٹیررازم سینٹر رپورٹ میں دعویٰ کیا گیا ہے کہ ایرانی سکیورٹی ادارے دنیا بھر میں یہودیوں، اسرائیلی شہریوں، ایرانی حکومت کے مخالفین اور ناقدین کو نشانہ بنانے کی مسلسل منصوبہ بندی کر رہے ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/ckgeegvp3np2o?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T14:49:21+00:00"
+    },
+    {
      "cat": "سلامتی",
      "t": "ایران پر حملے: سعودی عرب کی پاکستان، قطر کی ثالثی بحال کرنے پر زور",
      "s": "امریکہ اور اسرائیل کے ایران پر تازہ فضائی حملوں اور تہران کی جوابی کارروائی سے پیدا ہونے والی صورت حال پر گہری تشویش کا اظہار کرتے ہوئے سعودی عرب کی وزارت خارجہ نے ہفتے کو مشرق وسطیٰ میں کشیدگی کم کرنے کے لیے سفارت کاری کی طرف واپسی اور پاکستان اور قطر کی جانب سے کی جانے والی ثالثی کی کوششوں کی بحالی پر زور دیا ہے۔ امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ’آپریشن ایپک فیوری‘ کے تحت ایران کے خلاف نئے مشترکہ حملے کیے، جن کے دوران سپریم لیڈر مجتبیٰ خامنہ ای اور پاسداران انقلاب کے سربراہ کو نشانہ بنانے کا دعویٰ کیا گیا ہے۔ جس کے ردعمل میں ایران نے بھی اسرائیل اور مشرق وسطیٰ میں امریکی مفادات پر حملے شروع کر…",
@@ -661,14 +648,6 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189476",
      "date": "2027-01-02T06:30:52+00:00"
-    },
-    {
-     "cat": "سائنس",
-     "t": "نئے اسمارٹ دانش سکولوں میں روبوٹکس، مصنوعی ذہانت اور جدید علوم کی تعلیم دی جائے گی، وزیراعظم",
-     "s": "وزیراعظم نے کہا کہ اسمارٹ دانش سکول ملک کے مختلف علاقوں میں تعمیر کیے جائیں گے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852296/robotics-artificial-intelligence-and-modern-sciences-will-be-taught-in-the-new-smart-danish-schools-says-the-prime-minister-2852296",
-     "date": "2027-01-02T06:10:53+00:00"
     },
     {
      "cat": "سلامتی",
