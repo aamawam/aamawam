@@ -1,6 +1,200 @@
 {
- "updated": "2027-01-02T03:48:09.054011+00:00",
+ "updated": "2027-01-02T04:48:53.495707+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "At 60, a divided ASEAN is still Southeast Asia's best bet",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
+   "date": "2027-01-02T04:48:14.295149+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "U.S. declassifies report on Iran's \"efforts to target US officials\"",
+   "s": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S.",
+   "src": "CBS News",
+   "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+   "date": "2027-01-02T04:47:55+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran calls for emergency UN Security Council meeting over US-Israeli strikes",
+   "s": "- Tehran warns of ‘grave consequences’ for international peace and security, demands immediate action to halt attacks and hold those responsible accountable",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/iran-calls-for-emergency-un-security-council-meeting-over-us-israeli-strikes/4179027",
+   "date": "2027-01-02T04:46:44+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "New Year celebratory firing in Sindh claims three lives",
+   "s": "KARACHI: Three people were killed and nearly three dozen others wounded in incidents of aerial firing at midnight to celebrate the New Year in Karachi and other parts of Sindh. Officials said two boys were killed in Karachi and a 20-year-old youth in Sakrand during aerial firing, which continued despite an official ban. However, they claimed to have arrested 174 suspects — 116 in Karachi, 34 in Hyderabad and 24 in Larkana — for their alleged involvement in celebratory firing. As the clock struck 12, Karachi reverberated with the sound of heavy gunfire and firecrackers for around 30 minutes. A 12-year-old boy was…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055277/new-year-celebratory-firing-in-sindh-claims-three-lives",
+   "date": "2027-01-02T04:46:18+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "اگر بینک کسی سائبر اٹیک میں ہیک ہو جائے تو آپ کے ممکنہ مالی نقصان کا ذمہ دار کون ہو گا؟",
+   "s": "رواں ہفتے پاکستان بھر میں ڈیجیٹل بینکنگ ایپس کے ذریعے ٹرانزیکشنز میں ناکامی یا تعطل کے بعد صارفین کو یہ فکر لاحق ہو گئی ہے کہ اگر ان کا متعلقہ بینک کسی سائبر اٹیک سے ہیک ہو گیا تو ان کو ہونے والے مبینہ مالی نقصان کا ذمہ دار کون ہو گا؟",
+   "src": "بی بی سی اردو",
+   "url": "https://www.bbc.com/urdu/articles/crz663p2162yo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T04:43:58+00:00",
+   "sec": "business",
+   "lang": "ur"
+  },
+  {
+   "cat": "Security",
+   "t": "Editorial: No solution in sight to rampant terrorism in Pakistan",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055449/editorial-no-solution-in-sight-to-rampant-terrorism-in-pakistan",
+   "date": "2027-01-02T04:43:13+00:00",
+   "top": "terror",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran's parliament speaker vows revenge, 'devastating blows' amid US-Israeli strikes",
+   "s": "'Sit back and watch how we defend our homeland to our last breath,' says Mohammad Bagher Ghalibaf",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/irans-parliament-speaker-vows-revenge-devastating-blows-amid-us-israeli-strikes/4179018",
+   "date": "2027-01-02T04:40:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US and Israel attack Iran again: What we know so far",
+   "s": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+   "date": "2027-01-02T04:35:53+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Health",
+   "t": "Rat attack not ruled out as probe into newborn’s death in Khairpur continues",
+   "s": "SUKKUR: The Khairpur District Health Officer (DHO), quoting initial findings of an inquiry into the Dec 29, 2026 death of a newborn in the Lady Willingdon Hospital, verified the claim that there were marks of a large bleeding wound and stitches on the body’s left shoulder and arm, but did not endorse or reject the allegation that the injury was caused in a rat attack. The newborn’s father, Imtiaz Bhanbhro, has kept insisting that the baby was bitten to death by rats in the Neonatal Intensive Care Unit (NICU) of the hospital — a part of the Khairpur Civil Hospital. While strongly contesting his case till Friday…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055269/rat-attack-not-ruled-out-as-probe-into-newborns-death-in-khairpur-continues",
+   "date": "2027-01-02T04:35:45+00:00",
+   "top": "health",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "Energy",
+   "t": "Power shutdown at Hub station to affect Karachi's water supply tomorrow",
+   "s": "KARACHI: Water supply to Orangi and Metroville will be partially affected on Sunday (tomorrow) due to a 10-hour power suspension at the Hub Pumping Station for K-Electric’s annual maintenance work. A spokesperson for the Karachi Water and Sewerage Corporation (KWSC) said electricity supply to the pumping station would remain suspended from 10am to 8pm, resulting in an estimated shortfall of 50 million gallons per day. The city normally receives 100 million gallons per day (MGD) from the Hub system for parts of Districts Central and West. The spokesperson said supply from the Dhabeji and Gharo pumping stations…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055271/power-shutdown-at-hub-station-to-affect-karachis-water-supply-tomorrow",
+   "date": "2027-01-02T04:34:00+00:00",
+   "top": "utility",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Alleged New Year's assault victim wakes from coma",
+   "s": "A man who was allegedly punched in the head in the early hours of New Year's Day while in Devonport has woken from a coma with multiple bone fractures in his skull and cheeks.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-02/devonport-nye-assault-victim-cody-medcraft-recovery/107551142",
+   "date": "2027-01-02T04:30:41+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایرانی جزیرے پر پہلی بار گرایا گیا ’مدر آف آل بمز‘ کیا ہے؟",
+   "s": "امریکی سینٹرل کمانڈ (سینٹ کام) نے ہفتے کو بتایا ہے کہ ’آپریشن ایپک فیوری‘ دوبارہ شروع کیے جانے کے پہلے ہی گھنٹے میں امریکی افواج نے ایران کے ایک جزیرے پر انتہائی طاقتور جی بی یو 43 نامی بم گرایا، جس سے فضا میں بہت بڑا دھماکہ ہوتا ہے۔ اسے ’مدر آف آل بمز‘ بھی کہتے ہیں۔ سینٹ کام کے مطابق اس بم کے ذریعے ’جزیرے پر موجود ایرانی پاسداران انقلاب کے ٹھکانوں کو نشانہ بنایا گیا۔‘ مزید کہا گیا کہ ’ایرانی پاسداران انقلاب اس جزیرے کو خطے کے پڑوسی ممالک اور آبنائے ہرمز سے گزرنے والے تجارتی بحری جہازوں کو دھمکانے کے لیے استعمال کرتے تھے۔‘ تاہم سینٹ کام نے یہ نہیں بتایا کہ ایران کے کس جزیرے کو نشانہ بنایا گیا ہے۔ During the…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189474",
+   "date": "2027-01-02T04:30:39+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "World",
+   "t": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
+   "s": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate. Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said they were battling Iranian drone and missile attacks. The rekindling of the unpopular war triggered by US-Israeli strikes in February comes just a day before Democrats take power in the US Congress as well as ahead of a planned meeting of Middle East nations in…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
+   "date": "2027-01-02T04:29:31+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran vows to defend itself to its 'last breath' after fresh US-Israeli strikes",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/1976395/iran-vows-to-defend-itself-to-its-last-breath-after-fresh-us-israeli-strikes",
+   "date": "2027-01-02T04:29:03+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Record Rs1.069tr dividends despite market fall",
+   "s": "KARACHI: Companies listed on the Pakistan Stock Exchange (PSX) distributed a record Rs1.069 trillion in cash dividends to their shareholders in calendar year 2026, the highest annual payout in at least a decade, according to data compiled by Zakheera.com . Replying to a query from Dawn about record cash dividends despite the PSX witnessing a 3.3pc contraction in the outgoing calendar year, which ended its three-year winning streak, Topline Securities Ltd Chief Executive Mohammed Sohail said higher cash payouts were due to rising corporate profits despite the economic slowdown and Middle East conflicts. On…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055328/record-rs1069tr-dividends-despite-market-fall",
+   "date": "2027-01-02T04:23:04+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "FPCCI plans Rs500m think tank to promote economic research, formulate policy recommendations",
+   "s": "",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055444/fpcci-plans-rs500m-think-tank-to-promote-economic-research-formulate-policy-recommendations",
+   "date": "2027-01-02T04:18:30+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Community in shock after woman killed in random roadside attack",
+   "s": "A man remains in police custody suspected of attacking two women on an isolated road in country Western Australia, killing one woman aged in her 60s and leaving a 72-year-old in hospital.",
+   "src": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-02/wa-community-in-shock-after-wagin-dumbleyung-road-fatal-attack/107550538",
+   "date": "2027-01-02T04:07:10+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Eyewitness captures moment US-Israel strike hits Iran",
+   "s": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+   "date": "2027-01-02T04:03:12+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Prices",
+   "t": "Pakistan’s inflation in 2026: when cost of living refused to come down",
+   "s": "As Pakistan enters 2027, the economy finds itself at a crossroads between signs of stabilisation and the persistent burden of high living costs. While inflation has eased from its previous peaks, the slowdown in price increases has yet to translate into meaningful relief for millions of households, for whom everyday essentials remain expensive and household budgets continue to feel the squeeze. For millions of Pakistanis, 2026 was another year of doing mathematics before going to the grocery store. It was the year when a family had to reconsider its monthly shopping list, when a salaried employee found that an…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456359/pakistans-inflation-in-2026-when-cost-of-living-refused-to-come-down",
+   "date": "2027-01-02T03:48:39+00:00",
+   "top": "prices",
+   "sec": "business",
+   "lang": "en"
+  },
   {
    "cat": "World",
    "t": "Yen closes 2026 at 40-year-end low against dollar, but not weakest major currency",
@@ -108,6 +302,27 @@
    "s": "& · ● ●",
    "src": "Dawn",
    "url": "https://www.dawn.com/news/2055238/govt-leaves-petrol-diesel-prices-unchanged",
+   "date": "2027-01-02T03:03:07+00:00",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Energy",
+   "t": "Nepra okays 11-paisa hike in base tariff",
+   "s": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Friday approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies (Discos) meet their Rs3.349 trillion revenue requirement for calendar year 2027. Effective from Jan 1 to Dec 31, following the government’s formal consent, the average base tariff of Rs33.49 per unit for CY27 is about 11 paise higher than the Rs33.38 per unit for CY26, calculated on the basis of an annual revenue requirement of Rs3.379tr for these Discos. The base rate also applies to K-Electric under the government’s uniform…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
+   "date": "2027-01-02T03:03:07+00:00",
+   "top": "utility",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "Business",
+   "t": "Trade gap widens 18.27pc",
+   "s": "ISLAMABAD: Pakistan’s trade deficit widened 18.27 per cent to $22.84 billion in the first half of the current fiscal year, compared to $19.32bn in the same period last year, driven by a sharp rise in imports that outpaced export growth. The trade gap has been steadily expanding in recent months due to rising import bills, data from the Pakistan Bureau of Statistics (PBS) showed on Friday. On a monthly basis, the trade deficit rose 10.78pc to $4.23bn in December, up from $3.82bn in the corresponding month of last year. Compared to November, the trade gap widened by 3.81pc. The widening trade imbalance follows a…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055330/trade-gap-widens-1827pc",
    "date": "2027-01-02T03:03:07+00:00",
    "sec": "business",
    "lang": "en"
@@ -582,6 +797,16 @@
    "lang": "en"
   },
   {
+   "cat": "کاروبار",
+   "t": "چین کی مارکیٹ میں پاکستانی سی فوڈ کی بڑھتی طلب، برآمدات میں نمایاں اضافہ",
+   "s": "چین کو پاکستان کی سی فوڈ برآمدات گزشتہ سال کے 199.48 ملین ڈالر کے مقابلے میں بڑھ کر 241.19 ملین ڈالر تک پہنچ گئیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852231/pakistan-se-food-export-to-china-rise-2852231",
+   "date": "2027-01-01T23:25:56+00:00",
+   "sec": "business",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Los Lobos co-founder Louie Perez dead at 73",
    "s": "Perez was one of the band's main songwriters. Los Lobos are best known for 'La Bamba,' a version of a Mexican folk song, which topped charts in the late 1980s and earned the band international stardom.",
@@ -590,6 +815,27 @@
    "date": "2027-01-01T23:17:58+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "سلامتی",
+   "t": "بلوچستان میں سیکورٹی فورسز کی کارروائیاں جاری، فتنہ الہندوستان کے 3 دہشتگرد ہلاک",
+   "s": "دہشتگردوں سے بھاری مقدارمیں اسلحہ وگولہ بارود بھی برآمد کرلیا گیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852229/three-fitna-tul-hindustan-terrorists-killed-in-balochistan-2852229",
+   "date": "2027-01-01T23:16:24+00:00",
+   "top": "terror",
+   "sec": "business",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایرانی سپریم لیڈر اور پاسدارانِ انقلاب نے معاہدے تک پہنچنے کی متعدد کوششیں ناکام بنا دیں، ٹرمپ",
+   "s": "ایران کی جانب سے کئی دہائیوں سے مبینہ قتل، دہشت گردی اور بلیک میلنگ کا سلسلہ جاری ہے، امریکی صدر",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852228/trump-warns-iran-of-retaliation-against-energy-and-economic-infrastructure-2852228",
+   "date": "2027-01-01T23:15:55+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -650,6 +896,26 @@
    "date": "2027-01-01T23:00:00+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "امریکا نے ایرانی جزیرے پر ’مدر آف آل بمز‘ گرا دیا، سینٹ کام کی تصدیق",
+   "s": "سینٹ کام کے مطابق یہ حملہ امریکا اور ایران کے درمیان دوبارہ شروع ہونے والی کشیدگی کے پہلے گھنٹے میں کیا گیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852227/us-confirms-dropping-mother-of-all-bombs-on-iranian-island-2852227",
+   "date": "2027-01-01T22:54:28+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "عالمی",
+   "t": "سعودی عرب کا ایران کے پانچ بیلسٹک میزائل تباہ کرنے کا دعویٰ، جوابی کارروائی کی دھمکی",
+   "s": "ترکی المالکی کے مطابق سعودی عرب نے مناسب وقت اور مناسب مقام پر جواب دینے کا حق بھی محفوظ رکھا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852226/saudi-arabia-says-five-iranian-ballistic-missiles-targeting-al-kharj-destroyed-2852226",
+   "date": "2027-01-01T22:40:06+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
