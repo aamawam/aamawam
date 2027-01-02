@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:48:19.962628+00:00",
+ "updated": "2027-01-02T13:47:24.528809+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-     "date": "2027-01-02T12:47:43.044712+00:00"
+     "date": "2027-01-02T13:46:46.407415+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-     "date": "2027-01-02T12:47:43.044065+00:00"
+     "date": "2027-01-02T13:46:46.406748+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
-     "date": "2027-01-02T12:47:43.043573+00:00"
+     "date": "2027-01-02T13:46:46.406247+00:00"
     },
     {
      "cat": "World",
@@ -33,7 +33,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
-     "date": "2027-01-02T12:47:43.043103+00:00"
+     "date": "2027-01-02T13:46:46.405737+00:00"
     },
     {
      "cat": "World",
@@ -41,89 +41,105 @@
      "s": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
      "src": "CBS News",
      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-02T12:47:14+00:00"
+     "date": "2027-01-02T13:43:03+00:00"
     },
     {
      "cat": "World",
-     "t": "US, Israel strike Iran in major escalation of 10-month-old war",
-     "s": "WASHINGTON/JERUSALEM: The US and Israel launched airstrikes across Iran, including attacks on its supreme leader and the use of Washington’s biggest non-nuclear bomb, sparking a wave of Iranian air attacks across the region in a major escalation of the 10-month-old war. The renewed strikes, which Israel’s prime minister said could be “prolonged,” follow months of deadlocked talks over the Strait of Hormuz and Tehran’s nuclear program. The attacks hit some 30 cities in various provinces across the country the Tehran-based news website Didban Iran reported. In response, Iran targeted 30 strategic US and Israeli…",
+     "t": "Prince Harry, Meghan Markle's new plan with Archie, Lilibet exposed",
+     "s": "Prince Harry, Meghan Markle's new plan with Archie, Lilibet exposed Prince Harry and Meghan Markle have received a new accusation amid their focus on boosting their standing with the British public. The former senior working royals have been accused of putting Prince Archie and...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697423-prince-harry-meghan-markles-new-plan-with-archie-lilibet-exposed",
+     "date": "2027-01-02T13:40:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Saudi civil defence says Iranian attacks kill 12, wound 13 in Riyadh",
+     "s": "RIYADH: Iranian attacks killed 12 people and wounded 13 others in Riyadh on Saturday, the Saudi civil defence agency said, the largest single-day death toll from Iranian strikes since the start of the Middle East war. “Falling debris from an interception of two ballistic missiles launched by Iran in the direction of the Riyadh region killed 12 people and wounded 13, as well as causing property damage” in the south of the capital, the agency said in a statement.",
      "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456455/us-israel-strike-iran-in-major-escalation-of-10-month-old-war",
-     "date": "2027-01-02T12:43:49+00:00"
+     "url": "https://www.brecorder.com/news/40456477/saudi-civil-defence-says-iranian-attacks-kill-12-wound-13-in-riyadh",
+     "date": "2027-01-02T13:38:01+00:00"
     },
     {
      "cat": "World",
-     "t": "'Hugely exciting': Travis Head opens up on reported PSL offer",
-     "s": "Australia's Travis Head celebrates after reaching his century.— Reuters/File Australia's Travis Head has described a reported multi-million-dollar offer from a Pakistan Super League franchise as a \"hugely exciting\" opportunity, while stressing that international...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697417-hugely-exciting-travis-head-opens-up-on-reported-psl-offer",
-     "date": "2027-01-02T12:42:00+00:00"
+     "t": "What we know about US and Israel's latest strikes on Iran",
+     "s": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "src": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T13:36:05+00:00"
     },
     {
      "cat": "World",
-     "t": "Financial Times columnist Edward Luce on the global fallout from U.S. strike on Cuba",
-     "s": "NPR's Emily Feng talks to Edward Luce, a columnist at the Financial Times, about the global repercussions of the U.S. strike on Cuba.",
-     "src": "NPR World",
-     "url": "https://www.npr.org/2027/01/02/nx-s1-6097331/financial-times-columnist-edward-luce-on-the-global-fallout-from-u-s-strike-on-cuba",
-     "date": "2027-01-02T12:40:31+00:00"
+     "t": "Five US embassies hit across Middle East",
+     "s": "RIYADH: Five US embassies across the Middle East were hit on Saturday, according to diplomatic sources and officials, as Iran retaliated throughout the region for renewed US-Israeli strikes. American diplomatic missions in Saudi Arabia, Qatar, Kuwait, Bahrain and Iraq were all targeted, including a US consulate in eastern Saudi Arabia. The US embassy in the Saudi capital Riyadh was struck three times by drones, Western diplomats told AFP , one of whom said the building was on fire. Smoke could be seen rising from the site, witnesses said. The Saudi defence ministry accused Iran of attacking the embassy with two…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456476/five-us-embassies-hit-across-middle-east",
+     "date": "2027-01-02T13:33:42+00:00"
     },
     {
      "cat": "World",
-     "t": "Türkiye ready to support diplomatic process, Foreign Minister Fidan tells Iranian counterpart",
-     "s": "Turkish Foreign Minister Hakan Fidan, Iranian counterpart Abbas Araghchi discuss developments in phone call",
+     "t": "Azerbaijan expresses ‘deep concern’ over fresh US-Israeli attacks on Iran",
+     "s": "Baku calls on all parties to exercise maximum restraint, refrain from actions that may further exacerbate tensions and return to diplomacy",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/turkiye/turkiye-ready-to-support-diplomatic-process-foreign-minister-fidan-tells-iranian-counterpart/4180023",
-     "date": "2027-01-02T12:38:31+00:00"
+     "url": "https://www.aa.com.tr/en/world/azerbaijan-expresses-deep-concern-over-fresh-us-israeli-attacks-on-iran/4180142",
+     "date": "2027-01-02T13:31:51+00:00"
     },
     {
      "cat": "World",
-     "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-     "s": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-     "src": "CNBC",
-     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-     "date": "2027-01-02T12:38:25+00:00"
+     "t": "Tehran eerily quiet except for small pro-govt rallies after US-Israeli strikes",
+     "s": "TEHRAN: In central Tehran, residents waved the red flag of vengeance to the sound of revolutionary chants at a small rally on Saturday, though the rest of the capital was eerily quiet after the US and Israel launched strikes against Iran. Residents of the capital were awakened overnight by several volleys of missiles, as snow fell on the city. An AFP journalist heard a series of explosions whose shock waves rattled the windows of buildings. The Middle East war, which began in February with US-Israeli strikes on Iran, had recently settled into an uneasy stalemate. The renewed attacks on the Islamic republic drew…",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456475/tehran-eerily-quiet-except-for-small-pro-govt-rallies-after-us-israeli-strikes",
+     "date": "2027-01-02T13:23:37+00:00"
     },
     {
      "cat": "World",
-     "t": "Who is Mahhi Vij? A look at her career from 'Nach Baliye' to 'Big Boss 20'",
-     "s": "Who is Mahhi Vij? A look at her career from 'Nach Baliye' to 'Big Boss 20' Following the heartbreaking death of her father on January 1, 2027, television actress Mahhi Vij has been receiving an outpouring of support from fans and members of the entertainment industry. While the...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697422-who-is-mahhi-vij-a-look-at-her-career-from-nach-baliye-to-big-boss-20",
-     "date": "2027-01-02T12:38:00+00:00"
+     "t": "Trump is setting fire to the Middle East with the sweaty delight of an arsonist",
+     "s": "Trump is a lame duck president from next week and he’s making sure that Congress is too busy trying to control his conflicts than impeach him Sam Kiley, World affairs editor, explains",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/trump-iran-war-israel-congress-senate-b3111280.html",
+     "date": "2027-01-02T13:19:52+00:00"
     },
     {
      "cat": "World",
-     "t": "Iran says 97 killed, 389 injured in renewed US-Israeli attacks",
-     "s": "215 injured people remain hospitalized, youngest fatality was 18-month-old child, says Health Ministry spokesperson",
+     "t": "Türkiye takes measures to ensure safe air travel amid regional airspace closures",
+     "s": "12 Turkish aircraft remain grounded in Iraq, Syria, Kuwait and UAE, says transport minister",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/us-israel-iran-war/iran-says-97-killed-389-injured-in-renewed-us-israeli-attacks/4180019",
-     "date": "2027-01-02T12:36:42+00:00"
+     "url": "https://www.aa.com.tr/en/turkiye/turkiye-takes-measures-to-ensure-safe-air-travel-amid-regional-airspace-closures/4180112",
+     "date": "2027-01-02T13:18:59+00:00"
     },
     {
      "cat": "World",
-     "t": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
-     "s": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389 injured, adding that the casualties included women and children.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
-     "date": "2027-01-02T12:34:56+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Nearly 100 people killed in US and Israeli strikes in Iran Saturday",
-     "s": "Dr. H.A Hellyer, geopolitical analyst and scholar specializing in security studies, political economy, history, and belief, is live from Cairo, Egypt.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/nearly-100-people-killed-in-us-and-israeli-strikes-in-iran-saturday",
-     "date": "2027-01-02T12:32:21+00:00"
+     "t": "What is the 'Mother of All Bombs' that US forces dropped on Iran?",
+     "s": "The US is thought to have used the 21,000-lb bomb just once before, in a 2017 strike on a cave complex in Afghanistan.",
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2027/01/02/what-is-the-mother-of-all-bombs-that-us-forces-dropped-on-iran",
+     "date": "2027-01-02T13:12:51+00:00"
     }
    ],
    "ur": [
     {
      "cat": "عالمی",
-     "t": "ایران پر امریکی اور اسرائیلی حملوں میں 97 افراد ہلاک، اسرائیلی فوج کا مجتبیٰ خامنہ ای کو مشہد میں نشانے بنانے کا دعویٰ",
+     "t": "ایران پر امریکی اور اسرائیلی حملوں میں 97 افراد ہلاک، اسرائیلی فوج کا مجتبیٰ خامنہ ای کو مشہد میں نشانہ بنانے کا دعویٰ",
      "s": "اسرائیلی فوج نے ایران کے سپریم لیڈر کو مشہد میں نشانہ بنانے کا دعویٰ کیا ہے۔ ایران کی وزارتِ صحت کے مطابق ملک پر امریکہ اور اسرائیل کے تازہ فضائی حملوں میں اب تک 97 افراد ہلاک اور 389 زخمی ہوئے ہیں۔ اُدھر عراقی حکام کے مطابق جمعے اور سنیچر کی درمیانی شب سے ملک کے مختلف علاقوں میں ہونے والے حملوں میں کم از کم 28 افراد ہلاک اور 120 زخمی ہوئے ہیں۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T12:48:17.857773+00:00"
+     "date": "2027-01-02T13:47:21.456170+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "نیویارک اور وینس کو بھول جائیں: 2027 میں سیر کے لیے دنیا کے 20 بہترین مقامات کون سے ہیں؟",
+     "s": "بی بی سی کے ایڈیٹرز کے منتخب کردہ یہ 20 مقامات 2027 میں سیاحوں کو غیر معمولی تجربات، وہاں جانے کی نئی وجوہات اور دنیا کو مختلف انداز سے دیکھنے کے مواقع فراہم کرتے ہیں۔",
+     "src": "بی بی سی اردو",
+     "url": "https://www.bbc.com/urdu/articles/ck9qq00y499eo?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T13:28:51+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "ریاض میں ایرانی میزائلوں کا ملبہ گرنے سے 12 اموات، 13 زخمی",
+     "s": "سعودی عرب کے دارالحکومت ریاض کے جنوبی علاقے میں ہفتے کو ایران سے داغے گئے دو بیلسٹک میزائلوں کو فضا میں روکنے کے بعد گرنے والے ملبے سے 12 افراد جان سے گئے جبکہ 13 زخمی ہو گئے۔ سعودی عرب کے سول ڈیفنس کے مطابق یہ واقعہ دو جنوری، 2027 کو صبح 10 بج کر 54 منٹ پر پیش آیا، جب ایران سے ریاض ریجن کی جانب داغے گئے دو بیلسٹک میزائلوں کو روکنے کے بعد ان کا ملبہ گرا۔ سول ڈیفنس کے مطابق ملبہ گرنے سے جنوبی ریاض میں شہری املاک کو بھی نقصان پہنچا، جن میں فرنیچر اور گھریلو آرائش کا سامان تیار کرنے والی ورک شاپس شامل ہیں۔ حکام نے بتایا کہ متعلقہ اداروں نے فوری کارروائی کرتے ہوئے ایسے واقعات سے نمٹنے کے لیے طے شدہ طریقہ کار اور…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189481",
+     "date": "2027-01-02T12:43:02+00:00"
     },
     {
      "cat": "عالمی",
@@ -143,11 +159,19 @@
     },
     {
      "cat": "عالمی",
-     "t": "امریکہ کے ایران پر تازہ حملوں میں ’مدر آف آل بومبز‘ کا استعمال",
-     "s": "امریکہ کی ایران پر حملے میں ’مدر آف آل بومبز‘ گرانے کی تصدیق، پاسدارانِ انقلاب کا خطے میں امریکی اڈوں کو نشانہ بنانے کا دعویٰ",
-     "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/watch/cxvggnvj9z2po?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T08:46:34+00:00"
+     "t": "ایران نے سعودی عرب کے کئی مقامات پر میزائل برسا دیئے؛ 12 افراد جاں بحق",
+     "s": "سعودی عرب کا ایران کو بھرپور جواب دینے کے عزم کا اظہار",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852311/iranian-missile-debris-kills-12-in-saudi-arabia-2852311",
+     "date": "2027-01-02T08:25:23+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "نئے سال پر امریکا اور اسرائیل کا ایران پر مشترکہ حملہ؛ پل پل کی کہانی",
+     "s": "امریکی و اسرائیلی حملوں میں 97 افراد شہید اور 389 زخمی ہوگئے تاہم سپریم لیڈر مجتبیٰ خامنہ ای ک شہادت کی تردید کی گئی",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852307/us-israel-new-year-iran-strikes-97-killed-2852307",
+     "date": "2027-01-02T07:57:36+00:00"
     },
     {
      "cat": "عالمی",
@@ -167,22 +191,6 @@
     },
     {
      "cat": "عالمی",
-     "t": "کنسرٹ میں بچی ماں سے بچھڑ گئی، علی ظفر نے اسٹیج پر بلا کر والدہ سے ملوا دیا",
-     "s": "سوشل میڈیا پر وائرل ہونے والی ویڈیو میں علی ظفر کو اسٹیج پر ایک روتی ہوئی ننھی بچی کے ساتھ دیکھا جا سکتا ہے",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852301/ali-zafar-brought-lost-girl-onto-the-stage-and-reunited-her-with-mother-2852301",
-     "date": "2027-01-02T06:32:16+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "دبئی، ریاض اور قطر میں ایرانی میزائل اور ڈرون حملوں کی اطلاعات",
-     "s": "امارات کے حکام کے مطابق فضائی دفاعی نظام نے ایرانی میزائل خطرے کا مقابلہ کیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852300/iran-strikes-reported-in-dubai-riyadh-and-qatar-2852300",
-     "date": "2027-01-02T06:27:22+00:00"
-    },
-    {
-     "cat": "عالمی",
      "t": "فوجیں جنگیں شروع تو کر دیتی ہیں، لیکن ختم کیوں نہیں کر پاتیں؟",
      "s": "افغانستان، عراق، یوکرین، غزہ اور ایران کی جنگوں نے ایک بنیادی سوال کھڑا کر دیا ہے: کیا جدید دور میں طاقتور ترین فوج بھی فیصلہ کن فتح حاصل کر سکتی ہے یا جنگ جیتنے کے لیے اب فوجی طاقت سے کہیں زیادہ کچھ اور درکار ہے؟ 2027 کا آغاز ہو چکا ہے لیکن کئی ممالک میں جاری جنگوں کے خاتمے کے آثار دکھائی نہیں دے رہے۔ کہیں طاقتور فوجیں برسوں سے لڑ رہی ہیں، کہیں حکومتیں تبدیل ہو چکی ہیں اور کہیں فوجی کارروائیوں میں بڑی کامیابیوں کے باوجود سیاسی مقاصد حاصل نہیں ہو سکے۔ افغانستان میں امریکہ کی 20 سالہ جنگ، عراق پر حملے کے بعد پیدا ہونے والی صورت حال، یوکرین میں روس کی طویل فوجی مہم اور مشرق وسطیٰ کے تنازعات ایک ہی سوال کو جنم دیتے…",
      "src": "انڈپینڈنٹ اردو",
@@ -197,14 +205,6 @@
      "url": "https://www.independenturdu.com/node/189466",
      "date": "2027-01-02T05:00:23+00:00",
      "top": "water"
-    },
-    {
-     "cat": "عالمی",
-     "t": "ایرانی جزیرے پر گرایا گیا امریکہ کا ’مدر آف آل بومبز‘ کیا ہے؟",
-     "s": "امریکی سینٹرل کمانڈ (سینٹ کام) نے ہفتے کو بتایا ہے کہ ’آپریشن ایپک فیوری‘ دوبارہ شروع کیے جانے کے پہلے ہی گھنٹے میں امریکی افواج نے ایران کے ایک جزیرے پر انتہائی طاقتور جی بی یو 43 نامی بم گرایا، جس سے فضا میں بہت بڑا دھماکہ ہوتا ہے۔ اسے ’مدر آف آل بومبز‘ بھی کہتے ہیں۔ سینٹ کام کے مطابق اس بم کے ذریعے ’جزیرے پر موجود ایرانی پاسداران انقلاب کے ٹھکانوں کو نشانہ بنایا گیا۔‘ مزید کہا گیا کہ ’ایرانی پاسداران انقلاب اس جزیرے کو خطے کے پڑوسی ممالک اور آبنائے ہرمز سے گزرنے والے تجارتی بحری جہازوں کو دھمکانے کے لیے استعمال کرتے تھے۔‘ During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189474",
-     "date": "2027-01-02T04:30:39+00:00"
     }
    ]
   },
@@ -258,14 +258,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
      "date": "2027-01-02T10:36:08+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "PIA suspends flights to UAE, Dammam and Riyadh amid Middle East airspace restrictions",
-     "s": "Due to the airspace restrictions in the Middle East, Pakistan International Airlines (PIA) has temporarily suspended all flight operations to the United Arab Emirates (UAE), Dammam, and Riyadh until midnight (12 AM Sunday, January 3, 2027), the national carrier said on Saturday. Earlier today, PIA flight PK-753, which departed Islamabad for Riyadh on schedule, was diverted to Al-Qassim Airport following the closure of Riyadh Airport, the airline statement read. “The airline is continuously monitoring the regional situation in coordination with relevant aviation authorities and will issue updates regarding future…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456457/pia-suspends-flights-to-uae-dammam-and-riyadh-amid-middle-east-airspace-restrictions",
-     "date": "2027-01-02T10:14:54+00:00"
     },
     {
      "cat": "Security",
@@ -400,6 +392,14 @@
   "business": {
    "en": [
     {
+     "cat": "Business",
+     "t": "Oil price seen surging towards $100 after US attacks on Iran",
+     "s": "The price of oil is expected to jump back towards $100 a barrel for the first time since November when markets reopen on Monday, after renewed US and Israeli airstrikes on Iran prompted threats from Iran to again strangle shipping from the Gulf. Iran said on Saturday it would attack any ship in the Gulf, threatening a months-old arrangement under which the majority of tankers sailed out of the Gulf under US protection. Qatar suspended oil and gas loadings on Saturday and Oman, which has become a major loading hub for oil from Saudi Arabia, the UAE, Iraq and Kuwait, also told vessels to leave. Though markets for…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+     "date": "2027-01-02T13:00:25+00:00"
+    },
+    {
      "cat": "Energy",
      "t": "Govt decides to keep electricity tariff unchanged for next year",
      "s": "IESCO staffers repair electricity wires on a pole to restore power in an affected area in Islamabad, on January 21, 2026. — APPPower Division submits application to Nepra.Protected consumers' rates to remain unchanged.Lifeline users to retain existing electricity rates.<p...",
@@ -449,15 +449,6 @@
      "src": "Dawn",
      "url": "https://www.dawn.com/news/2055444/fpcci-plans-rs500m-think-tank-to-promote-economic-research-formulate-policy-recommendations",
      "date": "2027-01-02T04:18:30+00:00"
-    },
-    {
-     "cat": "Energy",
-     "t": "Nepra okays 11-paisa hike in base tariff",
-     "s": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) on Friday approved a slightly higher consumer-end base tariff of about Rs33.49 per unit to help 11 distribution companies (Discos) meet their Rs3.349 trillion revenue requirement for calendar year 2027. Effective from Jan 1 to Dec 31, following the government’s formal consent, the average base tariff of Rs33.49 per unit for CY27 is about 11 paise higher than the Rs33.38 per unit for CY26, calculated on the basis of an annual revenue requirement of Rs3.379tr for these Discos. The base rate also applies to K-Electric under the government’s uniform…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055333/nepra-okays-11-paisa-hike-in-base-tariff",
-     "date": "2027-01-02T03:03:07+00:00",
-     "top": "utility"
     },
     {
      "cat": "Business",
@@ -646,7 +637,7 @@
    "ur": [
     {
      "cat": "سلامتی",
-     "t": "ایران پر تازہ حملے: سعودی عرب کی پاکستان اور قطر کی ثالثی بحال کرنے پر زور",
+     "t": "ایران پر حملے: سعودی عرب کی پاکستان، قطر کی ثالثی بحال کرنے پر زور",
      "s": "امریکہ اور اسرائیل کے ایران پر تازہ فضائی حملوں اور تہران کی جوابی کارروائی سے پیدا ہونے والی صورت حال پر گہری تشویش کا اظہار کرتے ہوئے سعودی عرب کی وزارت خارجہ نے ہفتے کو مشرق وسطیٰ میں کشیدگی کم کرنے کے لیے سفارت کاری کی طرف واپسی اور پاکستان اور قطر کی جانب سے کی جانے والی ثالثی کی کوششوں کی بحالی پر زور دیا ہے۔ امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ’آپریشن ایپک فیوری‘ کے تحت ایران کے خلاف نئے مشترکہ حملے کیے، جن کے دوران سپریم لیڈر مجتبیٰ خامنہ ای اور پاسداران انقلاب کے سربراہ کو نشانہ بنانے کا دعویٰ کیا گیا ہے۔ جس کے ردعمل میں ایران نے بھی اسرائیل اور مشرق وسطیٰ میں امریکی مفادات پر حملے شروع کر…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189477",
@@ -677,6 +668,14 @@
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189476",
      "date": "2027-01-02T06:30:52+00:00"
+    },
+    {
+     "cat": "سائنس",
+     "t": "نئے اسمارٹ دانش سکولوں میں روبوٹکس، مصنوعی ذہانت اور جدید علوم کی تعلیم دی جائے گی، وزیراعظم",
+     "s": "وزیراعظم نے کہا کہ اسمارٹ دانش سکول ملک کے مختلف علاقوں میں تعمیر کیے جائیں گے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852296/robotics-artificial-intelligence-and-modern-sciences-will-be-taught-in-the-new-smart-danish-schools-says-the-prime-minister-2852296",
+     "date": "2027-01-02T06:10:53+00:00"
     },
     {
      "cat": "سلامتی",
@@ -770,6 +769,14 @@
     }
    ],
    "ur": [
+    {
+     "cat": "تعلیم",
+     "t": "قائد اعظم یونیورسٹی میں سنگین صورت حال پر قابو پانے کیلیے پولیس تعینات کرنے کی درخواست",
+     "s": "گارڈز سے تعلیمی شعبوں کی چابیاں زبردستی چھیننے اور تالے توڑنے کی کوشش کی گئی، رہائشی کالونیوں میں بھی دھمکیاں دی گئیں ہیں",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852306/qau-demand-to-deploy-police-in-university-for-maintain-security-2852306",
+     "date": "2027-01-02T07:44:51+00:00"
+    },
     {
      "cat": "سیاست",
      "t": "’ایسی بیان بازی سے انڈیا، افغانستان یا کسی دوسرے دشمن کو فائدہ پہنچ سکتا ہے‘: امت شاہ کے بیان پر خواجہ آصف اور پیپلز پارٹی آمنے سامنے",
