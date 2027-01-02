@@ -1,6 +1,137 @@
 {
- "updated": "2027-01-02T09:40:40.629516+00:00",
+ "updated": "2027-01-02T10:38:29.875633+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Global plastic waste treaty could exclude manufacturing curbs",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/spotlight/environment/global-plastic-waste-treaty-could-exclude-manufacturing-curbs",
+   "date": "2027-01-02T10:37:49.984914+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Politics",
+   "t": "SBP orders banks to ‘immediately compensate’ customers for cyberattack losses",
+   "s": "The State Bank of Pakistan (SBP) has directed banks to immediately compensate customers for financial losses resulting from cyberattacks, provided there is no negligence on the customers’ part and they have taken the precautionary measures provided by the central bank. “If there is an incident involving a customer’s funds, we have instructed the banks’ chief executives that they have to immediately compensate the customers,” SBP Governor Jameel Ahmad said during a television interview on Friday. “If the customer has not shared information, i.e. passwords, PINs and other details, and there is no fault at the…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456461/sbp-orders-banks-to-immediately-compensate-customers-for-cyberattack-losses",
+   "date": "2027-01-02T10:37:28+00:00",
+   "top": "politics",
+   "sec": "business",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Air France halts Middle East flights following new Iran strikes",
+   "s": "PARIS: All Air France flights to and from Dubai, Tel Aviv and Beirut have been suspended for two days, the French airline said on Saturday, citing the security situation in the region. The connection to Saudi capital Riyadh had already been suspended previously and will remain shut until end-February, the airline added. US, Israel strike Iran in major escalation of 10-month-old war The US and Israel have launched airstrikes across Iran, including attacks on its supreme leader and the use of Washington’s biggest non-nuclear bomb, sparking a wave of Iranian air attacks across the region in a major escalation of…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456460/air-france-halts-middle-east-flights-following-new-iran-strikes",
+   "date": "2027-01-02T10:36:19+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+   "s": "Pakistan International Airlines (PIA) said on Saturday that it had decided to temporarily suspend all flight operations to the United Arab Emirates (UAE) and Saudi Arabia’s Dammam and Riyadh. In a statement, a spokesperson for the airline said that the decision was taken due to “airspace restrictions in the Middle East”, adding that the suspension would remain in place until 12am on Jan 3 (Sunday). “The airline is continuously monitoring the regional situation in coordination with relevant aviation authorities and will issue updates regarding future operations,” it said. PIA Temporarily Suspends Flights to UAE,…",
+   "src": "Dawn",
+   "url": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "date": "2027-01-02T10:36:08+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "s": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "date": "2027-01-02T10:35:45+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Middle East: US and Israel target Iran's leadership in overnight strikes",
+   "s": "Israel and the United States launched joint strikes against Iran, marking a return to major operations after a months-long lull in the 10-month-old war that has upended the global economy. Peter O’Brien brings us the latest.",
+   "src": "France 24",
+   "url": "https://www.france24.com/en/us-and-israel-target-iran-s-leadership-in-overnight-strikes",
+   "date": "2027-01-02T10:32:58+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "One killed, 12 injured including Pakistani by debris from air defence interception in Dubai, media office says",
+   "s": "An Indian national was killed and 12 others injured after debris from an air defence interception came down on a building in Dubai’s Nad Al Sheba area, the Dubai Media Office said on Saturday, raising the previously reported injury toll from two. The injured were Indian, Nepalese and Pakistani nationals. The UAE’s National Emergency Crisis and Disaster Management Authority said earlier on Saturday that the country’s air defences had detected a missile threat, urging the public to remain in safe places.",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456459/one-killed-12-injured-including-pakistani-by-debris-from-air-defence-interception-in-dubai-media-office-says",
+   "date": "2027-01-02T10:32:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
+   "s": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
+   "src": "CNBC",
+   "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+   "date": "2027-01-02T10:28:23+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Georgia defence shuts down Bachmeier as Bulldogs beat BYU, cruise to CFP semifinals",
+   "s": "Georgia defence shuts down Bachmeier as Bulldogs beat BYU, cruise to CFP semifinals Georgia Bulldogs, entering Friday night's CFP quarterfinal in the Chick-fill-A Bowl, made sure they didn't give BYU QB Bear Bachmeier a free hand. And they did so, accomplishing the mission drawn up...",
+   "src": "Geo News",
+   "url": "https://www.geo.tv/latest/697405-georgia-defence-shuts-down-bachmeier-as-bulldogs-beat-byu-cruise-to-cfp-semifinals",
+   "date": "2027-01-02T10:28:00+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Pakistan, Qatar make fresh contacts to revive US-Iran direct talks after renewed strikes: Sources",
+   "s": "Mediators seek to bring Washington, Tehran back to diplomacy amid escalating regional hostilities",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/asia-pacific/pakistan-qatar-make-fresh-contacts-to-revive-us-iran-direct-talks-after-renewed-strikes-sources/4179705",
+   "date": "2027-01-02T10:23:02+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Belgium stresses need to uphold international law amid US-Israeli attacks on Iran",
+   "s": "'Ten months into this war, it is legitimate to question whether further strikes can bring about a lasting solution,' foreign minister says",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/belgium-stresses-need-to-uphold-international-law-amid-us-israeli-attacks-on-iran/4179703",
+   "date": "2027-01-02T10:21:46+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Pakistan",
+   "t": "PIA suspends flights to UAE, Dammam and Riyadh amid Middle East airspace restrictions",
+   "s": "Due to the airspace restrictions in the Middle East, Pakistan International Airlines (PIA) has temporarily suspended all flight operations to the United Arab Emirates (UAE), Dammam, and Riyadh until midnight (12 AM Sunday, January 3, 2027), the national carrier said on Saturday. Earlier today, PIA flight PK-753, which departed Islamabad for Riyadh on schedule, was diverted to Al-Qassim Airport following the closure of Riyadh Airport, the airline statement read. “The airline is continuously monitoring the regional situation in coordination with relevant aviation authorities and will issue updates regarding future…",
+   "src": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40456457/pia-suspends-flights-to-uae-dammam-and-riyadh-amid-middle-east-airspace-restrictions",
+   "date": "2027-01-02T10:14:54+00:00",
+   "sec": "pakistan",
+   "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "کیا آپ کو بھی اپنے ابو بکر کا انتظار ہے؟",
+   "s": "پاکستانی ڈراما ’درنجات‘ جو گذشتہ روز اپنے اختتام کو پہنچا، اس وقت کسی ’کیس سٹڈی‘ سے کم نہیں۔ ایک ایسا ڈراما جس نے سرحد پار بھی مقبولیت کے جھنڈے گاڑے اور ناظرین کے دلوں سے پاکستان اور انڈیا کے درمیان فرق ختم ہوگیا۔ اور اس سب کا ذمہ دار کوئی اور نہیں ابو بکر ہے۔ ڈرامے کا مرکزی کردار ابو بکر ایک ایسا مرد ہے، جو شاید برصغیر کی کسی عورت کے حصے میں نہیں آیا۔ اپنی زندگی میں نہ سہی، ڈرامے کا کردار ہی سہی جسے دیکھنے کے بعد ہر ماں اس جیسا بیٹا اور ہر بیوی اس جیسا شوہر چاہتی ہے۔ شہریار منور نے اتنی خوبصورتی سے اس کردار کو پیش کیا کہ وہ پاکستان سمیت دنیا بھر کے لوگوں کے دلوں میں اتر گیا۔ ابو بکر کی خصوصیات اس قدر عمدہ اور…",
+   "src": "انڈپینڈنٹ اردو",
+   "url": "https://www.independenturdu.com/node/189478",
+   "date": "2027-01-02T10:00:41+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
   {
    "cat": "Politics",
    "t": "Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes",
@@ -641,6 +772,26 @@
    "lang": "en"
   },
   {
+   "cat": "عالمی",
+   "t": "قطر ایئرویز نے مشرقِ وسطیٰ کے 6 مقامات کے لیے پروازیں منسوخ کردیں",
+   "s": "متاثرہ مسافر 14 دن کے اندر بکنگ تبدیل یا غیر استعمال شدہ ٹکٹ کی رقم واپس لینے کی درخواست کرسکتے ہیں",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852288/qatar-airways-cancels-flights-to-six-middle-eastern-destinations-amid-regional-tensions-2852288",
+   "date": "2027-01-02T05:21:01+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "پیپلز پارٹی کے وفد کی اے این پی سندھ کے صدر شاہی سید سے اہم ملاقات",
+   "s": "ملاقات میں لوکل گورنمنٹ نظام کو مستحکم کرنے کے حوالے سے تبادلہ خیال کیا گیا",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852287/ppp-anp-meeting-on-local-bodies-system-2852287",
+   "date": "2027-01-02T05:20:24+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
+  },
+  {
    "cat": "World",
    "t": "Dubai airport says some flights are delayed or cancelled",
    "s": "CAIRO: Dubai International Airport said early on Saturday that some flights had been delayed or cancelled following the temporary partial closure of the United Arab Emirates’ airspace“amid evolving regional developments“. The US and Israel launched airstrikes on Iran on Friday, marking a major resumption of military hostilities in the 10-month-old war after months of deadlocked talks over Iran’s nuclear program and the Strait of Hormuz. Dubai Airport, one of the world’s busiest for international travel, also said the partial closure of airspace had affected some flights at the emirate’s Al Maktoum International…",
@@ -649,6 +800,16 @@
    "date": "2027-01-02T05:19:45+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ویرات کوہلی سے ملنے کی کوشش میں خاتون شائق نے پولیس اہلکار کو کاٹ لیا",
+   "s": "اس واقعے نے کھلاڑیوں کی نجی زندگی اور سیکیورٹی سے متعلق خدشات کو دوبارہ اجاگر کردیا ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852286/fan-allegedly-bites-police-officer-for-not-letting-her-near-virat-kohli-2852286",
+   "date": "2027-01-02T05:19:23+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "Pakistan",
@@ -669,6 +830,26 @@
    "date": "2027-01-02T05:11:42+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایمریٹس نے دبئی سے روانہ ہونے والی تمام پروازوں کے لیے چیک اِن عارضی طور پر معطل کردیا",
+   "s": "حالات بہتر ہونے پر پروازوں کی روانگی بتدریج بحال کی جائے گی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852285/emirates-suspends-check-in-for-all-departing-flights-from-dubai-2852285",
+   "date": "2027-01-02T05:11:39+00:00",
+   "sec": "world",
+   "lang": "ur"
+  },
+  {
+   "cat": "کاروبار",
+   "t": "دسمبر 2026 میں سیمنٹ کی مجموعی فروخت میں 2.68 فیصد اضافہ، برآمدات 16.86 فیصد بڑھ گئیں",
+   "s": "رواں مالی سال کی پہلی ششماہی میں مقامی فروخت 5.65 فیصد بڑھی، برآمدات میں 4.86 فیصد کمی ریکارڈ",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852284/cement-sale-rise-in-december-2026-2852284",
+   "date": "2027-01-02T05:09:20+00:00",
+   "sec": "business",
+   "lang": "ur"
   },
   {
    "cat": "Education",
@@ -751,6 +932,16 @@
    "top": "terror",
    "sec": "pakistan",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "پاکستانی نژاد 12 سالہ کرکٹر نے 24 گھنٹوں سے بھی کم وقت میں مسلسل تین سنچریز بنادیں",
+   "s": "الیان 2013 میں پانچ ماہ کی عمر میں اہل خانہ کے ہمراہ یو اے ای منتقل ہوئے تھے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852282/uae-based-pakistani-youngster-smashes-three-centuries-in-24-hours-2852282",
+   "date": "2027-01-02T04:42:57+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
@@ -853,6 +1044,16 @@
    "date": "2027-01-02T04:18:30+00:00",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "سائنس",
+   "t": "پنجاب: سال 2026 کے دوران آلودگی پھیلانے والے اینٹوں کے 1607 بھٹے مسمار",
+   "s": "ماحولیاتی قوانین کی خلاف ورزی پر بھاری جرمانے عائد، متعدد مقامات سیل اور مقدمات درج",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852280/1607-bricks-manufacturing-points-sealed-in-punjab-2852280",
+   "date": "2027-01-02T04:15:34+00:00",
+   "sec": "science",
+   "lang": "ur"
   },
   {
    "cat": "عالمی",
@@ -965,6 +1166,16 @@
    "date": "2027-01-02T03:28:42+00:00",
    "sec": "business",
    "lang": "en"
+  },
+  {
+   "cat": "پاکستان",
+   "t": "پاکستان اور ایران کے وزرائے خارجہ کے درمیان ٹیلی فونک رابطہ، خطے کی تازہ صورتحال پر تبادلہ خیال",
+   "s": "ایران کل تہران میں پاکستان، سعودی عرب، ترکیہ، مصر اور قطر کے وزرائے خارجہ اجلاس کی میزبانی کرنے والا تھا، عباس عراقچی",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852277/pakistan-iran-foreign-ministers-hold-telephone-conversation-discuss-latest-regional-situation-2852277",
+   "date": "2027-01-02T03:25:05+00:00",
+   "sec": "pakistan",
+   "lang": "ur"
   },
   {
    "cat": "عالمی",
