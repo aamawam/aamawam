@@ -1,6 +1,86 @@
 {
- "updated": "2027-01-02T00:57:51.783237+00:00",
+ "updated": "2027-01-02T01:57:25.927899+00:00",
  "items": [
+  {
+   "cat": "World",
+   "t": "Hydropower set for build-up in Japan led by J-Power, TEPCO",
+   "s": "",
+   "src": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco",
+   "date": "2027-01-02T01:56:48.572687+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+   "s": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
+   "date": "2027-01-02T01:30:16+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+   "s": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+   "date": "2027-01-02T01:29:08+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "US Democrats vow to advance ‘binding legislation’ to end war on Iran as Trump orders fresh strikes",
+   "s": "Incoming congressional majority pledges to use ‘every constitutional tool’ to rein in Trump",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/us-democrats-vow-to-advance-binding-legislation-to-end-war-on-iran-as-trump-orders-fresh-strikes/4178764",
+   "date": "2027-01-02T01:17:50+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "Science",
+   "t": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "s": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+   "src": "BBC Science",
+   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+   "date": "2027-01-02T01:17:07+00:00",
+   "sec": "science",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "3 Popular Mobilization Forces bases, place of worship targeted in attacks across Iraq",
+   "s": "Iraqi military gives no details on casualties or those responsible as US, Israel resume strikes on neighboring Iran",
+   "src": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/middle-east/3-popular-mobilization-forces-bases-place-of-worship-targeted-in-attacks-across-iraq/4178756",
+   "date": "2027-01-02T01:13:37+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "California hit by flash floods on New Year’s Day",
+   "s": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+   "date": "2027-01-02T01:07:09+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
+  {
+   "cat": "World",
+   "t": "Uganda’s Mount Elgon families fight to keep their land",
+   "s": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+   "src": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+   "date": "2027-01-02T00:55:24+00:00",
+   "sec": "world",
+   "lang": "en"
+  },
   {
    "cat": "Business",
    "t": "Chinese optical equipment maker Laser X seeks USD307m in Shanghai IPO",
@@ -507,6 +587,16 @@
    "date": "2027-01-01T21:01:48+00:00",
    "sec": "world",
    "lang": "en"
+  },
+  {
+   "cat": "عالمی",
+   "t": "ایران میں فوجی کارروائی طویل ہوسکتی ہے، آنے والا وقت مشکل ہوگا؛ اسرائیلی وزیراعظم",
+   "s": "اپنے بیان میں اسرائیلی وزیراعظم نے کہا کہ حملوں کے حوالے سے امریکی صدر ٹرمپ سے کئی مرتبہ گفتگو کی ہے",
+   "src": "ایکسپریس اردو",
+   "url": "https://www.express.pk/story/2852219/military-action-in-iran-could-be-prolonged-the-coming-days-will-be-difficult-says-israeli-prime-minister-2852219",
+   "date": "2027-01-01T20:38:26+00:00",
+   "sec": "world",
+   "lang": "ur"
   },
   {
    "cat": "World",
