@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:45:37.273051+00:00",
+ "updated": "2027-01-02T09:40:40.657546+00:00",
  "sections": {
   "world": {
    "en": [
@@ -9,7 +9,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/energy/hydropower-set-for-build-up-in-japan-led-by-j-power-tepco",
-     "date": "2027-01-02T08:44:57.732350+00:00"
+     "date": "2027-01-02T09:40:04.402598+00:00"
     },
     {
      "cat": "World",
@@ -17,7 +17,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/politics/takaichi-s-reelection-bid-tested-by-inflation-local-elections-scandals",
-     "date": "2027-01-02T08:44:57.732005+00:00"
+     "date": "2027-01-02T09:40:04.402150+00:00"
     },
     {
      "cat": "World",
@@ -25,7 +25,7 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/business/markets/currencies/yen-closes-2026-at-40-year-end-low-against-dollar-but-not-weakest-major-currency",
-     "date": "2027-01-02T08:44:57.731594+00:00"
+     "date": "2027-01-02T09:40:04.401581+00:00"
     },
     {
      "cat": "World",
@@ -33,79 +33,23 @@
      "s": "",
      "src": "Nikkei Asia",
      "url": "https://asia.nikkei.com/opinion/at-60-a-divided-asean-is-still-southeast-asia-s-best-bet",
-     "date": "2027-01-02T08:44:57.731298+00:00"
+     "date": "2027-01-02T09:40:04.401168+00:00"
     },
     {
      "cat": "World",
-     "t": "Prince Harry's secret US, UK plan exposed in shock update",
-     "s": "Prince Harry's secret US, UK plan exposed in shock update Prince Harry's latest shocking decision has raised eyebrows, exposing the truth about his US and UK mission ahead of major move. The Duke of Sussex, who's all set to return to the UK, has appointed an...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697399-prince-harrys-secret-us-uk-plan-exposed-in-shock-update",
-     "date": "2027-01-02T08:41:00+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’",
-     "s": "The US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
-     "src": "The Independent",
-     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
-     "date": "2027-01-02T08:37:54+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Japan's emperor prays for peace and happiness in New Year greetings",
-     "s": "Japanese Emperor Naruhito has prayed for peace and happiness for people in and outside Japan in his New Year address",
-     "src": "ABC News (US)",
-     "url": "https://abcnews.com/International/wireStory/japans-emperor-prays-peace-happiness-new-year-139309876",
-     "date": "2027-01-02T08:37:30+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
-     "s": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
-     "src": "CBS News",
-     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
-     "date": "2027-01-02T08:33:23+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "Storm Eric: France lifts red flood alerts as heavy rain and snow persist",
-     "s": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations. Thirteen departments remained on orange alert, with heavy snowfall and avalanche risks persisting in the Alps.",
-     "src": "France 24",
-     "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
-     "date": "2027-01-02T08:33:13+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US and Israel launch new wave of strikes on Iran",
-     "s": "President Donald Trump said the US had launched 'a missile, aerial and drone attack, the likes of which has rarely been seen.' Tehran responded with strikes targeting Israel, as well as the United Arab Emirates, Kuwait, Bahrain, and Saudi Arabia, all of which host US bases.",
-     "src": "Le Monde (English)",
-     "url": "https://www.lemonde.fr/en/international/article/2027/01/02/us-and-israel-launch-new-wave-of-strikes-on-iran_6816905_4.html",
-     "date": "2027-01-02T08:32:37+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "US, Israel launch new strikes on Iran, restarting conflict after months-long lull",
-     "s": "The United States and Israel launched a major new round of strikes across Iran on Saturday, drawing retaliatory barrages from Tehran and reigniting the nearly year-old Middle East war that had hit a stalemate. Iran reported the attack killed its former chief nuclear negotiator and targeted its Fordo atomic site, while US allies in the Gulf and Israel said they were battling Iranian drone and missile attacks. The rekindling of the unpopular war triggered by US-Israeli strikes in February comes just a day before Democrats take power in the US Congress as well as ahead of a planned meeting of Middle East nations in…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055445/us-israel-launch-new-strikes-on-iran-restarting-conflict-after-months-long-lull",
-     "date": "2027-01-02T08:30:12+00:00"
-    },
-    {
-     "cat": "World",
-     "t": "2 missiles hit US Embassy in Saudi Arabia's capital Riyadh",
-     "s": "No information immediately available on casualties",
+     "t": "Trump shares map showing strikes on 159 targets across 27 locations in Iran",
+     "s": "Marked locations included capital Tehran, provinces of Qazvin, Ilam, Isfahan, as well as cities of Khorramabad, Mashhad and Karaj",
      "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/middle-east/2-missiles-hit-us-embassy-in-saudi-arabias-capital-riyadh/4179429",
-     "date": "2027-01-02T08:24:38+00:00"
+     "url": "https://www.aa.com.tr/en/americas/trump-shares-map-showing-strikes-on-159-targets-across-27-locations-in-iran/4179601",
+     "date": "2027-01-02T09:37:59+00:00"
     },
     {
      "cat": "World",
-     "t": "TIMELINE – 10 months of war: How US-Israeli conflict with Iran unfolded",
-     "s": "Successive military offensives, fragile ceasefires and diplomatic setbacks culminate in renewed hostilities in January 2027",
-     "src": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/us-israel-iran-war/timeline-10-months-of-war-how-us-israeli-conflict-with-iran-unfolded/4179427",
-     "date": "2027-01-02T08:24:34+00:00"
+     "t": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+     "s": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "src": "CNBC",
+     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "date": "2027-01-02T09:37:55+00:00"
     },
     {
      "cat": "World",
@@ -113,7 +57,63 @@
      "s": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
      "src": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T08:23:17+00:00"
+     "date": "2027-01-02T09:33:32+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Buckingham Palace to restore iconic feature after shock discovery",
+     "s": "Buckingham Palace to restore iconic feature after shock discovery King Charles' Buckingham Palace has decided to restore an iconic feature kept hidden for over 100 years in a latest update. The Palace's gate lanterns are set to return to their original gold-trimmed, bronze green...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697404-buckingham-palace-to-restore-iconic-feature-after-shock-discovery",
+     "date": "2027-01-02T09:29:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran targets Israel and Gulf countries after US-Israeli strikes kill senior leaders",
+     "s": "Tehran fires drones and missiles at targets in Israel, Saudi Arabia, Kuwait, Qatar, Bahrain, and UAE",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/iran-attacks-israel-saudi-arabia-bahrain-kuwait-dubai-uae-war-b3111247.html",
+     "date": "2027-01-02T09:25:05+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+     "s": "A Flydubai plane flies behind a mosque’s minaret after taking off from Dubai International Airport, in Dubai, United Arab Emirates, December 3, 2026. — ReutersSaudi Airlines cancels flights to Kuwait, Abu Dhabi, Dubai, Doha, Bahrain.Iraq announces 24-hour closure of airspace to all...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697401-air-travel-disrupted-across-middle-east-after-renewed-us-iran-hostilities",
+     "date": "2027-01-02T09:24:00+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Use of ‘mother of all bombs’ marks turning point in Iran war",
+     "s": "The GBU-43 is the most powerful non-nuclear bomb in the US military arsenal",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/us-bombs-iran-gbu43-b3111264.html",
+     "date": "2027-01-02T09:23:03+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "Iran-US war latest: Tehran retaliates across Middle East after Trump drops ‘mother of all bombs’",
+     "s": "The US and Israel launched new joint strikes against Iran, targeting top officials as well as military and nuclear sites",
+     "src": "The Independent",
+     "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-israel-strikes-dubai-qatar-news-b3111245.html",
+     "date": "2027-01-02T09:18:17+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+     "s": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
+     "src": "CBS News",
+     "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+     "date": "2027-01-02T09:16:23+00:00"
+    },
+    {
+     "cat": "World",
+     "t": "King Charles receives demand for urgent action after disturbing Andrew news",
+     "s": "King Charles receives plea for urgent action after disturbing Andrew news King Charles must have been hoping to start his new year with a positive energy after accomplishing some tough tasks for the monarchy. However, his disgraced brother, Andrew Mountbatten-Windsor appeared to...",
+     "src": "Geo News",
+     "url": "https://www.geo.tv/latest/697403-king-charles-receives-plea-for-urgent-action-after-disturbing-andrew-news",
+     "date": "2027-01-02T09:16:00+00:00"
     }
    ],
    "ur": [
@@ -123,7 +123,7 @@
      "s": "امریکہ اور اسرائیل نے سنیچر کی علی الصبح ایران پر فضائی حملے اور ڈرونز کے ذریعے نئی کارروائی کا آغاز کیا ہے۔ امریکی سینٹرل کمانڈ نے تصدیق کی ہے کہ ایران پر حملے میں 'مدر آف آل بومبز' بھی استعمال کیا گیا ہے۔ ایرانی ذرائع ابلاغ کے مطابق ملک کی اہم زیرِ زمین جوہری تنصیب فردو کو بھی نشانہ بنایا گیا ہے۔ ایران کے پریس ٹی وی نے ان حملوں میں رہبرِ اعلیٰ کے سینیئر مشیر سعید جلیلی کی ہلاکت کی تصدیق کی ہے۔",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T08:45:33.925261+00:00"
+     "date": "2027-01-02T09:40:38.800162+00:00"
     },
     {
      "cat": "عالمی",
@@ -131,15 +131,15 @@
      "s": "امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ’آپریشن ایپک فیوری‘ کے تحت ایران میں مختلف مقامات پر دوبارہ شدید فضائی حملے کیے، جن کے دوران سب سے طاقتور ’مدر آف آل بومبز‘ کا بھی استعمال کیا گیا۔ ان حملوں کے نتیجے میں ایرانی دارالحکومت تہران، مشہد، اصفہان اور دیگر شہر دھماکوں سے لرز اٹھے۔ ایرانی ہلال احمر سوسائٹی کے سربراہ پیرحسین کولیوند کے مطابق امریکہ اور اسرائیل کے نئے حملوں میں ’ایران کے 31 میں سے کم از کم 27 صوبوں کو نشانہ بنایا گیا،‘ جن کی زد میں رہائشی علاقے بھی آئے۔ امریکہ نے کہا ہے کہ ان حملوں میں ایران کے سپریم لیڈر مجتبیٰ خامنہ ای اور پاسداران انقلاب کے سربراہ میجر جنرل احمد واحدی پر مشتمل ایک…",
      "src": "انڈپینڈنٹ اردو",
      "url": "https://www.independenturdu.com/node/189473",
-     "date": "2027-01-02T07:15:45+00:00"
+     "date": "2027-01-02T09:00:45+00:00"
     },
     {
      "cat": "عالمی",
-     "t": "تہران میں امریکی و اسرائیلی حملوں کے بعد دھویں کے بادل",
-     "s": "امریکہ اور اسرائیل نے سنیچر کی صبح ایران کے دارالحکومت تہران سمیت ملک کے مختلف شہروں میں میزائلوں، جنگی طیاروں اور ڈرونز کے ذریعے حملے کیے ہیں۔ ان حملوں کے نتیجے میں تہران، مشہد اور اصفہان سمیت کئی شہروں میں دھماکوں کی آوازیں سنی گئیں اور تہران میں عمارتوں سے دھواں اٹھتا دیکھا گیا۔",
+     "t": "امریکہ کے ایران پر تازہ حملوں میں ’مدر آف آل بومبز‘ کا استعمال",
+     "s": "امریکہ کی ایران پر حملے میں ’مدر آف آل بومبز‘ گرانے کی تصدیق، پاسدارانِ انقلاب کا خطے میں امریکی اڈوں کو نشانہ بنانے کا دعویٰ",
      "src": "بی بی سی اردو",
-     "url": "https://www.bbc.com/urdu/watch/c3y00j9jn0eno?at_medium=RSS&at_campaign=rss",
-     "date": "2027-01-02T06:20:12+00:00"
+     "url": "https://www.bbc.com/urdu/watch/cxvggnvj9z2po?at_medium=RSS&at_campaign=rss",
+     "date": "2027-01-02T08:46:34+00:00"
     },
     {
      "cat": "عالمی",
@@ -176,11 +176,27 @@
     },
     {
      "cat": "عالمی",
+     "t": "مجتبیٰ خامنہ ای اور پاسداران انقلاب کے سربراہ کی ہلاکت کا 70 فیصد امکان ہے، ٹرمپ کا دعویٰ",
+     "s": "امریکی صدر کے مطابق آئندہ 24 یا 48 گھنٹوں میں واضح ہوجائے گا کہ اس حملے میں دونوں کی ہلاکت ہوئی ہے یا نہیں ہے",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852279/trump-says-there-is-a-50-70-chance-mojtaba-khamenei-and-irgc-chief-were-killed-2852279",
+     "date": "2027-01-02T04:13:33+00:00"
+    },
+    {
+     "cat": "عالمی",
      "t": "’آپ سوچ بھی نہیں سکتے کہ ایک غیرمنتخب حکومت خود کو کتنا غیرمحفوظ سمجھتی ہے‘: دنیا کی طاقتور ترین حکومتیں بھی اچانک کیوں گِر جاتی ہیں؟",
      "s": "بی بی سی کے لیے گذشتہ 60 برسوں سے بین الاقوامی امور کی رپورٹنگ کرتے ہوئے، اگر میں نے کوئی ایک سب سے اہم سبق سیکھا ہے تو وہ یہ ہے کہ ہمیں کبھی یہ فرض نہیں کر لینا چاہیے کہ آنے والا کل بھی گزرے ہوئے کل جیسا ہی ہو گا۔ دنیا کسی بھی پیشگی انتباہ کے بغیر یکسر بدل سکتی ہے: جان سمپسن کا تجزیہ",
      "src": "بی بی سی اردو",
      "url": "https://www.bbc.com/urdu/articles/cr0jjz527q2po?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-02T03:45:07+00:00"
+    },
+    {
+     "cat": "عالمی",
+     "t": "لیفٹیننٹ کرنل علی شوکت کی شہادت کاذمہ دار خارجی لعل محمدعرف جنگی ہلاک، ویڈیوشواہد منظرعام پر",
+     "s": "خارجی لعل محمد عرف جنگی نے 4 اکتوبر2024 کوساتھیوں سمیت حملہ کرکےلیفٹیننٹ کرنل علی شوکت کوشہید کیا تھا",
+     "src": "ایکسپریس اردو",
+     "url": "https://www.express.pk/story/2852275/khareshi-lal-muhammad-alias-jangi-the-foreigner-responsible-for-the-assassination-of-lieutenant-colonel-ali-shaukat-has-been-killed-video-evidence-has-surfaced-2852275",
+     "date": "2027-01-02T03:25:02+00:00"
     },
     {
      "cat": "عالمی",
@@ -192,32 +208,34 @@
     },
     {
      "cat": "عالمی",
-     "t": "امریکا اور اسرائیل طاقت کے زور پر ایران کو زیر کرنا چاہتے ہیں، صدر مسعود پزشکیان کا الزام",
-     "s": "مسعود پزشکیان نے سرکاری ٹیلی ویژن پر نشر ہونے والے بیان میں امریکی اور اسرائیلی حملوں کو ظالمانہ جارحیت قرار دیا",
+     "t": "ٹانک: گھر میں مسلح ڈاکوؤں کی فائرنگ، میاں بیوی، بیٹا اور بیٹی جاں بحق",
+     "s": "جائے وقوعہ جاتے ہوئے ایس ایچ او گومل اکرام بیٹنی پر راستے میں فائرنگ کی گئی جس کے نتیجے میں شدید زخمی ہوگئے",
      "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852270/irans-pezeshkian-accuses-us-and-israel-of-trying-to-subjugate-the-country-2852270",
-     "date": "2027-01-02T02:35:30+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "کیا بھارتی کرکٹرز نے آئی پی ایل پر تنقید کرتے ہوئے پی ایس ایل کی تعریف کی؟ حقیقت جانیے",
-     "s": "ایک ویڈیو میں عرفان پٹھان کو مبینہ طور پر آئی پی ایل کو کرکٹ کے بجائے کاروبار اور جوئے کا مرکز قرار دیتے دکھایا گیا",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852269/did-indian-cricketers-praise-psl-while-criticizing-ipl-know-the-truth-2852269",
-     "date": "2027-01-02T02:32:33+00:00"
-    },
-    {
-     "cat": "عالمی",
-     "t": "کچھ دن پہلے کیوبا اور اب ایران، ٹرمپ بے قابو ہوگئے ہیں، برنی سینڈرز",
-     "s": "عوام اپنے ملک میں سرمایہ کاری، روزگار، صحت اور دیگر بنیادی ضروریات پر توجہ چاہتے ہیں",
-     "src": "ایکسپریس اردو",
-     "url": "https://www.express.pk/story/2852267/cuba-a-few-days-ago-and-now-irantrump-has-gone-out-of-control-says-bernie-sanders-2852267",
-     "date": "2027-01-02T02:21:14+00:00"
+     "url": "https://www.express.pk/story/2852272/tank-armed-robbers-open-fire-inside-a-home-husband-wife-son-and-daughter-killed-2852272",
+     "date": "2027-01-02T02:55:46+00:00"
     }
    ]
   },
   "pakistan": {
    "en": [
+    {
+     "cat": "Politics",
+     "t": "Dar speaks to Iran's Araghchi, stresses need for restraint and de-escalation following fresh US-Israeli strikes",
+     "s": "The Foreign Office said that Deputy Prime Minister and Foreign Minister Ishaq Dar spoke on the phone with Iranian Foreign Minister Abbas Araghchi on Saturday, hours after the US and Israel launched a major new round of strikes across the neighbouring country. In a post on the social media platform X, the Foreign Office said that Dar received a phone call from Araghchi, during which “both leaders discussed the latest regional developments”. “Araghchi flagged that the unprovoked attack had taken place while Iran was preparing to host a meeting tomorrow of the foreign ministers of Pakistan, Saudi Arabia, Turkiye,…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055511/dar-speaks-to-irans-araghchi-stresses-need-for-restraint-and-de-escalation-following-fresh-us-israeli-strikes",
+     "date": "2027-01-02T09:39:44+00:00",
+     "top": "politics"
+    },
+    {
+     "cat": "Security",
+     "t": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
+     "s": "President Asif Ali Zardari on Saturday approved eight ordinances to reform various sectors of Khyber Pakhtunkhwa, including those aimed at improving on law and order in the province. The province has been under governor’s rule and emergency since Oct 11, with Governor Faisal Karim Kundi vowing reforms to strengthen security and anti-terrorism measures and improve the law and order situation in the province amid increasing terrorist attacks. According to a statement by the President’s Office on X, the president approved eight ordinances to introduce reforms across various sectors in the province as well as…",
+     "src": "Dawn",
+     "url": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+     "date": "2027-01-02T09:23:40+00:00",
+     "top": "terror"
+    },
     {
      "cat": "Pakistan",
      "t": "2027’s first new vehicle: The JAECOO J6T REEV arrives in Pakistan",
@@ -252,22 +270,6 @@
      "date": "2027-01-02T06:25:35+00:00"
     },
     {
-     "cat": "Pakistan",
-     "t": "29 held for violating ban on aerial firing, wheeling in Rawalpindi",
-     "s": "RAWALPINDI: Foolproof security arrangements were made for New Year’s night with the setting up of police pickets and deployment of police in the city. Police launched a crackdown and arrested 29 people involved in violating a government ban on aerial firing and one-wheeling. On the instructions of CPO Dr Sardar Ghias Gul, the police launched a crackdown before the celebrations started amid tight security. In addition to the arrests, the police seized 11 motorcycles found involved in one-wheeling. A police spokesman said a coordinated strategy and effective monitoring ensured the prevention of illegal activities.…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055292/29-held-for-violating-ban-on-aerial-firing-wheeling-in-rawalpindi",
-     "date": "2027-01-02T06:21:30+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Nadra asked to set up centre for verification of Afghans in Rawalpindi",
-     "s": "RAWALPINDI: The district administration has asked the National Database and Registration Authority (Nadra) to establish a special desk for verification of Afghan nationals to expedite the resolution of their pending cases. A meeting with Deputy Commissioner (DC) retired Capt Nadeem Nasir in the chair was held to review and address obstacles hindering the repatriation of foreign nationals residing illegally in the district. The meeting discussed arrangements for accommodation in holding centres as well as the process of verifying the credentials of Afghan nationals through Nadra. The meeting was attended by the…",
-     "src": "Dawn",
-     "url": "https://www.dawn.com/news/2055281/nadra-asked-to-set-up-centre-for-verification-of-afghans-in-rawalpindi",
-     "date": "2027-01-02T06:18:35+00:00"
-    },
-    {
      "cat": "Security",
      "t": "President approves ordinances about reforms, administrative, legal, security affairs in K-P",
      "s": "Ordinances restore executive magistracy, bring drones under anti-terrorism law and curb prosecutors' powers",
@@ -287,27 +289,11 @@
     },
     {
      "cat": "Pakistan",
-     "t": "Exports rise, but imports widen Pakistan's trade deficit to $22.84bn in H1 FY27",
-     "s": "hipping containers stacked at Karachi Port or a cargo vessel being unloaded.— Reuters/FileMonthly imports climb to $7.08bn, up 16.48% from December 2025.November trade gap had stood at $4.07bn, before yawning further in Dec.Merchandise trade deficit had already surged 21.57% to $39.47bn...",
-     "src": "Geo News",
-     "url": "https://www.geo.tv/latest/697381-pakistans-trade-deficit-widens-1827-to-2284bn-in-first-half-of-fy27",
-     "date": "2027-01-01T21:02:56+00:00"
-    },
-    {
-     "cat": "Pakistan",
      "t": "Asif, PPP clash over Bilawal remarks",
      "s": "Bilawal says he was ready to embrace 'death rather than allow Sindh to be divided'",
      "src": "The Express Tribune",
      "url": "https://tribune.com.pk/story/2648534/asif-ppp-clash-over-bilawal-remarks",
      "date": "2027-01-01T16:56:50+00:00"
-    },
-    {
-     "cat": "Pakistan",
-     "t": "Cosmetics cannot cure a judiciary's crisis",
-     "s": "Former judges question reforms built on shaken trust",
-     "src": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2648523/cosmetics-cannot-cure-a-judiciarys-crisis",
-     "date": "2027-01-01T16:34:01+00:00"
     }
    ],
    "ur": [
@@ -385,6 +371,15 @@
   "business": {
    "en": [
     {
+     "cat": "Prices",
+     "t": "Gold, silver prices remain unchanged in Pakistan",
+     "s": "Gold prices in Pakistan remained unchanged on Saturday in line with stability in the international market. In the local market, gold price per tola held steady at Rs380,136 during the day. Similarly, 10-gram gold was sold at Rs325,905 as it remained unchanged, according to rates shared by the All-Pakistan Gems and Jewellers Sarafa Association (APGJSA). On Friday, gold price per tola reached Rs380,136 after a gain of Rs1,600 during the day. The international rate of gold remained stable at $3,576 per ounce. Meanwhile, the price of silver also remained unchanged at Rs4,702 per tola.",
+     "src": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40456453/gold-price-drops-by-rs2700-per-tola-in-pakistan",
+     "date": "2027-01-02T09:08:46+00:00",
+     "top": "prices"
+    },
+    {
      "cat": "Business",
      "t": "History won't be repeating itself",
      "s": "A delivery worker picks up grocery orders from a market in Beijing, China October 17, 2024. — Reuters A recent article in a leading international news outlet argues that, amid a protracted economic slowdown, China may fall apart. The author draws an analogy to another mighty...",
@@ -441,15 +436,6 @@
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456374/chinese-optical-equipment-maker-laser-x-seeks-usd307m-in-shanghai-ipo",
      "date": "2027-01-02T00:48:10+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "Business leader welcomes national cybersecurity task force",
-     "s": "KARACHI: Business leader Mian Zahid Hussain has welcomed the formation of a National Cybersecurity Task Force and urged the government and financial regulators to strengthen safeguards against cyber attacks and protect Pakistan’s rapidly expanding digital payment system. Prime Minister Muhammad Shehbaz Sharif formed the task force on December 30, led by IT Minister Shaza Fatima Khawaja, with representation from the State Bank of Pakistan (SBP), Pakistan Telecommunication Authority, Pakistan Virtual Assets Regulatory Authority, National CERT and the Ministry of Defence. Zahid Hussain said the country’s digital…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456375/business-leader-welcomes-national-cybersecurity-task-force",
-     "date": "2027-01-02T00:37:10+00:00",
-     "top": "politics"
     },
     {
      "cat": "Business",
@@ -509,15 +495,6 @@
      "src": "ایکسپریس اردو",
      "url": "https://www.express.pk/story/2852273/pakistan-t20i-captain-sahibzada-farhan-is-blessed-with-a-baby-girl-2852273",
      "date": "2027-01-02T02:58:30+00:00"
-    },
-    {
-     "cat": "سلامتی",
-     "t": "نئے حملوں کے خدشے کے پیش نظر قلات میں سمارٹ لاک ڈاؤن",
-     "s": "بلوچستان کے جنوبی ضلع قلات میں ضلعی انتظامیہ نے عسکریت پسندوں کے کسی نئے حملے کے خدشے کے پیش نظر سمارٹ لاک ڈاؤن نافذ کرتے ہوئے تمام ’بازاروں، مارکیٹوں اور تجارتی مراکز کو رات آٹھ سے صبح آٹھ بجے تک بند رکھنے کا حکم دیا ہے۔‘ قلات انتظامیہ کے ایک اعلی افسر نے انڈپینڈنٹ اردو سے بات کرتے ہوئے سمارٹ لاک ڈاؤن کے نفاذ کی تصدیق کی۔ ان کے مطابق ضلع میں ’سکیورٹی خدشات اور قانون نافذ کرنے والے اداروں کی سفارشات کی روشنی میں یہ عارضی اقدامات کیے گئے ہیں۔‘ ڈپٹی کمشنر کی جانب سے جاری کردہ اعلامیے کے مطابق ضلع قلات میں سکیورٹی کے بڑھتے ہوئے خطرات کے پیش نظر عام شہریوں، تاجروں اور کاروباری طبقے کی جان و مال کے تحفظ کے لیے…",
-     "src": "انڈپینڈنٹ اردو",
-     "url": "https://www.independenturdu.com/node/189470",
-     "date": "2027-01-01T12:32:14+00:00",
-     "top": "terror"
     }
    ]
   },
@@ -571,15 +548,6 @@
      "src": "BBC Science",
      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
      "date": "2027-01-02T01:17:07+00:00"
-    },
-    {
-     "cat": "Politics",
-     "t": "Punjab CM declares 2027 the year of AI",
-     "s": "LAHORE: Chief Minister Punjab Marya m Naw az Sharif has dedicated 2027 to the achievements of the sons and daughters of Punjab and declared the New Year as the Year of Artificial Intelligence (AI) in the province. In her special message marking the beginning of New Year 2027, the Chief Minister reaffirmed her commitment to public service and provincial development. She said that Punjab had made remarkable progress across all sectors of life in 2026. Expressing gratitude for the achievements made during the outgoing year, CM Maryam Nawaz Sharif said that she dedicated every success of 2026 to the people of…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456379/punjab-cm-declares-2027-the-year-of-ai",
-     "date": "2027-01-02T00:37:10+00:00",
-     "top": "politics"
     },
     {
      "cat": "Science",
@@ -636,9 +604,26 @@
      "src": "Phys.org",
      "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html",
      "date": "2027-01-01T15:00:01+00:00"
+    },
+    {
+     "cat": "Science",
+     "t": "Disney rings in the new year with full trailer for Ahsoka S2",
+     "s": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+     "src": "Ars Technica",
+     "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+     "date": "2027-01-01T14:11:07+00:00"
     }
    ],
    "ur": [
+    {
+     "cat": "سلامتی",
+     "t": "ایران پر تازہ حملے: سعودی عرب کی پاکستان اور قطر کی ثالثی بحال کرنے پر زور",
+     "s": "امریکہ اور اسرائیل کے ایران پر تازہ فضائی حملوں اور تہران کی جوابی کارروائی سے پیدا ہونے والی صورت حال پر گہری تشویش کا اظہار کرتے ہوئے سعودی عرب کی وزارت خارجہ نے ہفتے کو مشرق وسطیٰ میں کشیدگی کم کرنے کے لیے سفارت کاری کی طرف واپسی اور پاکستان اور قطر کی جانب سے کی جانے والی ثالثی کی کوششوں کی بحالی پر زور دیا ہے۔ امریکہ اور اسرائیل نے جمعے اور ہفتے کی درمیانی شب ’آپریشن ایپک فیوری‘ کے تحت ایران کے خلاف نئے مشترکہ حملے کیے، جن کے دوران سپریم لیڈر مجتبیٰ خامنہ ای اور پاسداران انقلاب کے سربراہ کو نشانہ بنانے کا دعویٰ کیا گیا ہے۔ جس کے ردعمل میں ایران نے بھی اسرائیل اور مشرق وسطیٰ میں امریکی مفادات پر حملے شروع کر…",
+     "src": "انڈپینڈنٹ اردو",
+     "url": "https://www.independenturdu.com/node/189477",
+     "date": "2027-01-02T09:30:54+00:00",
+     "top": "terror"
+    },
     {
      "cat": "سائنس",
      "t": "ٹرمپ نے ایران کے خلاف جنگ دوبارہ بھڑکا دی، کانگریس سے محاذ آرائی کے لیے بھی تیار",
@@ -761,15 +746,6 @@
      "s": "LAHORE: Prime Minister Shehbaz Sharif has reaffirmed that promoting quality education across the country remains the government’s top priority. While talking to Principal Daanish School Dera Ghazi Khan Afsar Shah, who called on him here on Friday, the premier appreciated the efforts of the school principal, administration and teachers, noting that thirty-five out of fifty-four students selected in the entry test for Daanish University’s Virtual School belong to Daanish School Dera Ghazi Khan. He commended the performance of Daanish School Dera Ghazi Khan, saying its success reflects the transformative vision of…",
      "src": "Business Recorder",
      "url": "https://www.brecorder.com/news/40456372/pm-vows-promotion-of-quality-education",
-     "date": "2027-01-02T00:37:10+00:00",
-     "top": "politics"
-    },
-    {
-     "cat": "Politics",
-     "t": "CM meets legislators",
-     "s": "LAHORE: Member of the National Assembly from Okara, Riaz-ul-Haq, and Member of the Provincial Assembly from Murree, Muhammad Bilal Yamin, called on Chief Minister Punjab Maryam Nawaz Sharif and discussed matters of public interest and ongoing development projects. The legislators appreciated Chief Minister Maryam Nawaz Sharif’s efforts to improve law and order in the province. They also paid tribute to her for providing 100,000 electric bikes to students across Punjab. The legislators said that a significant reduction in crime, achieved through the tireless efforts of the Chief Minister and her team, was…",
-     "src": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40456376/cm-meets-legislators",
      "date": "2027-01-02T00:37:10+00:00",
      "top": "politics"
     },
